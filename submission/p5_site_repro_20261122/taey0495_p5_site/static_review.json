@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-taey0495-p5-site-1122",
+  "version": 1,
+  "notebook_sha256": "6e735bff83e512d9d6dd637e53f92b97c94f0ece4f87783608971e75a1e8b055",
+  "checks": {
+    "original_parent_source_and_score": true,
+    "original_p5_cell_boundary_and_runner_retained": true,
+    "synthetic_candidate_evidence": true,
+    "all_other_parent_cells_exact": true,
+    "notebook_and_runner_compile": true
+  }
+}

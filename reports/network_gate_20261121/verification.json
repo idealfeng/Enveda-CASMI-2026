@@ -1,0 +1,29 @@
+{
+  "status": "completed_artifacts_verified",
+  "process_returncode": 1,
+  "terminal_error": "GBK encode failure in final status print after scoring/report write",
+  "console_only_patch": {
+    "evaluate_fixed_network_gate_20261121.py": {
+      "executed_sha256": "72dd6d2f84f4d11b75df63fc3a570f12875d71953d16b8728f1a85092d4c310c",
+      "current_sha256": "ab860140eb718a1b7f46f29e8d81971b0663e622579152b1802aea1ae8332411",
+      "archive": "reports/network_gate_20261121/executed_sources/evaluate_fixed_network_gate_20261121.py"
+    },
+    "replay_fixed_network_gate_ab_only_20261121.py": {
+      "executed_sha256": "30d041245a4605dc8580307dff83e6b24239f27d3278da7662c5d76094064b54",
+      "current_sha256": "c28c1ee0d1ddc3ca857ab20843177f0e8f5f9c3cdfe7c400525de0a1b780f247",
+      "archive": "reports/network_gate_20261121/executed_sources/replay_fixed_network_gate_ab_only_20261121.py"
+    }
+  },
+  "runs": {
+    "replay": {
+      "result.json_sha256": "2655bd73a22e7db4d5d8b890b7238b9de7bda903b695179ecd3d37a337809f02",
+      "REPORT.md_sha256": "caf586e675928306fdf93268827e7a0b77d2d848e2c1cfbc531e4fc43a81a4b4",
+      "prediction_bindings_before_labels.json_sha256": "46067a13dad2b2844ffb5b5a9800f40e6a34b5eca5f50dfee77482c4ac47ea25"
+    },
+    "ab_only_stress": {
+      "result.json_sha256": "e4fd9cd299c667900adfcb47de7015af3626fb0196520ba0723ab23073ab3c83",
+      "REPORT.md_sha256": "3d5327f8ad33d5d32208f9a4ad4985054dbd05ceafb91b59fdd52ece8f2090dd",
+      "prediction_bindings_before_labels.json_sha256": "8895aaf4d16f0fab35f8384239a8ef3086de13a77abc04931ac90b97752761db"
+    }
+  }
+}

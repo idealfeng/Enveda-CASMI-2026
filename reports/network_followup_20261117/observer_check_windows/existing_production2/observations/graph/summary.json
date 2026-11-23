@@ -1,0 +1,51 @@
+{
+  "status": "completed_pinned_graph_only",
+  "official_rdkit_version": "2026.03.3",
+  "query_test_sha256": "52ec646fdd30b30bb257951062f4ec576645fc6acf9116ce18c808de12443404",
+  "source_normalized_utf8_sha256": "33153de76fccebe4ed2325bea7649573219e4cfb964483cd5c335ac7dc7e93b8",
+  "projected_query_columns": [
+    "molecule_id",
+    "adduct",
+    "precursor_mz",
+    "ms2_mzs",
+    "ms2_normalized_intensities"
+  ],
+  "LAM": 0.35,
+  "TAU": 0.6,
+  "minimum_matched_peaks": 6,
+  "edge_weight_power": 4,
+  "neighbor_top_k": 5,
+  "molecules": 2,
+  "input_rows": 20,
+  "with_spectra": 2,
+  "with_neighbors": 0,
+  "edges": 0,
+  "isolated_nodes": 2,
+  "connected_components": 2,
+  "component_sizes": [
+    1,
+    1
+  ],
+  "graph_density": 0.0,
+  "supported_adduct_groups": 3,
+  "query_membership_uses_all_input_molecules": true,
+  "labels_read": false,
+  "candidate_predictions_read": false,
+  "efficacy_metrics_computed": false,
+  "full_production_executed": false,
+  "seconds": 0.14099999982863665,
+  "schema": {
+    "nodes": [
+      "molecule_id",
+      "degree",
+      "component_id",
+      "with_supported_spectrum",
+      "supported_adducts"
+    ],
+    "edges": [
+      "source",
+      "target",
+      "weight"
+    ]
+  }
+}

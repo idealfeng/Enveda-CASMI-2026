@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "aprior_repro_20261122",
+  "state_root": "reports/aprior_repro_20261122",
+  "max_submissions": 1,
+  "baseline_public_score": 0.495,
+  "branches": [
+    {
+      "name": "taey0495_aprior",
+      "target": "stormseye/casmi26-taey0495-aprior-1122",
+      "version": 1,
+      "description": "Frozen Taey 0.495 plus APRIOR only",
+      "stage_dir": "submission/aprior_repro_20261122/taey0495_aprior",
+      "notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+      "metadata_sha256": "c6cd7dfbadf10fab9156046d74763f51c9bbc05a70b1a7215fda90cbb11044f4",
+      "validation_mode": "smoke",
+      "static_review_path": "submission/aprior_repro_20261122/taey0495_aprior/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "taey_repro_audit.json",
+          "expected_fields": {
+            "branch": "taey0495_gnps_filter",
+            "version": 1,
+            "mode": "visible_smoke",
+            "upstream_source_sha256": "82a14431a2b4c59d9fe0f3d1423519747f9a77d8f8e2d5eb010aab7a6610152a"
+          },
+          "required_true_checks": [
+            "official_csv_order",
+            "official_rdkit",
+            "public_and_v80_exact_weights",
+            "network_fixed_d_l1",
+            "raw_ab_completed",
+            "fragment_assets_exact",
+            "p5_final_csv_bound",
+            "expected_stage_scope",
+            "gnps_provenance_filtered"
+          ]
+        },
+        {
+          "name": "aprior_repro_audit.json",
+          "expected_fields": {
+            "branch": "taey0495_aprior",
+            "version": 1,
+            "mode": "visible_synthetic_canary",
+            "source_cell_sha256": "235053c0b6cd73fdc9408f79665105bf73b520e1c2cb960d5d2b05f47eb27dca",
+            "aprior_applied": false
+          },
+          "required_true_checks": [
+            "frozen_aprior_config",
+            "parent_p5_exact",
+            "candidate_sets_and_first_ranks_exact",
+            "expected_training_and_scoring_scope"
+          ]
+        }
+      ]
+    }
+  ]
+}

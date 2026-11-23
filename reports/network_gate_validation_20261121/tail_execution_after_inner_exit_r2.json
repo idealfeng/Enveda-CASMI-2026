@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-11-21T13:54:57.958818+00:00",
+  "renderer_sha256": "3106f5692384237c408078f73bee400496d87a18863a16f1fdb077cba69286a6",
+  "run_root": "runs/network_followup_20261117/gate_validation_c2_outer_r2",
+  "evaluator_sha256": "2e1ea17b0046b9ffdbb80761e4af2af48f64ffe7f68cee1bcf2de70b6249c24f",
+  "result_sha256": "e037a871c12f6f86c353c223cc34e9039171488bff89f4407dc91701230f50c9",
+  "report_sha256": "42afe49d50a75f90e8afc077f23c1984773ab9591bc2356e26ab335227e42766",
+  "updated_at_utc": "2026-11-21T14:01:47.362215+00:00"
+}

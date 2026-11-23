@@ -1,0 +1,36 @@
+{
+  "status": "passed_original_source_fixture_equivalence",
+  "cases": {
+    "all_sources": {
+      "rows": 10,
+      "exact_packed_fp_bytes": true,
+      "exact_mass_order": true,
+      "exact_duplicate_key_lookup": true,
+      "original_RDKit_kernel": true,
+      "disk_backed": true
+    },
+    "missing_optional_PC": {
+      "rows": 8,
+      "exact_packed_fp_bytes": true,
+      "exact_mass_order": true,
+      "exact_duplicate_key_lookup": true,
+      "original_RDKit_kernel": true,
+      "disk_backed": true
+    },
+    "extreme_mass_sort": {
+      "rows": 7,
+      "exact_packed_fp_bytes": true,
+      "exact_mass_order": true,
+      "exact_duplicate_key_lookup": true,
+      "original_RDKit_kernel": true,
+      "disk_backed": true
+    }
+  },
+  "official_rdkit": "2026.03.3",
+  "source_engine_sha256": "e461349b37f5097fa2c2e52cedc0716e6fa26567513bab0bb3841cc37e1d5b4f",
+  "helper_sha256": "286a94e7395ef36d5944ae3208f572f0cf7988f44527fd46494fd99eb368b45c",
+  "fixture_only": true,
+  "full_scale_equivalence_verified": false,
+  "full_production_executed": false,
+  "original_pool_for_fixture_executed_serially": true
+}

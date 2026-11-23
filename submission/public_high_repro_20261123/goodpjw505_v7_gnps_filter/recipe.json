@@ -1,0 +1,61 @@
+{
+  "branch": "goodpjw505_v7_gnps_filter",
+  "upstream": "goodpjw2008/enveda-casmi-stack-npx-e180x-1-1-lb-0-505",
+  "upstream_version": 7,
+  "upstream_source_sha256": "a7e9b7f609ed56a24e67d90eea23ed522e5fe9ec21da9de4fb04f73e1d45eddb",
+  "alex_source_sha256": "41180c1f5c82f55a6adc138dbb2a4f39d86395334de67ea54aa706de8e61be0d",
+  "alex_reported_submission": 58517542,
+  "claimed_public": 0.495,
+  "comparison_ref": 58715019,
+  "comparison_public": 0.498,
+  "original_code_cells": 24,
+  "public_model_sha256": "44436b2daec64373e66f9120dd2389c24fc83dd9430ebeeac18e3cb49dcb9642",
+  "v80_model_sha256": "c08d2101154d057890de088be63834eb622468892a3b842512fdc5a65e02ff46",
+  "fr_sha256": {
+    "model.py": "b6276a285903181455df40bfe1215788f31f3ed6466066152efa68d2f21f596d",
+    "fragfeat.py": "7b54023d89617fafebbd052e500dba30a7825d8e6893e8bf6567fe11ab7f8ecf",
+    "fr_model.pt": "4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df"
+  },
+  "gnps_sha256": {
+    "ext_meta.parquet": "617e14729dfb7eeca9ea4c4f27d4d7616b280d218ea281ba139ec09bbeb04de6",
+    "ext_mz.npy": "ff0e5fd070320793721b3c2457e9f4e76ad42115f5d53730195021671b7be481",
+    "ext_in.npy": "a47fe1d8f270d73eae9ca2d3e59eb618d55a8c1a3801ea1b7abd797c2caa61eb"
+  },
+  "massbank_sha256": "6ebb46b32ddd344d988c3bdb90e7160d4ce46e6d0b900a1217607aa2234c9477",
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+    "sanpier/casmi-spectrum-model-v1/1",
+    "taeyangg4/casmi26-extlib-gnps-full/1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+    "taeyangg4/casmi26-fr3to25-clean/1",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+    "sanpier/catalogue-experiment-saner/1",
+    "metric/rdkit-2026-3-3-wheel/1"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80/1"
+  ],
+  "notebook_adaptation": "Same 117 GNPS NIST-annotation exclusions as team baseline plus appended observer.",
+  "original_matching_math_retained": true,
+  "kernel_mount_versions_are_current_public_readback": true,
+  "own_public_score": null,
+  "upstream_confirmed_submission": 58749432,
+  "upstream_public_score": 0.505,
+  "natural_products_sha256": "6ccb833e47d88715fca1d614b05cae92fa333fa388ae1d64226f2695a62081aa",
+  "stage_order": [
+    "Network",
+    "AB",
+    "P5",
+    "FR",
+    "APRIOR",
+    "UNIQ",
+    "NPX",
+    "E180X 1.1"
+  ],
+  "training": "Published APRIOR and NPX runtime training; final locked project files are not mounted.",
+  "training_validation": "Published NPX gate is retained and uses labelled public enveda-np-examples from train.parquet.",
+  "builder_sha256": "edb2513abe8561048c9ea3608f69bf9e22ab16574c7ae401a54573b697c35253"
+}

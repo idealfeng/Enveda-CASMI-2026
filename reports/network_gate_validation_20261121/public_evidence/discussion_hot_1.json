@@ -1,0 +1,179 @@
+{
+  "checked_at_utc": "2026-11-21T05:50:43.378950+00:00",
+  "request_sort": "TOPIC_LIST_SORT_BY_HOT",
+  "request_page": 1,
+  "response": {
+    "topics": [
+      {
+        "id": 750330,
+        "title": "Clarification regarding permitted external data sources",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/750330",
+        "commentCount": 4,
+        "votes": 31,
+        "postDate": "2026-10-17T19:42:56.995Z",
+        "lastCommentPostDate": "2026-11-19T16:12:30.273Z",
+        "isSticky": true
+      },
+      {
+        "id": 741359,
+        "title": "Welcome to CASMI 2026!",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/741359",
+        "commentCount": 15,
+        "votes": 29,
+        "postDate": "2026-09-14T19:17:02.470Z",
+        "lastCommentPostDate": "2026-11-12T11:14:21.876Z",
+        "isSticky": true
+      },
+      {
+        "id": 740671,
+        "title": "How to get started + Competition's Official Discord",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/740671",
+        "commentCount": 19,
+        "votes": 7,
+        "postDate": "2026-09-10T18:30:44.192Z",
+        "lastCommentPostDate": "2026-11-11T12:02:46.756Z",
+        "isSticky": true
+      },
+      {
+        "id": 760387,
+        "title": "Can we use open source LLMs as part of the pipeline?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760387",
+        "commentCount": 2,
+        "votes": 3,
+        "postDate": "2026-11-19T13:21:36.960Z",
+        "lastCommentPostDate": "2026-11-20T11:53:36.770Z"
+      },
+      {
+        "id": 760683,
+        "title": "Hosted AI assistants (e.g. Claude Code, ChatGPT): which competition materials may be sent to them?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760683",
+        "commentCount": 1,
+        "postDate": "2026-11-20T15:18:02.945Z",
+        "lastCommentPostDate": "2026-11-20T15:33:15.453Z"
+      },
+      {
+        "id": 760397,
+        "title": "Retrained FPNet weights and the DreaMS base checkpoint: OK to use?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760397",
+        "postDate": "2026-11-19T14:24:36.210Z",
+        "lastCommentPostDate": "2026-11-19T14:24:36.210Z"
+      },
+      {
+        "id": 760376,
+        "title": "Clarification on three external spectral libraries: licensing, reproducibility, and CASMI/NIST records",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760376",
+        "postDate": "2026-11-19T12:48:11.878Z",
+        "lastCommentPostDate": "2026-11-19T12:48:11.876Z"
+      },
+      {
+        "id": 760347,
+        "title": "[Code & Write-up] Multimodal MS/MS: Transductive Congener Networks & Spectral Library Synthesis",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760347",
+        "commentCount": 1,
+        "postDate": "2026-11-19T09:55:58.963Z",
+        "lastCommentPostDate": "2026-11-19T09:57:19.416Z"
+      },
+      {
+        "id": 760328,
+        "title": "PubChem depositor flag that includes NIST MSDC: allowed?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760328",
+        "postDate": "2026-11-19T08:15:16.704Z",
+        "lastCommentPostDate": "2026-11-19T08:15:16.703Z"
+      },
+      {
+        "id": 760327,
+        "title": "Submission Scoring Error on valid submission files — sample_submission.csv scores fine",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760327",
+        "commentCount": 1,
+        "votes": 1,
+        "postDate": "2026-11-19T07:56:16.128Z",
+        "lastCommentPostDate": "2026-11-19T08:23:41.210Z"
+      },
+      {
+        "id": 760172,
+        "title": "Gotcha for forked public kernels: a silent IS_RERUN / scoring-detection switch",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760172",
+        "postDate": "2026-11-18T19:08:49.427Z",
+        "lastCommentPostDate": "2026-11-18T19:08:49.426Z"
+      },
+      {
+        "id": 759873,
+        "title": "I'd like to share a negative result and ask the community for advice.",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/759873",
+        "votes": 2,
+        "postDate": "2026-11-17T15:21:53.689Z",
+        "lastCommentPostDate": "2026-11-17T15:21:53.690Z"
+      },
+      {
+        "id": 760137,
+        "title": "Theory of feature space curvature in datasets",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760137",
+        "postDate": "2026-11-18T17:22:19.088Z",
+        "lastCommentPostDate": "2026-11-18T17:22:19.086Z"
+      },
+      {
+        "id": 760105,
+        "title": "Tied the top-10% line at 0.492 with an overnight research loop. Open-sourced it, come break it",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760105",
+        "commentCount": 4,
+        "votes": -4,
+        "postDate": "2026-11-18T14:43:55.674Z",
+        "lastCommentPostDate": "2026-11-19T14:48:15.970Z"
+      },
+      {
+        "id": 759222,
+        "title": "Eligibility question: participant under 18",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/759222",
+        "commentCount": 5,
+        "postDate": "2026-11-14T11:39:35.699Z",
+        "lastCommentPostDate": "2026-11-18T20:15:29.006Z"
+      },
+      {
+        "id": 759916,
+        "title": "COCONUT database licensing clarification for CASMI 2026",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/759916",
+        "commentCount": 1,
+        "votes": -1,
+        "postDate": "2026-11-17T18:34:20.514Z",
+        "lastCommentPostDate": "2026-11-17T19:11:18.470Z"
+      },
+      {
+        "id": 755319,
+        "title": "So tired of fork..",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/755319",
+        "commentCount": 11,
+        "votes": 34,
+        "postDate": "2026-11-03T08:08:26.209Z",
+        "lastCommentPostDate": "2026-11-16T08:56:54.106Z"
+      },
+      {
+        "id": 757307,
+        "title": "Is MassSpecGym (and MIST weights trained only on it) allowed? NIST was used only for data cleaning",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/757307",
+        "commentCount": 5,
+        "votes": 1,
+        "postDate": "2026-11-09T14:09:22.019Z",
+        "lastCommentPostDate": "2026-11-19T08:12:47.620Z"
+      },
+      {
+        "id": 759394,
+        "title": "Submission Queued for 6 days ",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/759394",
+        "commentCount": 1,
+        "votes": 2,
+        "postDate": "2026-11-15T10:22:44.102Z",
+        "lastCommentPostDate": "2026-11-15T17:18:05.020Z"
+      },
+      {
+        "id": 758596,
+        "title": "How Can I Tell Whether My Score Is Good or Bad?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/758596",
+        "commentCount": 5,
+        "votes": 1,
+        "postDate": "2026-11-12T16:24:48.107Z",
+        "lastCommentPostDate": "2026-11-17T19:24:17.930Z"
+      }
+    ],
+    "totalCount": 175
+  }
+}

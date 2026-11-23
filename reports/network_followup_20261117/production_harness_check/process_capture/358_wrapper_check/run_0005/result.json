@@ -1,0 +1,18 @@
+{
+  "status": "exception",
+  "started_at_utc": "2026-11-17T17:09:07.297478+00:00",
+  "command": [
+    "/mnt/d/Paper/casmi/.venv-linux/bin/python",
+    "-B",
+    "-c",
+    "import time; print('PARTIAL_BEFORE_TIMEOUT',flush=True); time.sleep(20)"
+  ],
+  "timeout": 1,
+  "exception": "TimeoutExpired",
+  "message": "Command '['/mnt/d/Paper/casmi/.venv-linux/bin/python', '-B', '-c', \"import time; print('PARTIAL_BEFORE_TIMEOUT',flush=True); time.sleep(20)\"]' timed out after 1 seconds",
+  "partial_output": true,
+  "returncode": null,
+  "last_spawn": "/mnt/d/Paper/casmi/reports/network_followup_20261117/production_harness_check/process_capture/358_wrapper_check/popen_0006",
+  "elapsed_seconds": 1.0542059140000077,
+  "finished_at_utc": "2026-11-17T17:09:08.360283+00:00"
+}

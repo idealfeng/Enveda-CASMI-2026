@@ -1,0 +1,17 @@
+{
+  "status": "interrupted_by_host_restart_not_running",
+  "started_at_utc": "2026-11-17T17:45:46.360989+00:00",
+  "process_id": 516,
+  "no_cloud_or_submission": true,
+  "no_training": true,
+  "automatic_retry": false,
+  "active_run": "/mnt/d/Paper/casmi/runs/network_followup_20261117/panel_class1_r1",
+  "updated_at_utc": "2026-11-18T04:17:54.559074+00:00",
+  "last_complete_outer_cell": 13,
+  "completed_runs": [
+    "canary_class2_r4"
+  ],
+  "interruption_evidence": "runs\\network_followup_20261117\\panel_class1_r1\\interruption_readback.json",
+  "host_restart_evidence": "reports/network_followup_20261117/host_restart_readback_20261118.json",
+  "new_score_claimed": false
+}

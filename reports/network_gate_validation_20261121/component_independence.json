@@ -1,0 +1,905 @@
+{
+  "status": "completed_frozen_spectral_overlap_audit",
+  "seed": 20261121,
+  "source": "Exact original Rogers graph on fresh, old 200 and old 189 nonlocked spectra",
+  "graph_threshold": 0.6,
+  "minimum_matched_peaks": 6,
+  "original_source_sha256": "33153de76fccebe4ed2325bea7649573219e4cfb964483cd5c335ac7dc7e93b8",
+  "source_sha256": "5eaf59bbbace0dc7a6f89f2335f7938f5716125b2e39a75994213328aec67eb5",
+  "fresh_query_sha256": "1a37b309d54dba65fec6eebebe4f02337ec3758e030f8465d3aaa9eadb9903f6",
+  "fresh_graph_nodes_sha256": "da199cacbfa243d6d7ce08326623827085a54f758bf1d1455673f20c228e1a18",
+  "fresh_graph_edges_sha256": "57a961dc98a54d71e9b1f0f749525cd919d9a55e5a3e9adff29030dabfd59e65",
+  "panel_manifest_sha256": "8c7666e65ac14fdac284f14f6c980b9ea4ac6fa5b345e783628f3ef4916e1e8a",
+  "historical_queries_sha256": {
+    "runs/network_followup_20261117/panel/queries.parquet": "194524a2ab64357d5d737e435bad7b7c5e01beaf3a50b4b17dc99e1d811e1c8a",
+    "runs/network_followup_20261118/panel/queries.parquet": "9b65bba2b21b23a0f087a7e768b74fb17744861bfc8b525be61f84b804867209"
+  },
+  "fresh_queries": 82,
+  "historical_queries": 389,
+  "cross_edges": 18,
+  "cross_edges_by_historical_panel": {
+    "old200": 8,
+    "old189": 10
+  },
+  "touched_fresh_queries": 12,
+  "touched_fresh_connected_components": [
+    "0",
+    "2",
+    "5",
+    "8",
+    "10",
+    "14",
+    "15",
+    "24",
+    "26",
+    "28",
+    "32"
+  ],
+  "strictly_separated_fresh_ids": [
+    "ev_0274479299fcb578b8b3779e",
+    "ev_05f4aa68416e416649a8018d",
+    "ev_060c8a5fbcd2d9c485ac643a",
+    "ev_0f9eba4c2176f716150152f0",
+    "ev_10fd7c014ab7a016fa6c93fa",
+    "ev_15675ab8609ae5a53761e90f",
+    "ev_1da67e4e4f027799b8a330bb",
+    "ev_1e720267d050c7f9e6166dc7",
+    "ev_2444be286e738aba4d73972e",
+    "ev_2b5639a13e2e432a01def748",
+    "ev_2be1aca80e42a651a2a8b7fa",
+    "ev_313a0f73292d12b1f6600f11",
+    "ev_346f9bfe612bd7dd37716c28",
+    "ev_3627a21dcdf31d91d8ed2de7",
+    "ev_363e8be80b5dc92edb28b03e",
+    "ev_3cc59ce099ba69102ce1ac53",
+    "ev_3f4d51bc9cf52bf18dd81f22",
+    "ev_408c0ea879208093ca2d40d2",
+    "ev_43182cc3644a766d0ffc3c49",
+    "ev_4a55313f36ba12526975c6d5",
+    "ev_500f436ba0f6baac3cbbe54a",
+    "ev_5647cb1710baa06ee153885e",
+    "ev_57df6e49797e07f67abffd08",
+    "ev_5d584760af928ad787bf7c54",
+    "ev_6125bb565f141d9d65155923",
+    "ev_659d3a052856a4558c1686ae",
+    "ev_68958610ec113f5ee7025af1",
+    "ev_6a1170aacaa33dd58517d2c7",
+    "ev_76a1ccec34920bd9d051f4b6",
+    "ev_85aa1074826735e731642ece",
+    "ev_907f499c576ebef3f6f2e594",
+    "ev_9f27efd3f7fec66db42121ef",
+    "ev_a1beda82c6fc9fd8792207a8",
+    "ev_af48bfe99eabff1cb962d911",
+    "ev_b39aa4ae727f3006846c7cd6",
+    "ev_b805e1c73bfc1ef32bb3fd2b",
+    "ev_ba704ea23718a281ffaa418c",
+    "ev_c4e8b40b8472836526e7f51a",
+    "ev_cc92fd2d4ab6e357c725db41",
+    "ev_d5a0f21620cab1ef0a64cee0",
+    "ev_d734717bd52851c6b7cbdc42",
+    "ev_dd4ae603d6a910a35ab7d73b",
+    "ev_e91ea54a50ecfb9866df0caf",
+    "ev_ea11825410eabf75d46f1758",
+    "ev_f61c5fa253f9bd445c4bdb3a",
+    "ev_f8445c9ce8ad9d340e098340",
+    "ev_feae78ffc3fd87ab7f353079"
+  ],
+  "strictly_separated_connected_ids": [
+    "ev_0274479299fcb578b8b3779e",
+    "ev_060c8a5fbcd2d9c485ac643a",
+    "ev_0f9eba4c2176f716150152f0",
+    "ev_10fd7c014ab7a016fa6c93fa",
+    "ev_15675ab8609ae5a53761e90f",
+    "ev_1da67e4e4f027799b8a330bb",
+    "ev_1e720267d050c7f9e6166dc7",
+    "ev_2444be286e738aba4d73972e",
+    "ev_2be1aca80e42a651a2a8b7fa",
+    "ev_313a0f73292d12b1f6600f11",
+    "ev_346f9bfe612bd7dd37716c28",
+    "ev_3627a21dcdf31d91d8ed2de7",
+    "ev_363e8be80b5dc92edb28b03e",
+    "ev_3f4d51bc9cf52bf18dd81f22",
+    "ev_408c0ea879208093ca2d40d2",
+    "ev_43182cc3644a766d0ffc3c49",
+    "ev_4a55313f36ba12526975c6d5",
+    "ev_500f436ba0f6baac3cbbe54a",
+    "ev_5647cb1710baa06ee153885e",
+    "ev_57df6e49797e07f67abffd08",
+    "ev_6125bb565f141d9d65155923",
+    "ev_659d3a052856a4558c1686ae",
+    "ev_68958610ec113f5ee7025af1",
+    "ev_76a1ccec34920bd9d051f4b6",
+    "ev_85aa1074826735e731642ece",
+    "ev_907f499c576ebef3f6f2e594",
+    "ev_9f27efd3f7fec66db42121ef",
+    "ev_a1beda82c6fc9fd8792207a8",
+    "ev_af48bfe99eabff1cb962d911",
+    "ev_b805e1c73bfc1ef32bb3fd2b",
+    "ev_ba704ea23718a281ffaa418c",
+    "ev_c4e8b40b8472836526e7f51a",
+    "ev_cc92fd2d4ab6e357c725db41",
+    "ev_d5a0f21620cab1ef0a64cee0",
+    "ev_d734717bd52851c6b7cbdc42",
+    "ev_e91ea54a50ecfb9866df0caf",
+    "ev_f8445c9ce8ad9d340e098340"
+  ],
+  "bridged_union_component_ids": [
+    0,
+    4
+  ],
+  "per_fresh_component": [
+    {
+      "component_id": "0",
+      "fresh_size": 8,
+      "fresh_ids": [
+        "ev_00875ab77f1f41ba59bea979",
+        "ev_0de975c8fa1eb264e3cd0317",
+        "ev_0e8c648b3c1897fe3dbe2689",
+        "ev_5d19c45f3648326183c31641",
+        "ev_7744ea7df39fce8085958d00",
+        "ev_9b040179b3aaade7fb81b3de",
+        "ev_a7ea30c3d71fbbee8c367f29",
+        "ev_c6c82f75a1261ee9fa382520"
+      ],
+      "direct_historical_edges": 1,
+      "strictly_separated": false,
+      "union_component_id": 0,
+      "fresh_component_ids": [
+        "0",
+        "2",
+        "10",
+        "24",
+        "32"
+      ],
+      "fresh_count": 18,
+      "old_count": 10,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "1",
+      "fresh_size": 3,
+      "fresh_ids": [
+        "ev_0274479299fcb578b8b3779e",
+        "ev_68958610ec113f5ee7025af1",
+        "ev_85aa1074826735e731642ece"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 1,
+      "fresh_component_ids": [
+        "1"
+      ],
+      "fresh_count": 3,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "2",
+      "fresh_size": 3,
+      "fresh_ids": [
+        "ev_0397707d2db567199b68cd10",
+        "ev_62c47abe27089d06be07ce29",
+        "ev_d6a5ed3a5096b69d73dded36"
+      ],
+      "direct_historical_edges": 1,
+      "strictly_separated": false,
+      "union_component_id": 0,
+      "fresh_component_ids": [
+        "0",
+        "2",
+        "10",
+        "24",
+        "32"
+      ],
+      "fresh_count": 18,
+      "old_count": 10,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "3",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_05f4aa68416e416649a8018d"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 2,
+      "fresh_component_ids": [
+        "3"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "4",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_060c8a5fbcd2d9c485ac643a",
+        "ev_a1beda82c6fc9fd8792207a8"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 3,
+      "fresh_component_ids": [
+        "4"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "5",
+      "fresh_size": 3,
+      "fresh_ids": [
+        "ev_06e82c4b14d8ac2db44361cc",
+        "ev_1a5dd5994dfe47a0804d63bf",
+        "ev_df57663fad8e2460af292ecf"
+      ],
+      "direct_historical_edges": 3,
+      "strictly_separated": false,
+      "union_component_id": 4,
+      "fresh_component_ids": [
+        "5",
+        "8",
+        "14",
+        "15",
+        "28"
+      ],
+      "fresh_count": 15,
+      "old_count": 78,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "6",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_0f9eba4c2176f716150152f0",
+        "ev_76a1ccec34920bd9d051f4b6"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 5,
+      "fresh_component_ids": [
+        "6"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "7",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_10fd7c014ab7a016fa6c93fa",
+        "ev_3627a21dcdf31d91d8ed2de7"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 6,
+      "fresh_component_ids": [
+        "7"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "8",
+      "fresh_size": 4,
+      "fresh_ids": [
+        "ev_150d7e2ad91571dcc499a255",
+        "ev_44bf5b42ff2a13adb3f4a212",
+        "ev_6f817954fd11aedac79e0c12",
+        "ev_81c8afbb850e4e3113892edc"
+      ],
+      "direct_historical_edges": 1,
+      "strictly_separated": false,
+      "union_component_id": 4,
+      "fresh_component_ids": [
+        "5",
+        "8",
+        "14",
+        "15",
+        "28"
+      ],
+      "fresh_count": 15,
+      "old_count": 78,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "9",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_15675ab8609ae5a53761e90f",
+        "ev_3f4d51bc9cf52bf18dd81f22"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 7,
+      "fresh_component_ids": [
+        "9"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "10",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_1865bb9e277ac66a6d8eabd4",
+        "ev_d01c69e7a288ff5def177250"
+      ],
+      "direct_historical_edges": 2,
+      "strictly_separated": false,
+      "union_component_id": 0,
+      "fresh_component_ids": [
+        "0",
+        "2",
+        "10",
+        "24",
+        "32"
+      ],
+      "fresh_count": 18,
+      "old_count": 10,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "11",
+      "fresh_size": 4,
+      "fresh_ids": [
+        "ev_1da67e4e4f027799b8a330bb",
+        "ev_1e720267d050c7f9e6166dc7",
+        "ev_2be1aca80e42a651a2a8b7fa",
+        "ev_500f436ba0f6baac3cbbe54a"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 8,
+      "fresh_component_ids": [
+        "11"
+      ],
+      "fresh_count": 4,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "12",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_2444be286e738aba4d73972e",
+        "ev_907f499c576ebef3f6f2e594"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 9,
+      "fresh_component_ids": [
+        "12"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "13",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_2b5639a13e2e432a01def748"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 10,
+      "fresh_component_ids": [
+        "13"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "14",
+      "fresh_size": 3,
+      "fresh_ids": [
+        "ev_2ee9e987622b77ea118b5ba4",
+        "ev_9c0ea30eb4cd20e19b7a0ef9",
+        "ev_ef2af1558aef883e3048798d"
+      ],
+      "direct_historical_edges": 3,
+      "strictly_separated": false,
+      "union_component_id": 4,
+      "fresh_component_ids": [
+        "5",
+        "8",
+        "14",
+        "15",
+        "28"
+      ],
+      "fresh_count": 15,
+      "old_count": 78,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "15",
+      "fresh_size": 3,
+      "fresh_ids": [
+        "ev_301a12dcd4ef1ae3d57fd3c1",
+        "ev_8172ba52e241ef017945115a",
+        "ev_a07a8400ac19a61eb62dc286"
+      ],
+      "direct_historical_edges": 2,
+      "strictly_separated": false,
+      "union_component_id": 4,
+      "fresh_component_ids": [
+        "5",
+        "8",
+        "14",
+        "15",
+        "28"
+      ],
+      "fresh_count": 15,
+      "old_count": 78,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "16",
+      "fresh_size": 4,
+      "fresh_ids": [
+        "ev_313a0f73292d12b1f6600f11",
+        "ev_57df6e49797e07f67abffd08",
+        "ev_b805e1c73bfc1ef32bb3fd2b",
+        "ev_ba704ea23718a281ffaa418c"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 11,
+      "fresh_component_ids": [
+        "16"
+      ],
+      "fresh_count": 4,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "17",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_346f9bfe612bd7dd37716c28",
+        "ev_d5a0f21620cab1ef0a64cee0"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 12,
+      "fresh_component_ids": [
+        "17"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "18",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_363e8be80b5dc92edb28b03e",
+        "ev_e91ea54a50ecfb9866df0caf"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 13,
+      "fresh_component_ids": [
+        "18"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "19",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_3cc59ce099ba69102ce1ac53"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 14,
+      "fresh_component_ids": [
+        "19"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "20",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_408c0ea879208093ca2d40d2",
+        "ev_4a55313f36ba12526975c6d5"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 15,
+      "fresh_component_ids": [
+        "20"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "21",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_43182cc3644a766d0ffc3c49",
+        "ev_f8445c9ce8ad9d340e098340"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 16,
+      "fresh_component_ids": [
+        "21"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "22",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_5647cb1710baa06ee153885e",
+        "ev_6125bb565f141d9d65155923"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 17,
+      "fresh_component_ids": [
+        "22"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "23",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_5d584760af928ad787bf7c54"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 18,
+      "fresh_component_ids": [
+        "23"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "24",
+      "fresh_size": 3,
+      "fresh_ids": [
+        "ev_5e8169b2f9ecff9b080ccb91",
+        "ev_8729393af4e5bae7c977c702",
+        "ev_a5684905f4ca2c25b588c4a4"
+      ],
+      "direct_historical_edges": 1,
+      "strictly_separated": false,
+      "union_component_id": 0,
+      "fresh_component_ids": [
+        "0",
+        "2",
+        "10",
+        "24",
+        "32"
+      ],
+      "fresh_count": 18,
+      "old_count": 10,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "25",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_659d3a052856a4558c1686ae",
+        "ev_cc92fd2d4ab6e357c725db41"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 19,
+      "fresh_component_ids": [
+        "25"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "26",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_671165c842032d00b8521c0f",
+        "ev_ff6268bf7b88d49b0260629d"
+      ],
+      "direct_historical_edges": 2,
+      "strictly_separated": false,
+      "union_component_id": 20,
+      "fresh_component_ids": [
+        "26"
+      ],
+      "fresh_count": 2,
+      "old_count": 1,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "27",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_6a1170aacaa33dd58517d2c7"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 21,
+      "fresh_component_ids": [
+        "27"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "28",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_723f10e0d1d3f9b5564904ff",
+        "ev_7652a39b8223ed27dbc50a8c"
+      ],
+      "direct_historical_edges": 1,
+      "strictly_separated": false,
+      "union_component_id": 4,
+      "fresh_component_ids": [
+        "5",
+        "8",
+        "14",
+        "15",
+        "28"
+      ],
+      "fresh_count": 15,
+      "old_count": 78,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "29",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_9f27efd3f7fec66db42121ef",
+        "ev_c4e8b40b8472836526e7f51a"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 22,
+      "fresh_component_ids": [
+        "29"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "30",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_af48bfe99eabff1cb962d911",
+        "ev_d734717bd52851c6b7cbdc42"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 23,
+      "fresh_component_ids": [
+        "30"
+      ],
+      "fresh_count": 2,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "31",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_b39aa4ae727f3006846c7cd6"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 24,
+      "fresh_component_ids": [
+        "31"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "32",
+      "fresh_size": 2,
+      "fresh_ids": [
+        "ev_bf7c5eb808a8aa441a9ab99e",
+        "ev_d213af52682eb06d0eb5c8d8"
+      ],
+      "direct_historical_edges": 1,
+      "strictly_separated": false,
+      "union_component_id": 0,
+      "fresh_component_ids": [
+        "0",
+        "2",
+        "10",
+        "24",
+        "32"
+      ],
+      "fresh_count": 18,
+      "old_count": 10,
+      "bridges_fresh_components_through_history": true
+    },
+    {
+      "component_id": "33",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_dd4ae603d6a910a35ab7d73b"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 25,
+      "fresh_component_ids": [
+        "33"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "34",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_ea11825410eabf75d46f1758"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 26,
+      "fresh_component_ids": [
+        "34"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "35",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_f61c5fa253f9bd445c4bdb3a"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 27,
+      "fresh_component_ids": [
+        "35"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    },
+    {
+      "component_id": "36",
+      "fresh_size": 1,
+      "fresh_ids": [
+        "ev_feae78ffc3fd87ab7f353079"
+      ],
+      "direct_historical_edges": 0,
+      "strictly_separated": true,
+      "union_component_id": 28,
+      "fresh_component_ids": [
+        "36"
+      ],
+      "fresh_count": 1,
+      "old_count": 0,
+      "bridges_fresh_components_through_history": false
+    }
+  ],
+  "cross_edge_rows": [
+    {
+      "fresh_molecule_id": "ev_0397707d2db567199b68cd10",
+      "historical_molecule_id": "history_old200_np_XVPBINOPNYFXID",
+      "weight": 0.6167775404344173
+    },
+    {
+      "fresh_molecule_id": "ev_1865bb9e277ac66a6d8eabd4",
+      "historical_molecule_id": "history_old189_np_9ac3ec1b2f244d8800d1cc9a",
+      "weight": 0.7700819808684378
+    },
+    {
+      "fresh_molecule_id": "ev_1865bb9e277ac66a6d8eabd4",
+      "historical_molecule_id": "history_old200_np_BLGXFZZNTVWLAY",
+      "weight": 0.7258957563368479
+    },
+    {
+      "fresh_molecule_id": "ev_1a5dd5994dfe47a0804d63bf",
+      "historical_molecule_id": "history_old189_np_0b2a26f950245b6add1c692e",
+      "weight": 0.7010073071523931
+    },
+    {
+      "fresh_molecule_id": "ev_1a5dd5994dfe47a0804d63bf",
+      "historical_molecule_id": "history_old189_np_10f6d8b341d5ef3363ded5d4",
+      "weight": 0.6403280184612163
+    },
+    {
+      "fresh_molecule_id": "ev_1a5dd5994dfe47a0804d63bf",
+      "historical_molecule_id": "history_old200_np_NGSWKAQJJWESNS",
+      "weight": 0.7517941566657038
+    },
+    {
+      "fresh_molecule_id": "ev_44bf5b42ff2a13adb3f4a212",
+      "historical_molecule_id": "history_old200_np_QAIPRVGONGVQAS",
+      "weight": 0.6277524919608053
+    },
+    {
+      "fresh_molecule_id": "ev_5e8169b2f9ecff9b080ccb91",
+      "historical_molecule_id": "history_old189_cross_194864fcbe372f30fb1ba8e9",
+      "weight": 0.6092165839373268
+    },
+    {
+      "fresh_molecule_id": "ev_671165c842032d00b8521c0f",
+      "historical_molecule_id": "history_old189_np_391f1b7f6171b4d47b1acbc3",
+      "weight": 0.6382204065438132
+    },
+    {
+      "fresh_molecule_id": "ev_7652a39b8223ed27dbc50a8c",
+      "historical_molecule_id": "history_old189_np_88f8a96e3bee80e4cfb41fd3",
+      "weight": 0.7055364484947804
+    },
+    {
+      "fresh_molecule_id": "ev_7744ea7df39fce8085958d00",
+      "historical_molecule_id": "history_old200_np_XVPBINOPNYFXID",
+      "weight": 0.6647076523213915
+    },
+    {
+      "fresh_molecule_id": "ev_8172ba52e241ef017945115a",
+      "historical_molecule_id": "history_old189_np_10f6d8b341d5ef3363ded5d4",
+      "weight": 0.7467766811131631
+    },
+    {
+      "fresh_molecule_id": "ev_8172ba52e241ef017945115a",
+      "historical_molecule_id": "history_old189_np_7883faa570ccb9bcdb4220cb",
+      "weight": 0.6143205325858
+    },
+    {
+      "fresh_molecule_id": "ev_9c0ea30eb4cd20e19b7a0ef9",
+      "historical_molecule_id": "history_old200_cross_XBMYCFPJEQLFAY",
+      "weight": 0.6240150387918297
+    },
+    {
+      "fresh_molecule_id": "ev_9c0ea30eb4cd20e19b7a0ef9",
+      "historical_molecule_id": "history_old200_np_LLQCRTZROWMVOL",
+      "weight": 0.6433476788317277
+    },
+    {
+      "fresh_molecule_id": "ev_9c0ea30eb4cd20e19b7a0ef9",
+      "historical_molecule_id": "history_old200_np_XYYAFLHHHZVPRN",
+      "weight": 0.6170475336378888
+    },
+    {
+      "fresh_molecule_id": "ev_bf7c5eb808a8aa441a9ab99e",
+      "historical_molecule_id": "history_old189_cross_194864fcbe372f30fb1ba8e9",
+      "weight": 0.643445659729391
+    },
+    {
+      "fresh_molecule_id": "ev_ff6268bf7b88d49b0260629d",
+      "historical_molecule_id": "history_old189_np_391f1b7f6171b4d47b1acbc3",
+      "weight": 0.6799890602623507
+    }
+  ],
+  "old_donors_used_in_predictions": false,
+  "locked_queries_used": false,
+  "no_predictions_or_labels_read": true,
+  "seconds": 62.10899999999674
+}

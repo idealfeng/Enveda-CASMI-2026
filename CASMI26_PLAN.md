@@ -1,5 +1,11 @@
 # CASMI26 冲银牌作战计划
 
+2026-11-18 21:44 最新结果：C1/C2 200 题本地 A/B/C 均完成。C2 的 MRR@25 为 0.854396 / 0.855836 / 0.858336，置于 AB 后的网络相对置于 AB 前，仅在开发集一题改变正确名次。正式最高为 0.492。下方中止与运行状态为历史记录。[最终读回](reports/network_followup_20261117/RESUME_20261118.md)
+
+2026-11-18中午查结果：r4单题全链及ABC已完成；200题C1在E2/PC完成后，于ICE阶段被凌晨Windows计划更新重启打断，当前没有进程、没有200题ABC指标，C2未启动。以[实际结果报告](reports/network_followup_20261117/STATUS_RESULT_20261118.md)和[中断后的工作流状态](reports/network_followup_20261117/workflow/status.json)为准；下面“运行中”的历史文字不再是当前状态。正式最佳仍.492。
+
+2026-11-18实际执行：**正式最高仍为 .492。** 单题 r4 完整通过。200 题 C1 的 A/B/C 本地 MRR@25 为 0.904917 / 0.906583 / 0.906583，B/C 最终 CSV 一致。C2 已保存 ICE 评分，在进入 GLACIER 后触发内存保护并停止。下文逐日段落为历史记录。[本轮实验与中止证据](reports/network_followup_20261117/RESUME_20261118.md) · [C1 评价](reports/network_followup_20261117/panel_class1_evaluation/REPORT.md) · [正式 .492 结果](reports/public_network_20261117/ROUND_RESULT_20261117.md)
+
 2026-11-12晚间更正：本轮五条请求被接受，生成58271324却在隐藏重跑异常并已占额度；Sanerbest .478，新匹配.488，另两条待评。未取得新高分。暂停相近checkpoint/门槛/未胜出组合，下一主线是完整冠军错误驱动的候选证据融合。生成只修已实证的生产源码pin冲突，真实端到端运行通过前不安排修复版正式额度。[本轮复盘](reports/ROUND_REVIEW_2026-11-12.md)。
 
 2026-11-12 19:33：今日五条正式提交均已接受，额度用完，等待隐藏评分：新匹配58263553、两份独立best-validation集成58270931/58263831、生成修复58271324、checkpoint＋匹配组合58271026。当前冠军仍.488，尚无新分。V80 final与v2重复的两条原计划已取消；生成r2可见路径错误未占额度，最终r3通过后新target提交。[执行及失败记录](reports/OPTIMIZATION_BATCH_2026-11-12.md)、[当前查分](reports/optimization_20261112/latest_status.json)。

@@ -1,0 +1,1 @@
+{"runner_sha256": "070881a08922d16580ca20d3725ca46b8d71e0c4a3e3b0c8250d4782aaddbc11", "frozen_sha256": "probe-frozen", "is_rerun": false, "n_err": 0, "molecules": 1, "molecules_data": {"probe": {"gen": [["right", "CCOCC(O)N", 1], ["left", "OCCOCCN", 1]]}}}

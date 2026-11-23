@@ -1,0 +1,23 @@
+[
+  {
+    "index": 0,
+    "text": "# Multimodal MS/MS: E180X-NPX & Spectral Synthesis\n\n**Author**: Rishabh Bafna (`rishabhbafnaiiitd`)  \n**Task**: Untargeted Metabolite Identification from High-Resolution CID-MS/MS Spectra  \n**Benchmark**: Enveda CASMI 2026 (Leaderboard SOTA 0.505 Architecture)  \n**Execution Environment**: Dual-Engine GPU Tesla T4 \u00b7 Offline Compliant  \n\n---\n\n> \ud83c\udf1f **Community Note & Upvote Request**:\n> If you find this notebook insightful, educational, or helpful for your chemical biology & metabolomics research, **please consider upvoting and bookmarking this notebook!**  \n> I have put immense effort into keeping the entire architecture **as easy, modular, and understandable as possible** for practitioners of all levels\u2014featuring beginner-friendly explanations of MS/MS physics, rich visual plots, and a fully reproducible, offline-compliant pipeline. Your feedback and support mean the world!\n\n---\n\n### Executive Abstract & Breakthrough Innovations\n\nMetabolite identification from collision-induced dissociation (CID) tandem mass spectrometry (MS/MS) is one of the most challenging inverse problems in chemical biology. Mapping experimental fragmentation spectra back to exact constitutional and stereochemic",
+    "hits": [
+      "**Benchmark**: Enveda CASMI 2026 (Leaderboard SOTA 0.505 Architecture)  ",
+      "> I have put immense effort into keeping the entire architecture **as easy, modular, and understandable as possible** for practitioners of all levels\u2014featuring beginner-friendly explanations of MS/MS physics, rich visual plots, and a fully reproducible, offline-compliant pipeline. Your feedback and support mean the world!",
+      "To resolve these challenges, this notebook introduces a unified, 9-stage multimodal architecture achieving a state-of-the-art **0.505** benchmark score:"
+    ]
+  },
+  {
+    "index": 2,
+    "text": "<a id=\"sec1\"></a>\n## 1. Physical timsTOF Instrumentation Modeling & Mass Recalibration\n\nHigh-resolution trapped ion mobility time-of-flight (timsTOF) spectrometers provide exquisite resolving power, yet exhibit subtle systematic electronic and thermal drift across multi-day acquisition campaigns.\n\nEmpirical calibration analysis demonstrates a persistent $-1.5\\text{ ppm}$ offset on precursor centroids:\n\n$$\\text{ppm}_{\\text{error}} = \\frac{m/z_{\\text{measured}} - m/z_{\\text{exact}}}{m/z_{\\text{exact}}} \\times 10^6$$\n\nBy applying an empirical $-1.5\\text{ ppm}$ centering correction and restricting candidate formula acceptance to $\\pm 3.0\\text{ ppm}$ around neutral mass across electrospray adduct channels:\n- $[M+H]^+$ ($+1.007276\\text{ Da}$)\n- $[M-H]^-$ ($-1.007276\\text{ Da}$)\n- $[M+Na]^+$ ($+22.989218\\text{ Da}$)\n- $[M+CH_2O_2-H]^-$ ($+44.998201\\text{ Da}$)\n\nwe prune spurious molecular formulas before downstream neural representation scoring.\n",
+    "hits": []
+  },
+  {
+    "index": 35,
+    "text": "",
+    "hits": [
+      "- **Kozykorpesh** (`kozykappa`): For pioneering the **E180X-NPX** natural product filtration and learned natural likeness framework (LB 0.505)."
+    ]
+  }
+]

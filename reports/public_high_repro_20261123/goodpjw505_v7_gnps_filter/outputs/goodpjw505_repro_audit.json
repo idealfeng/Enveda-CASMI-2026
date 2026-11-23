@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "branch": "goodpjw505_v7_gnps_filter",
+  "version": 1,
+  "mode": "visible_smoke",
+  "upstream_source_sha256": "a7e9b7f609ed56a24e67d90eea23ed522e5fe9ec21da9de4fb04f73e1d45eddb",
+  "checks": {
+    "official_csv": true,
+    "official_rdkit": true,
+    "parent_weights": true,
+    "library_assets": true,
+    "gnps_filter": true,
+    "npx_and_fr_assets": true,
+    "network_and_ab_config": true,
+    "published_tail_config": true,
+    "stage_scope": true,
+    "stage_order_bound": true,
+    "new_components_exercised": true
+  },
+  "csv_sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0",
+  "components": {
+    "aprior": {
+      "train_molecules": 3000,
+      "label_rates": [
+        0.925,
+        0.377,
+        0.059,
+        0.057
+      ],
+      "engine": "lightgbm",
+      "train_s": 7.6
+    },
+    "npx": {
+      "train": 8000,
+      "auc_holdout": 1.0,
+      "np_examples": 250,
+      "np_examples_median_p": 1.0,
+      "np_examples_share_p_gt_0_5": 0.912,
+      "train_s": 16.4,
+      "gate_ok": true,
+      "table_keys": 483105
+    },
+    "e180x": {
+      "e180": 182941,
+      "other": 95157,
+      "natural": 483364,
+      "tier_a": 209849,
+      "tier_b": 26418,
+      "common_exempt": 13153,
+      "solo_to_a": 27753,
+      "tables": [
+        "pool_meta",
+        "natural_products"
+      ],
+      "sets_s": 1.7
+    }
+  }
+}

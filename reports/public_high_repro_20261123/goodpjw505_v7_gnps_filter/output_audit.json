@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-goodpjw505-v7-1123",
+  "version": 1,
+  "actual_target": "stormseye/casmi26-goodpjw505-v7-1123",
+  "branch_sha256": "e81ecf2a5b3129b7782766285102e2c02ef6f81fb9d9a092185fc0fc3d132c4a",
+  "notebook_sha256": "e0ad5c19cf06a269aad3dd2cf94814b3188795b7393afe4f19a06f30b89c92e4",
+  "checked_at_utc": "2026-11-23T14:39:56.010218+00:00",
+  "checks": {
+    "csv_schema_and_official_identities": true,
+    "version_source_private_offline": true,
+    "observer:goodpjw505_repro_audit.json": true
+  },
+  "files": [
+    {
+      "name": "submission.csv",
+      "bytes": 153619,
+      "sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0"
+    },
+    {
+      "name": "goodpjw505_repro_audit.json",
+      "bytes": 1386,
+      "sha256": "e326e7f9cfea95541987bd183786f32ee5ee3192cc8c941e01c6cc08d8039272"
+    }
+  ],
+  "csv": {
+    "rows": 400,
+    "rdkit": "2026.03.3",
+    "duplicate_identity_rows": []
+  },
+  "submission_sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0",
+  "total_bytes": 155005,
+  "validation_mode": "smoke",
+  "scope": "visible_smoke_only_not_hidden_score",
+  "signed_urls_persisted": false,
+  "read_only": true,
+  "competition_submission_performed": false
+}

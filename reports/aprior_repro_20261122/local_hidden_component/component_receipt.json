@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "scope": "aprior_component_on_historical_network_b_nonlocked",
+  "notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "historical_input_sha256": "c7d57d9bc1e39567e0a16fa9a808ed2d58de4067a87b545736fb8efc16c1824d",
+  "initial_csv_sha256": "c7d57d9bc1e39567e0a16fa9a808ed2d58de4067a87b545736fb8efc16c1824d",
+  "test_sha256": "c2e9b74a60797d4f433f19e13564243b03b05f3d9cd65003029dc009d0d4810a",
+  "rdkit_version": "2026.03.3",
+  "lightgbm_version": "4.6.0",
+  "elapsed_seconds": 63.766,
+  "reads_truth": false,
+  "submits_to_kaggle": false,
+  "train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "train": {
+    "train_molecules": 60000,
+    "label_rates": [
+      0.932,
+      0.367,
+      0.057,
+      0.049
+    ],
+    "engine": "lightgbm",
+    "train_s": 55.1,
+    "lightgbm_version": "4.6.0",
+    "models": [
+      {
+        "adduct": "[M+H]+",
+        "trees": 300,
+        "model_sha256": "d75af91701527dd4d998424306535c567faa94280b310dfd406f8b6e44648a69"
+      },
+      {
+        "adduct": "[M-H]-",
+        "trees": 300,
+        "model_sha256": "70be9b4431002f8dae6b21539de793762873452400113a687ae36f090c33e55b"
+      },
+      {
+        "adduct": "[M+CH2O2-H]-",
+        "trees": 300,
+        "model_sha256": "a7fca164847e0486f8a8adcab705dc58abb4efd5cf22bdfec074ccc4ebc033b1"
+      },
+      {
+        "adduct": "[M+Na]+",
+        "trees": 300,
+        "model_sha256": "4d81569d1bd1b0cbd51f7e79c1dabeb7ed2767fcb8655ea78985043ee5eb8ce0"
+      }
+    ]
+  },
+  "eligible_queries": 189,
+  "scored_queries": 189,
+  "skipped_unsupported_queries": 0,
+  "finite_candidate_likelihoods": 4682,
+  "missing_candidate_likelihoods": 0,
+  "changed_lists": 184,
+  "source_audit": {
+    "version": "1.0.0",
+    "status": "applied",
+    "lam": 0.5,
+    "gamma": 1.5,
+    "keep1": true,
+    "n_train": 60000,
+    "train_molecules": 60000,
+    "label_rates": [
+      0.932,
+      0.367,
+      0.057,
+      0.049
+    ],
+    "engine": "lightgbm",
+    "train_s": 55.1,
+    "molecules": 189,
+    "scored": 189,
+    "changed_lists": 184,
+    "top1_changed": 0,
+    "elapsed_s": 62.1
+  },
+  "output_sha256": "47257ce6f77d68439dea5d116fe713f1ed05845d4b1a850c526138f4fb2dd79a"
+}

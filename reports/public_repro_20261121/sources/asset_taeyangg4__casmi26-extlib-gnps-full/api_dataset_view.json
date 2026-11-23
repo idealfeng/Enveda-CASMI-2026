@@ -1,0 +1,29 @@
+{
+  "id": 13212649,
+  "ref": "taeyangg4/casmi26-extlib-gnps-full",
+  "subtitle": "Rank-1 overlay reference spectra with per-row source ids",
+  "creatorName": "Taeyang",
+  "totalBytes": 210899935,
+  "lastUpdated": "2026-11-09T16:46:26.997Z",
+  "downloadCount": 748,
+  "licenseName": "CC BY-NC-SA 4.0",
+  "description": "Provenance-preserving rebuild of the external MS/MS reference spectra used by the CASMI 2026 rank-1 library overlay, used by the notebook https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail (public LB 0.495).\n\nFiles: ext_meta.parquet (one row per reference spectrum: inchikey14, normalized_smiles, adduct, ionization_mode, instrument_type, precursor_mz, source_library, source_id, licence), ext_mz.npy and ext_in.npy (float32 [N,128] peaks, m/z ascending, sqrt(intensity/max), zero padded), BUILD.json, SHA256SUMS.\n\nRows: 198,581 spectra of 147,414 structures. 194,652 rows come from GNPS MULTIPLEX-SYNTHESIS-LIBRARY-ALL (one spectrum per InChIKey-14 and adduct). The other 3,929 rows were recovered from public GNPS libraries, MassBank, MoNA, MSnLib, MS2DeepScore and MassSpecGym releases. Every row keeps its source library and record id (GNPS CCMSLIB accession or the library's record id) and its licence note. 117 rows come from GNPS's public GNPS-NIST14-MATCHES library; there are no spectra from the NIST library itself.\n\nLicence: CC BY-NC-SA 4.0 for this compilation. Upstream terms apply per row: GNPS deposited spectra CC0; MassBank per record (CC BY or CC BY-NC-SA); MoNA CC BY 4.0; other libraries as published by their providers.",
+  "ownerName": "Taeyang",
+  "ownerRef": "taeyangg4",
+  "kernelCount": 89,
+  "title": "CASMI26 extlib rebuilt from GNPS (provenance)",
+  "viewCount": 45,
+  "currentVersionNumber": 1,
+  "usabilityRating": 0.5294118,
+  "versions": [
+    {
+      "versionNumber": 1,
+      "creationDate": "2026-11-09T16:46:26.997Z",
+      "creatorName": "Taeyang",
+      "creatorRef": "casmi26-extlib-gnps-full",
+      "versionNotes": "Initial release",
+      "status": "Ready"
+    }
+  ],
+  "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-101.png-11932883/dataset-thumbnail.png"
+}

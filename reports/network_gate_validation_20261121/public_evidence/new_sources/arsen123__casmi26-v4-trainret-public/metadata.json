@@ -1,0 +1,27 @@
+{
+  "id": 145788365,
+  "ref": "arsen123/casmi26-v4-trainret-public",
+  "title": "casmi26 v4 trainret public",
+  "current_version_number": 3,
+  "last_run_time": "2026-11-18 05:52:38.482000",
+  "total_votes": 0,
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "arsen123/casmi26-local-audit-results",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_data_sources": [],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+  "machine_shape": "None",
+  "status": "downloaded",
+  "source_sha256": "31ce517349171f1ec9b9df5e09976b9fb5ed78de3939a4812ba7c28586c0288f",
+  "source_bytes": 12279,
+  "source_path": "reports/network_gate_validation_20261121/public_evidence/new_sources/arsen123__casmi26-v4-trainret-public/source.ipynb",
+  "execution_performed": false
+}

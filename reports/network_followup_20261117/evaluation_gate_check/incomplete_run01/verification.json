@@ -1,0 +1,29 @@
+{
+  "status": "partial_checks_deferred",
+  "checked_at_utc": "2026-11-17T17:34:33.510189+00:00",
+  "cases": {
+    "incomplete_production": {
+      "exception": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: '/mnt/d/Paper/casmi/runs/network_followup_20261117/canary_class2_r3/verification.json'",
+      "fault_injected": false,
+      "truth_parser_calls": 0,
+      "status": "passed_rejection"
+    },
+    "changed_CSV_SHA": {
+      "status": "deferred",
+      "reason": "Requires real completed shared production and ABC tails; no synthetic passing chain is manufactured."
+    },
+    "changed_isolation_SHA": {
+      "status": "deferred",
+      "reason": "Requires real completed shared production and ABC tails; no synthetic passing chain is manufactured."
+    }
+  },
+  "failed_cases": [],
+  "evaluator_sha256": "e988aec1e8df2cb210a8e411e1545d772c7e0b30ac2cd5ac85e07632038436bf",
+  "run_root": "/mnt/d/Paper/casmi/runs/network_followup_20261117/canary_class2_r3",
+  "real_production_or_model_executed": false,
+  "positive_full_chain_claim": false,
+  "actual_artifacts_edited": false,
+  "truth_labels_parsed": false,
+  "note": "Hashing declared truth bytes for frozen provenance is allowed; interpreting truth rows is blocked in every case."
+}

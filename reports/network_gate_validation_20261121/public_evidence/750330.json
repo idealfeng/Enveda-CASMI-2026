@@ -1,0 +1,43 @@
+{
+  "id": 750330,
+  "read_only": true,
+  "checked_at_utc": "2026-11-21T05:51:00.369609+00:00",
+  "topic": {
+    "id": 750330,
+    "title": "Clarification regarding permitted external data sources",
+    "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/750330",
+    "postDate": "2026-10-17T19:42:56.995Z",
+    "authorName": "David Healey",
+    "authorUrl": "https://www.kaggle.com/davidhealeyenveda",
+    "votes": 31,
+    "commentCount": 4,
+    "forumName": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+    "forumId": 11293906,
+    "content": "<p>Hi all,</p>\n<p>We’ve received many inquiries regarding use of external data, and have decided to remove the restriction on noncommercial license open source data (for example, CC-BY-NC). We have  been approving them each individually anyway, but from here on, solutions can use external data that is open sourced with noncommercial provisions.  I will edit the welcome message accordingly.</p>\n<p>External data that is not open source, is not freely available to all, or is proprietary remains against the rules. We have in particular received questions regarding NIST.  NIST is not permitted, as it is not open or freely available and the data including derivatives such as model weights cannot be redistributed.</p>\n<p>As a reminder, we reserve the right to check all solutions for compliance and remove from the competition participants found in violation. </p>\n<p>Thanks all, and happy modeling!</p>\n<p>David</p>"
+  },
+  "comments": [
+    {
+      "id": 3557002,
+      "authorName": "Amjath S",
+      "postDate": "2026-11-19T16:12:30.273Z",
+      "content": "<p>Hi David, thanks for the clarification. A related question on pretrained weights, since weights are allowed only if the code and data that produced them are available:</p>\n<p>prvsiyan’s casmi26-fp-models-v2 (fp_single_s2.pt, fp_merged_m1.pt) are used by most public notebooks above 0.46. Their training scripts, commands and prepared inputs are now public (github.com/cubres/enveda-casmi-2026, Apache-2.0 code), but a retrain is not byte-identical. Their ranker features casmi26-ranker-features (rank_train.npz) have a public builder, but the code that produced its FP-logit inputs is not public.</p>\n<p>Are these counted as reproducible enough, or would using them risk prize or medal eligibility?</p>\n<p>Thank you!</p>"
+    },
+    {
+      "id": 3556625,
+      "authorName": "Boss",
+      "postDate": "2026-11-18T20:30:52.553Z",
+      "content": "<p>Hi David and the organizing team,</p>\n<p>Thank you for the previous clarifications regarding external datasets and pretrained models.</p>\n<p>Could you please confirm whether the following models and their publicly released pretrained checkpoints are permitted in this competition?</p>\n<ol>\n<li><strong>GLMR (Generative Modeling for Molecule Retrieval from Mass Spectra)</strong> — AAAI 2026.</li>\n<li><strong>JESTR (Joint Embedding Space Technique for Ranking)</strong> — Bioinformatics 2025.</li>\n</ol>\n<p>In particular, would checkpoints trained exclusively on publicly available, competition-compliant datasets such as MassSpecGym or NPLIB1 be allowed?</p>\n<p>We understand that proprietary NIST spectral data and model weights directly derived from prohibited NIST data are not permitted.</p>\n<p>Could you also clarify whether the original pretrained checkpoints for these two models meet the competition's data licensing and provenance requirements, or whether retraining on compliant datasets would be necessary?</p>\n<p>Thank you for your guidance!</p>"
+    },
+    {
+      "id": 3555277,
+      "postDate": "2026-11-15T08:23:31.460Z",
+      "replies": [
+        {
+          "id": 3555293,
+          "postDate": "2026-11-15T09:23:26.440Z"
+        }
+      ]
+    }
+  ],
+  "comments_truncated": false
+}

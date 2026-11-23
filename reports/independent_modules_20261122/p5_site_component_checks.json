@@ -1,0 +1,318 @@
+{
+  "status": "passed",
+  "scope": "synthetic fixture and two real QTOF component diagnostics",
+  "labels_or_evaluation_score_produced": false,
+  "rdkit": "2026.03.3",
+  "spectrum_file": "assets/kaggle/samartalwar/casmi-2026-spectral-library-massbankharmonized/v1/spectra.parquet",
+  "spectrum_sha256": "6ebb46b32ddd344d988c3bdb90e7160d4ce46e6d0b900a1217607aa2234c9477",
+  "checker_sha256": "0a07a7e885ccffa4310e1d3f7db93d2b928fc0db28503a3d133cfb5fea337667",
+  "scorer_sha256": "64c9638b3f73723b84dfc078e44f978849d2f2927ba4f3e7eb07dc71d04cd899",
+  "synthetic": {
+    "status": "passed",
+    "fixture_scope": "synthetic_two_energies",
+    "checks": {
+      "reorders_same_group": true,
+      "retained_protected_slots": true,
+      "preserves_candidate_multiset": true,
+      "repeated_shift_and_retention": true,
+      "energy_abstention": true,
+      "conflict_abstention": true,
+      "no_duplicate_replication": true,
+      "provenance_abstention": true,
+      "symmetric_site_abstention": true
+    },
+    "audit": {
+      "status": "reordered",
+      "counts": {
+        "unique_replicated_site": 1,
+        "groups_reordered": 1
+      },
+      "groups": [
+        {
+          "parent_sid": "1",
+          "formula": "C4H11NO2",
+          "slots_before": [
+            3,
+            5
+          ],
+          "candidate_anchor_atoms": [
+            4,
+            0
+          ],
+          "reason": "unique_replicated_site",
+          "compatible_conditions": [
+            [
+              "[M+H]+",
+              20.0
+            ],
+            [
+              "[M+H]+",
+              40.0
+            ]
+          ],
+          "query_spectra_rejected": {},
+          "parent_spectra_rejected": {},
+          "shift_da": 15.994914620000003,
+          "conditions": [
+            {
+              "adduct": "[M+H]+",
+              "collision_energy": 20.0,
+              "candidate_indices": [
+                1
+              ],
+              "shifted": 1,
+              "retained": 1
+            },
+            {
+              "adduct": "[M+H]+",
+              "collision_energy": 40.0,
+              "candidate_indices": [
+                1
+              ],
+              "shifted": 1,
+              "retained": 1
+            }
+          ],
+          "supporting_adduct": "[M+H]+",
+          "supporting_energies_ev": [
+            20.0,
+            40.0
+          ],
+          "winner_original_rank": 5
+        }
+      ],
+      "min_distinct_energies": 2,
+      "fragment_tolerance_da": 0.005,
+      "max_fragment_peaks": 48
+    },
+    "conflict": [
+      {
+        "parent_sid": "1",
+        "formula": "C4H11NO2",
+        "slots_before": [
+          3,
+          5
+        ],
+        "candidate_anchor_atoms": [
+          4,
+          0
+        ],
+        "reason": "conflicting_site_evidence",
+        "compatible_conditions": [
+          [
+            "[M+H]+",
+            20.0
+          ],
+          [
+            "[M+H]+",
+            40.0
+          ]
+        ],
+        "query_spectra_rejected": {},
+        "parent_spectra_rejected": {},
+        "shift_da": 15.994914620000003,
+        "conditions": [
+          {
+            "adduct": "[M+H]+",
+            "collision_energy": 20.0,
+            "candidate_indices": [
+              1
+            ],
+            "shifted": 1,
+            "retained": 1
+          },
+          {
+            "adduct": "[M+H]+",
+            "collision_energy": 40.0,
+            "candidate_indices": [
+              0
+            ],
+            "shifted": 1,
+            "retained": 1
+          }
+        ]
+      }
+    ],
+    "single_energy": [
+      {
+        "parent_sid": "1",
+        "formula": "C4H11NO2",
+        "slots_before": [
+          3,
+          5
+        ],
+        "candidate_anchor_atoms": [
+          4,
+          0
+        ],
+        "reason": "insufficient_compatible_conditions",
+        "compatible_conditions": [
+          [
+            "[M+H]+",
+            20.0
+          ]
+        ],
+        "query_spectra_rejected": {},
+        "parent_spectra_rejected": {},
+        "shift_da": 15.994914620000003,
+        "conditions": []
+      }
+    ]
+  },
+  "measured_cases": [
+    {
+      "name": "daidzein_genistein_athens",
+      "parent_ids": [
+        "MSBNK-Athens_Univ-AU287402",
+        "MSBNK-Athens_Univ-AU287404"
+      ],
+      "query_ids": [
+        "MSBNK-Athens_Univ-AU241902",
+        "MSBNK-Athens_Univ-AU241904"
+      ],
+      "alternative": "O=c1c(-c2ccc(O)cc2)coc2cc(O)c(O)cc12",
+      "source_institution": "Athens_Univ",
+      "instrument": "LC-ESI-QTOF",
+      "parent_smiles": "O=c1c(-c2ccc(O)cc2)coc2cc(O)ccc12",
+      "measured_structure": "O=c1c(-c2ccc(O)cc2)coc2cc(O)cc(O)c12",
+      "measured_rank_before": 5,
+      "measured_rank_after": 5,
+      "structure_used_by_reranker_as_truth": false,
+      "audit": {
+        "status": "unchanged",
+        "counts": {
+          "insufficient_replicated_site_evidence": 1
+        },
+        "groups": [
+          {
+            "parent_sid": "1",
+            "formula": "C15H10O5",
+            "slots_before": [
+              3,
+              5
+            ],
+            "candidate_anchor_atoms": [
+              16,
+              17
+            ],
+            "reason": "insufficient_replicated_site_evidence",
+            "compatible_conditions": [
+              [
+                "[M+H]+",
+                20.0
+              ],
+              [
+                "[M+H]+",
+                40.0
+              ]
+            ],
+            "query_spectra_rejected": {},
+            "parent_spectra_rejected": {},
+            "shift_da": 15.994914620000031,
+            "conditions": [
+              {
+                "adduct": "[M+H]+",
+                "collision_energy": 20.0,
+                "candidate_indices": [
+                  0,
+                  1
+                ],
+                "shifted": 0,
+                "retained": 0
+              },
+              {
+                "adduct": "[M+H]+",
+                "collision_energy": 40.0,
+                "candidate_indices": [
+                  0,
+                  1
+                ],
+                "shifted": 0,
+                "retained": 0
+              }
+            ]
+          }
+        ],
+        "min_distinct_energies": 2,
+        "fragment_tolerance_da": 0.005,
+        "max_fragment_peaks": 48
+      }
+    },
+    {
+      "name": "apigenin_kaempferol_wsu",
+      "parent_ids": [
+        "MSBNK-Washington_State_Univ-BML00454",
+        "MSBNK-Washington_State_Univ-BML00464"
+      ],
+      "query_ids": [
+        "MSBNK-Washington_State_Univ-BML00267",
+        "MSBNK-Washington_State_Univ-BML00274"
+      ],
+      "alternative": "O=c1cc(-c2ccc(O)cc2)oc2cc(O)c(O)c(O)c12",
+      "source_institution": "Washington_State_Univ",
+      "instrument": "LC-ESI-QTOF",
+      "parent_smiles": "O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+      "measured_structure": "O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+      "measured_rank_before": 5,
+      "measured_rank_after": 5,
+      "structure_used_by_reranker_as_truth": false,
+      "audit": {
+        "status": "unchanged",
+        "counts": {
+          "insufficient_replicated_site_evidence": 1
+        },
+        "groups": [
+          {
+            "parent_sid": "1",
+            "formula": "C15H10O6",
+            "slots_before": [
+              3,
+              5
+            ],
+            "candidate_anchor_atoms": [
+              16,
+              2
+            ],
+            "reason": "insufficient_replicated_site_evidence",
+            "compatible_conditions": [
+              [
+                "[M-H]-",
+                20.0
+              ],
+              [
+                "[M-H]-",
+                40.0
+              ]
+            ],
+            "query_spectra_rejected": {},
+            "parent_spectra_rejected": {},
+            "shift_da": 15.994914619999975,
+            "conditions": [
+              {
+                "adduct": "[M-H]-",
+                "collision_energy": 20.0,
+                "candidate_indices": [
+                  1
+                ],
+                "shifted": 0,
+                "retained": 1
+              },
+              {
+                "adduct": "[M-H]-",
+                "collision_energy": 40.0,
+                "candidate_indices": [
+                  1
+                ],
+                "shifted": 0,
+                "retained": 1
+              }
+            ]
+          }
+        ],
+        "min_distinct_energies": 2,
+        "fragment_tolerance_da": 0.005,
+        "max_fragment_peaks": 48
+      }
+    }
+  ]
+}

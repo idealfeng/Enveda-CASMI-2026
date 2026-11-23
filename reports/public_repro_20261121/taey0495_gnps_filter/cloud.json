@@ -1,0 +1,15 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-taey0495-gnps-filter-1121",
+  "version": 1,
+  "branch_sha256": "5295d0724f1ca72a3d1b7edd8ec64b6703464c392375847e060775b3d7bccab6",
+  "notebook_sha256": "7564c1339257b266d39557b47c8a7b875495b70d287622940c4c6a5fbc238495",
+  "metadata_sha256": "bbb9ff129f9d35401f1dd2fcd512415d7b5edf632514d98b93591566529829bc",
+  "requested_at_utc": "2026-11-21T05:28:30.675293+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-11-21T05:28:35.102397+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false
+}

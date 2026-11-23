@@ -1,0 +1,15 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-taey0495-p5-site-1122",
+  "version": 1,
+  "branch_sha256": "2954a21710ddd2d5e90ddb56707fef10da1b7d0aa33755fe4c1607143ecc3181",
+  "notebook_sha256": "6e735bff83e512d9d6dd637e53f92b97c94f0ece4f87783608971e75a1e8b055",
+  "metadata_sha256": "133715d3881bee979ae4354cf07b95c17123b7e274ab46defffb8c5e3ed69293",
+  "requested_at_utc": "2026-11-22T08:02:36.846181+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-11-22T08:02:40.795513+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false
+}

@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-goodpjw505-v7-1123",
+  "version": 1,
+  "branch_sha256": "e81ecf2a5b3129b7782766285102e2c02ef6f81fb9d9a092185fc0fc3d132c4a",
+  "submission_ref": 58783014,
+  "actual_target": "stormseye/casmi26-goodpjw505-v7-1123",
+  "status": "PENDING",
+  "public_score": null,
+  "public_score_available": false,
+  "error_description_present": false,
+  "checked_at_utc": "2026-11-23T14:41:53.102781+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

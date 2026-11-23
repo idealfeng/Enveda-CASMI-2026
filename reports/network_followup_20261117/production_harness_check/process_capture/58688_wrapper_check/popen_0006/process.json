@@ -1,0 +1,17 @@
+{
+  "status": "finished",
+  "started_at_utc": "2026-11-17T17:07:11.572256+00:00",
+  "command": [
+    "D:\\Paper\\casmi\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "import time; print('PARTIAL_BEFORE_TIMEOUT',flush=True); time.sleep(20)"
+  ],
+  "cwd": "D:\\Paper\\casmi",
+  "identity": {
+    "pid": 63616,
+    "proc_disappeared": true
+  },
+  "returncode": 1,
+  "finished_at_utc": "2026-11-17T17:07:12.597285+00:00"
+}

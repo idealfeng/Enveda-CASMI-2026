@@ -1,0 +1,15 @@
+{
+  "status": "finished",
+  "started_at_utc": "2026-11-17T17:09:07.143711+00:00",
+  "command": [
+    "/mnt/d/Paper/casmi/.venv-linux/bin/python",
+    "-B",
+    "-c",
+    "raise SystemExit(7)"
+  ],
+  "timeout": null,
+  "returncode": 7,
+  "last_spawn": "/mnt/d/Paper/casmi/reports/network_followup_20261117/production_harness_check/process_capture/358_wrapper_check/popen_0004",
+  "finished_at_utc": "2026-11-17T17:09:07.285521+00:00",
+  "elapsed_seconds": 0.1319515379999956
+}

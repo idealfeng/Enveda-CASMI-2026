@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "version": 1,
+  "target": "stormseye/casmi26-taey0495-gnps-filter-1121",
+  "checks": {
+    "upstream_version_and_sha": true,
+    "other_original_cells": true,
+    "ab_cell_backdiff": true,
+    "alex_code_cells_identical": true,
+    "readable_versioned_datasets": true,
+    "published_asset_sha_match": true,
+    "compiled_code": true
+  },
+  "notebook_sha256": "7564c1339257b266d39557b47c8a7b875495b70d287622940c4c6a5fbc238495"
+}

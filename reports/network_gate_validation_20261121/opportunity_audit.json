@@ -1,0 +1,68 @@
+{
+  "status": "completed_postscore_opportunity_audit",
+  "controls_top1": {
+    "baseline_submission.csv": 82,
+    "submission_baseline0465.csv": 82,
+    "shared_head.csv": 82,
+    "main_rank": 82
+  },
+  "queries": 82,
+  "network_changed_lists": 72,
+  "ab_excluded_by_internal_protection": 18,
+  "prediction_sha256": {
+    "class2/B.csv": "30fe14c453bc20aed105dd545ee04a5dcf0719f5cffa527e4eb05c98b3da5542",
+    "class2/C.csv": "30fe14c453bc20aed105dd545ee04a5dcf0719f5cffa527e4eb05c98b3da5542",
+    "class2/D.csv": "30fe14c453bc20aed105dd545ee04a5dcf0719f5cffa527e4eb05c98b3da5542",
+    "class1/B.csv": "30fe14c453bc20aed105dd545ee04a5dcf0719f5cffa527e4eb05c98b3da5542",
+    "class1/C.csv": "30fe14c453bc20aed105dd545ee04a5dcf0719f5cffa527e4eb05c98b3da5542",
+    "class1/D.csv": "30fe14c453bc20aed105dd545ee04a5dcf0719f5cffa527e4eb05c98b3da5542"
+  },
+  "ab": {
+    "class2": {
+      "actual_matcher_ran": true,
+      "checked_queries": 64,
+      "candidate_hits": 63,
+      "candidates_with_4_peaks": 63,
+      "max_cosine": 0.5344466102886296,
+      "reference_counts": {
+        "A": 200724,
+        "B": 124160
+      },
+      "mask_counts": {
+        "A_considered": 200724,
+        "A_kept": 200724,
+        "B_considered": 124160,
+        "B_kept": 124160
+      }
+    },
+    "class1": {
+      "actual_matcher_ran": true,
+      "checked_queries": 64,
+      "candidate_hits": 63,
+      "candidates_with_4_peaks": 63,
+      "max_cosine": 0.5344466102886296,
+      "reference_counts": {
+        "A": 200724,
+        "B": 124160
+      },
+      "mask_counts": {
+        "A_considered": 200724,
+        "A_kept": 200724,
+        "B_considered": 124160,
+        "B_kept": 124160
+      }
+    }
+  },
+  "fit_exposure": "Published FPNet training source includes the source table of these queries.",
+  "inputs": {
+    "runs/network_followup_20261117/gate_validation_c2_r1/kaggle/working/baseline_submission.csv": "57009f3061b799ba71fa5233d4c007c91f8922209667ca9d5e98be18b49e8d41",
+    "runs/network_followup_20261117/gate_validation_c2_r1/kaggle/working/submission_baseline0465.csv": "1c5536c79f97877400ee21c79110297b0150be806c3e160cae43254ab173196f",
+    "runs/network_followup_20261117/gate_validation_c2_r1/kaggle/working/frozen_candidate_evidence.parquet": "019ece633a0b49df846fb99f5503978ea77a780cc44aba9410c54d4aa59ed3f8",
+    "runs/network_followup_20261117/gate_validation_c2_r1/kaggle/working/submission_pipeline.log": "2953da35b7fdfa5ee705f295f85b77df18f14ced197df43deb2ceb3697589f2a",
+    "runs/network_followup_20261117/gate_validation_c2_r1/kaggle/input/casmi26-attributed-v4g-reproduction-assets/casmi26-fpnet-full1/fpnet_full1.pt": "d13a3611e499d7783c4a6fce5b04363eb297dcf70f2d7d00bb66f9ff1f547123",
+    "third_party/prvsiyan_analog/dataset_metadata/ahmedberatozer__casmi26-fpnet-full1__view.json": "74725b82241c4aa40de96be075fb7365678342003d0f51ac8d6454e8919b3438",
+    "runs/network_followup_20261117/gate_validation_c2_outer_r2/kaggle/working/shared_head.csv": "1f03c51c11c3ea311f7077fcf0233fd6add734ac710033fc644400e471438d63",
+    "runs/network_gate_validation_20261121/panel/truth.csv": "af67dfd2d646b850719792ed67b918043489fd8a8ff521206982075b353a4902",
+    "reports/network_gate_validation_20261121/evaluation/result.json": "e037a871c12f6f86c353c223cc34e9039171488bff89f4407dc91701230f50c9"
+  }
+}

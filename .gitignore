@@ -1,6 +1,7 @@
 # ===== 环境 / 虚拟环境 =====
 .venv/
 .venv-linux/
+.venv-network-win/
 .cache/
 .pytest_cache/
 .mypy_cache/

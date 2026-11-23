@@ -1,0 +1,41 @@
+{
+  "branch": "taey0495_aprior",
+  "parent_submission": 58652294,
+  "parent_public_score": 0.495,
+  "parent_branch_sha256": "5295d0724f1ca72a3d1b7edd8ec64b6703464c392375847e060775b3d7bccab6",
+  "parent_notebook_sha256": "7564c1339257b266d39557b47c8a7b875495b70d287622940c4c6a5fbc238495",
+  "parent_recipe_sha256": "1467c639683d3d3972724d1b1f3a472246de12bbe3e92db32d1ea62cecfd2f9e",
+  "upstream": "goodpjw2008/enveda-casmi-stack-aprior-uniq-lb-0-498",
+  "upstream_version": 3,
+  "upstream_notebook_sha256": "d368b1829f339d6d371698fa8057a9758ddd619401483f26e5802c67d7d004d8",
+  "upstream_cell_sha256": "235053c0b6cd73fdc9408f79665105bf73b520e1c2cb960d5d2b05f47eb27dca",
+  "public_definitions_sha256": "1ba7847719b1c31cf59e32fb251e8e8779f569b73739c42625cca0cf0701a91c",
+  "official_train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "gamma": 1.5,
+  "lambda_": 0.5,
+  "keep1": true,
+  "gate": false,
+  "seed": 0,
+  "training_molecules": 60000,
+  "engine": "lightgbm",
+  "classifiers": 4,
+  "trees_per_classifier": 300,
+  "uniq_included": false,
+  "gnps_nist_annotated_excluded": 117,
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+    "sanpier/casmi-spectrum-model-v1/1",
+    "taeyangg4/casmi26-extlib-gnps-full/1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+    "taeyangg4/casmi26-fr3to25-clean/1",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+    "sanpier/catalogue-experiment-saner/1",
+    "metric/rdkit-2026-3-3-wheel/1"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80/1"
+  ]
+}

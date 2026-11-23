@@ -1,0 +1,3 @@
+molecule_id,degree,component_id,with_supported_spectrum,supported_adducts
+cross_VXVNYCRICCVPTD,0,0,True,[M+H]+;[M-H]-
+np_DUXQKCCELUKXOE,0,1,True,[M+H]+

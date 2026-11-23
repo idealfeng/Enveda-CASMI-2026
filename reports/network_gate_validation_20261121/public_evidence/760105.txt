@@ -1,0 +1,130 @@
+Tied the top-10% line at 0.492 with an overnight research loop. Open-sourced it, come break it
+
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760105
+
+Author: manas joshi
+
+Posted: 2026-11-18T14:43:55.674Z
+
+I've been running Enveda with a tool I build in the open, and I'd like people here to try it and
+tell me what's wrong with it. I based this tool on Andrew Karpathy's autoresearch and customised it for Kaggle and any repositories maintainence.  I am continuously updating the code with features I find missing and the entire tool is open source. 🥰
+
+It is called ResearchForge (Apache 2.0, runs on your machine). Here is my Enveda run as an
+experiment tree. The idea labels are blurred because the competition is still on, but the
+structure is the point:
+
+
+
+79 runs so far. Each box is a round with its local score. Red means failed, green means improved,
+and the dotted ones are experiments from my earlier repo work, kept on the same record. Every
+round is linked to the one it built on, so I can see which line of ideas actually paid off, and
+the next round starts from there instead of from scratch.
+
+That's why I built it. In October my public score went up while local MRR@25 went down,
+and I couldn't tell which change was real. With both numbers stored for every round, I could.
+In November they finally moved together.
+
+
+
+What it does
+
+
+/overnight <competition-url> in Claude Code or Cursor, or headless with your own API key or a
+local Ollama model.
+
+It keeps your score current with the strongest public notebooks first, then runs improvement
+rounds overnight on top of them, each one building on the best round so far.
+
+Local score and public score are kept side by side for every round, failures included.
+
+It asks before it submits and keeps to your daily limit. You get a phone notification and can
+answer from the dashboard.
+
+
+With hundreds of ideas in the pool, the engine's ranking isn't always what I'd pick, so now I can
+put mine first. This afternoon I typed one direction; the very next round, R61, followed it,
+and it's marked 🧭 so I'll see whether it helped:
+
+You steer it, and it follows
+
+
+Type a direction while it runs, without stopping it: "try X next", "stop doing Y", or "for the
+next 3 rounds". From the dashboard's Steer page or researchforge kaggle steer.
+
+Up next is one numbered queue: your directions first (newest on top), then ideas you pinned,
+then the engine's own top ideas. Drag to reorder, or pin any idea to move it up.
+
+The next round has to follow the top item or say why it can't, and that reason is shown.
+A direction can ask for the next few rounds, and it stays until they have followed it.
+
+Rounds that followed your steer get a 🧭 badge and an amber ring on the DAG, so you can see
+whether your idea actually moved the score.
+
+It can merge various experiments together as well creating a new experiment.
+
+
+
+
+
+
+Where I am: public 0.492, rank 684 of 5,481. That ties the top-10% line to three decimals,
+but ties go to whoever got there first.
+
+Please break it
+
+
+Point it at Enveda or any other competition and tell me where it gets confused.
+
+Large datasets and slow notebooks are where I expect it to struggle. Prove me right.
+
+Issues, feature ideas and "this is confusing" are all useful.
+
+
+It's a one-person project and I'd be glad to have collaborators.
+
+pip install researchforge
+
+GitHub: https://github.com/forger-labs-hq/researchforge
+Issues: https://github.com/forger-labs-hq/researchforge/issues
+
+Write-up: https://www.researchforgehq.com/blog/enveda-casmi-2026-kaggle-run?utm_source=kaggle&utm_medium=discussion
+
+Dedicated Webpage explaining the system : https://www.researchforgehq.com/
+
+
+Comment: Rishabh Bafna
+
+Really neat research loop setup @justforgags! Having local MRR and public LB tracked side-by-side with clear DAG progression is critical for mass spectrometry data where domain noise can easily trick automated iterations into overfitting spurious peaks.
+
+If you're looking for domain-specific hypotheses for the loop to explore next on top of public baselines, two physical inductive biases we've found consistently reliable are:
+
+
+Empirical timsTOF Precursor Drift (-1.5 ppm): High-res timsTOF instruments exhibit consistent systematic drift. Shifting precursor $m/z$ by $-1.5\text{ ppm}$ with a tight $\pm 3.0\text{ ppm}$ tolerance window across adduct channels shrinks candidate formula search spaces drastically while avoiding false pruning.
+
+Transductive Congener Molecular Networking: Biological extracts contain biosynthetic families. Propagating spectral similarity across test spectra (shared-fragment cosine $\tau \ge 0.60$ with a quartic kernel $w^4, \lambda = 0.35$) helps elevate true congener structures without score degradation.
+
+
+We recently open-sourced full implementations and benchmarks combining these with dual-neural fusion and experimental spectral libraries here:
+
+
+Multimodal MS/MS: Congener Networks & Synthesis
+
+Multimodal MS/MS: Joint Gating & Synthesis
+
+
+Could be interesting test cases to plug into your overnight steering queue to see how ResearchForge navigates the multi-library trade-offs!
+
+
+  Comment: manas joshi
+
+Thank you definitely I will try it. Please also try researchforge and let me know if something breaks. This tool can also steer based on users input so its not just for forking other peoples work but you can add in your own research and it converts it into DA Graph loop. ☺️
+
+
+Comment: Md Mobashir Rahman
+
+Cool, I have been also experimenting with ShinkaEvolve (https://github.com/SakanaAI/ShinkaEvolve) and one of my own fork of it for a few days. I'll definitely give your research tool a shot.
+
+
+  Comment: manas joshi
+
+Awesome. Researchforge also has sensors which can continuously monitor kaggle competitions for any new code kernels with better score shared and make them your new run automatically, please try to break it and I am always looking forward for feedbacks. Please give it a try and please star if you liked the experience. Thank you. 🙂

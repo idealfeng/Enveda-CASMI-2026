@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-apex0498-gnps-filter-1121",
+  "version": 1,
+  "actual_target": "stormseye/casmi26-apex-sovereign-gnps-filter-1121",
+  "branch_sha256": "e75c7b435c82fcb17508644452283fdd3bee103cf4592ea27598a16257f1c8ac",
+  "notebook_sha256": "85c9a1547d6ae876ecab83e74ab5f76b40a66feb902fc0a7bd28e2f146de9989",
+  "checked_at_utc": "2026-11-21T15:47:29.944771+00:00",
+  "checks": {
+    "csv_schema_and_official_identities": true,
+    "version_source_private_offline": true,
+    "observer:apex_repro_audit.json": true
+  },
+  "files": [
+    {
+      "name": "submission.csv",
+      "bytes": 153619,
+      "sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0"
+    },
+    {
+      "name": "apex_repro_audit.json",
+      "bytes": 2860,
+      "sha256": "ad246913757741a4014e186b75a3b9f3e6ca8659acd62e0f22fdc520e76eec4b"
+    }
+  ],
+  "csv": {
+    "rows": 400,
+    "rdkit": "2026.03.3",
+    "duplicate_identity_rows": []
+  },
+  "submission_sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0",
+  "total_bytes": 156479,
+  "validation_mode": "smoke",
+  "scope": "visible_smoke_only_not_hidden_score",
+  "signed_urls_persisted": false,
+  "read_only": true,
+  "competition_submission_performed": false
+}

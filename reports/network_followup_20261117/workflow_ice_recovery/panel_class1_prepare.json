@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "command": [
+    "runuser",
+    "-u",
+    "storm",
+    "--",
+    "bash",
+    "-lc",
+    "source /mnt/d/Paper/casmi/scripts/linux_env.sh && exec /mnt/d/Paper/casmi/.venv-linux/bin/python -u scripts/run_network_production_20261117.py --prepare --arm class1 --pool-mmap --shared-head-stop --panel-manifest /mnt/d/Paper/casmi/runs/network_followup_20261117/panel/manifest.json --run-root /mnt/d/Paper/casmi/runs/network_followup_20261117/panel_class1_r3 --resume-from /mnt/d/Paper/casmi/runs/network_followup_20261117/panel_class1_r1 --recover-ice"
+  ],
+  "started_at_utc": "2026-11-18T09:46:47.315233+00:00",
+  "new_submission_performed": false,
+  "returncode": 0,
+  "finished_at_utc": "2026-11-18T09:47:25.647944+00:00"
+}

@@ -1,0 +1,88 @@
+{
+  "observed_at_utc": "2026-11-23T09:24:00.910630+00:00",
+  "read_only": true,
+  "public_leaderboard": {
+    "pages": [
+      {
+        "count": 100,
+        "lowest_visible_score": "0.505"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.504"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.501"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.500"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.500"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.498"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.497"
+      }
+    ],
+    "matches": [
+      {
+        "teamName": "goodpjw2008",
+        "teamId": 16918583,
+        "score": "0.505",
+        "submissionDate": "2026-11-23T03:27:32.763Z",
+        "public_safe_submissions": [
+          {
+            "id": 58749432,
+            "dateSubmitted": "2026-11-23T00:22:15.620Z",
+            "publicScore": "0.505"
+          }
+        ]
+      }
+    ]
+  },
+  "version_bound_sources": [
+    {
+      "ref": "goodpjw2008/enveda-casmi-stack-npx-e180x-1-1-lb-0-505",
+      "requested_version": 7,
+      "observed_version": 7,
+      "remote_frozen_sha256": "a7e9b7f609ed56a24e67d90eea23ed522e5fe9ec21da9de4fb04f73e1d45eddb",
+      "cached_exact": true
+    },
+    {
+      "ref": "kozykappa/casmi26-lb-0-505",
+      "requested_version": 23,
+      "observed_version": 23,
+      "remote_frozen_sha256": "9c011a3a971cb2da5c978404a14ccf9e6159effa4e17e8280e3767ec0327c10e",
+      "cached_exact": true
+    },
+    {
+      "ref": "ozertuu/0-498-casmi26-dual-neural-physical-isomer",
+      "requested_version": 58,
+      "observed_version": 58,
+      "remote_frozen_sha256": "0d4e5962a7569fd8c5f6d014dc914e0644d40a47f643e0517a80093bbeef7c15",
+      "cached_exact": true
+    },
+    {
+      "ref": "jnliang/casmi-e068-keep1f-e180x",
+      "requested_version": 1,
+      "observed_version": 1,
+      "remote_frozen_sha256": "173d1624dc11caa7c02244ad3379f1d69ba53067c4438bd728d2cc24e0e2d758",
+      "cached_exact": true
+    },
+    {
+      "ref": "jiyuhao1213/casmi26-v112",
+      "requested_version": 1,
+      "observed_version": 1,
+      "remote_frozen_sha256": "77cf513a1739d932bd4cfe2e40b9327a9b3b31c10d8e215525cdeec7f9692877",
+      "cached_exact": true
+    }
+  ]
+}

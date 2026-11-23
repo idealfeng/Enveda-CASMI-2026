@@ -1,6 +1,6 @@
-# 公开0.492复现与冠军网络移植：两版已正式接受
+# 公开0.492复现与冠军网络移植：两版正式确认0.492
 
-2026-11-17北京时间12:13，官方已接受两版，当前均 **PENDING、无分数、无报错**。当前确认最高仍58156482/.488，不把公开作者的.492写成我们已取得的成绩。
+2026-11-17北京时间23:22官方重新读回：两版均 **COMPLETE、Public .492、无错误**，确认新高；旧58156482/.488保留。12:13初次读回的PENDING是历史状态。[正式结果与归因边界](ROUND_RESULT_20261117.md)、[本次对账](official_reconciliation_20261117.json)。
 
 ## 来源及取舍
 
@@ -14,8 +14,8 @@
 
 | 分支 | 实际改动与对照 | 正式编号 | 最新状态 |
 | --- | --- | ---: | --- |
-| rogers_repro | 公开Rogers原版：priors .12/.12/.12、原双神经、网络.35/.6在原raw AB前；无我们晚接入head或AB身份guard | 58455482 | PENDING |
-| champion_network | .488冠军保持原MASS、.10/.10/.12、双神经、晚接入head和AB身份guard；仅在head后/AB前加入同一.35/.6网络，无额外首位/库保护 | 58455510 | PENDING |
+| rogers_repro | 公开Rogers原版：priors .12/.12/.12、原双神经、网络.35/.6在原raw AB前；无我们晚接入head或AB身份guard | 58455482 | COMPLETE / .492 |
+| champion_network | .488冠军保持原MASS、.10/.10/.12、双神经、晚接入head和AB身份guard；仅在head后/AB前加入同一.35/.6网络，无额外首位/库保护 | 58455510 | COMPLETE / .492 |
 
 不是同一父版上的严格单因素成对比较：两版的priors、晚head、ABguard和merge警告政策不同。Rogers merge对特定物理控制SHA不一致是warning继续；冠军为严格assert。本轮分别回答「能否在我们账号复现公开整版」和「该机制能否迁移到冠军」，不能把两版分差只归于head或某单个常量。
 
@@ -29,16 +29,16 @@
 - 优化Notebook SHA `e8f5e733961da9d0030b0961712e67ff8953470f3ef52414431eb6432e79206a`；[recipe](../../submission/public_network_20261117/champion_network/recipe.json)、[独审](../public_review_20261117/review/champion_frozen_stage_review.json)。原first32cells不变；AB只改一个parent_audit参数，改收新网络审计，不覆盖旧head审计。
 - 网络组件真实canary：[verification.json](../../runs/public_network_canary_20261117/verification.json)。旧生产2题无边、无变化，是合法no-op；单独合成工程夹具1边、两题变化、首位变1题，且均与直接原函数CSV相同。合成夹具只验证分数消费，不是效果指标。
 - 优化真实尾段：[verification.json](../../runs/champion_network_tail_20261117/verification.json)。从旧生产真实head输出开始，新增cell32网络、cell33真实A/B加载匹配、cell34最终CSV/JSON通过；head→network→AB链和旧head回执不变得到实际验证。**没有重跑完整E2/冠军初始化，也没有新效益指标。**
-- Kaggle两版可见均COMPLETE，输出/真实网络观察器通过；复现版还实际加载匹配两库。父模型可见仍走fast，不能称隐藏完整成功。正式提交的是云端代码V1，隐藏时执行完整生产流程；本地诊断CSV没有上传作答案。
+- Kaggle两版可见均COMPLETE，输出/真实网络观察器通过；复现版还实际加载匹配两库。父模型可见仍走fast，当时不能仅凭可见结果称隐藏完整成功。随后23:22官方均COMPLETE/.492且无错误，确认正式隐藏评测成功；仍无逐查询隐藏预测或Private证据。正式提交的是云端代码V1；本地诊断CSV没有上传作答案。
 
 ## 正式接受与当前状态
 
 - [Rogers接受回执](rogers_repro/submission.json)、[官方状态](rogers_repro/score.json)、[可见审计](rogers_repro/output_audit.json)。Kaggle实际地址为 `stormseye/casmi26-rogers0492-reproduction-1117`；服务按标题生成slug后通过只读源码/版本/依赖校验对账，未重复推送或正式请求。
 - [优化版接受回执](champion_network/submission.json)、[官方状态](champion_network/score.json)、[可见审计](champion_network/output_audit.json)。实际地址 `stormseye/casmi26-champion-network-before-ab-1117`。
-- [唯一冻结清单](../../submission/public_network_20261117/manifest.json)，max_submissions=2，外部写均先claim，未知结果不自动重试。本轮两次正式请求都accepted，尚未取得新分；所有下载、缓存和日志在D，produre1/2未重做。
+- [唯一冻结清单](../../submission/public_network_20261117/manifest.json)，max_submissions=2，外部写均先claim，未知结果不自动重试。本轮两次正式请求都accepted，后续官方均确认.492；所有下载、缓存和日志在D，produre1/2未重做。
 
 ## 对近期停滞的纠正
 
 11/13的网络实验是AB后.25，并保护高置信库和AB命中查询，不能把其.488解释为公开AB前.35网络已无收益。此前把未对齐流程的组件/小面板结果用于推断整个生产路线价值，判断过头；「公开易得收益已吃完」也不是当前证据支持的结论。
 
-FIORA的谱预测改善与真实同候选排序小幅增益并未证明生产排序安全，正式58435031=.285已作为反证保留。本轮先取得原版与移植版真实榜分，决定采用/停止；不预报稳定提升，不用运行次数或检查数量替代效益证据，不将PENDING当零分或新高。后续任何创新高按用户要求记录提升来源与归因边界。
+FIORA的谱预测改善与真实同候选排序小幅增益并未证明生产排序安全，正式58435031=.285已作为反证保留。本轮两版.492确认公开完整方案复现和机制迁移均获得有效分；冠军移植相对精确.488父版的+.004归于整套网络接入，不拆分各参数贡献，不推断Private或两版预测一致。已更新唯一提升账本。下一步先逐查询审计与单因素计划，确认后才开展正式实验。

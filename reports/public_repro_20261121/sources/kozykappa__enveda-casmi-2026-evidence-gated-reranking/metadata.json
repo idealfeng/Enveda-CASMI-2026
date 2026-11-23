@@ -1,0 +1,38 @@
+{
+  "id": 136236495,
+  "ref": "kozykappa/enveda-casmi-2026-evidence-gated-reranking",
+  "title": "Enveda CASMI 2026 | Evidence-gated reranking",
+  "current_version_number": 12,
+  "last_run_time": "2026-11-18 05:21:47.538000",
+  "total_votes": 74,
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_data_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+  "machine_shape": "NvidiaTeslaT4",
+  "status": "downloaded",
+  "source_sha256": "a720680312a1dd64b65020d2fc423e5ae16030f099efc41c581974f0f1f5a7ef",
+  "source_bytes": 862047,
+  "source_path": "reports/public_repro_20261121/sources/kozykappa__enveda-casmi-2026-evidence-gated-reranking/source.ipynb",
+  "execution_performed": false
+}

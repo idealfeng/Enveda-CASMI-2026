@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "scope": "nonlocked_82_cell22_only_with_existing_diagnostics_inputs",
+  "no_cloud": true,
+  "no_label_read": true,
+  "merged_rows": 82,
+  "notebook_sha256": "85c9a1547d6ae876ecab83e74ab5f76b40a66feb902fc0a7bd28e2f146de9989",
+  "merge_source_cell_sha256": "2c8411fd05e9f441760a60268a1560625b4101ce526f13db48b2983ea6bece0c",
+  "inputs": {
+    "submission.csv": "de8c62dedc9610e229a31cf3da9a05f882ba21f2d4a4df36cf23aab31d3ed4f0",
+    "variants/submission_V2.csv": "7ab9e051a1d92bbe152591f6483e07c3b458571bd97062927f94bc1ede471982",
+    "variants/submission_CUSTOM.csv": "14283b5df1454348cced5b14490cfcdee6309421884254aa6633911a74b7935e",
+    "neural_candidate_features.parquet": "a5952add0d747a49a40e391977cd5a3005b784c514be92b5bd98ce7094dfeea7",
+    "outsider_neural_features.parquet": "2acffd763db172463da1ff8e12e56b52626681b88e9942b7a35f53f9c3e5b524",
+    "effective_query_spectra.parquet": "9ac74c7722e117474fde1314780cb03e8559be1efcd16cd11869e64b73c3edb3"
+  },
+  "lotus_sha256": "7684b51f72a2d4c073a8d2435fff14cce0a0e7364ac7904101b8f93990f0ac2f",
+  "pubchem_prior_sha256": "33955e2fb32d3e8b6d030f5585f7823097194829f434df90f8214be44b7ba764",
+  "merge": {
+    "status": "passed",
+    "checks": {
+      "apex_lotus_asset_exact": true,
+      "apex_merge_stage_scope": true,
+      "apex_lotus_ingestion_scope": true,
+      "apex_promotion_count_scope": true
+    },
+    "stage_executed": true,
+    "merge_status": "applied",
+    "merge_output_sha256": "f5acad89670aa9d3452060b1c8a062aa0c087f4c19b720ef86c7df572c7b3661",
+    "lotus": {
+      "ref": "qwertykeypadapple/casmi26-lotus-candidates",
+      "version": 2,
+      "sha256": "7684b51f72a2d4c073a8d2435fff14cce0a0e7364ac7904101b8f93990f0ac2f",
+      "rows": 149983,
+      "bytes": 6992756,
+      "columns": [
+        "smiles",
+        "inchikey14",
+        "formula",
+        "monoisotopic_mass",
+        "source"
+      ],
+      "filename": "candidates_lotus.parquet",
+      "local_path": "assets/kaggle/qwertykeypadapple/casmi26-lotus-candidates/v2/candidates_lotus.parquet",
+      "receipt_sha256": "079f88f549fc753f81c8c8920172305f346b7f70f6d2896eb6c3a443bf296868"
+    },
+    "lotus_reads": [
+      {
+        "projection": null,
+        "columns": [
+          "smiles",
+          "inchikey14",
+          "formula",
+          "monoisotopic_mass",
+          "source"
+        ],
+        "rows": 149983
+      },
+      {
+        "projection": [
+          "inchikey14"
+        ],
+        "columns": [
+          "inchikey14"
+        ],
+        "rows": 149983
+      }
+    ],
+    "counts": {
+      "lotus_fills": 0,
+      "lib_leader_promotions": 2,
+      "promotions": 0
+    }
+  },
+  "changed_lists_vs_physical_input": 82,
+  "visible_skipped_scope_accepted": true,
+  "hidden_silent_custom_fallback_rejected": true,
+  "local_run": "runs/apex_repro_20261121/local_merge_probe"
+}

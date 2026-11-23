@@ -1,0 +1,255 @@
+{
+  "checked_at_utc": "2026-11-21T05:51:00.147576+00:00",
+  "records": [
+    {
+      "id": 750330,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:00.369609+00:00",
+      "status": "saved",
+      "title": "Clarification regarding permitted external data sources",
+      "comments": 3,
+      "comments_truncated": false,
+      "text_sha256": "12765866806a92204d9fec1a066e94ac4252f25d7d4439d7fcf83854eeee85e0"
+    },
+    {
+      "id": 760683,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:00.369609+00:00",
+      "status": "saved",
+      "title": "Hosted AI assistants (e.g. Claude Code, ChatGPT): which competition materials may be sent to them?",
+      "comments": 1,
+      "comments_truncated": false,
+      "text_sha256": "39cd47200516e9f58e6fa577cb60cbdbc5b0d5527b1b22a7c3ee18b24427fe42"
+    },
+    {
+      "id": 760397,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:00.369609+00:00",
+      "status": "saved",
+      "title": "Retrained FPNet weights and the DreaMS base checkpoint: OK to use?",
+      "comments": 0,
+      "comments_truncated": false,
+      "text_sha256": "f40601d4de2825f478e1dd801ba4aface4ab1566dbe6620ebc219b1d972db33a"
+    },
+    {
+      "id": 760387,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:01.916418+00:00",
+      "status": "saved",
+      "title": "Can we use open source LLMs as part of the pipeline?",
+      "comments": 1,
+      "comments_truncated": false,
+      "text_sha256": "f9f09f200fac1ee0ac66556cc8fb274542e96e835f5cbbdc9e2e870ffceb17cc"
+    },
+    {
+      "id": 760376,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:02.021065+00:00",
+      "status": "saved",
+      "title": "Clarification on three external spectral libraries: licensing, reproducibility, and CASMI/NIST records",
+      "comments": 0,
+      "comments_truncated": false,
+      "text_sha256": "cd78957a12adafb28b7188de7416790f3baef8aa5ed391ded947133e5a5075c9"
+    },
+    {
+      "id": 760347,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:02.169092+00:00",
+      "status": "saved",
+      "title": "[Code & Write-up] Multimodal MS/MS: Transductive Congener Networks & Spectral Library Synthesis",
+      "comments": 1,
+      "comments_truncated": false,
+      "text_sha256": "aebd3da6635cc215ab0fbb7f8a892bf66d45c55e9940a40842b4426922844876"
+    },
+    {
+      "id": 760328,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:02.563614+00:00",
+      "status": "saved",
+      "title": "PubChem depositor flag that includes NIST MSDC: allowed?",
+      "comments": 0,
+      "comments_truncated": false,
+      "text_sha256": "d2a195c61a9c2662280df68094db0b3a1165b358907912db0e5e1866ea7ad0de"
+    },
+    {
+      "id": 760327,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:03.247849+00:00",
+      "status": "saved",
+      "title": "Submission Scoring Error on valid submission files — sample_submission.csv scores fine",
+      "comments": 1,
+      "comments_truncated": false,
+      "text_sha256": "55a1db5c05ac66ce20bc1d747bfe7e557cfa335fc15caaeb80e8d66206eb140a"
+    },
+    {
+      "id": 760172,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:03.720521+00:00",
+      "status": "saved",
+      "title": "Gotcha for forked public kernels: a silent IS_RERUN / scoring-detection switch",
+      "comments": 0,
+      "comments_truncated": false,
+      "text_sha256": "3564311d37ebc2dbe87d27a47fe037e355003668b3377a2af88cf2a381261b1a"
+    },
+    {
+      "id": 760105,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:04.043935+00:00",
+      "status": "saved",
+      "title": "Tied the top-10% line at 0.492 with an overnight research loop. Open-sourced it, come break it",
+      "comments": 2,
+      "comments_truncated": false,
+      "text_sha256": "cc348e1e499c34870ab55c14b84031ed4b5b7a51e55c714b857a7c05bc1bcaef"
+    },
+    {
+      "id": 759873,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:04.585342+00:00",
+      "status": "saved",
+      "title": "I'd like to share a negative result and ask the community for advice.",
+      "comments": 0,
+      "comments_truncated": false,
+      "text_sha256": "7fb5cd59b324118528683e07e38ecfd6ce034b2f92f9e03a64a524a70aaf80a3"
+    },
+    {
+      "id": 758233,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:04.801272+00:00",
+      "status": "saved",
+      "title": "Clarification request: Reproducibility of small fixed index lists shipped inside public datasets",
+      "comments": 2,
+      "comments_truncated": false,
+      "text_sha256": "e68a2282f4d15019a5bc5488a8eae51dea39a167e00146c3b680fdf9be01c8a3"
+    },
+    {
+      "id": 757307,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:05.268687+00:00",
+      "status": "saved",
+      "title": "Is MassSpecGym (and MIST weights trained only on it) allowed? NIST was used only for data cleaning",
+      "comments": 4,
+      "comments_truncated": false,
+      "text_sha256": "273e4989aa49c77ddba9ea6b8142944d2b386678c070a16a0a185b5978f312d3"
+    },
+    {
+      "id": 756893,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:05.969490+00:00",
+      "status": "saved",
+      "title": "Are shipped ranker tables without a public generator reproducible?",
+      "comments": 4,
+      "comments_truncated": false,
+      "text_sha256": "71584d4046223b1edab7c903d5fad83f757a20c229e689cb2cc8d30a9d578194"
+    },
+    {
+      "id": 756504,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:06.014054+00:00",
+      "status": "saved",
+      "title": "Open-source pipeline: identity search + analog propagation + LightGBM ranker (with notes on validation)",
+      "comments": 2,
+      "comments_truncated": false,
+      "text_sha256": "d91dab034f829b9715a59b433e2aa0522411250ecd7dd15255a3caa4d0c80bdd"
+    },
+    {
+      "id": 748524,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:06.861129+00:00",
+      "status": "saved",
+      "title": "Validation stragegy",
+      "comments": 2,
+      "comments_truncated": false,
+      "text_sha256": "d764a0fecfbb2e5606cf6135e1f011e02c0f710ca48fbded6ac3267017eb7058"
+    },
+    {
+      "id": 744417,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:07.259470+00:00",
+      "status": "saved",
+      "title": "What we've learned so far: the answer usually isn't in the library",
+      "comments": 0,
+      "comments_truncated": false,
+      "text_sha256": "5aebe21ec43af70d03d45cf7cf3e1eb8a8294198bd7bf04ef2cda14d8bbf5b5e"
+    },
+    {
+      "id": 743395,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:08.036034+00:00",
+      "status": "saved",
+      "title": "Possible one-electron offset in positive-mode m/z",
+      "comments": 1,
+      "comments_truncated": false,
+      "text_sha256": "075def9be427489c7af73216e4e3fe11cf1be985d3eb0034d240f65333838169"
+    },
+    {
+      "id": 741404,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:08.140375+00:00",
+      "status": "saved",
+      "title": "A complete statistical tour of the data (EDA notebook)",
+      "comments": 3,
+      "comments_truncated": false,
+      "text_sha256": "2ab03bf04878e03e74364caff117d46db35fade721130aa43b1abc1fc951e569"
+    },
+    {
+      "id": 758541,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:08.302786+00:00",
+      "status": "saved",
+      "title": "How do you check your ideas locally before submitting?",
+      "comments": 2,
+      "comments_truncated": false,
+      "text_sha256": "6b4abcf76b22cb45045edc7d7cc61daa666e95acb1285bdfd3f31331d49e64e0"
+    },
+    {
+      "id": 743974,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:08.320186+00:00",
+      "status": "saved",
+      "title": "All you need is a good ranker",
+      "comments": 2,
+      "comments_truncated": false,
+      "text_sha256": "70c3f26ca99ccb7935ffb0ff45cd025d8d942ed19dfa7b3fb5e626b151090545"
+    },
+    {
+      "id": 745029,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:09.576390+00:00",
+      "status": "saved",
+      "title": "Understanding the actual task ",
+      "comments": 3,
+      "comments_truncated": false,
+      "text_sha256": "ad5252add3bbdb9ff15e48f635721e44fe4adcf05e0be4153251331396a5d04a"
+    },
+    {
+      "id": 744470,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:09.901392+00:00",
+      "status": "saved",
+      "title": "Chasing medals with price ineligible sources",
+      "comments": 6,
+      "comments_truncated": false,
+      "text_sha256": "adaad2a11d6dc568b1520fcba5f941bd91a020e54c577d43de6e756b8c26bc42"
+    },
+    {
+      "id": 755319,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:10.400079+00:00",
+      "status": "saved",
+      "title": "So tired of fork..",
+      "comments": 9,
+      "comments_truncated": false,
+      "text_sha256": "58e4223a6234302cddf8b5df95099b19e21494b008b11f151b6c4a063f664f06"
+    },
+    {
+      "id": 745134,
+      "read_only": true,
+      "checked_at_utc": "2026-11-21T05:51:10.496458+00:00",
+      "status": "saved",
+      "title": "ICEBERG PubChem atlas (predicted spectra from a NIST'23-trained model) — usable as a spectral library?",
+      "comments": 4,
+      "comments_truncated": false,
+      "text_sha256": "1570020ed8bab8040655fb56b03f4a65a209a5163e7ea57698f585b7101da624"
+    }
+  ]
+}

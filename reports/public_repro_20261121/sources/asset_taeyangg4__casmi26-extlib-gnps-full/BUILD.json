@@ -1,0 +1,28 @@
+{
+ "variant": "full",
+ "rows": 198581,
+ "structures": 147414,
+ "by_library": {
+  "MULTIPLEX-SYNTHESIS-LIBRARY-ALL": 194652,
+  "gnps2:GNPS-ALKYLAMINES-LIBRARY": 995,
+  "ms2deepscore:positive_training_spectra": 303,
+  "gnps2:BERKELEY-LAB": 204,
+  "gnps2:MASSBANK": 194,
+  "massbank:MassBank:RIKEN_IMS": 182,
+  "gnps2:GNPS-ALKYLAMINES-BILE-ACIDS-LIBRARY": 172,
+  "gnps2:GNPS-LIBRARY": 170,
+  "massbank:MassBank:mFam": 159,
+  "massbank:MassBank:EAWAG": 151,
+  "massbank:MassBank:RIKEN": 124,
+  "gnps2:GNPS-NIST14-MATCHES": 117,
+  "massbank:MassBank:Chubu_Univ": 105,
+  "ms2deepscore:negative_training_spectra": 105,
+  "gnps2:BMDMS-NP": 103,
+  "gnps2:TUEBINGEN-NATURAL-PRODUCT-COLLECTION": 101,
+  "gnps2:DRUGS-OF-ABUSE-LIBRARY": 71,
+  "gnps2:GNPS-SELLECKCHEM-FDA-PART1": 63,
+  "gnps2:RESPECT": 57,
+  "gnps2:MSNLIB-POSITIVE": 54
+ },
+ "format": "ext_mz/ext_in float32 [N,128], m/z ascending, sqrt(intensity/max), zero padded"
+}

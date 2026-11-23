@@ -1,0 +1,58 @@
+{
+  "status": "confirmed_two_co_best_results",
+  "checked_at_utc": "2026-11-17T15:22:20.887646+00:00",
+  "checked_at_beijing": "2026-11-17 23:22:20",
+  "read_only_network": true,
+  "new_submission_performed": false,
+  "command": ".venv/Scripts/python.exe -B scripts/kaggle_batch.py --manifest submission/public_network_20261117/manifest.json --branch all --poll",
+  "previous_readback": {
+    "date_beijing": "2026-11-17 12:13",
+    "both_status": "PENDING",
+    "both_public_score": null,
+    "both_error_description_present": false
+  },
+  "results": [
+    {
+      "branch": "rogers_repro",
+      "submission_ref": 58455482,
+      "version": 1,
+      "actual_target": "stormseye/casmi26-rogers0492-reproduction-1117",
+      "status": "COMPLETE",
+      "public_score": "0.492",
+      "error_description_present": false,
+      "checked_at_utc": "2026-11-17T15:22:19.042181+00:00",
+      "notebook_sha256": "5921fe5b86cc995e779df4eac49ea0a84942bedc8e8bcaf15c6b1b6e99aca135",
+      "evidence": "reports/public_network_20261117/rogers_repro/score.json"
+    },
+    {
+      "branch": "champion_network",
+      "submission_ref": 58455510,
+      "version": 1,
+      "actual_target": "stormseye/casmi26-champion-network-before-ab-1117",
+      "status": "COMPLETE",
+      "public_score": "0.492",
+      "error_description_present": false,
+      "checked_at_utc": "2026-11-17T15:22:20.887646+00:00",
+      "notebook_sha256": "e8f5e733961da9d0030b0961712e67ff8953470f3ef52414431eb6432e79206a",
+      "evidence": "reports/public_network_20261117/champion_network/score.json"
+    }
+  ],
+  "ledger_update": {
+    "previous_best": 0.488,
+    "current_best": 0.492,
+    "primary_record_ref": 58455510,
+    "co_best_refs": [58455482, 58455510],
+    "strict_improvement_records_added": 1,
+    "reason_for_primary_record": "Champion transfer has explicit fixed parent 58156482; Rogers reproduction is recorded as co-best evidence, not a second gain."
+  },
+  "frozen_notebooks_and_recipes": "Both local Notebook SHA values match frozen manifest and accepted submission receipts; recipes and submission artifacts were not edited.",
+  "ledger_writer_reconciliation": {
+    "previous_lock_pid": 82896,
+    "previous_lock_started_at_utc": "2026-11-14T06:50:55.396891+00:00",
+    "get_process_found_pid": false,
+    "archived_stale_lock": "reports/public_network_20261117/ledger_writer_stale_20261117.json",
+    "concurrent_manual_ledger_write": false
+  },
+  "private_gain_verified": false,
+  "per_query_hidden_predictions_available": false
+}

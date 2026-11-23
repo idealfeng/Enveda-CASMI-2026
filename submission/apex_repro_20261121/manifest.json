@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "apex_repro_20261121",
+  "state_root": "reports/apex_repro_20261121",
+  "max_submissions": 1,
+  "baseline_public_score": 0.495,
+  "branches": [
+    {
+      "name": "apex0498_gnps_filter",
+      "target": "stormseye/casmi26-apex0498-gnps-filter-1121",
+      "version": 1,
+      "description": "Apex Sovereign V1 with fixed GNPS policy",
+      "stage_dir": "submission/apex_repro_20261121/apex0498_gnps_filter",
+      "notebook_sha256": "85c9a1547d6ae876ecab83e74ab5f76b40a66feb902fc0a7bd28e2f146de9989",
+      "metadata_sha256": "a50190a4de67b5d105ba0a616e325d2083fce5ac0e5c15ad36895947a19c98d5",
+      "validation_mode": "smoke",
+      "static_review_path": "submission/apex_repro_20261121/apex0498_gnps_filter/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "apex_repro_audit.json",
+          "expected_fields": {
+            "branch": "apex0498_gnps_filter",
+            "version": 1,
+            "mode": "visible_smoke",
+            "upstream_source_sha256": "01760bd86908fa5a6f0a784405a4b6bff7a0b8f41b7199c36fd828fca234b738",
+            "apex_stage_executed": false
+          },
+          "required_true_checks": [
+            "official_csv_order",
+            "official_rdkit",
+            "public_and_v80_exact_weights",
+            "network_fixed_d_l1",
+            "raw_ab_completed",
+            "fragment_assets_exact",
+            "p5_final_csv_bound",
+            "expected_stage_scope",
+            "gnps_provenance_filtered",
+            "massbank_selected",
+            "apex_lotus_asset_exact",
+            "apex_merge_stage_scope",
+            "apex_lotus_ingestion_scope",
+            "apex_promotion_count_scope"
+          ]
+        }
+      ]
+    }
+  ]
+}

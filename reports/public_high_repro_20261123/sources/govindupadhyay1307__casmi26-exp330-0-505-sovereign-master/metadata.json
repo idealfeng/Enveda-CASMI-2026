@@ -1,0 +1,41 @@
+{
+  "id": 146772358,
+  "ref": "govindupadhyay1307/casmi26-exp330-0-505-sovereign-master",
+  "title": "CASMI26 Exp330 0.505 Sovereign Master",
+  "author": "Govind Upadhyay",
+  "slug": "casmi26-exp330-0-505-sovereign-master",
+  "lastRunTime": "2026-11-20T09:22:56.262Z",
+  "language": "python",
+  "kernelType": "notebook",
+  "isPrivate": false,
+  "enableGpu": true,
+  "enableInternet": false,
+  "categoryIds": [
+    "gpu",
+    "chemistry"
+  ],
+  "datasetDataSources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernelDataSources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "competitionDataSources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "totalVotes": 2,
+  "enableTpu": false,
+  "currentVersionNumber": 1,
+  "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machineShape": "NvidiaTeslaT4"
+}

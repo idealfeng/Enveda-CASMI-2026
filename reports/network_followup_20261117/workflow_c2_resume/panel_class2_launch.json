@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "command": [
+    "bash",
+    "-lc",
+    "source /mnt/d/Paper/casmi/scripts/linux_env.sh && exec /mnt/d/Paper/casmi/.venv-linux/bin/python -u scripts/mount_network_production_20261117.py --run-root /mnt/d/Paper/casmi/runs/network_followup_20261117/panel_class2_r2 --timeout-seconds 14400 --sample-seconds 5"
+  ],
+  "started_at_utc": "2026-11-18T12:58:34.668134+00:00",
+  "new_submission_performed": false,
+  "returncode": 0,
+  "finished_at_utc": "2026-11-18T12:58:35.199776+00:00"
+}

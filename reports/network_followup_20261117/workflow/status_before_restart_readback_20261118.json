@@ -1,0 +1,14 @@
+{
+  "status": "waiting_for_production",
+  "started_at_utc": "2026-11-17T17:45:46.360989+00:00",
+  "process_id": 516,
+  "no_cloud_or_submission": true,
+  "no_training": true,
+  "automatic_retry": false,
+  "active_run": "/mnt/d/Paper/casmi/runs/network_followup_20261117/panel_class1_r1",
+  "updated_at_utc": "2026-11-17T19:11:24.333610+00:00",
+  "last_complete_outer_cell": 13,
+  "completed_runs": [
+    "canary_class2_r4"
+  ]
+}

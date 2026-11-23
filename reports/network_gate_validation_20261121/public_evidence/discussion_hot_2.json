@@ -1,0 +1,179 @@
+{
+  "checked_at_utc": "2026-11-21T05:50:43.378950+00:00",
+  "request_sort": "TOPIC_LIST_SORT_BY_HOT",
+  "request_page": 2,
+  "response": {
+    "topics": [
+      {
+        "id": 755039,
+        "title": "A meta-level reading of the private test set",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/755039",
+        "commentCount": 2,
+        "votes": 16,
+        "postDate": "2026-11-02T17:21:15.410Z",
+        "lastCommentPostDate": "2026-11-16T05:28:41.100Z"
+      },
+      {
+        "id": 759398,
+        "title": "Notebooks getting queued. Although GPU is available",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/759398",
+        "votes": 1,
+        "postDate": "2026-11-15T10:53:51.762Z",
+        "lastCommentPostDate": "2026-11-15T10:53:51.763Z"
+      },
+      {
+        "id": 758233,
+        "title": "Clarification request: Reproducibility of small fixed index lists shipped inside public datasets",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/758233",
+        "commentCount": 2,
+        "votes": -2,
+        "postDate": "2026-11-12T00:03:48.203Z",
+        "lastCommentPostDate": "2026-11-18T06:49:57.613Z"
+      },
+      {
+        "id": 756893,
+        "title": "Are shipped ranker tables without a public generator reproducible?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756893",
+        "commentCount": 5,
+        "votes": -3,
+        "postDate": "2026-11-08T03:14:21.978Z",
+        "lastCommentPostDate": "2026-11-20T03:48:05.436Z"
+      },
+      {
+        "id": 759307,
+        "title": " SpectralHybridEncoder (Div/Mul Chains + Metadata Tails): Public LB 0.057 → 0.089",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/759307",
+        "postDate": "2026-11-14T20:49:27.758Z",
+        "lastCommentPostDate": "2026-11-14T20:49:27.760Z"
+      },
+      {
+        "id": 756504,
+        "title": "Open-source pipeline: identity search + analog propagation + LightGBM ranker (with notes on validation)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756504",
+        "commentCount": 6,
+        "votes": 12,
+        "postDate": "2026-11-06T15:25:57.784Z",
+        "lastCommentPostDate": "2026-11-12T12:05:52.023Z"
+      },
+      {
+        "id": 758541,
+        "title": "How do you check your ideas locally before submitting?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/758541",
+        "commentCount": 2,
+        "votes": 2,
+        "postDate": "2026-11-12T14:46:01.343Z",
+        "lastCommentPostDate": "2026-11-12T19:18:15.326Z"
+      },
+      {
+        "id": 759109,
+        "title": "CASMI26 data card: what the parquets contain, what is derivable, and what is not determinable",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/759109",
+        "votes": -3,
+        "postDate": "2026-11-13T20:27:20.314Z",
+        "lastCommentPostDate": "2026-11-13T20:27:20.313Z"
+      },
+      {
+        "id": 755089,
+        "title": "Class 3 graph generation: MC isomers are different from Natural Product not because they are unstable (GFN2-xTB)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/755089",
+        "commentCount": 2,
+        "votes": 6,
+        "postDate": "2026-11-02T19:14:34.256Z",
+        "lastCommentPostDate": "2026-11-13T19:40:45.270Z"
+      },
+      {
+        "id": 754610,
+        "title": "Clarification on permitted external resources for final submissions",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/754610",
+        "commentCount": 5,
+        "postDate": "2026-10-31T18:59:44.601Z",
+        "lastCommentPostDate": "2026-11-17T22:53:13.703Z"
+      },
+      {
+        "id": 757309,
+        "title": "Clarification on PubChem/COCONUT candidate-index redistribution",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/757309",
+        "commentCount": 2,
+        "postDate": "2026-11-09T14:17:28.373Z",
+        "lastCommentPostDate": "2026-11-11T00:19:09.460Z"
+      },
+      {
+        "id": 756741,
+        "title": "Spectrum-Structure data volume vs quantum mechanical/chemical inductive bias injection",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756741",
+        "votes": 5,
+        "postDate": "2026-11-07T11:30:54.973Z",
+        "lastCommentPostDate": "2026-11-07T11:30:54.973Z"
+      },
+      {
+        "id": 756715,
+        "title": "An interactive viewer for spectrum → structure results (513 molecules, 3D models)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756715",
+        "votes": 4,
+        "postDate": "2026-11-07T09:53:47.737Z",
+        "lastCommentPostDate": "2026-11-07T09:53:47.736Z"
+      },
+      {
+        "id": 756064,
+        "title": "Clarification on external data licences and the visible test file",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756064",
+        "commentCount": 2,
+        "postDate": "2026-11-05T08:50:16.528Z",
+        "lastCommentPostDate": "2026-11-11T00:09:50.010Z"
+      },
+      {
+        "id": 756912,
+        "title": "Repeated \"Notebook Threw Exception\" on Hidden Reruns Despite Successful Public Execution",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756912",
+        "commentCount": 2,
+        "postDate": "2026-11-08T04:58:35.607Z",
+        "lastCommentPostDate": "2026-11-08T18:26:34.763Z"
+      },
+      {
+        "id": 755373,
+        "title": "Some concerns about low GM participation and enforcement of the NIST restriction",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/755373",
+        "commentCount": 5,
+        "votes": 3,
+        "postDate": "2026-11-03T11:57:31.499Z",
+        "lastCommentPostDate": "2026-11-06T16:36:48.200Z"
+      },
+      {
+        "id": 753662,
+        "title": "Question on reproducibility: are public notebooks that rely on datasets without generation code eligible?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/753662",
+        "commentCount": 8,
+        "votes": 1,
+        "postDate": "2026-10-28T22:16:38.183Z",
+        "lastCommentPostDate": "2026-11-12T00:56:33.880Z"
+      },
+      {
+        "id": 755965,
+        "title": "Five open mass-spec libraries as public S3 mirrors, plus a notebook that joins them",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/755965",
+        "votes": 3,
+        "postDate": "2026-11-05T01:33:27.734Z",
+        "lastCommentPostDate": "2026-11-05T01:33:27.733Z"
+      },
+      {
+        "id": 744470,
+        "title": "Chasing medals with price ineligible sources",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/744470",
+        "commentCount": 18,
+        "votes": 20,
+        "postDate": "2026-09-29T22:59:36.707Z",
+        "lastCommentPostDate": "2026-11-20T09:42:17.326Z"
+      },
+      {
+        "id": 754732,
+        "title": "Is EnvedaDark allowed as external data?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/754732",
+        "commentCount": 2,
+        "votes": -1,
+        "postDate": "2026-11-01T12:46:50.009Z",
+        "lastCommentPostDate": "2026-11-04T23:58:26.520Z"
+      }
+    ],
+    "totalCount": 175
+  }
+}

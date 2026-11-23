@@ -1,0 +1,62 @@
+Clarification regarding permitted external data sources
+
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/750330
+
+Author: David Healey
+
+Posted: 2026-10-17T19:42:56.995Z
+
+Hi all,
+
+We’ve received many inquiries regarding use of external data, and have decided to remove the restriction on noncommercial license open source data (for example, CC-BY-NC). We have  been approving them each individually anyway, but from here on, solutions can use external data that is open sourced with noncommercial provisions.  I will edit the welcome message accordingly.
+
+External data that is not open source, is not freely available to all, or is proprietary remains against the rules. We have in particular received questions regarding NIST.  NIST is not permitted, as it is not open or freely available and the data including derivatives such as model weights cannot be redistributed.
+
+As a reminder, we reserve the right to check all solutions for compliance and remove from the competition participants found in violation. 
+
+Thanks all, and happy modeling!
+
+David
+
+
+Comment: Amjath S
+
+Hi David, thanks for the clarification. A related question on pretrained weights, since weights are allowed only if the code and data that produced them are available:
+
+prvsiyan’s casmi26-fp-models-v2 (fp_single_s2.pt, fp_merged_m1.pt) are used by most public notebooks above 0.46. Their training scripts, commands and prepared inputs are now public (github.com/cubres/enveda-casmi-2026, Apache-2.0 code), but a retrain is not byte-identical. Their ranker features casmi26-ranker-features (rank_train.npz) have a public builder, but the code that produced its FP-logit inputs is not public.
+
+Are these counted as reproducible enough, or would using them risk prize or medal eligibility?
+
+Thank you!
+
+
+Comment: Boss
+
+Hi David and the organizing team,
+
+Thank you for the previous clarifications regarding external datasets and pretrained models.
+
+Could you please confirm whether the following models and their publicly released pretrained checkpoints are permitted in this competition?
+
+
+GLMR (Generative Modeling for Molecule Retrieval from Mass Spectra) — AAAI 2026.
+
+JESTR (Joint Embedding Space Technique for Ranking) — Bioinformatics 2025.
+
+
+In particular, would checkpoints trained exclusively on publicly available, competition-compliant datasets such as MassSpecGym or NPLIB1 be allowed?
+
+We understand that proprietary NIST spectral data and model weights directly derived from prohibited NIST data are not permitted.
+
+Could you also clarify whether the original pretrained checkpoints for these two models meet the competition's data licensing and provenance requirements, or whether retraining on compliant datasets would be necessary?
+
+Thank you for your guidance!
+
+
+Comment: 
+
+
+
+
+  Comment: 
+

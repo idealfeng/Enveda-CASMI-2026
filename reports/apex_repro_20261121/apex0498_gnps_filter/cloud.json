@@ -1,0 +1,18 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-apex0498-gnps-filter-1121",
+  "version": 1,
+  "branch_sha256": "e75c7b435c82fcb17508644452283fdd3bee103cf4592ea27598a16257f1c8ac",
+  "notebook_sha256": "85c9a1547d6ae876ecab83e74ab5f76b40a66feb902fc0a7bd28e2f146de9989",
+  "metadata_sha256": "a50190a4de67b5d105ba0a616e325d2083fce5ac0e5c15ad36895947a19c98d5",
+  "requested_at_utc": "2026-11-21T15:40:08.441866+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-11-21T15:40:12.333688+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false,
+  "actual_target": "stormseye/casmi26-apex-sovereign-gnps-filter-1121",
+  "reconciled_by_read_at": "2026-11-21T15:41:22.808571+00:00",
+  "reconciliation_server_source_sha256": "fd9bddfec988393d4b2445980cfbf39a53cc1cc0915c8afd91a3e8e363e82127"
+}

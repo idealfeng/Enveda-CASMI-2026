@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "branch": "taey0495_aprior",
+  "version": 1,
+  "mode": "visible_synthetic_canary",
+  "source_cell_sha256": "235053c0b6cd73fdc9408f79665105bf73b520e1c2cb960d5d2b05f47eb27dca",
+  "aprior_applied": false,
+  "input_sha256": "316b366e4bc2405b41e25c6e2d85801abbef68af0fe2dd1ac4e494f262b4d5dc",
+  "parent_audit_sha256": "89b9784fa26628bb0f857a886666708ba3bb97e6fb01a51cd0755def12fdc16d",
+  "canary": {
+    "scope": "synthetic_only",
+    "trained": {
+      "train_molecules": 96,
+      "label_rates": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "engine": "lightgbm",
+      "train_s": 2.8,
+      "lightgbm_version": "4.6.0",
+      "models": [
+        {
+          "adduct": "[M+H]+",
+          "trees": 3,
+          "model_sha256": "4028a747bf2b7d3b05567de79eb61ed5e459c38e0b6ceec4cb6117f52d62fc80"
+        },
+        {
+          "adduct": "[M-H]-",
+          "trees": 3,
+          "model_sha256": "d0ccc57b4e72bb982b01c6b60fa2e650e4ffaa42eb0f617b72798bd585dd53eb"
+        },
+        {
+          "adduct": "[M+CH2O2-H]-",
+          "trees": 3,
+          "model_sha256": "7c46a783d1361a7d2734100e48f547e71c0b32f0dbf087b737fbd99cbcbead3e"
+        },
+        {
+          "adduct": "[M+Na]+",
+          "trees": 3,
+          "model_sha256": "758be6d589750d93c97598d122246d8d96694b04cf41c325add1ad6601087315"
+        }
+      ]
+    },
+    "synthetic_train_sha256": "68a2b923ed8ffbbd3ac22f2bc3ac91c55d8bf1d7da82cc1a0f70cc7e9ece2285",
+    "score_count": 4,
+    "checked_tail_reorder": true,
+    "competition_training_files_read": false
+  },
+  "output_sha256": "316b366e4bc2405b41e25c6e2d85801abbef68af0fe2dd1ac4e494f262b4d5dc",
+  "checks": {
+    "frozen_aprior_config": true,
+    "parent_p5_exact": true,
+    "candidate_sets_and_first_ranks_exact": true,
+    "expected_training_and_scoring_scope": true
+  }
+}

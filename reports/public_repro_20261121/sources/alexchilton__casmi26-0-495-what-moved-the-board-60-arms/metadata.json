@@ -1,0 +1,38 @@
+{
+  "id": 145130671,
+  "ref": "alexchilton/casmi26-0-495-what-moved-the-board-60-arms",
+  "title": "CASMI26 0.495 | What Moved the Board: 60 Arms",
+  "current_version_number": 3,
+  "last_run_time": "2026-11-18 05:23:28.857000",
+  "total_votes": 62,
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_data_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+  "machine_shape": "NvidiaTeslaT4",
+  "status": "downloaded",
+  "source_sha256": "41180c1f5c82f55a6adc138dbb2a4f39d86395334de67ea54aa706de8e61be0d",
+  "source_bytes": 898929,
+  "source_path": "reports/public_repro_20261121/sources/alexchilton__casmi26-0-495-what-moved-the-board-60-arms/source.ipynb",
+  "execution_performed": false
+}

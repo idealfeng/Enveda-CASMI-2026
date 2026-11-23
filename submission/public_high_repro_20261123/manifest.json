@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "public_high_repro_20261123",
+  "state_root": "reports/public_high_repro_20261123",
+  "max_submissions": 1,
+  "baseline_public_score": 0.498,
+  "branches": [
+    {
+      "name": "goodpjw505_v7_gnps_filter",
+      "target": "stormseye/casmi26-goodpjw505-v7-1123",
+      "version": 1,
+      "description": "CASMI26 Goodpjw 0.505 V7 repro GNPS filter",
+      "stage_dir": "submission/public_high_repro_20261123/goodpjw505_v7_gnps_filter",
+      "notebook_sha256": "e0ad5c19cf06a269aad3dd2cf94814b3188795b7393afe4f19a06f30b89c92e4",
+      "metadata_sha256": "6264b95e338e9af789d93a20cb82cf3b066385c4f9e5e8fb0b0c883637731647",
+      "validation_mode": "smoke",
+      "static_review_path": "submission/public_high_repro_20261123/goodpjw505_v7_gnps_filter/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "goodpjw505_repro_audit.json",
+          "expected_fields": {
+            "branch": "goodpjw505_v7_gnps_filter",
+            "version": 1,
+            "mode": "visible_smoke",
+            "upstream_source_sha256": "a7e9b7f609ed56a24e67d90eea23ed522e5fe9ec21da9de4fb04f73e1d45eddb"
+          },
+          "required_true_checks": [
+            "official_csv",
+            "official_rdkit",
+            "parent_weights",
+            "library_assets",
+            "gnps_filter",
+            "npx_and_fr_assets",
+            "network_and_ab_config",
+            "published_tail_config",
+            "stage_scope",
+            "stage_order_bound",
+            "new_components_exercised"
+          ]
+        }
+      ]
+    }
+  ]
+}

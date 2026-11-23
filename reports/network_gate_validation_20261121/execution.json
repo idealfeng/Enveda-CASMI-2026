@@ -1,0 +1,19 @@
+{
+  "status": "failed_preserved",
+  "started_at_utc": "2026-11-21T05:57:04.032920+00:00",
+  "code_sha256": "9ff59b6aa247f1a2630dc38e852b32a8de39e50e367534e2481f1856b229e4af",
+  "panel_sha256": "8c7666e65ac14fdac284f14f6c980b9ea4ac6fa5b345e783628f3ef4916e1e8a",
+  "stage": "waiting_for_shared_head",
+  "updated_at_utc": "2026-11-21T06:48:18.195214+00:00",
+  "command": [
+    "bash",
+    "-lc",
+    "source scripts/linux_env.sh && export PYTHONPATH=/mnt/d/Paper/casmi/.cache/rdkit-official-linux-2026033:/mnt/d/Paper/casmi && exec /mnt/d/Paper/casmi/.venv-linux/bin/python -u scripts/mount_network_production_20261117.py --run-root /mnt/d/Paper/casmi/runs/network_followup_20261117/gate_validation_c2_r1 --timeout-seconds 14400 --sample-seconds 5"
+  ],
+  "stage_log": "launch_cold_run.log",
+  "current_run": "runs/network_followup_20261117/gate_validation_c2_r1",
+  "supervisor": "runs/network_followup_20261117/gate_validation_c2_r1/supervisor_result.json",
+  "error": "gate_validation_c2_r1 ended with failed",
+  "exception": "RuntimeError",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Paper/casmi/scripts/advance_network_gate_validation_20261121.py\", line 72, in worker\n    raise RuntimeError(f'{run.name} ended with {result}')\nRuntimeError: gate_validation_c2_r1 ended with failed\n"
+}

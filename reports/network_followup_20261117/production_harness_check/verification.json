@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "scope": "small synthetic subprocess harness only",
+  "stdout_stderr_preserved": true,
+  "nonzero_returncode_preserved": true,
+  "timeout_exception_and_partial_output_preserved": true,
+  "model_or_production_executed": false
+}

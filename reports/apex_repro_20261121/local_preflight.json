@@ -1,0 +1,14 @@
+{
+  "status": "local_preflight_passed",
+  "branch_sha256": "e75c7b435c82fcb17508644452283fdd3bee103cf4592ea27598a16257f1c8ac",
+  "manifest": "submission/apex_repro_20261121/manifest.json",
+  "manifest_sha256": "67982bb74bf1b9f3c5613f8b09c438d4d8001a8537c6ed24dbaee1202dd494d7",
+  "notebook_sha256": "85c9a1547d6ae876ecab83e74ab5f76b40a66feb902fc0a7bd28e2f146de9989",
+  "kernel_metadata_sha256": "a50190a4de67b5d105ba0a616e325d2083fce5ac0e5c15ad36895947a19c98d5",
+  "recipe_sha256": "9283aa0aa10a34356d668d68baecee306823625dcf0c7bae9ed70ef422ff7625",
+  "builder_sha256": "35d7bbc86fe5c224abf8b3cdae69823a90b88ba46ea3688b7d383218523a15c7",
+  "source_sha256": "01760bd86908fa5a6f0a784405a4b6bff7a0b8f41b7199c36fd828fca234b738",
+  "lotus_sha256": "7684b51f72a2d4c073a8d2435fff14cce0a0e7364ac7904101b8f93990f0ac2f",
+  "cloud_launched": false,
+  "competition_submission_performed": false
+}

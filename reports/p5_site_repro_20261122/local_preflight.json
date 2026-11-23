@@ -1,0 +1,175 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-taey0495-p5-site-1122",
+  "version": 1,
+  "notebook_sha256": "6e735bff83e512d9d6dd637e53f92b97c94f0ece4f87783608971e75a1e8b055",
+  "checks": {
+    "original_parent_source_and_score": true,
+    "original_p5_cell_boundary_and_runner_retained": true,
+    "synthetic_candidate_evidence": true,
+    "all_other_parent_cells_exact": true,
+    "notebook_and_runner_compile": true
+  },
+  "parent_submission": 58652294,
+  "parent_notebook_sha256": "7564c1339257b266d39557b47c8a7b875495b70d287622940c4c6a5fbc238495",
+  "branch_sha256": "2954a21710ddd2d5e90ddb56707fef10da1b7d0aa33755fe4c1607143ecc3181",
+  "original_runner_sha256": "39c0d4c0271b26c199f4831ec56921c9fbe3f609deade013d631d4ab4ed81df2",
+  "observed_runner_sha256": "070881a08922d16580ca20d3725ca46b8d71e0c4a3e3b0c8250d4782aaddbc11",
+  "core_sha256": "64c9638b3f73723b84dfc078e44f978849d2f2927ba4f3e7eb07dc71d04cd899",
+  "runtime_sha256": "7404b2e202667c18af94f4c2cb9a41f570a8ec8f596d74756aac67de76f87479",
+  "core_file_sha256": "64c9638b3f73723b84dfc078e44f978849d2f2927ba4f3e7eb07dc71d04cd899",
+  "runtime_file_sha256": "7404b2e202667c18af94f4c2cb9a41f570a8ec8f596d74756aac67de76f87479",
+  "exact_scope": "static plus core synthetic smoke; no complete ranking replay",
+  "synthetic": {
+    "status": "passed",
+    "fixture_scope": "synthetic_two_energies",
+    "checks": {
+      "reorders_same_group": true,
+      "retained_protected_slots": true,
+      "preserves_candidate_multiset": true,
+      "repeated_shift_and_retention": true,
+      "energy_abstention": true,
+      "conflict_abstention": true,
+      "no_duplicate_replication": true,
+      "provenance_abstention": true,
+      "symmetric_site_abstention": true
+    },
+    "audit": {
+      "status": "reordered",
+      "counts": {
+        "unique_replicated_site": 1,
+        "groups_reordered": 1
+      },
+      "groups": [
+        {
+          "parent_sid": "1",
+          "formula": "C4H11NO2",
+          "slots_before": [
+            3,
+            5
+          ],
+          "candidate_anchor_atoms": [
+            4,
+            0
+          ],
+          "reason": "unique_replicated_site",
+          "compatible_conditions": [
+            [
+              "[M+H]+",
+              20.0
+            ],
+            [
+              "[M+H]+",
+              40.0
+            ]
+          ],
+          "query_spectra_rejected": {},
+          "parent_spectra_rejected": {},
+          "shift_da": 15.994914620000003,
+          "conditions": [
+            {
+              "adduct": "[M+H]+",
+              "collision_energy": 20.0,
+              "candidate_indices": [
+                1
+              ],
+              "shifted": 1,
+              "retained": 1
+            },
+            {
+              "adduct": "[M+H]+",
+              "collision_energy": 40.0,
+              "candidate_indices": [
+                1
+              ],
+              "shifted": 1,
+              "retained": 1
+            }
+          ],
+          "supporting_adduct": "[M+H]+",
+          "supporting_energies_ev": [
+            20.0,
+            40.0
+          ],
+          "winner_original_rank": 5
+        }
+      ],
+      "min_distinct_energies": 2,
+      "fragment_tolerance_da": 0.005,
+      "max_fragment_peaks": 48
+    },
+    "conflict": [
+      {
+        "parent_sid": "1",
+        "formula": "C4H11NO2",
+        "slots_before": [
+          3,
+          5
+        ],
+        "candidate_anchor_atoms": [
+          4,
+          0
+        ],
+        "reason": "conflicting_site_evidence",
+        "compatible_conditions": [
+          [
+            "[M+H]+",
+            20.0
+          ],
+          [
+            "[M+H]+",
+            40.0
+          ]
+        ],
+        "query_spectra_rejected": {},
+        "parent_spectra_rejected": {},
+        "shift_da": 15.994914620000003,
+        "conditions": [
+          {
+            "adduct": "[M+H]+",
+            "collision_energy": 20.0,
+            "candidate_indices": [
+              1
+            ],
+            "shifted": 1,
+            "retained": 1
+          },
+          {
+            "adduct": "[M+H]+",
+            "collision_energy": 40.0,
+            "candidate_indices": [
+              0
+            ],
+            "shifted": 1,
+            "retained": 1
+          }
+        ]
+      }
+    ],
+    "single_energy": [
+      {
+        "parent_sid": "1",
+        "formula": "C4H11NO2",
+        "slots_before": [
+          3,
+          5
+        ],
+        "candidate_anchor_atoms": [
+          4,
+          0
+        ],
+        "reason": "insufficient_compatible_conditions",
+        "compatible_conditions": [
+          [
+            "[M+H]+",
+            20.0
+          ]
+        ],
+        "query_spectra_rejected": {},
+        "parent_spectra_rejected": {},
+        "shift_da": 15.994914620000003,
+        "conditions": []
+      }
+    ]
+  }
+}

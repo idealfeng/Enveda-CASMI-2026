@@ -1,0 +1,27 @@
+{
+  "status": "finished",
+  "started_at_utc": "2026-11-22T08:05:59.029285+00:00",
+  "pid": 37176,
+  "scope": "two_frozen_logged_private_notebooks",
+  "branches": {
+    "taey0495_aprior": {
+      "checked_at_utc": "2026-11-22T15:13:20.655163+00:00",
+      "status": "official_readback",
+      "official_status": "COMPLETE",
+      "submission_ref": 58715019,
+      "public_score": "0.498",
+      "error_description_present": false,
+      "terminal": true
+    },
+    "taey0495_p5_site": {
+      "checked_at_utc": "2026-11-22T15:38:55.150154+00:00",
+      "status": "official_readback",
+      "official_status": "COMPLETE",
+      "submission_ref": 58715304,
+      "public_score": "0.495",
+      "error_description_present": false,
+      "terminal": true
+    }
+  },
+  "updated_at_utc": "2026-11-22T15:38:55.151154+00:00"
+}

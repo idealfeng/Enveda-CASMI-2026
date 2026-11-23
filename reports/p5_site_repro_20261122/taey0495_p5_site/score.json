@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-taey0495-p5-site-1122",
+  "version": 1,
+  "branch_sha256": "2954a21710ddd2d5e90ddb56707fef10da1b7d0aa33755fe4c1607143ecc3181",
+  "submission_ref": 58715304,
+  "actual_target": "stormseye/casmi26-taey0495-p5-site-1122",
+  "status": "COMPLETE",
+  "public_score": "0.495",
+  "public_score_available": true,
+  "error_description_present": false,
+  "checked_at_utc": "2026-11-22T15:38:55.149067+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

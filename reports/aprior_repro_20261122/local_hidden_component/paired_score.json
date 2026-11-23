@@ -1,0 +1,26 @@
+{
+  "scope": "historical_nonlocked_B_component_diagnostic_possible_training_identity_exposure",
+  "official_rdkit": "2026.03.3",
+  "n": 189,
+  "pre_label_component_receipt_sha256": "c55b2b955aadc470d964e937201ade7daa99414f68db90c8901f636ef03d62da",
+  "original_sha256": "c7d57d9bc1e39567e0a16fa9a808ed2d58de4067a87b545736fb8efc16c1824d",
+  "prediction_sha256": "47257ce6f77d68439dea5d116fe713f1ed05845d4b1a850c526138f4fb2dd79a",
+  "truth_sha256": "c4a37344afe5ec153c70a29223bcabe2cb191e80a9b65b66773ea2a63471fa16",
+  "predictions_verified_before_truth_read": true,
+  "original": {
+    "mrr_at_25": 0.8546007291805612,
+    "top1_hits": 146,
+    "recall_at_25_hits": 187
+  },
+  "aprior": {
+    "mrr_at_25": 0.8528950761591186,
+    "top1_hits": 146,
+    "recall_at_25_hits": 187
+  },
+  "delta_mrr_at_25": -0.0017056530214424952,
+  "improved": 5,
+  "declined": 4,
+  "unchanged": 180,
+  "ranking_lists_changed": 184,
+  "used_for_tuning_or_submission_selection": false
+}

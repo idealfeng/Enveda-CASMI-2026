@@ -1,0 +1,19 @@
+{
+  "status": "stopped_preserved_no_retry",
+  "started_at_utc": "2026-11-18T04:26:20.999264+00:00",
+  "process_id": 410,
+  "no_cloud_or_submission": true,
+  "no_training": true,
+  "automatic_retry": false,
+  "completed_runs": [
+    "canary_class2_r4"
+  ],
+  "active_run": "/mnt/d/Paper/casmi/runs/network_followup_20261117/panel_class1_r2",
+  "updated_at_utc": "2026-11-18T05:06:37.558247+00:00",
+  "last_complete_outer_cell": 13,
+  "exception": "RuntimeError",
+  "message": "Production stopped: failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Paper/casmi/scripts/network_followup_workflow_20261118.py\", line 105, in worker\n    await_production(run, state)\n  File \"/mnt/d/Paper/casmi/scripts/network_followup_workflow_20261118.py\", line 55, in await_production\n    raise RuntimeError('Production stopped: ' + result['status'])\nRuntimeError: Production stopped: failed\n",
+  "finished_at_utc": "2026-11-18T05:06:54.901747+00:00",
+  "formal_submissions_performed": false
+}

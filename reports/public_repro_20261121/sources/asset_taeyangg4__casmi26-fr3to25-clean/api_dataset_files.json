@@ -1,0 +1,54 @@
+{
+  "datasetFiles": [
+    {
+      "name": "SHA256SUMS",
+      "creationDate": "2026-11-14T13:12:16.222Z",
+      "totalBytes": 729
+    },
+    {
+      "name": "SOURCE.md",
+      "creationDate": "2026-11-14T13:12:16.177Z",
+      "totalBytes": 1702
+    },
+    {
+      "name": "fr_config.json",
+      "creationDate": "2026-11-14T13:12:16.262Z",
+      "totalBytes": 215
+    },
+    {
+      "name": "fr_model.pt",
+      "creationDate": "2026-11-14T13:12:16.374Z",
+      "totalBytes": 3096109
+    },
+    {
+      "name": "fr_train_clean_v1.py",
+      "creationDate": "2026-11-14T13:12:16.173Z",
+      "totalBytes": 38272
+    },
+    {
+      "name": "fragfeat.py",
+      "creationDate": "2026-11-14T13:12:16.176Z",
+      "totalBytes": 12928
+    },
+    {
+      "name": "model.py",
+      "creationDate": "2026-11-14T13:12:16.149Z",
+      "totalBytes": 6830
+    },
+    {
+      "name": "train_log.jsonl",
+      "creationDate": "2026-11-14T13:12:16.233Z",
+      "totalBytes": 33426
+    },
+    {
+      "name": "train_provenance.json",
+      "creationDate": "2026-11-14T13:12:16.246Z",
+      "totalBytes": 5453
+    },
+    {
+      "name": "train_result.json",
+      "creationDate": "2026-11-14T13:12:16.240Z",
+      "totalBytes": 1235
+    }
+  ]
+}

@@ -1,11 +1,12 @@
 # 项目导航：先从这里找
 
-2026-11-11整理时的主线：**0.488，正式提交58156482**。分数是已确认的Public MRR@25，不代表Private。自动查分可能更新提升账本；下面的历史日期文字不是实时状态。
+2026-11-23 官方只读复核，**当前团队最高 Public MRR@25 为 0.498**，APRIOR 单项 58715019 已 COMPLETE。P5 位点 58715304 为 0.495，与 Taey 和 Apex 同分。原作者公开 0.505 V7 正在独立复现。[APRIOR 正式分数](reports/aprior_repro_20261122/taey0495_aprior/score.json) · [两项单因素](reports/independent_modules_20261122/EXPERIMENT.md) · [公开 0.505 复现](reports/public_high_repro_20261123/EXPERIMENT.md)
 
 | 想找什么 | 去哪里 |
 | --- | --- |
 | 换窗口后快速接手，当前做到哪一步 | [当前交接状态](docs/CURRENT_STATUS.md) |
-| 11/17公开.492复现+优化 | [本轮说明](reports/public_network_20261117/EXPERIMENT.md)、[冻结清单](submission/public_network_20261117/manifest.json)；正式58455482/58455510均PENDING，官方原始状态在`reports/public_network_20261117/` |
+| 11/21 Taey V2 公开配方复现 | [本轮归因](reports/public_repro_20261121/EXPERIMENT.md) · [公开来源](reports/public_repro_20261121/SOURCES.md) · [冻结清单](submission/public_repro_20261121/manifest.json) |
+| 11/17公开.492复现+优化 | [正式结果](reports/public_network_20261117/ROUND_RESULT_20261117.md)、[本轮说明](reports/public_network_20261117/EXPERIMENT.md)、[冻结清单](submission/public_network_20261117/manifest.json)；58455482与58455510均COMPLETE=.492、无error，官方原始状态在`reports/public_network_20261117/` |
 | 11/16 FIORA单版正式探索 | [本轮计划](reports/new_paradigm_20261116/SUBMISSION_PLAN.md)、[冻结清单](submission/optimization_20261116/manifest.json)、[组件实际执行](reports/new_paradigm_20261116/runtime_canary/REPORT.md)；云端原始状态见 `reports/optimization_20261116_fiora/` |
 | 11/16新基座排名：100题最终与下一步 | [完整结果与取舍](reports/new_paradigm_20261116/RESULTS_AND_NEXT.md)、[逐题评价](reports/new_paradigm_20261116/candidate_validation100/evaluation/REPORT.md)、[错误分解](reports/new_paradigm_20261116/ERROR_ANALYSIS.md)、[100/主92预声明](reports/new_paradigm_20261116/CANDIDATE100_EXPERIMENT.md) |
 | 11/15新信号实际执行 | [C审计/MIST失效/500步门控与留出](reports/execution_20261115/PROGRESS.md) |
@@ -17,7 +18,8 @@
 | 现在有没有Class3能力、瓶颈在哪 | [生成与排序的分层证据](reports/BOTTLENECK_ASSESSMENT_2026-11-12.md) |
 | 哪些实验已完成、待做、暂停 | [实验路线索引](docs/EXPERIMENTS.md) |
 | 模型在哪、是否重复、用哪份权重 | [模型索引](docs/MODELS.md)、[完整SHA与配置](docs/model_registry.json) |
-| 当前冠军可复现入口 | [固定Notebook](submission/optimization_20261109/mass_guarded_extlib/notebook.ipynb)、[配方](submission/optimization_20261109/mass_guarded_extlib/recipe.json)、[原始分数](reports/optimization_20261109/mass_guarded_extlib/score.json) |
+| 当前.492可复现入口 | [Rogers原版固定Notebook](submission/public_network_20261117/rogers_repro/notebook.ipynb)、[机制移植固定Notebook](submission/public_network_20261117/champion_network/notebook.ipynb)、[冻结清单](submission/public_network_20261117/manifest.json)、[正式结果](reports/public_network_20261117/ROUND_RESULT_20261117.md) |
+| 历史.488保留基线 | [固定Notebook](submission/optimization_20261109/mass_guarded_extlib/notebook.ipynb)、[配方](submission/optimization_20261109/mass_guarded_extlib/recipe.json)、[原始分数](reports/optimization_20261109/mass_guarded_extlib/score.json) |
 | 11/14本轮提交与运行状态 | [五版当前评分](reports/optimization_20261114/latest_status.json)、[调度回执](reports/optimization_20261114/batch_dispatcher_status.json)、[固定清单](submission/optimization_20261114/manifest.json)、[方案与证据边界](reports/SUBMISSION_PLAN_2026-11-14.md) |
 | 11/13五次最终结果 | [结果及解释](reports/ROUND_RESULT_2026-11-13.md)、[官方原值及指纹](reports/optimization_20261114/prior_batch_final.json)、[原固定清单](submission/optimization_20261113/exploration_manifest.json) |
 | 11/12五次最终结果 | [最终官方复核](reports/optimization_20261113/prior_batch_reverified.json)、[旧批说明](reports/OPTIMIZATION_BATCH_2026-11-12.md) |

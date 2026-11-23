@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "branch": "taey0495_p5_site",
+  "version": 1,
+  "mode": "visible_smoke",
+  "checks": {
+    "native_parent_stage_passed": true,
+    "p5_tape_bound": true,
+    "native_sidecar_bound": true,
+    "positive_and_abstention_canary": true,
+    "all_original_candidates_and_top_two_kept": true,
+    "expected_scoring_scope": true,
+    "final_csv_bound": true
+  },
+  "core_sha256": "64c9638b3f73723b84dfc078e44f978849d2f2927ba4f3e7eb07dc71d04cd899",
+  "runtime_sha256": "7404b2e202667c18af94f4c2cb9a41f570a8ec8f596d74756aac67de76f87479",
+  "runner_sha256": "070881a08922d16580ca20d3725ca46b8d71e0c4a3e3b0c8250d4782aaddbc11",
+  "input_sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0",
+  "output_sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0",
+  "tape_sha256": "36ecb05687e933e078cc21509e7bfb0c5a248171e6f651f53f31dbbc10b86f68",
+  "sidecar_sha256": "9bc4c85339f59c772d31aacf57570de29b1aff17f773d3546a7c760fcb792406",
+  "rows": 400,
+  "counts": {
+    "p5_tape_queries": 12,
+    "p5_tape_generated": 307,
+    "native_parent_entries": 34,
+    "native_parent_spectra": 98,
+    "status": "native_tape_plus_synthetic_canary"
+  },
+  "visible_canary": {
+    "reorders_same_group": true,
+    "retained_protected_slots": true,
+    "preserves_candidate_multiset": true,
+    "repeated_shift_and_retention": true,
+    "energy_abstention": true,
+    "conflict_abstention": true,
+    "no_duplicate_replication": true,
+    "provenance_abstention": true,
+    "symmetric_site_abstention": true
+  },
+  "seconds": 0.033
+}

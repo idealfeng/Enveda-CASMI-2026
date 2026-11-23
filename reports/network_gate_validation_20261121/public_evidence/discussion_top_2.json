@@ -1,0 +1,184 @@
+{
+  "checked_at_utc": "2026-11-21T05:50:43.378950+00:00",
+  "request_sort": "TOPIC_LIST_SORT_BY_TOP",
+  "request_page": 2,
+  "response": {
+    "topics": [
+      {
+        "id": 756504,
+        "title": "Open-source pipeline: identity search + analog propagation + LightGBM ranker (with notes on validation)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756504",
+        "commentCount": 6,
+        "votes": 12,
+        "postDate": "2026-11-06T15:25:57.784Z",
+        "lastCommentPostDate": "2026-11-12T12:05:52.023Z"
+      },
+      {
+        "id": 741641,
+        "title": "230 peaks, 18 that matter: a guide to reading CASMI spectra",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/741641",
+        "commentCount": 1,
+        "votes": 10,
+        "postDate": "2026-09-16T11:32:01.086Z",
+        "lastCommentPostDate": "2026-09-30T04:52:41.046Z"
+      },
+      {
+        "id": 745072,
+        "title": "Prize eligibility: code and weights shared in public Kaggle datasets with an \"Other (non-commercial)\" licence",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/745072",
+        "commentCount": 24,
+        "votes": 9,
+        "postDate": "2026-10-02T03:27:01.940Z",
+        "lastCommentPostDate": "2026-10-27T21:23:50.623Z"
+      },
+      {
+        "id": 751300,
+        "title": "Has anyone managed to improve their Class 3 score?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/751300",
+        "commentCount": 6,
+        "votes": 9,
+        "postDate": "2026-10-21T09:42:41.013Z",
+        "lastCommentPostDate": "2026-10-23T14:05:37.543Z"
+      },
+      {
+        "id": 746954,
+        "title": "FYI: Rerun test dataset has been updated",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/746954",
+        "votes": 9,
+        "postDate": "2026-10-07T23:49:12.219Z",
+        "lastCommentPostDate": "2026-10-07T23:49:12.220Z"
+      },
+      {
+        "id": 754140,
+        "title": "A picture book of the training data: browse molecules in 2D/3D and compare real spectra",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/754140",
+        "votes": 9,
+        "postDate": "2026-10-30T14:01:37.679Z",
+        "lastCommentPostDate": "2026-10-30T14:01:37.680Z"
+      },
+      {
+        "id": 741471,
+        "title": "Please re-download training data",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/741471",
+        "commentCount": 1,
+        "votes": 9,
+        "postDate": "2026-09-15T14:38:40.492Z",
+        "lastCommentPostDate": "2026-09-17T16:13:17.003Z"
+      },
+      {
+        "id": 745468,
+        "title": "Problem is in Isomer identification + Off-the-shelf LLM's are really bad at this task",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/745468",
+        "commentCount": 1,
+        "votes": 8,
+        "postDate": "2026-10-03T06:06:18.368Z",
+        "lastCommentPostDate": "2026-10-03T14:54:02.536Z"
+      },
+      {
+        "id": 741548,
+        "title": "CASMI 2026 · Interactive Data Explorer",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/741548",
+        "commentCount": 1,
+        "votes": 8,
+        "postDate": "2026-09-15T19:01:43.728Z",
+        "lastCommentPostDate": "2026-11-04T03:44:29.696Z"
+      },
+      {
+        "id": 741597,
+        "title": "Using 250 enveda-np-examples structures as CV doesn't seem very helpful (CV-LB thread)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/741597",
+        "commentCount": 4,
+        "votes": 7,
+        "postDate": "2026-09-16T03:21:53.259Z",
+        "lastCommentPostDate": "2026-09-16T17:24:57.090Z"
+      },
+      {
+        "id": 755089,
+        "title": "Class 3 graph generation: MC isomers are different from Natural Product not because they are unstable (GFN2-xTB)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/755089",
+        "commentCount": 2,
+        "votes": 6,
+        "postDate": "2026-11-02T19:14:34.256Z",
+        "lastCommentPostDate": "2026-11-13T19:40:45.270Z"
+      },
+      {
+        "id": 746878,
+        "title": "Metric Update (RemoveStereochemistry)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/746878",
+        "votes": 6,
+        "postDate": "2026-10-07T21:32:12.193Z",
+        "lastCommentPostDate": "2026-10-07T21:32:12.193Z"
+      },
+      {
+        "id": 744011,
+        "title": "Test is 100% timsTOF, train is 46%: a train/test shift checklist before you build a reference library",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/744011",
+        "votes": 5,
+        "postDate": "2026-09-28T08:58:03.068Z",
+        "lastCommentPostDate": "2026-09-28T08:58:03.066Z"
+      },
+      {
+        "id": 756741,
+        "title": "Spectrum-Structure data volume vs quantum mechanical/chemical inductive bias injection",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756741",
+        "votes": 5,
+        "postDate": "2026-11-07T11:30:54.973Z",
+        "lastCommentPostDate": "2026-11-07T11:30:54.973Z"
+      },
+      {
+        "id": 748065,
+        "title": "Prize eligibility: shared model datasets without published training code (yes/no needed)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/748065",
+        "commentCount": 3,
+        "votes": 5,
+        "postDate": "2026-10-10T13:08:47.113Z",
+        "lastCommentPostDate": "2026-11-04T22:18:43.680Z"
+      },
+      {
+        "id": 748882,
+        "title": "Consolidated open questions before final selection: reproducibility of official checkpoints, TabPFN / FRIGID, PubChem counts, scorer behaviour (yes/no is enough)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/748882",
+        "commentCount": 20,
+        "votes": 5,
+        "postDate": "2026-10-13T13:02:08.662Z",
+        "lastCommentPostDate": "2026-11-05T10:33:58.676Z"
+      },
+      {
+        "id": 756715,
+        "title": "An interactive viewer for spectrum → structure results (513 molecules, 3D models)",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756715",
+        "votes": 4,
+        "postDate": "2026-11-07T09:53:47.737Z",
+        "lastCommentPostDate": "2026-11-07T09:53:47.736Z"
+      },
+      {
+        "id": 750241,
+        "title": "new molecules (not in any database)'s prediction:how can we improve that?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/750241",
+        "commentCount": 2,
+        "votes": 4,
+        "postDate": "2026-10-17T12:32:27.762Z",
+        "lastCommentPostDate": "2026-10-17T16:36:57.690Z"
+      },
+      {
+        "id": 748029,
+        "title": "Adding valid guesses at ranks 2–25 lowers the public score?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/748029",
+        "commentCount": 5,
+        "votes": 4,
+        "postDate": "2026-10-10T10:13:26.495Z",
+        "lastCommentPostDate": "2026-10-14T20:03:29.183Z"
+      },
+      {
+        "id": 742171,
+        "title": "What architecture is working best here?",
+        "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/742171",
+        "commentCount": 1,
+        "votes": 4,
+        "postDate": "2026-09-20T13:54:47.336Z",
+        "lastCommentPostDate": "2026-09-29T16:08:03.896Z"
+      }
+    ],
+    "totalCount": 175
+  }
+}

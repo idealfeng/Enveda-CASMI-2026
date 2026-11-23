@@ -1,0 +1,29 @@
+{
+  "id": 13341221,
+  "ref": "taeyangg4/casmi26-fr3to25-clean",
+  "subtitle": "FRNet fragment re-ranker weights trained on the competition train set",
+  "creatorName": "Taeyang",
+  "totalBytes": 3196899,
+  "lastUpdated": "2026-11-14T13:12:14.013Z",
+  "downloadCount": 1287,
+  "licenseName": "CC BY-NC-SA 4.0",
+  "description": "FRNet fragment re-ranker weights for the CASMI 2026 ranks 3-25 rerank cell of https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail (public LB 0.495).\n\nfr_model.pt was trained with our own training script fr_train_clean_v1.py (included) on the Enveda CASMI 2026 competition train set. Each query is one train structure with its spectra. Negatives are same-formula and near-mass structures from the train set, from free public structure databases (COCONUT, LOTUS, PubChemLite, ChEBI, LIPID MAPS, NPAtlas and other public natural-product and metabolite lists) and from the pipeline's candidate pool. Best epoch 9, 767,942 parameters, validation group MRR 0.8892 on 4% of the train structures held out by InChIKey-14. train_provenance.json, train_result.json and train_log.jsonl record input SHA-256s, arguments, library versions and the training curve; SOURCE.md has the details.\n\nmodel.py and fragfeat.py are unchanged copies of the public FR code in agentili/casmi26-fr-reranker-blend (architecture and feature code only; its weights are not used). fr_config.json holds the inference constants of the rerank cell (ranks 1-2 kept, ranks 3-25 re-ordered with W 3.0).\n\nLicence: CC BY-NC-SA 4.0. The weights are trained on the competition data (CC BY-NC 4.0), so use them non-commercially and with attribution.",
+  "ownerName": "Taeyang",
+  "ownerRef": "taeyangg4",
+  "kernelCount": 99,
+  "title": "CASMI26 FR 3-25 reranker (train-set weights)",
+  "viewCount": 39,
+  "currentVersionNumber": 1,
+  "usabilityRating": 0.5625,
+  "versions": [
+    {
+      "versionNumber": 1,
+      "creationDate": "2026-11-14T13:12:14.013Z",
+      "creatorName": "Taeyang",
+      "creatorRef": "casmi26-fr3to25-clean",
+      "versionNotes": "Initial release",
+      "status": "Ready"
+    }
+  ],
+  "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-4.png-11932883/dataset-thumbnail.png"
+}

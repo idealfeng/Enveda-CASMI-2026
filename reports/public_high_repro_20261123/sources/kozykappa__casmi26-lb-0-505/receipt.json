@@ -1,0 +1,28 @@
+{
+  "ref": "kozykappa/casmi26-lb-0-505",
+  "status": "source_saved",
+  "version": 23,
+  "source_sha256": "9c011a3a971cb2da5c978404a14ccf9e6159effa4e17e8280e3767ec0327c10e",
+  "bytes": 936656,
+  "cells": 24,
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "model_sources": null,
+  "evidence": [],
+  "read_only": true,
+  "observed_at_utc": "2026-11-23T09:22:53.074214+00:00"
+}

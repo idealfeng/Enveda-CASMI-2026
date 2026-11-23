@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "branch": "class1_ab_only_controlled_stress",
+  "recipe_sha256": "99c57898f5de40395b639a035513231273e728278cb9b4258bf75d35ecf0f289",
+  "mode": "hidden_full",
+  "checks": {
+    "base_audit_passed": true,
+    "control_bound": true,
+    "final_bound": true,
+    "source_function_pin": true,
+    "exact_ids_schema": true,
+    "official_identities_valid": true,
+    "library_file_pins": true,
+    "runtime_checks": true,
+    "actual_external_matching": true,
+    "both_sources_observed": true,
+    "query_hash": true,
+    "unique_observed_queries": true,
+    "actual_matches_consumed": true,
+    "actual_hit_counts": true,
+    "actual_promotion_counts": true,
+    "original_input_bound": true
+  },
+  "csv_sha256": "6fc390b55323a57fa43a6d09036e9ec8b2da60940f2d67751788c9402686c825",
+  "control_sha256": "f741584a5185dafdccd939360f5d0b77900fc1c84d434cb3940fae7aa985c45b",
+  "runtime_report_sha256": "f6a74b9e5f065639de6628b9f09243475ff86bd0b145f7b93ac9814f32fb0b54",
+  "reference_counts": {
+    "A": 200724,
+    "B": 124151
+  },
+  "hits": 72,
+  "changed_top1": 6,
+  "invalid_proposals_preserved": 34,
+  "visible_models_executed": null
+}

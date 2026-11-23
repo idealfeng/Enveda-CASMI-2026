@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "branch": "taey0495_gnps_filter",
+  "version": 1,
+  "mode": "visible_smoke",
+  "checks": {
+    "official_csv_order": true,
+    "candidate_counts": true,
+    "official_rdkit": true,
+    "frozen_base_configuration": true,
+    "public_and_v80_exact_weights": true,
+    "network_fixed_d_l1": true,
+    "gnps_ext_meta.parquet": true,
+    "gnps_ext_mz.npy": true,
+    "gnps_ext_in.npy": true,
+    "massbank_exact": true,
+    "raw_ab_completed": true,
+    "gnps_provenance_filtered": true,
+    "fragment_assets_exact": true,
+    "p5_final_csv_bound": true,
+    "expected_stage_scope": true
+  },
+  "upstream_source_sha256": "82a14431a2b4c59d9fe0f3d1423519747f9a77d8f8e2d5eb010aab7a6610152a",
+  "csv_sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0",
+  "network": {
+    "version": "L1-1.1.0",
+    "arm": "D",
+    "lock1": true,
+    "lambda_value": 0.35,
+    "cap_s": 1800.0,
+    "status": "fast commit: original bytes kept",
+    "elapsed_s": 1.8549999992956145e-05
+  },
+  "ab": {
+    "molecules": 400,
+    "hits": 0,
+    "promoted": 0,
+    "elapsed_s": 42.7
+  },
+  "fragment_status": "fast commit: dry run only, submission.csv unchanged",
+  "p5_status": "fast commit: self-test and selection only, submission.csv unchanged",
+  "gnps": {
+    "ext_meta.parquet": "617e14729dfb7eeca9ea4c4f27d4d7616b280d218ea281ba139ec09bbeb04de6",
+    "ext_mz.npy": "ff0e5fd070320793721b3c2457e9f4e76ad42115f5d53730195021671b7be481",
+    "ext_in.npy": "a47fe1d8f270d73eae9ca2d3e59eb618d55a8c1a3801ea1b7abd797c2caa61eb"
+  },
+  "gnps_filter": {
+    "input_rows": 198581,
+    "excluded_nist_annotated": 117,
+    "retained_rows": 198464
+  }
+}

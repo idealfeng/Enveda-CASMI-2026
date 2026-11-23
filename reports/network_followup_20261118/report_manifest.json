@@ -1,0 +1,25 @@
+{
+  "status": "completed_report_verified",
+  "source_run": "runs/network_followup_20261117/panel_189_class2_r2",
+  "prediction_bindings_reverified": 43,
+  "bindings": {
+    "scripts/prepare_independent_network_panel_20261118.py": "f0afe28d1817380eb928d703607f6579dd11d60f6fdcde78a443e22354811a80",
+    "scripts/advance_independent_network_20261118.py": "51cda5bd2de70b3ea2fc66e83629e3b233b8766c86182504c817ef1f2d3020ad",
+    "scripts/resume_network_c2_189_20261118.py": "6b929e5afbf0e599c645196dee9b59fd32e58add23f31f39734c5ca066a9bcc5",
+    "scripts/run_independent_network_ab_20261118.py": "452354ecad47fe4d2e772ebbbf9f97eaa19d5d3afa788343e853ad40aa5a343a",
+    "scripts/evaluate_independent_network_20261118.py": "1878cc0d1c172472ecbc6a6629a4776741856a49e8d4415e63233f27ab5be56c",
+    "scripts/network_component_statistics_20261118.py": "0807f0a9be4e468b6a6ed357759a7d726793545cf45aa046788ab0d47ed9b1c6",
+    "scripts/render_independent_network_report_20261118.py": "fece1c45a54e0ed3bd09baf6e1a4b9ee6f3ae69583c0ceabe87157facaf9dd89",
+    "reports/network_followup_20261118/REPORT.md": "471e659bdea6491b1c6958840a0b62c0de3d52595775b94a70f3512689488563",
+    "reports/network_followup_20261118/PROTOCOL.md": "18d333374e93ab83444d7a9d9d8d7512efe31a8164d8094222eac2f872d3bc4d",
+    "reports/network_followup_20261118/PROGRESS.md": "0a5d94b51a533de51ab38c821400a2d845ba6e2b250fd1fd386930a9d8c15687",
+    "reports/network_followup_20261118/REPRODUCE.md": "0f7f15023c97ae5abd48346593380be0b658c92183bce1f048ca1803451f233c",
+    "reports/network_followup_20261118/execution.json": "dabdb0bc482ce571c53808c11306fb0305be61aead09d5702091424c9a26cd44",
+    "reports/network_followup_20261118/evaluation/result.json": "41c6a5e384e4d976e5a86143e38ab97b689e60553afb0cb7d0984efcc839b6e4",
+    "reports/network_followup_20261118/evaluation/per_query.csv": "9e831cf52c3da4a45fe8dd6d9e9707ced5d9a2cc3a3374cf39e5a8260fe4c178",
+    "reports/network_followup_20261118/evaluation/components.csv": "38315f83af208a44d428cd0ff297c753dafb2b2ba0000fffae174bb2b13722f4",
+    "reports/network_followup_20261118/evaluation/changed_cases.json": "de86b1cac524050b2039eeddb1404156e5925472faa1f7880771a5cc3f8bbc02",
+    "reports/network_followup_20261118/evaluation/placebo_scores.csv": "5c4a3eed3a64fb81c58b7d9fe9c99882ecc6ffa675c2f06292eba7b432325472",
+    "reports/network_followup_20261118/evaluation/prediction_bindings_before_labels.json": "5dbfacb10199892cd69ca7bcb5ee6e5edb30ab0a66ab2e15df43fed4fb3f476b"
+  }
+}

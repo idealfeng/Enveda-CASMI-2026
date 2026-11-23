@@ -1,0 +1,15 @@
+{
+  "status": "prepared",
+  "created_at_utc": "2026-11-17T17:30:36.028619+00:00",
+  "processed_molecules": 200,
+  "query_spectra": 1008,
+  "active_panels": {
+    "np": 100,
+    "cross": 100
+  },
+  "reference_exclusion_rows": 24495,
+  "reference_exclusion_raw_keys": 215,
+  "validation_status": "reference-isolated diagnostic with known pretrained exposure",
+  "reference_mask_runtime_verified": false,
+  "elapsed_seconds": 212.28099999995902
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "version": 1,
+  "target": "stormseye/casmi26-taey0495-aprior-1122",
+  "notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "checks": {
+    "parent_scored_and_unchanged": true,
+    "original_p5_audit_retained": true,
+    "aprior_functions_match_public_source": true,
+    "frozen_training_set": true
+  }
+}

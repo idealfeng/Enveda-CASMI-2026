@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-17T04:15:56.346842+00:00",
+  "updated_at_utc": "2026-11-23T14:41:40.584983+00:00",
   "submissions": [
     {
       "submission_ref": 58021256,
@@ -509,23 +509,83 @@
       "submission_ref": 58455482,
       "target": "stormseye/casmi26-rogers0492-reproduction-1117",
       "branch": null,
-      "status": "PENDING",
-      "public_score": null,
+      "status": "COMPLETE",
+      "public_score": 0.492,
       "error_description_present": false,
-      "checked_at_utc": "2026-11-17T04:13:46.459898+00:00",
+      "checked_at_utc": "2026-11-17T15:22:19.042181+00:00",
       "evidence": "reports/public_network_20261117/rogers_repro/score.json",
-      "reported_public_score": null,
-      "valid_scored_result": false
+      "reported_public_score": "0.492",
+      "valid_scored_result": true
     },
     {
       "submission_ref": 58455510,
       "target": "stormseye/casmi26-champion-network-before-ab-1117",
       "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.492,
+      "error_description_present": false,
+      "checked_at_utc": "2026-11-17T15:22:20.887646+00:00",
+      "evidence": "reports/public_network_20261117/champion_network/score.json",
+      "reported_public_score": "0.492",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 58652294,
+      "target": "stormseye/casmi26-taey0495-gnps-filter-1121",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.495,
+      "error_description_present": false,
+      "checked_at_utc": "2026-11-21T13:51:49.347910+00:00",
+      "evidence": "reports/public_repro_20261121/taey0495_gnps_filter/score.json",
+      "reported_public_score": "0.495",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 58676384,
+      "target": "stormseye/casmi26-apex-sovereign-gnps-filter-1121",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.495,
+      "error_description_present": false,
+      "checked_at_utc": "2026-11-22T07:57:08.812021+00:00",
+      "evidence": "reports/apex_repro_20261121/apex0498_gnps_filter/score.json",
+      "reported_public_score": "0.495",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 58715019,
+      "target": "stormseye/casmi26-taey-0495-aprior-only-1122",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.498,
+      "error_description_present": false,
+      "checked_at_utc": "2026-11-22T15:13:20.653606+00:00",
+      "evidence": "reports/aprior_repro_20261122/taey0495_aprior/score.json",
+      "reported_public_score": "0.498",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 58715304,
+      "target": "stormseye/casmi26-taey0495-p5-site-1122",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.495,
+      "error_description_present": false,
+      "checked_at_utc": "2026-11-22T15:38:55.149067+00:00",
+      "evidence": "reports/p5_site_repro_20261122/taey0495_p5_site/score.json",
+      "reported_public_score": "0.495",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 58783014,
+      "target": "stormseye/casmi26-goodpjw505-v7-1123",
+      "branch": null,
       "status": "PENDING",
       "public_score": null,
       "error_description_present": false,
-      "checked_at_utc": "2026-11-17T04:13:48.043628+00:00",
-      "evidence": "reports/public_network_20261117/champion_network/score.json",
+      "checked_at_utc": "2026-11-23T14:41:06.600964+00:00",
+      "evidence": "reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json",
       "reported_public_score": null,
       "valid_scored_result": false
     }

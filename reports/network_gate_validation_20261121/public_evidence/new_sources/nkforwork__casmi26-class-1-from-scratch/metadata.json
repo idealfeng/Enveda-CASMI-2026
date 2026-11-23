@@ -1,0 +1,26 @@
+{
+  "id": 146341415,
+  "ref": "nkforwork/casmi26-class-1-from-scratch",
+  "title": "CASMI26 Class 1 From Scratch",
+  "current_version_number": 1,
+  "last_run_time": "2026-11-18 05:52:36.853000",
+  "total_votes": 0,
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_data_sources": [],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+  "machine_shape": "None",
+  "status": "downloaded",
+  "source_sha256": "6c16b15a7c19a0f06864961670c17451ea284f7e87454a3f6f654b2d50eae38b",
+  "source_bytes": 102789,
+  "source_path": "reports/network_gate_validation_20261121/public_evidence/new_sources/nkforwork__casmi26-class-1-from-scratch/source.ipynb",
+  "execution_performed": false
+}

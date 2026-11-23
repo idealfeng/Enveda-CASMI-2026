@@ -1,0 +1,3 @@
+## Ours: APRIOR, which adducts a molecule was observed with
+
+The test molecules come from the same timsTOF campaign as the ~180k `enveda-180` molecules of the train set. Whether a molecule shows an [M-H]-, formate, [M+Na]+ or [M+H]+ spectrum at all depends on its structure (acids ionise in negative mode, basic nitrogens in positive mode). A small model learns this from enveda-180, and each list is re-ordered by its rank plus the log-likelihood of the adduct pattern the molecule actually shows.

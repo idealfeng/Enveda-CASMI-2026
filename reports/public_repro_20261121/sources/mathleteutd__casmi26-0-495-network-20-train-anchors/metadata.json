@@ -1,0 +1,38 @@
+{
+  "id": 144633142,
+  "ref": "mathleteutd/casmi26-0-495-network-20-train-anchors",
+  "title": "CASMI26 | 0.495 Network + 20 Train Anchors",
+  "current_version_number": 11,
+  "last_run_time": "2026-11-18 05:21:50.089000",
+  "total_votes": 3,
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_data_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+  "machine_shape": "NvidiaTeslaT4",
+  "status": "downloaded",
+  "source_sha256": "dc8fe8b0b57b465b15113814052fbcf95f4ea1ba92256b875f9c5b26277ec5bb",
+  "source_bytes": 879999,
+  "source_path": "reports/public_repro_20261121/sources/mathleteutd__casmi26-0-495-network-20-train-anchors/source.ipynb",
+  "execution_performed": false
+}

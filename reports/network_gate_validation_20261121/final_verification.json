@@ -1,0 +1,32 @@
+{
+  "status": "verified_complete_no_gate_opportunities",
+  "checked_at_utc": "2026-11-21T14:08:32.248444+00:00",
+  "frozen_input_count": 11,
+  "sealed_input_count": 98,
+  "same_output_in_every_arm": true,
+  "no_model_training": true,
+  "no_new_kaggle_submission": true,
+  "final_artifacts": {
+    "runs/network_followup_20261117/gate_validation_c2_outer_r2/verification.json": "4fbbeb680890eb6d4958cda4702390706df782146c7540def58bf17f4ccc15fa",
+    "reports/network_gate_validation_20261121/REPORT.md": "4797c5b984d1b91320298dca830e5396685c22b861df5aa928131f543033ab1c",
+    "reports/network_gate_validation_20261121/REPRODUCE.md": "3828cc29ec7ecb3682c04e43432c929fc2b03f546f9d462c707aad6e808a2447",
+    "reports/network_gate_validation_20261121/PROTOCOL.md": "78e012200b0734acae10e40fa93a847c017ee5b0b0d47d45021db209b59f93c4",
+    "reports/network_gate_validation_20261121/PUBLIC_REVIEW.md": "f5a5bca6d612596a8ea6d9f7460ea2eeb7e007f78037d9045f077e13f8ae096b",
+    "reports/network_gate_validation_20261121/frozen_gate.json": "efa845a066380907535d9b9f88fd23f1e476ce4c2fda91961b12b455a403f8f7",
+    "reports/network_gate_validation_20261121/component_independence.json": "6070add62d4c84ec2e603f1bf3d70ca4731c8bf77c14d65004255b8ae6a9d31d",
+    "reports/network_gate_validation_20261121/execution.json": "8b33186d8f9a2bc70d44a4382d570190387617712200b8b7b5d825ad2ef1f7dd",
+    "reports/network_gate_validation_20261121/execution_after_inner_exit_r2.json": "183b93fe451d6667dd7e8fe0aaffaaa88f2f04f6b59f574616169de530102c9d",
+    "reports/network_gate_validation_20261121/tail_execution_after_inner_exit_r2.json": "4b6bd9278a7443b49f7f8b1815958666b5613d3ca083e808b31f9d9d9ee2b839",
+    "reports/network_gate_validation_20261121/evaluation/result.json": "e037a871c12f6f86c353c223cc34e9039171488bff89f4407dc91701230f50c9",
+    "reports/network_gate_validation_20261121/evaluation/prediction_bindings_before_labels.json": "e20d4062e4f05854f827be0f1e03b36d551db57aa2a4812e3954768d52ffe638",
+    "reports/network_gate_validation_20261121/evaluation/paired_AB_reference_conditions.csv": "209d7185ce87f0c8704a6c54bf6adbe171be4c3aa1ebf65c89915788954d0346",
+    "reports/network_gate_validation_20261121/opportunity_audit.json": "95781c0ad5a23461dda937797547ccafd64e543957ef03d7af9e0f62a7ab5fde",
+    "reports/network_gate_validation_20261121/provenance.json": "cb5c8af324a0df0ec80c96bc81c407fec44391b715f6bbd4b956e6405ca8b19e",
+    "scripts/render_network_gate_validation_20261121.py": "185bfef0fe271757bb081a7668c6b75228266006250d5ed4eb0fb46226c9c7ed",
+    "reports/network_gate_validation_20261121/evaluation/class1/per_query.csv": "59d61ac84176bfbcc3371b392e1e5957cd1f07a31266698693cac567450e8c43",
+    "reports/network_gate_validation_20261121/evaluation/class1/by_component.json": "2910a04f420a629b7d53b854d825396f8fe1e802a4332209ea15fd189225a6cc",
+    "reports/network_gate_validation_20261121/evaluation/class2/per_query.csv": "59d61ac84176bfbcc3371b392e1e5957cd1f07a31266698693cac567450e8c43",
+    "reports/network_gate_validation_20261121/evaluation/class2/by_component.json": "2910a04f420a629b7d53b854d825396f8fe1e802a4332209ea15fd189225a6cc"
+  },
+  "postscore_input_count": 9
+}

@@ -1,0 +1,40 @@
+{
+  "id": 143460191,
+  "ref": "ozertuu/0-492-casmi26-dual-neural-physical-isomer",
+  "title": "👑 0.492+ CASMI26 Dual-Neural & Physical Isomer",
+  "current_version_number": 49,
+  "last_run_time": "2026-11-18 05:32:13.660000",
+  "total_votes": 40,
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "n10705013/casmi26-npclass-sidecar",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "qwertykeypadapple/casmi26-lotus-candidates",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_data_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+  "machine_shape": "NvidiaTeslaT4",
+  "status": "downloaded",
+  "source_sha256": "74ae946e338aa3bf00a4dfa3e2e10dd3b2b30c0ced71f30f0f627cb09665ba8e",
+  "source_bytes": 917100,
+  "source_path": "reports/public_repro_20261121/sources/ozertuu__0-492-casmi26-dual-neural-physical-isomer/source.ipynb",
+  "execution_performed": false
+}

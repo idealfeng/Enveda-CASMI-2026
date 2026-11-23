@@ -1,0 +1,15 @@
+{
+  "status": "finished",
+  "started_at_utc": "2026-11-17T17:07:11.479243+00:00",
+  "command": [
+    "D:\\Paper\\casmi\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "import sys; print('STDOUT_PROBE'); print('STDERR_PROBE',file=sys.stderr)"
+  ],
+  "timeout": null,
+  "returncode": 0,
+  "last_spawn": "D:\\Paper\\casmi\\reports\\network_followup_20261117\\production_harness_check\\process_capture\\58688_wrapper_check\\popen_0002",
+  "finished_at_utc": "2026-11-17T17:07:11.525971+00:00",
+  "elapsed_seconds": 0.0470000000204891
+}

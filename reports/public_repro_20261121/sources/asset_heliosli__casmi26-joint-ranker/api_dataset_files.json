@@ -1,0 +1,29 @@
+{
+  "datasetFiles": [
+    {
+      "name": "README.md",
+      "creationDate": "2026-11-16T06:26:39.689Z",
+      "totalBytes": 1474
+    },
+    {
+      "name": "README_PUBLIC_DEMO.md",
+      "creationDate": "2026-11-16T06:26:39.528Z",
+      "totalBytes": 784
+    },
+    {
+      "name": "joint_scn.json",
+      "creationDate": "2026-11-16T06:26:39.687Z",
+      "totalBytes": 468
+    },
+    {
+      "name": "joint_scn.txt",
+      "creationDate": "2026-11-16T06:26:39.552Z",
+      "totalBytes": 14702
+    },
+    {
+      "name": "public_demo_manifest.json",
+      "creationDate": "2026-11-16T06:26:39.748Z",
+      "totalBytes": 381
+    }
+  ]
+}

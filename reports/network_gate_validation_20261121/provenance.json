@@ -1,0 +1,17 @@
+{
+  "status": "skipped_no_correct_C1_hits",
+  "replay_performed": false,
+  "queries": 82,
+  "correct_C1_hits": 0,
+  "seed": 20261121,
+  "input_sha256": {
+    "scripts/audit_gate_validation_ab_provenance_20261121.py": "8d3929d2e2f3b9b88f68d52dbab7db6ff6f79390057eb770e9bf6e1a04455fe9",
+    "reports/network_gate_validation_20261121/evaluation/result.json": "e037a871c12f6f86c353c223cc34e9039171488bff89f4407dc91701230f50c9",
+    "reports/network_gate_validation_20261121/evaluation/prediction_bindings_before_labels.json": "e20d4062e4f05854f827be0f1e03b36d551db57aa2a4812e3954768d52ffe638",
+    "runs/network_followup_20261117/gate_validation_c2_outer_r2/verification.json": "4fbbeb680890eb6d4958cda4702390706df782146c7540def58bf17f4ccc15fa",
+    "runs/network_followup_20261117/gate_validation_c2_outer_r2/configuration.json": "1f922650fc02cb2e20a7f18e0526fbebc71c3e9b27a08edd9f8700a18314a65a",
+    "reports/network_gate_validation_20261121/evaluation/class1/per_query.csv": "59d61ac84176bfbcc3371b392e1e5957cd1f07a31266698693cac567450e8c43"
+  },
+  "acquisition_caveat": "Source metadata and different processed-spectral signatures do not establish acquisition or sample independence. The Enveda parquet has no original acquisition or sample accession, and A has no original source accession.",
+  "elapsed_seconds": 0.01600000000325963
+}

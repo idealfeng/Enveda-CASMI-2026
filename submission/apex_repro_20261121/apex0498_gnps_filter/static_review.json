@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "version": 1,
+  "target": "stormseye/casmi26-apex0498-gnps-filter-1121",
+  "notebook_sha256": "85c9a1547d6ae876ecab83e74ab5f76b40a66feb902fc0a7bd28e2f146de9989",
+  "checks": {
+    "public_bytes_and_versions": true,
+    "sole_apex_source_change_is_merge": true,
+    "original_notebook_retained_except_identical_gnps_hook": true,
+    "exact_local_lotus_and_shared_assets": true,
+    "compiled_code": true
+  }
+}

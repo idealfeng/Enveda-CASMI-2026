@@ -1,0 +1,8 @@
+{
+  "status": "failed_preserved",
+  "started_at_utc": "2026-11-21T13:53:31.174305+00:00",
+  "renderer_sha256": "3106f5692384237c408078f73bee400496d87a18863a16f1fdb077cba69286a6",
+  "error_type": "RuntimeError",
+  "message": "Incomplete upstream run: Command '['runuser', '-u', 'storm', '--', 'bash', '-lc', 'source scripts/linux_env.sh && export PYTHONPATH=/mnt/d/Paper/casmi/runs/network_followup_20261117/gate_validation_c2_outer_r1/resource_site && exec .venv-linux/bin/python -u /mnt/d/Paper/casmi/scripts/recover_gate_validation_outer_20261121.py --resume-outer']' returned non-zero exit status 1.",
+  "updated_at_utc": "2026-11-21T13:54:11.177344+00:00"
+}

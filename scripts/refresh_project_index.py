@@ -169,7 +169,7 @@ def refresh():
     (DOCS / 'model_registry.json').write_text(json.dumps(registry, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     (DOCS / 'submission_registry.json').write_text(json.dumps(dict(updated_at_utc=now, submissions=ss), indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     text = ['# 模型位置索引', '', f'本地扫描时间（UTC）：{now}。未加载任何权重。登记{len(ms)}个文件、{len(groups)}种不同内容；下表按SHA去重，全部原路径保留在JSON。SHA相同不能当独立模型集成。', '',
-            '当前冠军完整部署以 [固定Notebook](../submission/optimization_20261109/mass_guarded_extlib/notebook.ipynb) 和其配方为准；权重路径不能单独代替整套配方。', '',
+            '当前最高版本及完整部署入口见 [当前状态](CURRENT_STATUS.md)；历史 [0.488固定Notebook](../submission/optimization_20261109/mass_guarded_extlib/notebook.ipynb) 与配方保留，权重路径不能单独代替整套配方。', '',
             '| 权重文件 | MiB | 用途/状态 | 同内容路径数 | SHA256前12位 |', '| --- | ---: | --- | ---: | --- |']
     canonical = {}
     def priority(row):

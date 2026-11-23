@@ -1,0 +1,35 @@
+{
+  "status": "frozen_before_new_evaluation",
+  "cohort_seed": 20261121,
+  "bootstrap_seed": 20261118,
+  "bootstrap_trials": 10000,
+  "gate": {
+    "ab_min_cosine": 0.8,
+    "ab_min_peaks": 4,
+    "strong_cosine": 0.9,
+    "strong_peaks": 6,
+    "decision": "C iff low, guarded-only AB accepted a new first official identity, and C restores shared-head first official identity; else B"
+  },
+  "network": {
+    "lam": 0.35,
+    "tau": 0.6,
+    "min_matched_peaks": 6,
+    "edge_power": 4,
+    "neighbor_top_k": 5,
+    "original_normalized_source_sha256": "33153de76fccebe4ed2325bea7649573219e4cfb964483cd5c335ac7dc7e93b8"
+  },
+  "official_rdkit": "2026.03.3",
+  "bindings": {
+    "reports/network_gate_validation_20261121/PROTOCOL.md": "78e012200b0734acae10e40fa93a847c017ee5b0b0d47d45021db209b59f93c4",
+    "reports/network_gate_20261121/PROTOCOL.md": "85445b82d8b934f8b74c0d395944c776fb24fa1eb26b98056c311241a763f243",
+    "scripts/evaluate_fixed_network_gate_20261121.py": "ab860140eb718a1b7f46f29e8d81971b0663e622579152b1802aea1ae8332411",
+    "scripts/network_component_statistics_20261118.py": "0807f0a9be4e468b6a6ed357759a7d726793545cf45aa046788ab0d47ed9b1c6",
+    "validation/metric.py": "e8e9dea166c6053af186fadf69f2de0d6982b6b00ee66d8072afeba7af4587e5",
+    "scripts/network_followup_audit_20261117.py": "9a0843873d83a9bc55306e9a43e2a1749bc70c3e538b07d522d0d3a7977795d7",
+    "scripts/replay_network_neighbor_shuffle_20261118.py": "981454a7e6a99fd98d74500c8ce60f059d68554e87523c5357f720aca4ffe1ab",
+    "scripts/champion_reference_masks_20261115.py": "366c423f7888036223aeaa84214c748ee1b9b9858bbd572ed41fb4af0d3bf221",
+    "scripts/external_library_overlay_20261109.py": "a31c55a2958139cbeea948ea4d11fa32eb40e3d3d7b0bac157f6d0fdc51025db",
+    "submission/public_network_20261117/champion_network/notebook.ipynb": "e8f5e733961da9d0030b0961712e67ff8953470f3ef52414431eb6432e79206a",
+    "submission/optimization_20261109/mass_guarded_extlib/notebook.ipynb": "2bb94c91b176f95dfdff52f08781443ffee004c20d06aeb30efb14d0c0112fc7"
+  }
+}

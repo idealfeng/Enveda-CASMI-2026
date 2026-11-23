@@ -1,0 +1,25 @@
+I'd like to share a negative result and ask the community for advice.
+
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/759873
+
+Author: You WeiLin
+
+Posted: 2026-11-17T15:21:53.689Z
+
+The idea. I tried feeding an LLM the structural differences between isomers and using it to rerank the shortlisted candidates.
+
+The result. Locally this scored above my baseline, but it took a clear hit on the leaderboard. Narrowing down where the LLM is allowed to intervene made things less painful, but didn't really solve it.
+
+What I found. Breaking it down, the model seems genuinely weak on sugar-/glycoside-related cases, while it holds up reasonably on other subsets.
+
+Where I'm stuck. I suspect the real problem is my local validation set: my chemistry background is too thin to build a dataset that faithfully mirrors the test distribution, so a local gain keeps failing to translate to the leaderboard.
+
+The question. What do you use as a local validation set for this competition, and how do you build a split whose score actually tracks the LB? In particular:
+
+
+Do you carve out a holdout from the official train set, or construct your own isomer-focused hard-negative set?
+
+How do you check that a local improvement is real rather than an artifact of a too-easy validation subset?
+
+
+Any pointers would be hugely appreciated. Thanks!

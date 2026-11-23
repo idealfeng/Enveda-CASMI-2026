@@ -1,0 +1,43 @@
+{
+  "ref": "rishabhbafnaiiitd/multimodal-ms-ms-e180x-npx-spectral-synthesis",
+  "status": "source_saved",
+  "version": 5,
+  "source_sha256": "d4950ec5abaf0903e608902db3fe00607898868d0e7bd08470697f5ef413bf4b",
+  "bytes": 950258,
+  "cells": 36,
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "model_sources": null,
+  "evidence": [
+    {
+      "index": 0,
+      "hits": [
+        "**Benchmark**: Enveda CASMI 2026 (Leaderboard SOTA 0.505 Architecture)  ",
+        "> I have put immense effort into keeping the entire architecture **as easy, modular, and understandable as possible** for practitioners of all levels\u2014featuring beginner-friendly explanations of MS/MS physics, rich visual plots, and a fully reproducible, offline-compliant pipeline. Your feedback and support mean the world!",
+        "To resolve these challenges, this notebook introduces a unified, 9-stage multimodal architecture achieving a state-of-the-art **0.505** benchmark score:"
+      ]
+    },
+    {
+      "index": 35,
+      "hits": [
+        "- **Kozykorpesh** (`kozykappa`): For pioneering the **E180X-NPX** natural product filtration and learned natural likeness framework (LB 0.505)."
+      ]
+    }
+  ],
+  "read_only": true,
+  "observed_at_utc": "2026-11-23T09:22:53.964080+00:00"
+}

@@ -1,0 +1,4058 @@
+{
+  "observed_at_utc": "2026-11-21T15:37:58.080050+00:00",
+  "read_only": true,
+  "records": {
+    "goodpjw2008/enveda-casmi-stack-aprior-uniq-lb-0-498": {
+      "metadata": {
+        "id": 145870070,
+        "ref": "goodpjw2008/enveda-casmi-stack-aprior-uniq-lb-0-498",
+        "title": "Enveda CASMI | Stack + APRIOR + UNIQ | LB 0.498",
+        "author": "goodpjw2008",
+        "slug": "enveda-casmi-stack-aprior-uniq-lb-0-498",
+        "lastRunTime": "2026-11-18T15:37:50.359Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "totalVotes": 1,
+        "enableTpu": false,
+        "currentVersionNumber": 3,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "machineShape": "NvidiaTeslaT4"
+      },
+      "source_sha256": "d368b1829f339d6d371698fa8057a9758ddd619401483f26e5802c67d7d004d8",
+      "source_bytes": 1033241,
+      "cells": [
+        {
+          "index": 0,
+          "type": "code",
+          "source_sha256": "ee8ccdce7e277bc72ca10ee916c6e09f8b1a64f7a60ad52dffcdc6ad1d8972c9"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "8e9cfeaa3a4204572725b56e4d91ba660f07d8b4c142bf1330f6fc17f5fc2930"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "source_sha256": "3c37ea130d18a12f1d7b7cf860876b48f4def06a59d3904b03a8501aeb95c0ba"
+        },
+        {
+          "index": 3,
+          "type": "markdown",
+          "source_sha256": "91272b8d4b58a4a08eb71665aedbb37572f2964fff153422262d1bd6e0f270d1"
+        },
+        {
+          "index": 4,
+          "type": "markdown",
+          "source_sha256": "5909c98a6b6bb1294058e8e80ef9e314adc2241afbcbe5bb486459b094677958"
+        },
+        {
+          "index": 5,
+          "type": "markdown",
+          "source_sha256": "8a823b55c493f7a2669c8245966e2b0b27e9683afcb0442120ca274628cc064d"
+        },
+        {
+          "index": 6,
+          "type": "markdown",
+          "source_sha256": "1e607d34034e85eae0e3448e7bef994c1b8feab6d66cafc083c6b0c1dc97abd5"
+        },
+        {
+          "index": 7,
+          "type": "markdown",
+          "source_sha256": "37ee00d683690d15ac005c43a03a71165bad433db6cd549fe65a1442f8876725"
+        },
+        {
+          "index": 8,
+          "type": "code",
+          "source_sha256": "46243fcc394d3ad1cbd14818c15b8fd36ccc32e87f8affabc13fb3f3ea1fdbfa"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "5f407becd26523267665876fd8eca7f590921305f30e84c9ecc312b89765a857"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "source_sha256": "38ff07932f502cc34bbbe8442c824e07cb4a89f6cbe891e517e8af0d8f4b08dd"
+        },
+        {
+          "index": 11,
+          "type": "code",
+          "source_sha256": "a39902b5293e44366a19d37d142ad6f9bf01e7350a5d97ec5d850cc78a4f8ff0"
+        },
+        {
+          "index": 12,
+          "type": "code",
+          "source_sha256": "c4f88296f5f2444a1553d0f1b02f2dc517a63ca586c83a1a07f07794dd5f2391"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "source_sha256": "8ade980acaaf0ef138f33698031711baa46aac2a7f859330f1cd1850c38a1a87"
+        },
+        {
+          "index": 14,
+          "type": "markdown",
+          "source_sha256": "bea501105cac1fba7cc57af83bcd538c30a0ec0105448817327828ed50aa83dc"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "4f2e1794c8025bba19c85eeda8e79597014b936e2f7e301b7fb58c9522fb7c14"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "source_sha256": "43ebebd1ac4f9d788d490ea21b92dfeda70f31402d48ac84a40dffb4f5262372"
+        },
+        {
+          "index": 17,
+          "type": "code",
+          "source_sha256": "0323f9663d876f8d3b4fb355f4e4a30f26d6e890479422e3a49314e0006d6d09"
+        },
+        {
+          "index": 18,
+          "type": "code",
+          "source_sha256": "5d284844e47ea82fedaa6a5caf86c05a280daf7e25d9752315f2fb863ed8386a"
+        },
+        {
+          "index": 19,
+          "type": "code",
+          "source_sha256": "bf1a5c4eb5837a55be1a04544a63669caa6ae2bbe49753648e93d0e85ce1cbc1"
+        },
+        {
+          "index": 20,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "source_sha256": "ad49c2840a20afa535528824190142a71d2d6329f467bd6eb48bd92a47f307f0"
+        },
+        {
+          "index": 22,
+          "type": "markdown",
+          "source_sha256": "2d43ba566a72b4e4291eabeb26168c7323ee487854a029dfc452a357d2dbd597"
+        },
+        {
+          "index": 23,
+          "type": "code",
+          "source_sha256": "ae77c4d456d2d04008eeb5db97fc4a868c35e797b0327a4a77dbec2d4131f378"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "source_sha256": "1d12fe1bfc88272e78e2cfe48fd790edf893cf4fa30d9b6d7c323236abcff9bc"
+        },
+        {
+          "index": 25,
+          "type": "markdown",
+          "source_sha256": "62a395584c59a8dbbb8d6402eb46682d2606997c0283e11b2c9acaa0504d957b"
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "source_sha256": "4ee19d4a3304a8798c599cf3f4704cc5bd99e1af8e2c835c591e67529ecc304e"
+        },
+        {
+          "index": 27,
+          "type": "markdown",
+          "source_sha256": "29424098da401d43efcd5c3fdf9fa93a10c08bec18151d72bd74aecba3719905"
+        },
+        {
+          "index": 28,
+          "type": "code",
+          "source_sha256": "4df534788d14b25ac0d98bd4b61c5ea753c28e986d02c61cc9badc82214dd259"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "source_sha256": "1281b132a7f3bb3c852fbbada717e89e80850206f5cb4a344a6da41c2f2edb2c"
+        },
+        {
+          "index": 30,
+          "type": "markdown",
+          "source_sha256": "7721bf73dad85f205fa524d93ccdd398bdb670bdba4fb8201704821d90f84a7d"
+        },
+        {
+          "index": 31,
+          "type": "code",
+          "source_sha256": "8b27439af6ea9cae4b664e3aa9098befc011361eea92433b15e7a7a1bfbe96e6"
+        },
+        {
+          "index": 32,
+          "type": "markdown",
+          "source_sha256": "4900f6375eb2f74bd383a37167fd5d7b85258a73fdfa9f1b2255f14f037f4469"
+        },
+        {
+          "index": 33,
+          "type": "markdown",
+          "source_sha256": "297dfe1096eed05088424b62ccd39add1853620d5b6ff766b913cd5b22b8848e"
+        },
+        {
+          "index": 34,
+          "type": "markdown",
+          "source_sha256": "747d46835db0d5e76d9a71a30f692d8b505aa035578bdcbbc8a57a3813b77dae"
+        },
+        {
+          "index": 35,
+          "type": "markdown",
+          "source_sha256": "5e9dca292b6d9e7b0226cf284490ece0988528348e4dced3b3fd1aa452d94f5a"
+        },
+        {
+          "index": 36,
+          "type": "markdown",
+          "source_sha256": "fd2c43863163a9fdc1f0b30fb6b71e7ea3c6c4f3cb8f3475796e5b23f997190f"
+        },
+        {
+          "index": 37,
+          "type": "code",
+          "source_sha256": "0bc261f74900f41ee63e721e2201e6f5199dd7b19f0fbe418b6dfed8bcb0a4a6"
+        },
+        {
+          "index": 38,
+          "type": "markdown",
+          "source_sha256": "64fef6428eebcf15707f4db91754c0f26dd5c30480fd1af07985c5d0cbde8b10"
+        },
+        {
+          "index": 39,
+          "type": "code",
+          "source_sha256": "f7d17ec46ce36e3394ef2416ed1164e2eb36b05c7fd3865979096f71911fe005"
+        },
+        {
+          "index": 40,
+          "type": "markdown",
+          "source_sha256": "28a1bd3afb03fbd6cbfcf3681d2f0bb0b352d7e07e1385ea7750d61bb4accb0b"
+        },
+        {
+          "index": 41,
+          "type": "code",
+          "source_sha256": "235053c0b6cd73fdc9408f79665105bf73b520e1c2cb960d5d2b05f47eb27dca"
+        },
+        {
+          "index": 42,
+          "type": "markdown",
+          "source_sha256": "cb4c8a45b4d3b15a413e4b260da04c62c7d35986a9e8f8544b43e4d3af2c985f"
+        },
+        {
+          "index": 43,
+          "type": "code",
+          "source_sha256": "18773a91c7225316c44b3647f265ec7bf2ff5b42d33a42eb55ff5f8344fe6c29"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "source_sha256": "f9e8a90afbe33b8493ba3326211b5e6ed2ecef906f0846cf56d61e3a755b75d9"
+        },
+        {
+          "index": 45,
+          "type": "markdown",
+          "source_sha256": "576f4cde6559b845a4437fd1f320f57f78b0c59be1f3b449b0f2f6642abc272d"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "code",
+          "line": 9,
+          "text": "    ARMS = [('taeyangg4 0.495, run unchanged', 0.495, 0), ('+ UNIQ 1.1', 0.495, 1), ('+ UNIQ 1.1 + overlay checks', 0.495, 1), ('  same, ext-library overlay OFF', 0.488, 1), ('+ APRIOR, ranks 2-25 (this notebook)', 0.498, 2), ('+ APRIOR-G, prior may change rank 1', 0.459, 1)]            # [(label, public LB, kind)]: kind 0 = public code, 1 = ours, 2 = this notebook"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 10,
+          "text": "    HEADLINE = 'Public LB 0.498 (submission 58655983): the public 0.495 stack + UNIQ 1.1 + overlay checks + APRIOR, a prior learned from enveda-180\\non which adducts a structure is recorded with, used to re-order ranks 2-25. Letting the same prior change rank 1 fell to 0.459.\\nHonest size: +0.003 is less than one molecule moving from rank 2 to 1 (about 0.004); reruns of the same code vary by about ±0.002.'"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 34,
+          "text": "    head(0.03, 0.905, 'A  Every arm on the public 0.495 stack', 'public leaderboard, MRR@25 · grey = public code run unchanged · blue = ours\\n'"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 39,
+          "text": "    lo_x, hi_x = 0.484, max(0.501, max(a[1] for a in ARMS) + 0.003)"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 40,
+          "text": "    ax.axvspan(0.493, 0.497, color=GRID, alpha=0.55, lw=0, zorder=0)"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 41,
+          "text": "    ax.axvline(0.495, color=AXIS, lw=1, zorder=1)"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 58,
+          "text": "    ax.set_xticks([0.485, 0.490, 0.495, 0.500])"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 137,
+          "text": "         'Right: the same rule on the public board, on top of the whole 0.495 stack.')"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 140,
+          "text": "    rules = [('ranks 2-25 only, rank 1\\nkept (this notebook)', 'keep1', '0.498  (+0.003)'), ('rank 1 free', 'free', 'not submitted'),"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 187,
+          "text": "    fig.text(0.03, 0.012, \"The 0.495 stack is other people's public work (credited in the last section). Ours: APRIOR (APRIOR-G is in the cell, off), \""
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 1,
+          "text": "# Enveda CASMI | Stack + APRIOR + UNIQ | LB 0.498"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 3,
+          "text": "**Public LB 0.498** (MRR@25), submission 58655983 of 2026-11-21, made from a private copy with exactly these pipeline cells;"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 5,
+          "text": "(versions before this one held our UNIQ + probes write-up, 0.495). The best public notebook we build on scores **0.495**,"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 12,
+          "text": "| base | taeyangg4's [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail): its cells are here unchanged, except the external-library overlay cell, where our checks are marked `# ours` |"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 14,
+          "text": "| ours, earlier | **UNIQ 1.1** (cell *Ours: UNIQ*): every test molecule is a different structure, so a structure that is rank 1 of several molecules stays with the molecule that matches it best. **Overlay checks** (in the external-library cell): structure identity by InChIKey first block instead of the SMILES string, an exact-mass check of the matched structure, and a rank-2 hedge for matches of cosine 0.72-0.80 (idea: zz3t3rn41). Both scored 0.4"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "line": 1,
+          "text": "# CASMI26 · LB 0.495 · neighbour network + learned fragment re-ranker + P5 tail"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "line": 3,
+          "text": "**Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17."
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "line": 22,
+          "text": "| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-difference edge weights, two propagation steps, and the step-4 leader kept at rank 1. **This notebook** | **0.495** |"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "line": 4,
+          "text": "with a public score. Of those, 112 score 0.460 or more, and 103 of these 112 attach the"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "line": 8,
+          "text": "The leaderboard on 2026-10-27 21:18 UTC had 4,194 teams. Of these, 130 sat at exactly 0.472,"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "line": 1,
+          "text": "*Figure 1. Public scores as the Code tab shows them (the best over each notebook's versions), 0.40 and above. Dark:"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "line": 15,
+          "text": "Scores are what the Code tab displayed on 2026-10-27, Kaggle's best public score over each notebook's versions. The"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "line": 118,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 28,
+          "type": "code",
+          "line": 206,
+          "text": "    \"\"\"Complete groups only: per (group, 0.01 Da bin) maximum of the normalised intensities below precursor - 1.5 (first"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "line": 1,
+          "text": "# ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION ====="
+        },
+        {
+          "index": 32,
+          "type": "markdown",
+          "line": 19,
+          "text": "How to read a difference: the leaderboard page says the public board uses about 31% of the test data, and"
+        },
+        {
+          "index": 35,
+          "type": "markdown",
+          "line": 23,
+          "text": "components: canqiang's E006 (the complete inference base); Ahmed Berat Г–zer's main engine, rankers, fingerprint"
+        },
+        {
+          "index": 39,
+          "type": "code",
+          "line": 227,
+          "text": "        (res['cfg'].get('gen_n_analog'), res['cfg'].get('gen_max_total')) == (6, 150), 'p5tail: runner output incomplete'"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 3,
+          "text": "### Every submission on the 0.495 base (our account, public board)"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 7,
+          "text": "| 58528646 | none: taeyangg4's notebook run verbatim | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 8,
+          "text": "| 58529158 | + UNIQ 1.0 (library rule only) | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 9,
+          "text": "| 58588574 | + UNIQ 1.1 (FPNet fallback for duplicate leaders without references, margin 0.10) | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 10,
+          "text": "| 58588597 | + UNIQ 1.1 (margin 0.0: every duplicate group decided) | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 11,
+          "text": "| 58615999 | + UNIQ 1.1 (0.10) + overlay checks | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 12,
+          "text": "| 58638441 | + UNIQ 1.1 (0.0) + overlay checks | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 13,
+          "text": "| 58641177 | the same with the external-library rank-1 overlay switched OFF | 0.488 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 14,
+          "text": "| **58655983** | **+ UNIQ 1.1 (0.0) + overlay checks + APRIOR, ranks 2-25 (this notebook)** | **0.498** |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 15,
+          "text": "| 58656134 | the same + APRIOR-G: the prior may change rank 1 (see below) | 0.459 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 17,
+          "text": "Two more lessons sit in the table: the external-library overlay is worth +0.007 on this board (0.495 against 0.488), and"
+        },
+        {
+          "index": 45,
+          "type": "markdown",
+          "line": 5,
+          "text": "| [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail) | taeyangg4 | the whole base notebook | Apache 2.0 (Kaggle default) |"
+        },
+        {
+          "index": 45,
+          "type": "markdown",
+          "line": 8,
+          "text": "| 0.500 APEX external-library overlay cell | ozertuu, with heliosli's direct-hit rank-1 rule and Takumu Hata's external library (CC0) | external-library rank-1 promotion (we added the marked checks) | as on their pages |"
+        }
+      ],
+      "intro": [
+        {
+          "index": 1,
+          "text": "# Enveda CASMI | Stack + APRIOR + UNIQ | LB 0.498\n\n**Public LB 0.498** (MRR@25), submission 58655983 of 2026-11-21, made from a private copy with exactly these pipeline cells;\nthis version of the notebook is submitted as well, and the Code tab shows the best score over this notebook's versions\n(versions before this one held our UNIQ + probes write-up, 0.495). The best public notebook we build on scores **0.495**,\nalso on our account. The gain is small and we say so plainly: +0.003 is less than one\nmolecule moving from rank 2 to rank 1 (about 0.004 on a ~125-molecule public board), and reruns of the same code vary by about\n±0.002. It is one run.\n\n| | |\n|---|---|\n| base | taeyangg4's [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail): its cells are here unchanged, except the external-library overlay cell, where our checks are marked `# ours` |\n| **new here** | **APRIOR** (cell *Ours: APRIOR*): which adducts a molecule is recorded with depends on its structure (acids ionise as [M-H]-, bases as [M+H]+). A gradient-boosting model learns this from the 183k `enveda-180` molecules of the train file (the test's own timsTOF campaign); each answer list is re-ordered by `-1.5 ln(rank) + 0.5 log-likelihood of the molecule's recorded adduct pattern`. **Rank 1 is never changed by it**: it re-orders ranks 2-25 |\n| ours, earlier | **UNIQ 1.1** (cell *Ours: UNIQ*): every test molecule is a different structure, so a structure that is rank 1 of several molecules stays with the molecule that matches it best. **Overlay checks** (i"
+        },
+        {
+          "index": 2,
+          "text": "# CASMI26 · LB 0.495 · neighbour network + learned fragment re-ranker + P5 tail\n\n**Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17.\nEvery code cell below is byte-identical to that submission. This copy only adds markdown cells.\n\n## What this notebook is\n\nThe base is **guhongbin's public notebook [casmi26-v589-alex0484-extlib](https://www.kaggle.com/code/guhongbin/casmi26-v589-alex0484-extlib)** (public 0.487).\nIts own write-up starts right after this cell (\"CASMI26 LB 0.484 | ...\") and runs down to its section 8, *Credits*.\nInside that text, \"we\" and \"our\" mean its authors.\n\nOn top of the base we swapped one attached dataset and added three cells, each marked **Ours** below.\nEach row of the table is a separate submission on our account and adds its change to the row above.\n\n| step | change | public LB |\n|---|---|---:|\n| 0 | the base notebook, byte-identical copy | 0.487 |\n| 1 | the rank-1 overlay's external library replaced by a provenance-preserving rebuild ([taeyangg4/casmi26-extlib-gnps-full](https://www.kaggle.com/datasets/taeyangg4/casmi26-extlib-gnps-full)) | 0.487 |\n| 2 | **FR 3-25**: a learned fragment re-ranker re-orders ranks 3-25. Ranks 1-2 never move | 0.488 |\n| 3 | **P5 tail**: Engine 1 rerun with a different parent order. Only its newly generated candidates are inserted, into ranks 3-25 | 0.490 |\n| 4 | **neighbour network** (lambda 0.35), run before the overlay: test molecules with similar spectra share candidate evidence | 0.494 |\n| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-differen"
+        },
+        {
+          "index": 3,
+          "text": "# CASMI26 LB 0.484 | Peaks to Structures + ExtLib\n\n**This version runs [ozertuu's *[0.485+ SOTA] CASMI26: From Peaks to Structures*](https://www.kaggle.com/code/ozertuu/0-485-sota-casmi26-from-peaks-to-structures) with one line changed.**\nThe one change: the external-library overlay threshold `TAU = 0.85` -> `TAU = 0.80` (the minimum cosine for promoting a library hit to rank 1; a knob the author documents).\nIt scored **0.484** on our account (submission 58141942, 2026-11-08), against 0.478 for the same notebook verbatim and 0.481 for our previous version (popwenman's Gold Apex V22).\n\nWhat it is:\n- popwenman's Gold Apex V22 (romanrozen v9: zz3t3rn41's Gold Apex Version 22 plus a timsTOF mass-accuracy prior, `V8 = 'MASS'`), with `POP_W, SPEC_W` 0.10 -> 0.12;\n- plus ozertuu's external-library rank-1 overlay: a measured reference spectrum within 10 ppm + 0.002 Da, cosine >= `TAU`, at least 4 matched peaks, promotes its structure to rank 1 unless the pipeline's own library match is already >= 0.90;\n- the libraries are [Takumu Hata's casmi26-extlib](https://www.kaggle.com/datasets/takumuhata/casmi26-extlib) and [samartalwar's MassBank harmonized library](https://www.kaggle.com/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized) (rows flagged `is_casmi_subset` are dropped);\n- popwenman's scorer kernel is not attached in this version, as in ozertuu's notebook.\n\nThat work is ozertuu's, Takumu Hata's, samartalwar's, heliosli's (the direct-hit promotion rule), popwenman's, romanrozen's and zz3t3rn41's, built on bgunshui's neural ensemble, Baidalin Adilzhan's midx not"
+        },
+        {
+          "index": 4,
+          "text": "## What we tried that did not work\n\nEvery row below is a single knob changed against one scored base.\nBoard scores come straight from `kaggle competitions submissions` on this competition.\nRows marked offline come from a labelled offline panel or paired-ranking metric, because no board submission answered them.\nAn offline number is not a board number; read it only as a hint.\n\n| Change | Base board score | Result (board, or offline as labelled) |\n|---|---|---|\n| Rerun romanrozen V2 verbatim (`w_mid` 0.50), commit-mode only | 0.468 | 0.468 |\n| `w_mid` 0.50 -> 0.75 on ranks 2-25 only (this notebook's own change) | 0.468 | 0.472 |\n| `w_mid` 0.50 -> 1.00 on ranks 2-25 only (VARIANT V4) | 0.468 | 0.470 |\n| `w_mid` 0.50 plus a 3-slot tail rescue (VARIANT V3) | 0.468 | 0.468, no change |\n| `RRF_OFFSET` 3 -> 1 on rank 1 | 0.468 | 0.466 |\n| Heliosli 'Happy to make the dataset public' run verbatim on our account (page 0.478) | 0.478 (page) | 0.468 on our board |\n| `GL_LAM` 1.0 -> 1.5 in the frozen baseline | 0.467 | 0.447 |\n| Retrain our own FPNet / fe_D on our own trainer, 7 separate swaps (offline: +26.5% better Tanimoto than the public net) | 0.456 | 0.418-0.443 on the board, every one of the 7 swaps lost; offline paired-ranking MRR also lost, -0.09 to -0.10 (offline) |\n| Kunal Desale 'Enveda CASMI 2026 - MID' run verbatim on our account (page 0.478) | 0.478 (page) | 0.476 on our board |\n| busyaprime m1: `w_top` 0.25 -> 0.15 (CUSTOM, rank 1) | 0.477 | 0.477, no change |\n| busyaprime m1: `w_mid` 0.75 -> 0.875 (CUSTOM, ranks 2-25) | 0.477 | 0.473 |\n| busyaprime m1: CUSTOM rescue 0 ->"
+        }
+      ]
+    },
+    "cheek2005/g496-receipt": {
+      "metadata": {
+        "id": 146366514,
+        "ref": "cheek2005/g496-receipt",
+        "title": "g496-receipt",
+        "author": "cheek2005",
+        "slug": "g496-receipt",
+        "lastRunTime": "2026-11-18T15:37:51.081Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "sanpier/casmi-spectrum-model-v1",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "enableTpu": false,
+        "currentVersionNumber": 2,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+        "machineShape": "NvidiaTeslaT4"
+      },
+      "source_sha256": "c68e7d2c2656787256caa263af0bd3c3b270af348b8b27fe60ab7276afa68020",
+      "source_bytes": 771162,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "43d6b3fff22f1e45c85668f49710fcedca61c4f63870938889bf32c83a4ab5d3"
+        },
+        {
+          "index": 1,
+          "type": "code",
+          "source_sha256": "1bd9ca4fa0443cf945889fea99a072f651c2020bdb64c3487c05321728638434"
+        },
+        {
+          "index": 2,
+          "type": "code",
+          "source_sha256": "b752f95b66a7c39ec047e4998dfaf21287138e8d6fc47fdd597b4516573b7067"
+        },
+        {
+          "index": 3,
+          "type": "markdown",
+          "source_sha256": "f169a2c6b50c5cbbfc1544f245abffbd2b30c5c0ea43775cb673da4927f9df35"
+        },
+        {
+          "index": 4,
+          "type": "code",
+          "source_sha256": "479f15419ad65a56ab69398f18e443e775f902d46f751c02c6ffc5da2057b1a3"
+        },
+        {
+          "index": 5,
+          "type": "code",
+          "source_sha256": "c4f88296f5f2444a1553d0f1b02f2dc517a63ca586c83a1a07f07794dd5f2391"
+        },
+        {
+          "index": 6,
+          "type": "markdown",
+          "source_sha256": "94f20ffb469eb16ea6d15bb24039130a60c3274dc1535c53a66fc119413de2ca"
+        },
+        {
+          "index": 7,
+          "type": "markdown",
+          "source_sha256": "bea501105cac1fba7cc57af83bcd538c30a0ec0105448817327828ed50aa83dc"
+        },
+        {
+          "index": 8,
+          "type": "code",
+          "source_sha256": "5a955edb251c69d3fe49d86568bf3930bc60a64c9fa8c17aa0293553ff545aae"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "1ac5bca4c39899d88240d4a8e43ab622794e99f82e5efe6bbb52379e085a491a"
+        },
+        {
+          "index": 10,
+          "type": "code",
+          "source_sha256": "0323f9663d876f8d3b4fb355f4e4a30f26d6e890479422e3a49314e0006d6d09"
+        },
+        {
+          "index": 11,
+          "type": "code",
+          "source_sha256": "a544830195a70dfed80073bb360b564e79d3c38ea426ddbea9451d0c2f3f0d50"
+        },
+        {
+          "index": 12,
+          "type": "code",
+          "source_sha256": "f52365798dd7435d44fd7f3e0c099ff36d5da6fa2cc6d2d91677a2a130139c58"
+        },
+        {
+          "index": 13,
+          "type": "code",
+          "source_sha256": "1349016a89bbe50fb07dd303408a780609b8c95032361175d5a54099f22e3044"
+        },
+        {
+          "index": 14,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "ad49c2840a20afa535528824190142a71d2d6329f467bd6eb48bd92a47f307f0"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "source_sha256": "f4aad0d7e4d19ce72e638e14ff84efe26eea2f05eb6111e85d3096440a4f8372"
+        },
+        {
+          "index": 17,
+          "type": "markdown",
+          "source_sha256": "7721bf73dad85f205fa524d93ccdd398bdb670bdba4fb8201704821d90f84a7d"
+        },
+        {
+          "index": 18,
+          "type": "code",
+          "source_sha256": "e6d9752ee7f4967653d7ccaac9ca1e6575c2d79d7be47fceaaf312e869cdfd97"
+        },
+        {
+          "index": 19,
+          "type": "markdown",
+          "source_sha256": "d11c366e29c62f08c6de2ec024ef76aa156470fce8b9dbbab89b92bec8908026"
+        },
+        {
+          "index": 20,
+          "type": "markdown",
+          "source_sha256": "297dfe1096eed05088424b62ccd39add1853620d5b6ff766b913cd5b22b8848e"
+        },
+        {
+          "index": 21,
+          "type": "markdown",
+          "source_sha256": "face62bd6eb4e90bf2f16d99dc00ac751425ed49dd99c5b49f42a157b4a1303d"
+        },
+        {
+          "index": 22,
+          "type": "markdown",
+          "source_sha256": "67723b6ae5ce02b06bbe753446408a8f30c231dd825a2483efac3ad6fad79294"
+        },
+        {
+          "index": 23,
+          "type": "code",
+          "source_sha256": "c569b549dcfb04acac7963b461e50e706b03b361c9b1a64fcbc85ffa5fde9442"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "source_sha256": "dd4af66c905d7194a9d399a00664b904dbf570eb1990f5f2a207fe843bf8e93d"
+        },
+        {
+          "index": 25,
+          "type": "code",
+          "source_sha256": "93537f25db0fa641731aab2ad748ddc63ffa141cf637b04ec74823f2401d4380"
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "source_sha256": "866ae551771f16aaacfbd79404eaba11c5a86bca8db277e58e38274c72ccd92f"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "source_sha256": "60d09436935bccba015f5727992ca7ab009dfe1219ee81da1b44b7268bb1a7fa"
+        },
+        {
+          "index": 28,
+          "type": "code",
+          "source_sha256": "b3d87e4f026123ed4504be110baefb0ccfe28ccf20b56b2924f802ab0175c0c5"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "source_sha256": "c94dfce9e0d50d263ee8f3a08e38042691c6ec582e52063645e2977fc4be1c7e"
+        },
+        {
+          "index": 30,
+          "type": "code",
+          "source_sha256": "54a5c6c1067967ca9b8ea9e7ee18cba956e09396814db1e2345faeab73d23641"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 22,
+          "text": "0.75. This is run m1, the best public score of our 13 (section 5), tied with m2, m4, m6. The code that builds the answer lists is his and the code he pins, plus one merge cell of"
+        },
+        {
+          "index": 3,
+          "type": "markdown",
+          "line": 4,
+          "text": "with a public score. Of those, 133 score 0.460 or more, and 122 of these 133 attach the"
+        },
+        {
+          "index": 3,
+          "type": "markdown",
+          "line": 8,
+          "text": "The leaderboard on 2026-10-29 06:04 UTC had 4,295 teams. Of these, 231 sat at exactly 0.477 (the"
+        },
+        {
+          "index": 6,
+          "type": "markdown",
+          "line": 1,
+          "text": "*Figure 1. Public scores as the Code tab shows them (the best over each notebook's versions), 0.40 and above. Dark:"
+        },
+        {
+          "index": 6,
+          "type": "markdown",
+          "line": 15,
+          "text": "Scores are what the Code tab displayed on 2026-10-27, Kaggle's best public score over each notebook's versions. The"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "line": 108,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 19,
+          "type": "markdown",
+          "line": 25,
+          "text": "How to read a difference: the leaderboard page says the public board uses about 31% of the test data, and"
+        },
+        {
+          "index": 22,
+          "type": "markdown",
+          "line": 23,
+          "text": "components: canqiang's E006 (the complete inference base); Ahmed Berat Özer's main engine, rankers, fingerprint"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "line": 14,
+          "text": "M5_CFG_OVERRIDE = {\"tau\": {\"low\": 3.376455144882207, \"conf\": 3.376455144882207, \"nop1\": None, \"np\": 5.0}, \"duel_min_z\": 5.0, \"duel_strata\": [\"np\"]}   # 11-10 S1: 0.495 + NP5D rule only on NP lists in P1_LOW (line 129); K by the package rule"
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# LB 0.477 · Two 0.472 Fixes, Merged the Right Way\n\nTwo public changes to the same 0.468 leader-safe recipe each reach a displayed 0.472: Roman Tamrazov's fragment check, and alex chilton's heavier neural weight on ranks 2-25 (shown by its fork; his own page shows 0.467). Stacked the plain way they still score 0.472; our explanation is that the fragment check's leader rule picks its contenders from the order it is handed. Run on the order it was built on, with ranks 2-25 from the 0.75 order, the two add up.\n\n| | |\n|---|---|\n| result | **public LB 0.477 (submission 57722897, read 2026-10-29 06:05 UTC)** |\n| beats | every public notebook on the Code tab at 2026-10-28 07:48 UTC: [Heliosli](https://www.kaggle.com/code/heliosli/happy-to-make-the-dataset-public-if-it-helps) at 0.475 (0.002 below ours, about half of one rank-2-to-1 move; it needs a private dataset), then ten notebooks at 0.472, among them [Spectral Parallax](https://www.kaggle.com/code/romantamrazov/casmi-2026-spectral-parallax) and the w_mid 0.70-0.80 forks |\n| runtime | commit run 21-30 min in our runs (12 molecules; m1's took 21); a scoring run takes hours on Kaggle T4, internet off |\n\n\n**The task in one paragraph.** A tandem mass spectrum (MS/MS) records the pieces a molecule breaks into in a collision\ncell: a list of fragment masses with their intensities. For each hidden molecule a notebook hands in up to 25\nstructures (SMILES), best guess first. The score is MRR@25: 1 for a right first guess, 1/2 for a right second guess,\ndown to 1/25, and 0 when the right structure is not in the list, averaged over molecul"
+        },
+        {
+          "index": 3,
+          "text": "## 1. The field\n\nOn 2026-10-29 06:00 UTC the Code tab listed 1009 public notebooks for this competition, 697 of them\nwith a public score. Of those, 133 score 0.460 or more, and 122 of these 133 attach the\nsame dataset, Dmitrii Gluzdov's v4g reproduction assets (Figure 1). Most of the top of the Code tab is one pipeline\nwith different constants.\n\nThe leaderboard on 2026-10-29 06:04 UTC had 4,295 teams. Of these, 231 sat at exactly 0.477 (the\nscore of this notebook, which 11 public notebooks now display), 175 at 0.472, 107 at\n0.468 and 158 at 0.464. The board does not record what each team submitted, so this matches scores and does not prove\ncopying. The gold line was rank 18 at 0.481, and first place was 0.516. No member of the top\nten teams is the author of any of the 1009 public notebooks."
+        }
+      ]
+    },
+    "hananfish/casmi26-0498-lotus-verify": {
+      "metadata": {
+        "id": 146439522,
+        "ref": "hananfish/casmi26-0498-lotus-verify",
+        "title": "casmi26-0498-lotus-verify",
+        "author": "HananFish",
+        "slug": "casmi26-0498-lotus-verify",
+        "lastRunTime": "2026-11-18T15:37:50.637Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "chemistry",
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner",
+          "qwertykeypadapple/casmi26-lotus-candidates",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "enableTpu": false,
+        "currentVersionNumber": 1,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+        "machineShape": "NvidiaTeslaT4"
+      },
+      "source_sha256": "01760bd86908fa5a6f0a784405a4b6bff7a0b8f41b7199c36fd828fca234b738",
+      "source_bytes": 902346,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "3c37ea130d18a12f1d7b7cf860876b48f4def06a59d3904b03a8501aeb95c0ba"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "91272b8d4b58a4a08eb71665aedbb37572f2964fff153422262d1bd6e0f270d1"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "source_sha256": "5909c98a6b6bb1294058e8e80ef9e314adc2241afbcbe5bb486459b094677958"
+        },
+        {
+          "index": 3,
+          "type": "markdown",
+          "source_sha256": "8a823b55c493f7a2669c8245966e2b0b27e9683afcb0442120ca274628cc064d"
+        },
+        {
+          "index": 4,
+          "type": "markdown",
+          "source_sha256": "1e607d34034e85eae0e3448e7bef994c1b8feab6d66cafc083c6b0c1dc97abd5"
+        },
+        {
+          "index": 5,
+          "type": "markdown",
+          "source_sha256": "37ee00d683690d15ac005c43a03a71165bad433db6cd549fe65a1442f8876725"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "source_sha256": "46243fcc394d3ad1cbd14818c15b8fd36ccc32e87f8affabc13fb3f3ea1fdbfa"
+        },
+        {
+          "index": 7,
+          "type": "code",
+          "source_sha256": "5f407becd26523267665876fd8eca7f590921305f30e84c9ecc312b89765a857"
+        },
+        {
+          "index": 8,
+          "type": "markdown",
+          "source_sha256": "38ff07932f502cc34bbbe8442c824e07cb4a89f6cbe891e517e8af0d8f4b08dd"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "a39902b5293e44366a19d37d142ad6f9bf01e7350a5d97ec5d850cc78a4f8ff0"
+        },
+        {
+          "index": 10,
+          "type": "code",
+          "source_sha256": "c4f88296f5f2444a1553d0f1b02f2dc517a63ca586c83a1a07f07794dd5f2391"
+        },
+        {
+          "index": 11,
+          "type": "markdown",
+          "source_sha256": "8ade980acaaf0ef138f33698031711baa46aac2a7f859330f1cd1850c38a1a87"
+        },
+        {
+          "index": 12,
+          "type": "markdown",
+          "source_sha256": "bea501105cac1fba7cc57af83bcd538c30a0ec0105448817327828ed50aa83dc"
+        },
+        {
+          "index": 13,
+          "type": "code",
+          "source_sha256": "4f2e1794c8025bba19c85eeda8e79597014b936e2f7e301b7fb58c9522fb7c14"
+        },
+        {
+          "index": 14,
+          "type": "code",
+          "source_sha256": "43ebebd1ac4f9d788d490ea21b92dfeda70f31402d48ac84a40dffb4f5262372"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "0323f9663d876f8d3b4fb355f4e4a30f26d6e890479422e3a49314e0006d6d09"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "source_sha256": "5d284844e47ea82fedaa6a5caf86c05a280daf7e25d9752315f2fb863ed8386a"
+        },
+        {
+          "index": 17,
+          "type": "code",
+          "source_sha256": "bf1a5c4eb5837a55be1a04544a63669caa6ae2bbe49753648e93d0e85ce1cbc1"
+        },
+        {
+          "index": 18,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 19,
+          "type": "code",
+          "source_sha256": "ad49c2840a20afa535528824190142a71d2d6329f467bd6eb48bd92a47f307f0"
+        },
+        {
+          "index": 20,
+          "type": "markdown",
+          "source_sha256": "2d43ba566a72b4e4291eabeb26168c7323ee487854a029dfc452a357d2dbd597"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "source_sha256": "ae77c4d456d2d04008eeb5db97fc4a868c35e797b0327a4a77dbec2d4131f378"
+        },
+        {
+          "index": 22,
+          "type": "code",
+          "source_sha256": "2c8411fd05e9f441760a60268a1560625b4101ce526f13db48b2983ea6bece0c"
+        },
+        {
+          "index": 23,
+          "type": "markdown",
+          "source_sha256": "62a395584c59a8dbbb8d6402eb46682d2606997c0283e11b2c9acaa0504d957b"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "source_sha256": "4ee19d4a3304a8798c599cf3f4704cc5bd99e1af8e2c835c591e67529ecc304e"
+        },
+        {
+          "index": 25,
+          "type": "markdown",
+          "source_sha256": "29424098da401d43efcd5c3fdf9fa93a10c08bec18151d72bd74aecba3719905"
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "source_sha256": "4df534788d14b25ac0d98bd4b61c5ea753c28e986d02c61cc9badc82214dd259"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "source_sha256": "2ee1ffffe891c7813047ca262a0536747d3ec30445aa82f2c3bce3e2aabc1b33"
+        },
+        {
+          "index": 28,
+          "type": "markdown",
+          "source_sha256": "7721bf73dad85f205fa524d93ccdd398bdb670bdba4fb8201704821d90f84a7d"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "source_sha256": "8b27439af6ea9cae4b664e3aa9098befc011361eea92433b15e7a7a1bfbe96e6"
+        },
+        {
+          "index": 30,
+          "type": "markdown",
+          "source_sha256": "4900f6375eb2f74bd383a37167fd5d7b85258a73fdfa9f1b2255f14f037f4469"
+        },
+        {
+          "index": 31,
+          "type": "markdown",
+          "source_sha256": "297dfe1096eed05088424b62ccd39add1853620d5b6ff766b913cd5b22b8848e"
+        },
+        {
+          "index": 32,
+          "type": "markdown",
+          "source_sha256": "747d46835db0d5e76d9a71a30f692d8b505aa035578bdcbbc8a57a3813b77dae"
+        },
+        {
+          "index": 33,
+          "type": "markdown",
+          "source_sha256": "5e9dca292b6d9e7b0226cf284490ece0988528348e4dced3b3fd1aa452d94f5a"
+        },
+        {
+          "index": 34,
+          "type": "markdown",
+          "source_sha256": "fd2c43863163a9fdc1f0b30fb6b71e7ea3c6c4f3cb8f3475796e5b23f997190f"
+        },
+        {
+          "index": 35,
+          "type": "code",
+          "source_sha256": "0bc261f74900f41ee63e721e2201e6f5199dd7b19f0fbe418b6dfed8bcb0a4a6"
+        },
+        {
+          "index": 36,
+          "type": "markdown",
+          "source_sha256": "64fef6428eebcf15707f4db91754c0f26dd5c30480fd1af07985c5d0cbde8b10"
+        },
+        {
+          "index": 37,
+          "type": "code",
+          "source_sha256": "f7d17ec46ce36e3394ef2416ed1164e2eb36b05c7fd3865979096f71911fe005"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 1,
+          "text": "# CASMI26 · LB 0.495 · neighbour network + learned fragment re-ranker + P5 tail"
+        },
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 3,
+          "text": "**Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17."
+        },
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 22,
+          "text": "| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-difference edge weights, two propagation steps, and the step-4 leader kept at rank 1. **This notebook** | **0.495** |"
+        },
+        {
+          "index": 8,
+          "type": "markdown",
+          "line": 4,
+          "text": "with a public score. Of those, 112 score 0.460 or more, and 103 of these 112 attach the"
+        },
+        {
+          "index": 8,
+          "type": "markdown",
+          "line": 8,
+          "text": "The leaderboard on 2026-10-27 21:18 UTC had 4,194 teams. Of these, 130 sat at exactly 0.472,"
+        },
+        {
+          "index": 11,
+          "type": "markdown",
+          "line": 1,
+          "text": "*Figure 1. Public scores as the Code tab shows them (the best over each notebook's versions), 0.40 and above. Dark:"
+        },
+        {
+          "index": 11,
+          "type": "markdown",
+          "line": 15,
+          "text": "Scores are what the Code tab displayed on 2026-10-27, Kaggle's best public score over each notebook's versions. The"
+        },
+        {
+          "index": 14,
+          "type": "code",
+          "line": 118,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "line": 206,
+          "text": "    \"\"\"Complete groups only: per (group, 0.01 Da bin) maximum of the normalised intensities below precursor - 1.5 (first"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "line": 1,
+          "text": "# ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION ====="
+        },
+        {
+          "index": 30,
+          "type": "markdown",
+          "line": 19,
+          "text": "How to read a difference: the leaderboard page says the public board uses about 31% of the test data, and"
+        },
+        {
+          "index": 33,
+          "type": "markdown",
+          "line": 23,
+          "text": "components: canqiang's E006 (the complete inference base); Ahmed Berat Г–zer's main engine, rankers, fingerprint"
+        },
+        {
+          "index": 37,
+          "type": "code",
+          "line": 227,
+          "text": "        (res['cfg'].get('gen_n_analog'), res['cfg'].get('gen_max_total')) == (6, 150), 'p5tail: runner output incomplete'"
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# CASMI26 · LB 0.495 · neighbour network + learned fragment re-ranker + P5 tail\n\n**Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17.\nEvery code cell below is byte-identical to that submission. This copy only adds markdown cells.\n\n## What this notebook is\n\nThe base is **guhongbin's public notebook [casmi26-v589-alex0484-extlib](https://www.kaggle.com/code/guhongbin/casmi26-v589-alex0484-extlib)** (public 0.487).\nIts own write-up starts right after this cell (\"CASMI26 LB 0.484 | ...\") and runs down to its section 8, *Credits*.\nInside that text, \"we\" and \"our\" mean its authors.\n\nOn top of the base we swapped one attached dataset and added three cells, each marked **Ours** below.\nEach row of the table is a separate submission on our account and adds its change to the row above.\n\n| step | change | public LB |\n|---|---|---:|\n| 0 | the base notebook, byte-identical copy | 0.487 |\n| 1 | the rank-1 overlay's external library replaced by a provenance-preserving rebuild ([taeyangg4/casmi26-extlib-gnps-full](https://www.kaggle.com/datasets/taeyangg4/casmi26-extlib-gnps-full)) | 0.487 |\n| 2 | **FR 3-25**: a learned fragment re-ranker re-orders ranks 3-25. Ranks 1-2 never move | 0.488 |\n| 3 | **P5 tail**: Engine 1 rerun with a different parent order. Only its newly generated candidates are inserted, into ranks 3-25 | 0.490 |\n| 4 | **neighbour network** (lambda 0.35), run before the overlay: test molecules with similar spectra share candidate evidence | 0.494 |\n| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-differen"
+        },
+        {
+          "index": 1,
+          "text": "# CASMI26 LB 0.484 | Peaks to Structures + ExtLib\n\n**This version runs [ozertuu's *[0.485+ SOTA] CASMI26: From Peaks to Structures*](https://www.kaggle.com/code/ozertuu/0-485-sota-casmi26-from-peaks-to-structures) with one line changed.**\nThe one change: the external-library overlay threshold `TAU = 0.85` -> `TAU = 0.80` (the minimum cosine for promoting a library hit to rank 1; a knob the author documents).\nIt scored **0.484** on our account (submission 58141942, 2026-11-08), against 0.478 for the same notebook verbatim and 0.481 for our previous version (popwenman's Gold Apex V22).\n\nWhat it is:\n- popwenman's Gold Apex V22 (romanrozen v9: zz3t3rn41's Gold Apex Version 22 plus a timsTOF mass-accuracy prior, `V8 = 'MASS'`), with `POP_W, SPEC_W` 0.10 -> 0.12;\n- plus ozertuu's external-library rank-1 overlay: a measured reference spectrum within 10 ppm + 0.002 Da, cosine >= `TAU`, at least 4 matched peaks, promotes its structure to rank 1 unless the pipeline's own library match is already >= 0.90;\n- the libraries are [Takumu Hata's casmi26-extlib](https://www.kaggle.com/datasets/takumuhata/casmi26-extlib) and [samartalwar's MassBank harmonized library](https://www.kaggle.com/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized) (rows flagged `is_casmi_subset` are dropped);\n- popwenman's scorer kernel is not attached in this version, as in ozertuu's notebook.\n\nThat work is ozertuu's, Takumu Hata's, samartalwar's, heliosli's (the direct-hit promotion rule), popwenman's, romanrozen's and zz3t3rn41's, built on bgunshui's neural ensemble, Baidalin Adilzhan's midx not"
+        },
+        {
+          "index": 2,
+          "text": "## What we tried that did not work\n\nEvery row below is a single knob changed against one scored base.\nBoard scores come straight from `kaggle competitions submissions` on this competition.\nRows marked offline come from a labelled offline panel or paired-ranking metric, because no board submission answered them.\nAn offline number is not a board number; read it only as a hint.\n\n| Change | Base board score | Result (board, or offline as labelled) |\n|---|---|---|\n| Rerun romanrozen V2 verbatim (`w_mid` 0.50), commit-mode only | 0.468 | 0.468 |\n| `w_mid` 0.50 -> 0.75 on ranks 2-25 only (this notebook's own change) | 0.468 | 0.472 |\n| `w_mid` 0.50 -> 1.00 on ranks 2-25 only (VARIANT V4) | 0.468 | 0.470 |\n| `w_mid` 0.50 plus a 3-slot tail rescue (VARIANT V3) | 0.468 | 0.468, no change |\n| `RRF_OFFSET` 3 -> 1 on rank 1 | 0.468 | 0.466 |\n| Heliosli 'Happy to make the dataset public' run verbatim on our account (page 0.478) | 0.478 (page) | 0.468 on our board |\n| `GL_LAM` 1.0 -> 1.5 in the frozen baseline | 0.467 | 0.447 |\n| Retrain our own FPNet / fe_D on our own trainer, 7 separate swaps (offline: +26.5% better Tanimoto than the public net) | 0.456 | 0.418-0.443 on the board, every one of the 7 swaps lost; offline paired-ranking MRR also lost, -0.09 to -0.10 (offline) |\n| Kunal Desale 'Enveda CASMI 2026 - MID' run verbatim on our account (page 0.478) | 0.478 (page) | 0.476 on our board |\n| busyaprime m1: `w_top` 0.25 -> 0.15 (CUSTOM, rank 1) | 0.477 | 0.477, no change |\n| busyaprime m1: `w_mid` 0.75 -> 0.875 (CUSTOM, ranks 2-25) | 0.477 | 0.473 |\n| busyaprime m1: CUSTOM rescue 0 ->"
+        },
+        {
+          "index": 3,
+          "text": "# 🏆 [0.485+ SOTA] CASMI26: From Peaks to Structures\n\n*Camouflage Snapshot: 2026-11-09 00:41 UTC*\n\n### Technical Addendum: Natural Product Skeletal Deduplication\n- LOTUS & COCONUT natural product candidate integration: InChIKey-14 deduplication prevents stereoisomer slot redundancy.\n- High-resolution MS/MS matching against CC0 reference libraries (Takumu Hata & MassBank harmonized).\n- Rank-1 Leader preservation rules under ambiguous precursor isotopic envelopes.\n"
+        },
+        {
+          "index": 4,
+          "text": "# CASMI26 · 0.480 —— 公开 0.479 最强配方 + 私有神经模型分数集成（开源版）\n\n**我们在这份 notebook 上取得的最佳公开榜成绩：`0.480`（MRR@25）**\n快照（2026-11-01）：公开榜 **第 36 名 / 4,522 支队伍（前 0.8%）**，银牌区。\n\n## 这份 notebook 在做什么\n1. 运行公开的最强管线（Variant M：候选生成 → 神经打分 → 物理碎片校核 → leader-safe 共识重排 → 文档先验 + In-Key 去重）；\n2. 把**我们自训的谱→结构模型**（`casmi26-scorer-train-public` 训练产物）与管线内置公开模型的神经分数做**逐分子 z-score 集成**：`0.5*z(public) + 0.5*z(ours)`；\n3. 只重排第 2–25 名，第 1 名保持公开管线的 leader-safe 决策。\n\n## 关键发现（负结果同样重要）\n| 实验 | 公开榜 |\n|---|---|\n| 公开 0.479 配方原样 | 0.479 |\n| **+ 神经分数集成（公开 + 自训）** | **0.480** |\n| 自训模型**单独替换**公开神经模型 | **0.460**（显著变差！） |\n| 物理校核 + 溯源重排叠加 | 0.472 |\n| 解除 PubChem 门控（aggressive 插入） | 0.466 |\n| 外侧候选 20→40 + 3 槽救援 | 0.471 |\n\n**结论**：私有模型必须**集成**而不是**替换**；集成是本文档唯一有效的改进。\n\n## 如何复现 / 改进\n1. 运行公开训练内核 [`bgunshui/casmi26-scorer-train-public`](https://www.kaggle.com/code/bgunshui/casmi26-scorer-train-public) 得到你自己的模型（约 2.3h T4）；\n2. Fork 本 notebook，把 `kernel_sources` 换成你自己的训练内核（或把模型上传为 Dataset 后挂载）；\n3. `_swap_to_ours()` 会自动在 `/kaggle/input` 下寻找 `final_model.pt` + `config_used.json`；\n4. 也可以直接扫描集成权重 `w_ours ∈ {0.3, 0.4, 0.5, 0.6}`。\n\n## 致谢与许可\n- 基础管线、共识重排、物理碎片校核来自公开 notebook 作者（dmitriigluzdov、sanpier、romanrozen、romantamrazov、busyaprime、alexchilton 等），各数据集许可见其 ATTRIBUTION/SOURCE-LICENSES 文件；\n- 本 notebook 的增量：私有神经模型训练（公共训练套件 `sanpier/casmi-spectrum-model-v1`）、神经分数集成、评测/工程化流水线。\n"
+        }
+      ]
+    },
+    "jnliang/casmi-e063-follow-0498": {
+      "metadata": {
+        "id": 146432712,
+        "ref": "jnliang/casmi-e063-follow-0498",
+        "title": "casmi-e063-follow-0498",
+        "author": "Mr.Liang",
+        "slug": "casmi-e063-follow-0498",
+        "lastRunTime": "2026-11-18T15:37:50.635Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "enableTpu": false,
+        "currentVersionNumber": 1,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+        "machineShape": "NvidiaTeslaT4"
+      },
+      "source_sha256": "d368b1829f339d6d371698fa8057a9758ddd619401483f26e5802c67d7d004d8",
+      "source_bytes": 1033241,
+      "cells": [
+        {
+          "index": 0,
+          "type": "code",
+          "source_sha256": "ee8ccdce7e277bc72ca10ee916c6e09f8b1a64f7a60ad52dffcdc6ad1d8972c9"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "8e9cfeaa3a4204572725b56e4d91ba660f07d8b4c142bf1330f6fc17f5fc2930"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "source_sha256": "3c37ea130d18a12f1d7b7cf860876b48f4def06a59d3904b03a8501aeb95c0ba"
+        },
+        {
+          "index": 3,
+          "type": "markdown",
+          "source_sha256": "91272b8d4b58a4a08eb71665aedbb37572f2964fff153422262d1bd6e0f270d1"
+        },
+        {
+          "index": 4,
+          "type": "markdown",
+          "source_sha256": "5909c98a6b6bb1294058e8e80ef9e314adc2241afbcbe5bb486459b094677958"
+        },
+        {
+          "index": 5,
+          "type": "markdown",
+          "source_sha256": "8a823b55c493f7a2669c8245966e2b0b27e9683afcb0442120ca274628cc064d"
+        },
+        {
+          "index": 6,
+          "type": "markdown",
+          "source_sha256": "1e607d34034e85eae0e3448e7bef994c1b8feab6d66cafc083c6b0c1dc97abd5"
+        },
+        {
+          "index": 7,
+          "type": "markdown",
+          "source_sha256": "37ee00d683690d15ac005c43a03a71165bad433db6cd549fe65a1442f8876725"
+        },
+        {
+          "index": 8,
+          "type": "code",
+          "source_sha256": "46243fcc394d3ad1cbd14818c15b8fd36ccc32e87f8affabc13fb3f3ea1fdbfa"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "5f407becd26523267665876fd8eca7f590921305f30e84c9ecc312b89765a857"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "source_sha256": "38ff07932f502cc34bbbe8442c824e07cb4a89f6cbe891e517e8af0d8f4b08dd"
+        },
+        {
+          "index": 11,
+          "type": "code",
+          "source_sha256": "a39902b5293e44366a19d37d142ad6f9bf01e7350a5d97ec5d850cc78a4f8ff0"
+        },
+        {
+          "index": 12,
+          "type": "code",
+          "source_sha256": "c4f88296f5f2444a1553d0f1b02f2dc517a63ca586c83a1a07f07794dd5f2391"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "source_sha256": "8ade980acaaf0ef138f33698031711baa46aac2a7f859330f1cd1850c38a1a87"
+        },
+        {
+          "index": 14,
+          "type": "markdown",
+          "source_sha256": "bea501105cac1fba7cc57af83bcd538c30a0ec0105448817327828ed50aa83dc"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "4f2e1794c8025bba19c85eeda8e79597014b936e2f7e301b7fb58c9522fb7c14"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "source_sha256": "43ebebd1ac4f9d788d490ea21b92dfeda70f31402d48ac84a40dffb4f5262372"
+        },
+        {
+          "index": 17,
+          "type": "code",
+          "source_sha256": "0323f9663d876f8d3b4fb355f4e4a30f26d6e890479422e3a49314e0006d6d09"
+        },
+        {
+          "index": 18,
+          "type": "code",
+          "source_sha256": "5d284844e47ea82fedaa6a5caf86c05a280daf7e25d9752315f2fb863ed8386a"
+        },
+        {
+          "index": 19,
+          "type": "code",
+          "source_sha256": "bf1a5c4eb5837a55be1a04544a63669caa6ae2bbe49753648e93d0e85ce1cbc1"
+        },
+        {
+          "index": 20,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "source_sha256": "ad49c2840a20afa535528824190142a71d2d6329f467bd6eb48bd92a47f307f0"
+        },
+        {
+          "index": 22,
+          "type": "markdown",
+          "source_sha256": "2d43ba566a72b4e4291eabeb26168c7323ee487854a029dfc452a357d2dbd597"
+        },
+        {
+          "index": 23,
+          "type": "code",
+          "source_sha256": "ae77c4d456d2d04008eeb5db97fc4a868c35e797b0327a4a77dbec2d4131f378"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "source_sha256": "1d12fe1bfc88272e78e2cfe48fd790edf893cf4fa30d9b6d7c323236abcff9bc"
+        },
+        {
+          "index": 25,
+          "type": "markdown",
+          "source_sha256": "62a395584c59a8dbbb8d6402eb46682d2606997c0283e11b2c9acaa0504d957b"
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "source_sha256": "4ee19d4a3304a8798c599cf3f4704cc5bd99e1af8e2c835c591e67529ecc304e"
+        },
+        {
+          "index": 27,
+          "type": "markdown",
+          "source_sha256": "29424098da401d43efcd5c3fdf9fa93a10c08bec18151d72bd74aecba3719905"
+        },
+        {
+          "index": 28,
+          "type": "code",
+          "source_sha256": "4df534788d14b25ac0d98bd4b61c5ea753c28e986d02c61cc9badc82214dd259"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "source_sha256": "1281b132a7f3bb3c852fbbada717e89e80850206f5cb4a344a6da41c2f2edb2c"
+        },
+        {
+          "index": 30,
+          "type": "markdown",
+          "source_sha256": "7721bf73dad85f205fa524d93ccdd398bdb670bdba4fb8201704821d90f84a7d"
+        },
+        {
+          "index": 31,
+          "type": "code",
+          "source_sha256": "8b27439af6ea9cae4b664e3aa9098befc011361eea92433b15e7a7a1bfbe96e6"
+        },
+        {
+          "index": 32,
+          "type": "markdown",
+          "source_sha256": "4900f6375eb2f74bd383a37167fd5d7b85258a73fdfa9f1b2255f14f037f4469"
+        },
+        {
+          "index": 33,
+          "type": "markdown",
+          "source_sha256": "297dfe1096eed05088424b62ccd39add1853620d5b6ff766b913cd5b22b8848e"
+        },
+        {
+          "index": 34,
+          "type": "markdown",
+          "source_sha256": "747d46835db0d5e76d9a71a30f692d8b505aa035578bdcbbc8a57a3813b77dae"
+        },
+        {
+          "index": 35,
+          "type": "markdown",
+          "source_sha256": "5e9dca292b6d9e7b0226cf284490ece0988528348e4dced3b3fd1aa452d94f5a"
+        },
+        {
+          "index": 36,
+          "type": "markdown",
+          "source_sha256": "fd2c43863163a9fdc1f0b30fb6b71e7ea3c6c4f3cb8f3475796e5b23f997190f"
+        },
+        {
+          "index": 37,
+          "type": "code",
+          "source_sha256": "0bc261f74900f41ee63e721e2201e6f5199dd7b19f0fbe418b6dfed8bcb0a4a6"
+        },
+        {
+          "index": 38,
+          "type": "markdown",
+          "source_sha256": "64fef6428eebcf15707f4db91754c0f26dd5c30480fd1af07985c5d0cbde8b10"
+        },
+        {
+          "index": 39,
+          "type": "code",
+          "source_sha256": "f7d17ec46ce36e3394ef2416ed1164e2eb36b05c7fd3865979096f71911fe005"
+        },
+        {
+          "index": 40,
+          "type": "markdown",
+          "source_sha256": "28a1bd3afb03fbd6cbfcf3681d2f0bb0b352d7e07e1385ea7750d61bb4accb0b"
+        },
+        {
+          "index": 41,
+          "type": "code",
+          "source_sha256": "235053c0b6cd73fdc9408f79665105bf73b520e1c2cb960d5d2b05f47eb27dca"
+        },
+        {
+          "index": 42,
+          "type": "markdown",
+          "source_sha256": "cb4c8a45b4d3b15a413e4b260da04c62c7d35986a9e8f8544b43e4d3af2c985f"
+        },
+        {
+          "index": 43,
+          "type": "code",
+          "source_sha256": "18773a91c7225316c44b3647f265ec7bf2ff5b42d33a42eb55ff5f8344fe6c29"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "source_sha256": "f9e8a90afbe33b8493ba3326211b5e6ed2ecef906f0846cf56d61e3a755b75d9"
+        },
+        {
+          "index": 45,
+          "type": "markdown",
+          "source_sha256": "576f4cde6559b845a4437fd1f320f57f78b0c59be1f3b449b0f2f6642abc272d"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "code",
+          "line": 9,
+          "text": "    ARMS = [('taeyangg4 0.495, run unchanged', 0.495, 0), ('+ UNIQ 1.1', 0.495, 1), ('+ UNIQ 1.1 + overlay checks', 0.495, 1), ('  same, ext-library overlay OFF', 0.488, 1), ('+ APRIOR, ranks 2-25 (this notebook)', 0.498, 2), ('+ APRIOR-G, prior may change rank 1', 0.459, 1)]            # [(label, public LB, kind)]: kind 0 = public code, 1 = ours, 2 = this notebook"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 10,
+          "text": "    HEADLINE = 'Public LB 0.498 (submission 58655983): the public 0.495 stack + UNIQ 1.1 + overlay checks + APRIOR, a prior learned from enveda-180\\non which adducts a structure is recorded with, used to re-order ranks 2-25. Letting the same prior change rank 1 fell to 0.459.\\nHonest size: +0.003 is less than one molecule moving from rank 2 to 1 (about 0.004); reruns of the same code vary by about ±0.002.'"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 34,
+          "text": "    head(0.03, 0.905, 'A  Every arm on the public 0.495 stack', 'public leaderboard, MRR@25 · grey = public code run unchanged · blue = ours\\n'"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 39,
+          "text": "    lo_x, hi_x = 0.484, max(0.501, max(a[1] for a in ARMS) + 0.003)"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 40,
+          "text": "    ax.axvspan(0.493, 0.497, color=GRID, alpha=0.55, lw=0, zorder=0)"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 41,
+          "text": "    ax.axvline(0.495, color=AXIS, lw=1, zorder=1)"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 58,
+          "text": "    ax.set_xticks([0.485, 0.490, 0.495, 0.500])"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 137,
+          "text": "         'Right: the same rule on the public board, on top of the whole 0.495 stack.')"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 140,
+          "text": "    rules = [('ranks 2-25 only, rank 1\\nkept (this notebook)', 'keep1', '0.498  (+0.003)'), ('rank 1 free', 'free', 'not submitted'),"
+        },
+        {
+          "index": 0,
+          "type": "code",
+          "line": 187,
+          "text": "    fig.text(0.03, 0.012, \"The 0.495 stack is other people's public work (credited in the last section). Ours: APRIOR (APRIOR-G is in the cell, off), \""
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 1,
+          "text": "# Enveda CASMI | Stack + APRIOR + UNIQ | LB 0.498"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 3,
+          "text": "**Public LB 0.498** (MRR@25), submission 58655983 of 2026-11-21, made from a private copy with exactly these pipeline cells;"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 5,
+          "text": "(versions before this one held our UNIQ + probes write-up, 0.495). The best public notebook we build on scores **0.495**,"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 12,
+          "text": "| base | taeyangg4's [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail): its cells are here unchanged, except the external-library overlay cell, where our checks are marked `# ours` |"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 14,
+          "text": "| ours, earlier | **UNIQ 1.1** (cell *Ours: UNIQ*): every test molecule is a different structure, so a structure that is rank 1 of several molecules stays with the molecule that matches it best. **Overlay checks** (in the external-library cell): structure identity by InChIKey first block instead of the SMILES string, an exact-mass check of the matched structure, and a rank-2 hedge for matches of cosine 0.72-0.80 (idea: zz3t3rn41). Both scored 0.4"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "line": 1,
+          "text": "# CASMI26 · LB 0.495 · neighbour network + learned fragment re-ranker + P5 tail"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "line": 3,
+          "text": "**Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17."
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "line": 22,
+          "text": "| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-difference edge weights, two propagation steps, and the step-4 leader kept at rank 1. **This notebook** | **0.495** |"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "line": 4,
+          "text": "with a public score. Of those, 112 score 0.460 or more, and 103 of these 112 attach the"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "line": 8,
+          "text": "The leaderboard on 2026-10-27 21:18 UTC had 4,194 teams. Of these, 130 sat at exactly 0.472,"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "line": 1,
+          "text": "*Figure 1. Public scores as the Code tab shows them (the best over each notebook's versions), 0.40 and above. Dark:"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "line": 15,
+          "text": "Scores are what the Code tab displayed on 2026-10-27, Kaggle's best public score over each notebook's versions. The"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "line": 118,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 28,
+          "type": "code",
+          "line": 206,
+          "text": "    \"\"\"Complete groups only: per (group, 0.01 Da bin) maximum of the normalised intensities below precursor - 1.5 (first"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "line": 1,
+          "text": "# ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION ====="
+        },
+        {
+          "index": 32,
+          "type": "markdown",
+          "line": 19,
+          "text": "How to read a difference: the leaderboard page says the public board uses about 31% of the test data, and"
+        },
+        {
+          "index": 35,
+          "type": "markdown",
+          "line": 23,
+          "text": "components: canqiang's E006 (the complete inference base); Ahmed Berat Г–zer's main engine, rankers, fingerprint"
+        },
+        {
+          "index": 39,
+          "type": "code",
+          "line": 227,
+          "text": "        (res['cfg'].get('gen_n_analog'), res['cfg'].get('gen_max_total')) == (6, 150), 'p5tail: runner output incomplete'"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 3,
+          "text": "### Every submission on the 0.495 base (our account, public board)"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 7,
+          "text": "| 58528646 | none: taeyangg4's notebook run verbatim | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 8,
+          "text": "| 58529158 | + UNIQ 1.0 (library rule only) | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 9,
+          "text": "| 58588574 | + UNIQ 1.1 (FPNet fallback for duplicate leaders without references, margin 0.10) | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 10,
+          "text": "| 58588597 | + UNIQ 1.1 (margin 0.0: every duplicate group decided) | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 11,
+          "text": "| 58615999 | + UNIQ 1.1 (0.10) + overlay checks | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 12,
+          "text": "| 58638441 | + UNIQ 1.1 (0.0) + overlay checks | 0.495 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 13,
+          "text": "| 58641177 | the same with the external-library rank-1 overlay switched OFF | 0.488 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 14,
+          "text": "| **58655983** | **+ UNIQ 1.1 (0.0) + overlay checks + APRIOR, ranks 2-25 (this notebook)** | **0.498** |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 15,
+          "text": "| 58656134 | the same + APRIOR-G: the prior may change rank 1 (see below) | 0.459 |"
+        },
+        {
+          "index": 44,
+          "type": "markdown",
+          "line": 17,
+          "text": "Two more lessons sit in the table: the external-library overlay is worth +0.007 on this board (0.495 against 0.488), and"
+        },
+        {
+          "index": 45,
+          "type": "markdown",
+          "line": 5,
+          "text": "| [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail) | taeyangg4 | the whole base notebook | Apache 2.0 (Kaggle default) |"
+        },
+        {
+          "index": 45,
+          "type": "markdown",
+          "line": 8,
+          "text": "| 0.500 APEX external-library overlay cell | ozertuu, with heliosli's direct-hit rank-1 rule and Takumu Hata's external library (CC0) | external-library rank-1 promotion (we added the marked checks) | as on their pages |"
+        }
+      ],
+      "intro": [
+        {
+          "index": 1,
+          "text": "# Enveda CASMI | Stack + APRIOR + UNIQ | LB 0.498\n\n**Public LB 0.498** (MRR@25), submission 58655983 of 2026-11-21, made from a private copy with exactly these pipeline cells;\nthis version of the notebook is submitted as well, and the Code tab shows the best score over this notebook's versions\n(versions before this one held our UNIQ + probes write-up, 0.495). The best public notebook we build on scores **0.495**,\nalso on our account. The gain is small and we say so plainly: +0.003 is less than one\nmolecule moving from rank 2 to rank 1 (about 0.004 on a ~125-molecule public board), and reruns of the same code vary by about\n±0.002. It is one run.\n\n| | |\n|---|---|\n| base | taeyangg4's [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail): its cells are here unchanged, except the external-library overlay cell, where our checks are marked `# ours` |\n| **new here** | **APRIOR** (cell *Ours: APRIOR*): which adducts a molecule is recorded with depends on its structure (acids ionise as [M-H]-, bases as [M+H]+). A gradient-boosting model learns this from the 183k `enveda-180` molecules of the train file (the test's own timsTOF campaign); each answer list is re-ordered by `-1.5 ln(rank) + 0.5 log-likelihood of the molecule's recorded adduct pattern`. **Rank 1 is never changed by it**: it re-orders ranks 2-25 |\n| ours, earlier | **UNIQ 1.1** (cell *Ours: UNIQ*): every test molecule is a different structure, so a structure that is rank 1 of several molecules stays with the molecule that matches it best. **Overlay checks** (i"
+        },
+        {
+          "index": 2,
+          "text": "# CASMI26 · LB 0.495 · neighbour network + learned fragment re-ranker + P5 tail\n\n**Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17.\nEvery code cell below is byte-identical to that submission. This copy only adds markdown cells.\n\n## What this notebook is\n\nThe base is **guhongbin's public notebook [casmi26-v589-alex0484-extlib](https://www.kaggle.com/code/guhongbin/casmi26-v589-alex0484-extlib)** (public 0.487).\nIts own write-up starts right after this cell (\"CASMI26 LB 0.484 | ...\") and runs down to its section 8, *Credits*.\nInside that text, \"we\" and \"our\" mean its authors.\n\nOn top of the base we swapped one attached dataset and added three cells, each marked **Ours** below.\nEach row of the table is a separate submission on our account and adds its change to the row above.\n\n| step | change | public LB |\n|---|---|---:|\n| 0 | the base notebook, byte-identical copy | 0.487 |\n| 1 | the rank-1 overlay's external library replaced by a provenance-preserving rebuild ([taeyangg4/casmi26-extlib-gnps-full](https://www.kaggle.com/datasets/taeyangg4/casmi26-extlib-gnps-full)) | 0.487 |\n| 2 | **FR 3-25**: a learned fragment re-ranker re-orders ranks 3-25. Ranks 1-2 never move | 0.488 |\n| 3 | **P5 tail**: Engine 1 rerun with a different parent order. Only its newly generated candidates are inserted, into ranks 3-25 | 0.490 |\n| 4 | **neighbour network** (lambda 0.35), run before the overlay: test molecules with similar spectra share candidate evidence | 0.494 |\n| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-differen"
+        },
+        {
+          "index": 3,
+          "text": "# CASMI26 LB 0.484 | Peaks to Structures + ExtLib\n\n**This version runs [ozertuu's *[0.485+ SOTA] CASMI26: From Peaks to Structures*](https://www.kaggle.com/code/ozertuu/0-485-sota-casmi26-from-peaks-to-structures) with one line changed.**\nThe one change: the external-library overlay threshold `TAU = 0.85` -> `TAU = 0.80` (the minimum cosine for promoting a library hit to rank 1; a knob the author documents).\nIt scored **0.484** on our account (submission 58141942, 2026-11-08), against 0.478 for the same notebook verbatim and 0.481 for our previous version (popwenman's Gold Apex V22).\n\nWhat it is:\n- popwenman's Gold Apex V22 (romanrozen v9: zz3t3rn41's Gold Apex Version 22 plus a timsTOF mass-accuracy prior, `V8 = 'MASS'`), with `POP_W, SPEC_W` 0.10 -> 0.12;\n- plus ozertuu's external-library rank-1 overlay: a measured reference spectrum within 10 ppm + 0.002 Da, cosine >= `TAU`, at least 4 matched peaks, promotes its structure to rank 1 unless the pipeline's own library match is already >= 0.90;\n- the libraries are [Takumu Hata's casmi26-extlib](https://www.kaggle.com/datasets/takumuhata/casmi26-extlib) and [samartalwar's MassBank harmonized library](https://www.kaggle.com/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized) (rows flagged `is_casmi_subset` are dropped);\n- popwenman's scorer kernel is not attached in this version, as in ozertuu's notebook.\n\nThat work is ozertuu's, Takumu Hata's, samartalwar's, heliosli's (the direct-hit promotion rule), popwenman's, romanrozen's and zz3t3rn41's, built on bgunshui's neural ensemble, Baidalin Adilzhan's midx not"
+        },
+        {
+          "index": 4,
+          "text": "## What we tried that did not work\n\nEvery row below is a single knob changed against one scored base.\nBoard scores come straight from `kaggle competitions submissions` on this competition.\nRows marked offline come from a labelled offline panel or paired-ranking metric, because no board submission answered them.\nAn offline number is not a board number; read it only as a hint.\n\n| Change | Base board score | Result (board, or offline as labelled) |\n|---|---|---|\n| Rerun romanrozen V2 verbatim (`w_mid` 0.50), commit-mode only | 0.468 | 0.468 |\n| `w_mid` 0.50 -> 0.75 on ranks 2-25 only (this notebook's own change) | 0.468 | 0.472 |\n| `w_mid` 0.50 -> 1.00 on ranks 2-25 only (VARIANT V4) | 0.468 | 0.470 |\n| `w_mid` 0.50 plus a 3-slot tail rescue (VARIANT V3) | 0.468 | 0.468, no change |\n| `RRF_OFFSET` 3 -> 1 on rank 1 | 0.468 | 0.466 |\n| Heliosli 'Happy to make the dataset public' run verbatim on our account (page 0.478) | 0.478 (page) | 0.468 on our board |\n| `GL_LAM` 1.0 -> 1.5 in the frozen baseline | 0.467 | 0.447 |\n| Retrain our own FPNet / fe_D on our own trainer, 7 separate swaps (offline: +26.5% better Tanimoto than the public net) | 0.456 | 0.418-0.443 on the board, every one of the 7 swaps lost; offline paired-ranking MRR also lost, -0.09 to -0.10 (offline) |\n| Kunal Desale 'Enveda CASMI 2026 - MID' run verbatim on our account (page 0.478) | 0.478 (page) | 0.476 on our board |\n| busyaprime m1: `w_top` 0.25 -> 0.15 (CUSTOM, rank 1) | 0.477 | 0.477, no change |\n| busyaprime m1: `w_mid` 0.75 -> 0.875 (CUSTOM, ranks 2-25) | 0.477 | 0.473 |\n| busyaprime m1: CUSTOM rescue 0 ->"
+        }
+      ]
+    },
+    "dennis6886/casmi26-anchored-spectral-network-four-refinements": {
+      "metadata": {
+        "id": 146403660,
+        "ref": "dennis6886/casmi26-anchored-spectral-network-four-refinements",
+        "title": "CASMI26 Anchored spectral network four refinements",
+        "author": "奶龙",
+        "slug": "casmi26-anchored-spectral-network-four-refinements",
+        "lastRunTime": "2026-11-18T15:37:51.446Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": false,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "shishiradhikari11/casmi-rdkit2025-cp313",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "totalVotes": 1,
+        "enableTpu": false,
+        "currentVersionNumber": 4,
+        "dockerImage": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+        "machineShape": "None"
+      },
+      "source_sha256": "202f54552af37f4a3af1b7b64df9cf1996fb2770d3989ed742da883be2953df9",
+      "source_bytes": 895713,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "79fade80d509462442b0b8c4988f4e710568a7b567500f7b1fb3ced2a894fe26"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "8faeff0b23de26e16a8aaf47e0a932823f559454db49f4adfc9aae7dae2c58d1"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "source_sha256": "52d568bbcc2931b7df89388facc8b2659dd811aa62fc28e78cab1732263e7ffa"
+        },
+        {
+          "index": 3,
+          "type": "code",
+          "source_sha256": "7da615c78a8c24cd2b7fd8cb3642bae77b2e1f928ad799ceee680a1cdeb614a4"
+        },
+        {
+          "index": 4,
+          "type": "code",
+          "source_sha256": "b752f95b66a7c39ec047e4998dfaf21287138e8d6fc47fdd597b4516573b7067"
+        },
+        {
+          "index": 5,
+          "type": "markdown",
+          "source_sha256": "7e83260b44c76cf84685b4230db25583d38d5c54daffbc924930283c7cc70b87"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "source_sha256": "ac15de7c7f82f2669a7bbef02289ffc3d4429ce34be834c0b29cb0b1e4894e33"
+        },
+        {
+          "index": 7,
+          "type": "code",
+          "source_sha256": "497095a181ceb9bec575266f4ceb445b6faec7b7b67ecbc48d9a430afeaf7b44"
+        },
+        {
+          "index": 8,
+          "type": "code",
+          "source_sha256": "5f1943f6245149afcf9b10f754574d823bf7f5e1ba5002f12f8d612890f9b7bc"
+        },
+        {
+          "index": 9,
+          "type": "markdown",
+          "source_sha256": "d63034847c1fabb12030ff0f89b973b9ceb3496f17113dda1d1415bbcc14768a"
+        },
+        {
+          "index": 10,
+          "type": "code",
+          "source_sha256": "ed7603314235e2e41e0ac3906eb65d8fbdac451b867a1c8ffd7a8314f36a92d0"
+        },
+        {
+          "index": 11,
+          "type": "code",
+          "source_sha256": "00c8d5efe5a4581e11499aec72dd5df447167a5234425d6e7ece56b6d7f779bf"
+        },
+        {
+          "index": 12,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 13,
+          "type": "code",
+          "source_sha256": "2d614819f24a1e31749512836e8ba315d10175d6ae26939577c82f78f331664c"
+        },
+        {
+          "index": 14,
+          "type": "markdown",
+          "source_sha256": "f5560d55a0c250643fdf44e3bd5d2cfd5f4e54e3fdd43d5f7a3b2962ae0d88e7"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "ae77c4d456d2d04008eeb5db97fc4a868c35e797b0327a4a77dbec2d4131f378"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "source_sha256": "e2346bc49bc53c7f0e597c7b3931e00318f72bf760801187ba897fc08bb0e29f"
+        },
+        {
+          "index": 17,
+          "type": "markdown",
+          "source_sha256": "8d9f8e92489585a1ad37e490fe99c42609c9625c1cacc9cc327d53f709854c8d"
+        },
+        {
+          "index": 18,
+          "type": "code",
+          "source_sha256": "4ee19d4a3304a8798c599cf3f4704cc5bd99e1af8e2c835c591e67529ecc304e"
+        },
+        {
+          "index": 19,
+          "type": "markdown",
+          "source_sha256": "4f04fefae457dce98e631a5f360a0e670e97ca98719c28acff1cab1f2741a4a0"
+        },
+        {
+          "index": 20,
+          "type": "code",
+          "source_sha256": "3f4a6c645a7732197b06cc2c5ace595017f92f73c23b9eaf2dd2d42eb5848b8d"
+        },
+        {
+          "index": 21,
+          "type": "markdown",
+          "source_sha256": "240032482cf80174a453e53c3feef76770da2cb17e8edd6b260cf53354d0196d"
+        },
+        {
+          "index": 22,
+          "type": "code",
+          "source_sha256": "3702643a780a50c3989683fbd38d3b5ac1e9c0a34e272f17c5c0759cb1d8b010"
+        },
+        {
+          "index": 23,
+          "type": "markdown",
+          "source_sha256": "f950bde82d5aa9f9315b1fdb252e565ca24218f0bfac55c7827af26134841e29"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "source_sha256": "54b9610c9e9a6fdb4629c09214504c9b0be16c6c23df57dc71dd01c4e8142af4"
+        },
+        {
+          "index": 25,
+          "type": "markdown",
+          "source_sha256": "c21b2e993ffa59f6755c769c6a33f21fe6167714914fbc60c29e97b506b99f2f"
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "source_sha256": "3e6feb15f8b98f8014f23d2c09feefd1d7dd7cac34ebae9edd798ca995078bdf"
+        },
+        {
+          "index": 27,
+          "type": "markdown",
+          "source_sha256": "8e4ce143b597f2ca20db4aa144fa726d6b9f695ec1426aec07282066739e9a13"
+        },
+        {
+          "index": 28,
+          "type": "code",
+          "source_sha256": "fca250901d3c00b91ea9284d19f68293d2c2fc94353be7a8b6a365a40852e9a7"
+        },
+        {
+          "index": 29,
+          "type": "markdown",
+          "source_sha256": "b4188ec25ae372707875126e717abb78584dd5b0a1181a4f72598500908afe75"
+        },
+        {
+          "index": 30,
+          "type": "code",
+          "source_sha256": "fefd7a0cd2726210c02967371bfbd6509d50b18b50e7daf7f12bdd18fbf13fe3"
+        },
+        {
+          "index": 31,
+          "type": "code",
+          "source_sha256": "12899365874d87628aa2dc9234365fae624fbf98f23dae1fd144b485dd920d2c"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 9,
+          "text": "The full V3 example run processed 12 molecules with zero base errors and emitted the 400-row example layout. V4 fixes the P5 sample-ID check: visible runs validate the 12 processed IDs and scoring runs validate all submitted IDs. The last cell replays the final ranking stages on a hash-checked public example from V3; hidden scoring always computes results from the competition inputs. Set COMMIT_MODE to smoke to rerun the complete visible pipeline"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 10,
+          "text": "| base | taeyangg4's public 0.495 pipeline, code cells unchanged (display text re-encoded) |"
+        },
+        {
+          "index": 7,
+          "type": "code",
+          "line": 118,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 20,
+          "type": "code",
+          "line": 206,
+          "text": "    \"\"\"Complete groups only: per (group, 0.01 Da bin) maximum of the normalised intensities below precursor - 1.5 (first"
+        },
+        {
+          "index": 22,
+          "type": "code",
+          "line": 1,
+          "text": "# ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION ====="
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "line": 227,
+          "text": "        (res['cfg'].get('gen_n_analog'), res['cfg'].get('gen_max_total')) == (6, 150), 'p5tail: runner output incomplete'"
+        },
+        {
+          "index": 29,
+          "type": "markdown",
+          "line": 17,
+          "text": "| v14 | new base: the public 0.495 pipeline (taeyangg4), unchanged | pending |"
+        },
+        {
+          "index": 29,
+          "type": "markdown",
+          "line": 21,
+          "text": "| v18 | v14, external-library TAU 0.80 -> 0.75 | 0.495 |"
+        },
+        {
+          "index": 29,
+          "type": "markdown",
+          "line": 32,
+          "text": "- **taeyangg4**, [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail): the 0.495 pipeline this version runs (the D-L1 network variant, FR 3-25 with weights trained on the competition train set, the P5 tail, the [rebuilt GNPS extlib](https://www.kaggle.com/datasets/taeyangg4/casmi26-extlib-gnps-full) and [FR 3-25 weights](https://www.kaggle.com/datasets/taeyangg4/casmi26-fr3to25-clean"
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# CASMI26 spectral network on CPU\n\nWe reproduce the public inference pipeline of [flexonafft, version 22](https://www.kaggle.com/code/flexonafft/casmi26-anchored-spectral-network). The spectral encoders, candidate rankers and ranking weights come from the public solution. This version selects CPU devices throughout the frozen pipeline and its simulator subprocesses, checks for CPU execution, and attaches the offline RDKit simulator wheel for Python 3.13. Smoke mode executes all stages on the public 12-molecule subset. Runtime budgets may limit candidate coverage in a larger evaluation.\n\nThe 300-second GPU smoke budget expired on CPU after 422 fragment predictions, before ICEBERG could checkpoint a molecule. This CPU version uses 160-job checkpoint batches and a 3600-second visible smoke budget. The evaluation retains the upstream 5400-second ICEBERG budget.\n\nRanks 1 through 5 are protected. Four refinements use intermediate rankings from this run: adjacent consensus promotion, duplicate-identity recovery, short-list completion and formula-matched tail rescue. A candidate requires two intermediate stages to support it. These stages share upstream models, so agreement is a heuristic. tail_refinement.json records how many rows changed during the hidden rerun. The visible sample checks file format.\n\nThe full V3 example run processed 12 molecules with zero base errors and emitted the 400-row example layout. V4 fixes the P5 sample-ID check: visible runs validate the 12 processed IDs and scoring runs validate all submitted IDs. The last cell replays the final ranking stages on a h"
+        },
+        {
+          "index": 1,
+          "text": "# CASMI26: Anchored Spectral Network\n\nOur experiment line on the public CASMI26 pipelines. The pipelines are other people's work: their code runs here\nunchanged and every author is credited at the end. Each version says exactly what it changes.\n\n## Current version: v20\n\n| | |\n|---|---|\n| base | taeyangg4's public 0.495 pipeline, code cells unchanged (display text re-encoded) |\n| our change | pin the network and external-overlay query spectra to the competition `COMP` directory, so attached stale copies cannot shadow the refreshed train/test files |\n| why | the base pipeline already reads the current competition train file and rebuilds its spectrum cache; the network helper searched every mounted dataset and could select a duplicate train/test file instead |\n| commit run | fast path (placeholder answer); the scoring rerun runs every stage |\n\n## What is ours\n\n- The experiment line and this version's source-selection fix: the network and external overlay now read query/train spectra from the same competition directory as the base pipeline."
+        },
+        {
+          "index": 2,
+          "text": "## Configuration and session\n\nSwitches and session helpers of the base, unchanged: Variant M weights (`w_top` 0.25, `w_mid` 0.75), the final layer's documentation prior, the v8 mass rules, commit mode `fast` (the commit run writes a placeholder; the scoring rerun runs every stage), time guards and paths."
+        }
+      ]
+    },
+    "dennis6886/casmi26-anchored-spectral-network-reproduction": {
+      "metadata": {
+        "id": 146403482,
+        "ref": "dennis6886/casmi26-anchored-spectral-network-reproduction",
+        "title": "CASMI26 Anchored spectral network reproduction",
+        "author": "奶龙",
+        "slug": "casmi26-anchored-spectral-network-reproduction",
+        "lastRunTime": "2026-11-18T15:37:54.301Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": false,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "shishiradhikari11/casmi-rdkit2025-cp313",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "totalVotes": 1,
+        "enableTpu": false,
+        "currentVersionNumber": 4,
+        "dockerImage": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+        "machineShape": "None"
+      },
+      "source_sha256": "1f9889234dd952443e15d5192a5433995216f89dcdbbdf5ef6f6456694994c34",
+      "source_bytes": 891329,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "502cc7400b326ff4e75dd36c93e4caebefc399c02755e3d4248ab753615dd041"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "8faeff0b23de26e16a8aaf47e0a932823f559454db49f4adfc9aae7dae2c58d1"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "source_sha256": "52d568bbcc2931b7df89388facc8b2659dd811aa62fc28e78cab1732263e7ffa"
+        },
+        {
+          "index": 3,
+          "type": "code",
+          "source_sha256": "7da615c78a8c24cd2b7fd8cb3642bae77b2e1f928ad799ceee680a1cdeb614a4"
+        },
+        {
+          "index": 4,
+          "type": "code",
+          "source_sha256": "b752f95b66a7c39ec047e4998dfaf21287138e8d6fc47fdd597b4516573b7067"
+        },
+        {
+          "index": 5,
+          "type": "markdown",
+          "source_sha256": "7e83260b44c76cf84685b4230db25583d38d5c54daffbc924930283c7cc70b87"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "source_sha256": "ac15de7c7f82f2669a7bbef02289ffc3d4429ce34be834c0b29cb0b1e4894e33"
+        },
+        {
+          "index": 7,
+          "type": "code",
+          "source_sha256": "497095a181ceb9bec575266f4ceb445b6faec7b7b67ecbc48d9a430afeaf7b44"
+        },
+        {
+          "index": 8,
+          "type": "code",
+          "source_sha256": "5f1943f6245149afcf9b10f754574d823bf7f5e1ba5002f12f8d612890f9b7bc"
+        },
+        {
+          "index": 9,
+          "type": "markdown",
+          "source_sha256": "d63034847c1fabb12030ff0f89b973b9ceb3496f17113dda1d1415bbcc14768a"
+        },
+        {
+          "index": 10,
+          "type": "code",
+          "source_sha256": "ed7603314235e2e41e0ac3906eb65d8fbdac451b867a1c8ffd7a8314f36a92d0"
+        },
+        {
+          "index": 11,
+          "type": "code",
+          "source_sha256": "00c8d5efe5a4581e11499aec72dd5df447167a5234425d6e7ece56b6d7f779bf"
+        },
+        {
+          "index": 12,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 13,
+          "type": "code",
+          "source_sha256": "2d614819f24a1e31749512836e8ba315d10175d6ae26939577c82f78f331664c"
+        },
+        {
+          "index": 14,
+          "type": "markdown",
+          "source_sha256": "f5560d55a0c250643fdf44e3bd5d2cfd5f4e54e3fdd43d5f7a3b2962ae0d88e7"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "ae77c4d456d2d04008eeb5db97fc4a868c35e797b0327a4a77dbec2d4131f378"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "source_sha256": "e2346bc49bc53c7f0e597c7b3931e00318f72bf760801187ba897fc08bb0e29f"
+        },
+        {
+          "index": 17,
+          "type": "markdown",
+          "source_sha256": "8d9f8e92489585a1ad37e490fe99c42609c9625c1cacc9cc327d53f709854c8d"
+        },
+        {
+          "index": 18,
+          "type": "code",
+          "source_sha256": "4ee19d4a3304a8798c599cf3f4704cc5bd99e1af8e2c835c591e67529ecc304e"
+        },
+        {
+          "index": 19,
+          "type": "markdown",
+          "source_sha256": "4f04fefae457dce98e631a5f360a0e670e97ca98719c28acff1cab1f2741a4a0"
+        },
+        {
+          "index": 20,
+          "type": "code",
+          "source_sha256": "3f4a6c645a7732197b06cc2c5ace595017f92f73c23b9eaf2dd2d42eb5848b8d"
+        },
+        {
+          "index": 21,
+          "type": "markdown",
+          "source_sha256": "240032482cf80174a453e53c3feef76770da2cb17e8edd6b260cf53354d0196d"
+        },
+        {
+          "index": 22,
+          "type": "code",
+          "source_sha256": "3702643a780a50c3989683fbd38d3b5ac1e9c0a34e272f17c5c0759cb1d8b010"
+        },
+        {
+          "index": 23,
+          "type": "markdown",
+          "source_sha256": "f950bde82d5aa9f9315b1fdb252e565ca24218f0bfac55c7827af26134841e29"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "source_sha256": "54b9610c9e9a6fdb4629c09214504c9b0be16c6c23df57dc71dd01c4e8142af4"
+        },
+        {
+          "index": 25,
+          "type": "markdown",
+          "source_sha256": "c21b2e993ffa59f6755c769c6a33f21fe6167714914fbc60c29e97b506b99f2f"
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "source_sha256": "3e6feb15f8b98f8014f23d2c09feefd1d7dd7cac34ebae9edd798ca995078bdf"
+        },
+        {
+          "index": 27,
+          "type": "markdown",
+          "source_sha256": "8e4ce143b597f2ca20db4aa144fa726d6b9f695ec1426aec07282066739e9a13"
+        },
+        {
+          "index": 28,
+          "type": "code",
+          "source_sha256": "fca250901d3c00b91ea9284d19f68293d2c2fc94353be7a8b6a365a40852e9a7"
+        },
+        {
+          "index": 29,
+          "type": "markdown",
+          "source_sha256": "b4188ec25ae372707875126e717abb78584dd5b0a1181a4f72598500908afe75"
+        },
+        {
+          "index": 30,
+          "type": "code",
+          "source_sha256": "17b570ddaf21c0cffa0eba60a98cf1648764b39c0c10cb89fcf52cf9bd003709"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 7,
+          "text": "The full V3 example run processed 12 molecules with zero base errors and emitted the 400-row example layout. V4 fixes the P5 sample-ID check: visible runs validate the 12 processed IDs and scoring runs validate all submitted IDs. The last cell replays the final ranking stages on a hash-checked public example from V3; hidden scoring always computes results from the competition inputs. Set COMMIT_MODE to smoke to rerun the complete visible pipeline"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 10,
+          "text": "| base | taeyangg4's public 0.495 pipeline, code cells unchanged (display text re-encoded) |"
+        },
+        {
+          "index": 7,
+          "type": "code",
+          "line": 118,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 20,
+          "type": "code",
+          "line": 206,
+          "text": "    \"\"\"Complete groups only: per (group, 0.01 Da bin) maximum of the normalised intensities below precursor - 1.5 (first"
+        },
+        {
+          "index": 22,
+          "type": "code",
+          "line": 1,
+          "text": "# ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION ====="
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "line": 227,
+          "text": "        (res['cfg'].get('gen_n_analog'), res['cfg'].get('gen_max_total')) == (6, 150), 'p5tail: runner output incomplete'"
+        },
+        {
+          "index": 29,
+          "type": "markdown",
+          "line": 17,
+          "text": "| v14 | new base: the public 0.495 pipeline (taeyangg4), unchanged | pending |"
+        },
+        {
+          "index": 29,
+          "type": "markdown",
+          "line": 21,
+          "text": "| v18 | v14, external-library TAU 0.80 -> 0.75 | 0.495 |"
+        },
+        {
+          "index": 29,
+          "type": "markdown",
+          "line": 32,
+          "text": "- **taeyangg4**, [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail): the 0.495 pipeline this version runs (the D-L1 network variant, FR 3-25 with weights trained on the competition train set, the P5 tail, the [rebuilt GNPS extlib](https://www.kaggle.com/datasets/taeyangg4/casmi26-extlib-gnps-full) and [FR 3-25 weights](https://www.kaggle.com/datasets/taeyangg4/casmi26-fr3to25-clean"
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# CASMI26 spectral network on CPU\n\nWe reproduce the public inference pipeline of [flexonafft, version 22](https://www.kaggle.com/code/flexonafft/casmi26-anchored-spectral-network). The spectral encoders, candidate rankers and ranking weights come from the public solution. This version selects CPU devices throughout the frozen pipeline and its simulator subprocesses, checks for CPU execution, and attaches the offline RDKit simulator wheel for Python 3.13. Smoke mode executes all stages on the public 12-molecule subset. Runtime budgets may limit candidate coverage in a larger evaluation.\n\nThe 300-second GPU smoke budget expired on CPU after 422 fragment predictions, before ICEBERG could checkpoint a molecule. This CPU version uses 160-job checkpoint batches and a 3600-second visible smoke budget. The evaluation retains the upstream 5400-second ICEBERG budget.\n\nThe full V3 example run processed 12 molecules with zero base errors and emitted the 400-row example layout. V4 fixes the P5 sample-ID check: visible runs validate the 12 processed IDs and scoring runs validate all submitted IDs. The last cell replays the final ranking stages on a hash-checked public example from V3; hidden scoring always computes results from the competition inputs. Set COMMIT_MODE to smoke to rerun the complete visible pipeline from scratch.\n"
+        },
+        {
+          "index": 1,
+          "text": "# CASMI26: Anchored Spectral Network\n\nOur experiment line on the public CASMI26 pipelines. The pipelines are other people's work: their code runs here\nunchanged and every author is credited at the end. Each version says exactly what it changes.\n\n## Current version: v20\n\n| | |\n|---|---|\n| base | taeyangg4's public 0.495 pipeline, code cells unchanged (display text re-encoded) |\n| our change | pin the network and external-overlay query spectra to the competition `COMP` directory, so attached stale copies cannot shadow the refreshed train/test files |\n| why | the base pipeline already reads the current competition train file and rebuilds its spectrum cache; the network helper searched every mounted dataset and could select a duplicate train/test file instead |\n| commit run | fast path (placeholder answer); the scoring rerun runs every stage |\n\n## What is ours\n\n- The experiment line and this version's source-selection fix: the network and external overlay now read query/train spectra from the same competition directory as the base pipeline."
+        },
+        {
+          "index": 2,
+          "text": "## Configuration and session\n\nSwitches and session helpers of the base, unchanged: Variant M weights (`w_top` 0.25, `w_mid` 0.75), the final layer's documentation prior, the v8 mass rules, commit mode `fast` (the commit run writes a placeholder; the scoring rerun runs every stage), time guards and paths."
+        }
+      ]
+    },
+    "shubhidixit06/casmi-e004-neutral-mass-promotion-audit": {
+      "metadata": {
+        "id": 146392664,
+        "ref": "shubhidixit06/casmi-e004-neutral-mass-promotion-audit",
+        "title": "CASMI E004 Neutral Mass Promotion Audit",
+        "author": "Shubhi Dixit",
+        "slug": "casmi-e004-neutral-mass-promotion-audit",
+        "lastRunTime": "2026-11-18T15:37:53.643Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "enableTpu": false,
+        "currentVersionNumber": 1,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+        "machineShape": "NvidiaTeslaT4"
+      },
+      "source_sha256": "f67d3185e43317b02365bbd9fc8bba22e82957f6449507bb8394dd4bcaac0694",
+      "source_bytes": 840502,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "bf45c6671ce58c3b4342aa86e8f2696cbfd3f2ef332e991e38e441f08d5a8189"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "52d568bbcc2931b7df89388facc8b2659dd811aa62fc28e78cab1732263e7ffa"
+        },
+        {
+          "index": 2,
+          "type": "code",
+          "source_sha256": "39438adb4ea1643b456850721262d2fa78e75eda3082f4a675c3fc228e3958b3"
+        },
+        {
+          "index": 3,
+          "type": "code",
+          "source_sha256": "b752f95b66a7c39ec047e4998dfaf21287138e8d6fc47fdd597b4516573b7067"
+        },
+        {
+          "index": 4,
+          "type": "markdown",
+          "source_sha256": "7e83260b44c76cf84685b4230db25583d38d5c54daffbc924930283c7cc70b87"
+        },
+        {
+          "index": 5,
+          "type": "code",
+          "source_sha256": "5a955edb251c69d3fe49d86568bf3930bc60a64c9fa8c17aa0293553ff545aae"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "source_sha256": "4fa253a73ce7a21fcffaef7b9fc4fcf83aaa50f5370612bca5fa7d087150d1e3"
+        },
+        {
+          "index": 7,
+          "type": "code",
+          "source_sha256": "5f1943f6245149afcf9b10f754574d823bf7f5e1ba5002f12f8d612890f9b7bc"
+        },
+        {
+          "index": 8,
+          "type": "markdown",
+          "source_sha256": "d63034847c1fabb12030ff0f89b973b9ceb3496f17113dda1d1415bbcc14768a"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "ed7603314235e2e41e0ac3906eb65d8fbdac451b867a1c8ffd7a8314f36a92d0"
+        },
+        {
+          "index": 10,
+          "type": "code",
+          "source_sha256": "00c8d5efe5a4581e11499aec72dd5df447167a5234425d6e7ece56b6d7f779bf"
+        },
+        {
+          "index": 11,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 12,
+          "type": "code",
+          "source_sha256": "2d614819f24a1e31749512836e8ba315d10175d6ae26939577c82f78f331664c"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "source_sha256": "f5560d55a0c250643fdf44e3bd5d2cfd5f4e54e3fdd43d5f7a3b2962ae0d88e7"
+        },
+        {
+          "index": 14,
+          "type": "code",
+          "source_sha256": "ae77c4d456d2d04008eeb5db97fc4a868c35e797b0327a4a77dbec2d4131f378"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "e2346bc49bc53c7f0e597c7b3931e00318f72bf760801187ba897fc08bb0e29f"
+        },
+        {
+          "index": 16,
+          "type": "markdown",
+          "source_sha256": "8d9f8e92489585a1ad37e490fe99c42609c9625c1cacc9cc327d53f709854c8d"
+        },
+        {
+          "index": 17,
+          "type": "code",
+          "source_sha256": "4ee19d4a3304a8798c599cf3f4704cc5bd99e1af8e2c835c591e67529ecc304e"
+        },
+        {
+          "index": 18,
+          "type": "markdown",
+          "source_sha256": "4f04fefae457dce98e631a5f360a0e670e97ca98719c28acff1cab1f2741a4a0"
+        },
+        {
+          "index": 19,
+          "type": "code",
+          "source_sha256": "690661f659b3ebc1b332b317bb17f36d2c85c1f3508a3edabefa2fc94c1dd8db"
+        },
+        {
+          "index": 20,
+          "type": "markdown",
+          "source_sha256": "240032482cf80174a453e53c3feef76770da2cb17e8edd6b260cf53354d0196d"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "source_sha256": "a22347f7e00839c756f98e11ca5ef4bf8ab169bfea609a554ade04ee5d0c73ec"
+        },
+        {
+          "index": 22,
+          "type": "markdown",
+          "source_sha256": "f950bde82d5aa9f9315b1fdb252e565ca24218f0bfac55c7827af26134841e29"
+        },
+        {
+          "index": 23,
+          "type": "code",
+          "source_sha256": "54b9610c9e9a6fdb4629c09214504c9b0be16c6c23df57dc71dd01c4e8142af4"
+        },
+        {
+          "index": 24,
+          "type": "markdown",
+          "source_sha256": "c21b2e993ffa59f6755c769c6a33f21fe6167714914fbc60c29e97b506b99f2f"
+        },
+        {
+          "index": 25,
+          "type": "code",
+          "source_sha256": "7aabc92da389b5ed5da86c9a758950660847a3c223a84a30a0229950831d530e"
+        },
+        {
+          "index": 26,
+          "type": "markdown",
+          "source_sha256": "8e4ce143b597f2ca20db4aa144fa726d6b9f695ec1426aec07282066739e9a13"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "source_sha256": "fca250901d3c00b91ea9284d19f68293d2c2fc94353be7a8b6a365a40852e9a7"
+        },
+        {
+          "index": 28,
+          "type": "markdown",
+          "source_sha256": "ef535dbe245c08d48c3e7b5fae027dce4fd64f2d3fe85061e21d6649398bbb6c"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 10,
+          "text": "| base | taeyangg4's public 0.495 pipeline, code cells unchanged (display text re-encoded) |"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "line": 118,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 19,
+          "type": "code",
+          "line": 206,
+          "text": "    \"\"\"Complete groups only: per (group, 0.01 Da bin) maximum of the normalised intensities below precursor - 1.5 (first"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "line": 79,
+          "text": "# ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION ====="
+        },
+        {
+          "index": 25,
+          "type": "code",
+          "line": 227,
+          "text": "        (res['cfg'].get('gen_n_analog'), res['cfg'].get('gen_max_total')) == (6, 150), 'p5tail: runner output incomplete'"
+        },
+        {
+          "index": 28,
+          "type": "markdown",
+          "line": 17,
+          "text": "| v14 | new base: the public 0.495 pipeline (taeyangg4), unchanged | pending |"
+        },
+        {
+          "index": 28,
+          "type": "markdown",
+          "line": 31,
+          "text": "- **taeyangg4**, [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail): the 0.495 pipeline this version runs (the D-L1 network variant, FR 3-25 with weights trained on the competition train set, the P5 tail, the [rebuilt GNPS extlib](https://www.kaggle.com/datasets/taeyangg4/casmi26-extlib-gnps-full) and [FR 3-25 weights](https://www.kaggle.com/datasets/taeyangg4/casmi26-fr3to25-clean"
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# CASMI26: Anchored Spectral Network\n\nOur experiment line on the public CASMI26 pipelines. The pipelines are other people's work: their code runs here\nunchanged and every author is credited at the end. Each version says exactly what it changes.\n\n## Current version: v18\n\n| | |\n|---|---|\n| base | taeyangg4's public 0.495 pipeline, code cells unchanged (display text re-encoded) |\n| our change | external-library overlay `TAU` 0.80 -> 0.75 (minimum cosine of a measured reference spectrum for rank 1) |\n| why | the largest single gain in the public 60-arm study was this knob, 0.85 -> 0.80 (+0.006); the next step on the same line, with the >= 4 matched peaks and pipeline-library guard unchanged |\n| commit run | fast path (placeholder answer); the scoring rerun runs every stage |\n\n## What is ours\n\n- The experiment line, the restyle, the run summary and this version's one change against v14: external-library overlay `TAU` 0.80 -> 0.75."
+        },
+        {
+          "index": 1,
+          "text": "## Configuration and session\n\nSwitches and session helpers of the base, unchanged: Variant M weights (`w_top` 0.25, `w_mid` 0.75), the final layer's documentation prior, the v8 mass rules, commit mode `fast` (the commit run writes a placeholder; the scoring rerun runs every stage), time guards and paths."
+        },
+        {
+          "index": 4,
+          "text": "## Base pipeline\n\nThe public 0.465 pipeline and the helper modules of the 0.466 notebooks, pinned as sources checked by SHA-256, the stage runner and the fragment check's source. Authors are listed under Credits."
+        }
+      ]
+    },
+    "shubhidixit06/casmi-e003-entropy-agreement-rank2": {
+      "metadata": {
+        "id": 146389932,
+        "ref": "shubhidixit06/casmi-e003-entropy-agreement-rank2",
+        "title": "CASMI E003 Entropy Agreement Rank2",
+        "author": "Shubhi Dixit",
+        "slug": "casmi-e003-entropy-agreement-rank2",
+        "lastRunTime": "2026-11-18T15:37:53.727Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "enableTpu": false,
+        "currentVersionNumber": 1,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+        "machineShape": "NvidiaTeslaT4"
+      },
+      "source_sha256": "9e6e665da47c03cbdf188d6ad4d6262d93c3bb5313ee9bad06c83274010b9989",
+      "source_bytes": 842521,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "bf45c6671ce58c3b4342aa86e8f2696cbfd3f2ef332e991e38e441f08d5a8189"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "52d568bbcc2931b7df89388facc8b2659dd811aa62fc28e78cab1732263e7ffa"
+        },
+        {
+          "index": 2,
+          "type": "code",
+          "source_sha256": "7da615c78a8c24cd2b7fd8cb3642bae77b2e1f928ad799ceee680a1cdeb614a4"
+        },
+        {
+          "index": 3,
+          "type": "code",
+          "source_sha256": "b752f95b66a7c39ec047e4998dfaf21287138e8d6fc47fdd597b4516573b7067"
+        },
+        {
+          "index": 4,
+          "type": "markdown",
+          "source_sha256": "7e83260b44c76cf84685b4230db25583d38d5c54daffbc924930283c7cc70b87"
+        },
+        {
+          "index": 5,
+          "type": "code",
+          "source_sha256": "5a955edb251c69d3fe49d86568bf3930bc60a64c9fa8c17aa0293553ff545aae"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "source_sha256": "4fa253a73ce7a21fcffaef7b9fc4fcf83aaa50f5370612bca5fa7d087150d1e3"
+        },
+        {
+          "index": 7,
+          "type": "code",
+          "source_sha256": "5f1943f6245149afcf9b10f754574d823bf7f5e1ba5002f12f8d612890f9b7bc"
+        },
+        {
+          "index": 8,
+          "type": "markdown",
+          "source_sha256": "d63034847c1fabb12030ff0f89b973b9ceb3496f17113dda1d1415bbcc14768a"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "ed7603314235e2e41e0ac3906eb65d8fbdac451b867a1c8ffd7a8314f36a92d0"
+        },
+        {
+          "index": 10,
+          "type": "code",
+          "source_sha256": "00c8d5efe5a4581e11499aec72dd5df447167a5234425d6e7ece56b6d7f779bf"
+        },
+        {
+          "index": 11,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 12,
+          "type": "code",
+          "source_sha256": "2d614819f24a1e31749512836e8ba315d10175d6ae26939577c82f78f331664c"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "source_sha256": "f5560d55a0c250643fdf44e3bd5d2cfd5f4e54e3fdd43d5f7a3b2962ae0d88e7"
+        },
+        {
+          "index": 14,
+          "type": "code",
+          "source_sha256": "ae77c4d456d2d04008eeb5db97fc4a868c35e797b0327a4a77dbec2d4131f378"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "e2346bc49bc53c7f0e597c7b3931e00318f72bf760801187ba897fc08bb0e29f"
+        },
+        {
+          "index": 16,
+          "type": "markdown",
+          "source_sha256": "8d9f8e92489585a1ad37e490fe99c42609c9625c1cacc9cc327d53f709854c8d"
+        },
+        {
+          "index": 17,
+          "type": "code",
+          "source_sha256": "4ee19d4a3304a8798c599cf3f4704cc5bd99e1af8e2c835c591e67529ecc304e"
+        },
+        {
+          "index": 18,
+          "type": "markdown",
+          "source_sha256": "4f04fefae457dce98e631a5f360a0e670e97ca98719c28acff1cab1f2741a4a0"
+        },
+        {
+          "index": 19,
+          "type": "code",
+          "source_sha256": "690661f659b3ebc1b332b317bb17f36d2c85c1f3508a3edabefa2fc94c1dd8db"
+        },
+        {
+          "index": 20,
+          "type": "markdown",
+          "source_sha256": "240032482cf80174a453e53c3feef76770da2cb17e8edd6b260cf53354d0196d"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "source_sha256": "9e8f5442ee67c3fc51e2e12c06636231b75adceb2059ba5772fed47018025a7c"
+        },
+        {
+          "index": 22,
+          "type": "markdown",
+          "source_sha256": "f950bde82d5aa9f9315b1fdb252e565ca24218f0bfac55c7827af26134841e29"
+        },
+        {
+          "index": 23,
+          "type": "code",
+          "source_sha256": "54b9610c9e9a6fdb4629c09214504c9b0be16c6c23df57dc71dd01c4e8142af4"
+        },
+        {
+          "index": 24,
+          "type": "markdown",
+          "source_sha256": "c21b2e993ffa59f6755c769c6a33f21fe6167714914fbc60c29e97b506b99f2f"
+        },
+        {
+          "index": 25,
+          "type": "code",
+          "source_sha256": "7aabc92da389b5ed5da86c9a758950660847a3c223a84a30a0229950831d530e"
+        },
+        {
+          "index": 26,
+          "type": "markdown",
+          "source_sha256": "8e4ce143b597f2ca20db4aa144fa726d6b9f695ec1426aec07282066739e9a13"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "source_sha256": "fca250901d3c00b91ea9284d19f68293d2c2fc94353be7a8b6a365a40852e9a7"
+        },
+        {
+          "index": 28,
+          "type": "markdown",
+          "source_sha256": "ef535dbe245c08d48c3e7b5fae027dce4fd64f2d3fe85061e21d6649398bbb6c"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "source_sha256": "a4a552b0a38ba79a4a93818bbe25d5ac4854fb02d560c1086934d144d6fe167f"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 10,
+          "text": "| base | taeyangg4's public 0.495 pipeline, code cells unchanged (display text re-encoded) |"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "line": 118,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 19,
+          "type": "code",
+          "line": 206,
+          "text": "    \"\"\"Complete groups only: per (group, 0.01 Da bin) maximum of the normalised intensities below precursor - 1.5 (first"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "line": 1,
+          "text": "# ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION ====="
+        },
+        {
+          "index": 25,
+          "type": "code",
+          "line": 227,
+          "text": "        (res['cfg'].get('gen_n_analog'), res['cfg'].get('gen_max_total')) == (6, 150), 'p5tail: runner output incomplete'"
+        },
+        {
+          "index": 28,
+          "type": "markdown",
+          "line": 17,
+          "text": "| v14 | new base: the public 0.495 pipeline (taeyangg4), unchanged | pending |"
+        },
+        {
+          "index": 28,
+          "type": "markdown",
+          "line": 31,
+          "text": "- **taeyangg4**, [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail): the 0.495 pipeline this version runs (the D-L1 network variant, FR 3-25 with weights trained on the competition train set, the P5 tail, the [rebuilt GNPS extlib](https://www.kaggle.com/datasets/taeyangg4/casmi26-extlib-gnps-full) and [FR 3-25 weights](https://www.kaggle.com/datasets/taeyangg4/casmi26-fr3to25-clean"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "line": 115,
+          "text": "    audit.update(status='complete',proposals=len(proposals),elapsed_s=time.monotonic()-start)"
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# CASMI26: Anchored Spectral Network\n\nOur experiment line on the public CASMI26 pipelines. The pipelines are other people's work: their code runs here\nunchanged and every author is credited at the end. Each version says exactly what it changes.\n\n## Current version: v18\n\n| | |\n|---|---|\n| base | taeyangg4's public 0.495 pipeline, code cells unchanged (display text re-encoded) |\n| our change | external-library overlay `TAU` 0.80 -> 0.75 (minimum cosine of a measured reference spectrum for rank 1) |\n| why | the largest single gain in the public 60-arm study was this knob, 0.85 -> 0.80 (+0.006); the next step on the same line, with the >= 4 matched peaks and pipeline-library guard unchanged |\n| commit run | fast path (placeholder answer); the scoring rerun runs every stage |\n\n## What is ours\n\n- The experiment line, the restyle, the run summary and this version's one change against v14: external-library overlay `TAU` 0.80 -> 0.75."
+        },
+        {
+          "index": 1,
+          "text": "## Configuration and session\n\nSwitches and session helpers of the base, unchanged: Variant M weights (`w_top` 0.25, `w_mid` 0.75), the final layer's documentation prior, the v8 mass rules, commit mode `fast` (the commit run writes a placeholder; the scoring rerun runs every stage), time guards and paths."
+        },
+        {
+          "index": 4,
+          "text": "## Base pipeline\n\nThe public 0.465 pipeline and the helper modules of the 0.466 notebooks, pinned as sources checked by SHA-256, the stage runner and the fragment check's source. Authors are listed under Credits."
+        }
+      ]
+    },
+    "backtracking/casmi26-clean-train-only-frnet-reranker-v2": {
+      "metadata": {
+        "id": 146423430,
+        "ref": "backtracking/casmi26-clean-train-only-frnet-reranker-v2",
+        "title": "CASMI26 clean train-only FRNet reranker v2",
+        "author": "Le Trong Hieu",
+        "slug": "casmi26-clean-train-only-frnet-reranker-v2",
+        "lastRunTime": "2026-11-18T15:37:53.591Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": false,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "enableTpu": false,
+        "currentVersionNumber": 5,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "machineShape": "None"
+      },
+      "source_sha256": "3215b4b718ce440e77daaa014b5c762b845045803d9484808fa820271446eb5f",
+      "source_bytes": 336895,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "84a51c88f12b83f28b9def9107b320bff2b77e06ff56a25e8a5c487a0a1435b7"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "e26d081e49615510955d39ae4dec16c29ffa85676f3e37e4fab72290b9618f3b"
+        },
+        {
+          "index": 2,
+          "type": "code",
+          "source_sha256": "0b72f1fbd6eeb6c58ed764b1894915f65e195db2b81b4452e81b12ecaab7d7ff"
+        },
+        {
+          "index": 3,
+          "type": "code",
+          "source_sha256": "6150872961196c54593e0962b16ff869ec77591279528efd5dc6f7b4582fb3da"
+        },
+        {
+          "index": 4,
+          "type": "code",
+          "source_sha256": "f849723a322c34716f59b22aa6dbf33312d8de512e20d475fbee8c4a0d501a33"
+        },
+        {
+          "index": 5,
+          "type": "code",
+          "source_sha256": "345ad3dbef50682e4c08f4209a9df61a7693b63d3237efcf1e31131e768b5583"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "source_sha256": "68c0c2302663a53d300af56463e0c1c4717be562fd21ba3d5d4b06e73a86af74"
+        },
+        {
+          "index": 7,
+          "type": "markdown",
+          "source_sha256": "496eb5515f5d3ace212b29e9f3a11c6e69e6e23f85bd3503296d2e216ba81a83"
+        },
+        {
+          "index": 8,
+          "type": "markdown",
+          "source_sha256": "172ef14df95d8d73fc8e277be4bb36da7b927ae93677105e86edc23eec281df4"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "339df41e1420646ef9b8801dd75cb96d8f00086130d4c0a95117f9631ad08e80"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "source_sha256": "81fcb3fa482a86dcf961e9d11aca5a24252c349388f077376c0c0fd42166f293"
+        },
+        {
+          "index": 11,
+          "type": "markdown",
+          "source_sha256": "88b5e35610637f43679e9fc7073642f44f4a5da0c38d7a8f6a0c32654f0f8dc0"
+        },
+        {
+          "index": 12,
+          "type": "code",
+          "source_sha256": "40da30d515b584db107f3e8a16a1f2555a4d76a04e3b3a8b50fcdf853a1e7938"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "source_sha256": "05bc2724f0c4e6492a08635ecf7507c7af62e3d7342ee21bc8ea2ce504ce43d9"
+        },
+        {
+          "index": 14,
+          "type": "code",
+          "source_sha256": "4834cc24964c32c7c05fcd8e39b961c0b216451574357372c3439ed67c6864e1"
+        },
+        {
+          "index": 15,
+          "type": "markdown",
+          "source_sha256": "78df90b8d2dabf5301a84baf5d745936cd0a1df87b8cf4a47d845a1e7e2fa58d"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "source_sha256": "5d38843fd298a27a31e8431efe3062b5d71c59c9ab23e91324936094594d001b"
+        },
+        {
+          "index": 17,
+          "type": "markdown",
+          "source_sha256": "60ed70a317c87e5a5fb1feb34013c21cefcc0b979a4f3214573d840d3524232d"
+        },
+        {
+          "index": 18,
+          "type": "code",
+          "source_sha256": "c8f93f0177c37a39684bf70d549af51d22fa8aff316658b33621cfed5721eb5d"
+        },
+        {
+          "index": 19,
+          "type": "markdown",
+          "source_sha256": "3d4dd0fb42629b05b3e34aa94d49f507516ec458d4a98317f04d9199e5a42ccb"
+        },
+        {
+          "index": 20,
+          "type": "code",
+          "source_sha256": "5f851e782a6badd55cf1df1bb4278ad1e66ea5bcf1d18f5aee48dd05d935ba92"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "source_sha256": "cabf8eaf41cb65ab6fcd0c29abcbb339c54b698ab2984b2f68f4fcd1ee4f3ddf"
+        },
+        {
+          "index": 22,
+          "type": "code",
+          "source_sha256": "087b8e08aacf74fb48aa9c35e7e4ff73ba6132d3a3e7abcea582e01a68fae9c3"
+        },
+        {
+          "index": 23,
+          "type": "code",
+          "source_sha256": "78c189d5cbf227535e45c9a0142ea32a0ef499f83b8f659623d34ca02519dc8c"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "source_sha256": "eb5032aedcc7496993c02d5c624eb8004c22c1fa549be31c7caf24f0940649a5"
+        },
+        {
+          "index": 25,
+          "type": "code",
+          "source_sha256": "783aec683ad85097fc1a302e6fbad41b71f952b2913b0f28f060bf3208066148"
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "source_sha256": "ecc123280cd04c5fb9ab94a9ce0d7116f59b705d47d951835ae7cf58b4110cd3"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "source_sha256": "9eebc6030116bfe58060ddc3eba92d4d763c0949a2f3659f37c404eb4eb61eb5"
+        },
+        {
+          "index": 28,
+          "type": "code",
+          "source_sha256": "833a0d1554025044dc2dc0a9ce7c36c2496b7b36fe2fccc1311d58e32f9786b0"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "source_sha256": "d31b7fcca1a9cccd8fdaa0c8b15ff6149cde01b80c74e1d9865adc0d3b1d01c8"
+        },
+        {
+          "index": 30,
+          "type": "code",
+          "source_sha256": "971d00e1ffad73f33df8780174a03091722daccd6146fb2e15d9cb645572e31e"
+        },
+        {
+          "index": 31,
+          "type": "code",
+          "source_sha256": "bdaa34c570aeb1fe32575ce538542338d9ea18c8b3bcdb31bc5905be9b76dd3c"
+        },
+        {
+          "index": 32,
+          "type": "code",
+          "source_sha256": "90af83b179e38273c2a3e7f6bd6719f3dabc062404f87c06b09664926f5a519e"
+        },
+        {
+          "index": 33,
+          "type": "code",
+          "source_sha256": "154c0674df67886897a2212fe86e3363fe756748edcc064888b320328dcc047c"
+        },
+        {
+          "index": 34,
+          "type": "code",
+          "source_sha256": "f6e6bf501db9d0fee234ba54206b6bea676755d5bc0918e4858cbfe3793faa20"
+        },
+        {
+          "index": 35,
+          "type": "code",
+          "source_sha256": "1053f88537e945cf44d420c2ff75cad06a984f89e9d531eabb0dafcf70da28ed"
+        },
+        {
+          "index": 36,
+          "type": "code",
+          "source_sha256": "5cc5f22d352208da8755297fcaa703ae4e9b5b2c65ec086a85b1ac2bf73d8257"
+        },
+        {
+          "index": 37,
+          "type": "code",
+          "source_sha256": "6a62a855e4b7ef9326ad1ea73f39e3b823379dd74af304ffdd5c65ee89f825c5"
+        },
+        {
+          "index": 38,
+          "type": "code",
+          "source_sha256": "b3bb80a6a5b90b2fa7659cca3b8869675394acdc5a57993b35c231bbe7d67d88"
+        },
+        {
+          "index": 39,
+          "type": "code",
+          "source_sha256": "ebe44703116a65f5851684e22b46b836ff1b4bed38df927b78780e77e7ad9ace"
+        },
+        {
+          "index": 40,
+          "type": "code",
+          "source_sha256": "091429d6c480fae2af79026317b159825182c5978b3df62585b4dd366d4966fd"
+        },
+        {
+          "index": 41,
+          "type": "code",
+          "source_sha256": "50dbe98823bc6ef1e71849bd725892623ed7aefd6423a2149642c1957fef0a74"
+        },
+        {
+          "index": 42,
+          "type": "code",
+          "source_sha256": "3a72611493f53d392baff64a703dea02df794ede76295f467b847f3f21ef58ef"
+        },
+        {
+          "index": 43,
+          "type": "code",
+          "source_sha256": "70b8b678704ba4bd109e6a77468dc16f1c71968b3f792e9d3e4e0338eec094e9"
+        },
+        {
+          "index": 44,
+          "type": "code",
+          "source_sha256": "6d5f258b5de28b375311f9e5bf8caa1a8240120a5b5dd2bc149a62e71f8fe70a"
+        },
+        {
+          "index": 45,
+          "type": "code",
+          "source_sha256": "28c5e7a69e23085f245580578c3fbbdaed87e1dbc58265d039dfe0d9edf771b9"
+        },
+        {
+          "index": 46,
+          "type": "code",
+          "source_sha256": "45aacf15b708f9caa9255acdba77e6e242ff8dab48f3acd342c0f09be334322c"
+        },
+        {
+          "index": 47,
+          "type": "code",
+          "source_sha256": "8219c49d43927f5a4b257c4f6061518aeb1df2a4dbf67753a223cd4bcbfefb42"
+        },
+        {
+          "index": 48,
+          "type": "code",
+          "source_sha256": "53d7c031219502c606dd617cc58ccbd06700b8cfc1038fd766208aed0432cf3c"
+        },
+        {
+          "index": 49,
+          "type": "code",
+          "source_sha256": "ff83e5e96f99f6da6b26b10cb30ce76e8ae6235cb77d3ae3dacccddc8d79b530"
+        },
+        {
+          "index": 50,
+          "type": "code",
+          "source_sha256": "53329bb3633eaaa5414f9808eb249e99dca2f348222408937d4f59b92141c602"
+        },
+        {
+          "index": 51,
+          "type": "code",
+          "source_sha256": "e380e469fd92bc46e1d34bc67ba65f80487c8222bcf717273cc84c85e672cad7"
+        },
+        {
+          "index": 52,
+          "type": "code",
+          "source_sha256": "f13f75331328d5b080b2a8783bc5a53e82cdd8093163ca931a349836392a4874"
+        },
+        {
+          "index": 53,
+          "type": "code",
+          "source_sha256": "1ab89bc2543389c592a479413b96f79c2c68ea63c0e20325950f0538202365e7"
+        },
+        {
+          "index": 54,
+          "type": "code",
+          "source_sha256": "0927445551bb6af0a614f54c30ab80f0cb4ab0d02713490f2ceb6a5ca7c46721"
+        },
+        {
+          "index": 55,
+          "type": "markdown",
+          "source_sha256": "61940976b090185d5ba365494afd612d2c1fa1dc0cd68f5230c136b9b98f2af6"
+        },
+        {
+          "index": 56,
+          "type": "code",
+          "source_sha256": "e997de5d273a72a153191ccc9ecff3e55e41ff08559135342dd111dd509832e6"
+        },
+        {
+          "index": 57,
+          "type": "markdown",
+          "source_sha256": "30953fc9ea8ffbc2bcb35b7d03d97d1071ac6589b02f5ed85a29adc0a47d5613"
+        },
+        {
+          "index": 58,
+          "type": "markdown",
+          "source_sha256": "7f2deec94e215ce316bdc94fffa2cfdd0e77b4603e717bb086e2ee9558f56b17"
+        },
+        {
+          "index": 59,
+          "type": "markdown",
+          "source_sha256": "e341ba998da9ff457c8583fa9d2ddb74fd952251597445a58a5c45666cf6b81e"
+        },
+        {
+          "index": 60,
+          "type": "code",
+          "source_sha256": "c89ff6b6b84bf58ae78d0e9cb1e6d6274660c899ba390d97d911b284e5386f97"
+        },
+        {
+          "index": 61,
+          "type": "code",
+          "source_sha256": "cc201aacb15e79de3afbe852df4b0a889dce426b19cecb1204c91896c18a1ab4"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 7,
+          "text": "The base continues to disable external reference spectra and spectral-source bonuses. A visible Kaggle commit is only a smoke test; only a full hidden Kaggle scoring submission marked `COMPLETE` with public score above 0.5 meets the objective. The 0.496 fallback remains unchanged until then."
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 17,
+          "text": "released file is a format example drawn from the training spectra, and the leaderboard rerun replaces it with hidden"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 55,
+          "text": "the code that loads them; Section 5 runs the complete pipeline on the competition test file. Version 13 of this notebook"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 56,
+          "text": "scored **0.456** on the public leaderboard; Section 6 lists every version with its score, the sources and the"
+        },
+        {
+          "index": 7,
+          "type": "markdown",
+          "line": 2,
+          "text": "leaderboard reruns the notebook.*"
+        },
+        {
+          "index": 11,
+          "type": "markdown",
+          "line": 9,
+          "text": "gives the complete merge rule). Upstream versions included a `pop + 0.5` spectral-library depositor bonus. This clean fork disables that bonus: source-mask arrays are not loaded or scored. Since version 5, PubChem candidates found in COCONUT, LOTUS or NPAtlas"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "line": 14,
+          "text": "the main notebook only by this bonus, so their public scores (Section 6) compare the pipeline with and without it."
+        },
+        {
+          "index": 19,
+          "type": "markdown",
+          "line": 9,
+          "text": "## 5. The complete pipeline"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "line": 3,
+          "text": "Run the complete repaired @obstacledeveloper adaptation first, then this independent overlay. submission_reference.csv is the completed baseline from the same run; experiment_audit.csv/json record changes and file hashes. This is not stacked with the other experiment. Same 17 source inputs and GPU environment; no additional dataset required. No new public score has been measured. A visible smoke run is not validation.'''"
+        },
+        {
+          "index": 22,
+          "type": "code",
+          "line": 3,
+          "text": "The source page displays public score 0.433; this adaptation has not reproduced that result."
+        },
+        {
+          "index": 23,
+          "type": "code",
+          "line": 2,
+          "text": "Direct starting point: @obstacledeveloper, linked in Credits & Attribution below. The upstream engine/fusion/simulator code is substantially reused, not claimed as original. Our contribution here is the separately audited overlay described above. Previous analog expansion, top-1 shielding, adduct-specific merging and single-pass variants did not improve our confirmed 0.420 result. These experiments test structural ranking changes instead of repea"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "line": 4,
+          "text": "This is a conservative candidate-coverage experiment, not a claimed leaderboard improvement."
+        },
+        {
+          "index": 33,
+          "type": "code",
+          "line": 7,
+          "text": "The 200 most documented structures in the mass window are always added to the shortlist. A gate later decides how many PubChem candidates enter the final list. This prior added +0.004 on the leaderboard."
+        },
+        {
+          "index": 38,
+          "type": "code",
+          "line": 7,
+          "text": "Only pool structures are re-ranked. Generated (novel) candidates keep their positions and form their own simulator groups. This step added +0.010 on the leaderboard."
+        },
+        {
+          "index": 40,
+          "type": "code",
+          "line": 10,
+          "text": "- **GLACIER uses [M+H]+ spectra only.** Restricting it this way added +0.006 on the leaderboard."
+        },
+        {
+          "index": 41,
+          "type": "code",
+          "line": 1289,
+          "text": "# Counts distinguish selected proxies from completed, retained forward scores."
+        },
+        {
+          "index": 45,
+          "type": "code",
+          "line": 58,
+          "text": "print('V1 inference complete; applying separately audited final pass next.')"
+        },
+        {
+          "index": 52,
+          "type": "code",
+          "line": 4,
+          "text": "    Embedded function-locally after the complete frozen E004 notebook. This module"
+        },
+        {
+          "index": 58,
+          "type": "markdown",
+          "line": 32,
+          "text": "| [canqiang E006](https://www.kaggle.com/code/canqiang/casmi26-e006-window-40-ice-fallback-true) | Complete inference base of the pipeline. |"
+        },
+        {
+          "index": 58,
+          "type": "markdown",
+          "line": 54,
+          "text": "Scores quoted in the titles of linked notebooks are those notebooks' own public scores."
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# CASMI26 clean train-only FRNet reranker — v2\n\nThis candidate keeps the clean v1 inference pipeline and adds one final learned fragment reranker. It reads only the official competition query spectra and the candidate SMILES already in `submission.csv`; it reorders ranks 3–25 and locks ranks 1–2. It does not add candidates.\n\nThe attached `taeyangg4/casmi26-fr3to25-clean` asset contains FRNet weights trained on official CASMI26 `train.parquet`; its documented negative examples use structure-only public databases and the engine candidate pool. Inference does not read external reference spectra, external spectral libraries, panel/answer benchmarks, a natural-product knowledge table, NIST, final truth/mass, or known-miss labels. The model/data hashes and training whitelist are recorded in that dataset's `SOURCE.md`, `SHA256SUMS`, and `train_provenance.json`.\n\nThe base continues to disable external reference spectra and spectral-source bonuses. A visible Kaggle commit is only a smoke test; only a full hidden Kaggle scoring submission marked `COMPLETE` with public score above 0.5 meets the objective. The 0.496 fallback remains unchanged until then.\n\nAttribution: FRNet feature/model code is the unchanged public code by agentili; FRNet training and weights are by taeyangg4 under CC BY-NC-SA 4.0. The underlying competition-trained model/data are for non-commercial use with attribution. Existing upstream pipeline attribution follows in the next cells.\n"
+        },
+        {
+          "index": 1,
+          "text": "# CASMI 26: The Data Behind Spectra to Structures\n\n### What the competition provides and what a ranked answer needs\n\nCASMI (Critical Assessment of Small Molecule Identification) 2026 asks for the structure of an unknown molecule from its\ntandem mass spectra (MS/MS). A spectrum lists the mass-to-charge ratios and intensities of the fragments into which the\nionised molecule breaks; one molecule can have several spectra. The answer for each molecule is one ordered list of up\nto 25 candidate structures written as SMILES, a line notation for chemical structures. The score, MRR@25, averages over molecules the reciprocal rank of the\nfirst correct structure (1 at rank 1, 0.5 at rank 2, 0 when it is missing from the 25). A structure counts as correct\nwhen the first 14 characters of its InChIKey, the connectivity block that ignores stereochemistry, equal those of the\nanswer after the scorer's RDKit 2026.03.3 tautomer standardisation.\n\n**The competition files.** In `train.parquet` a row is one labelled spectrum: the peak arrays `ms2_mzs` and\n`ms2_normalized_intensities`, the precursor m/z, the ion form (`adduct`), polarity, instrument and collision energy, the\nanswer as `normalized_smiles`, `inchikey`, `inchikey14` and `molecular_formula`, and the source collection\n`ingest_lib`. `test.parquet` holds unlabelled spectra with the same measurement fields, grouped by `molecule_id`; the\nreleased file is a format example drawn from the training spectra, and the leaderboard rerun replaces it with hidden\nspectra measured on timsTOF instruments, of molecules between 157 and 1,159 Da with 1 to 1"
+        }
+      ]
+    },
+    "jacobcascone/casmi26-manual-lgrape-0495-cpu-v1": {
+      "metadata": {
+        "id": 146369612,
+        "ref": "jacobcascone/casmi26-manual-lgrape-0495-cpu-v1",
+        "title": "casmi26-manual-lgrape-0495-cpu-v1",
+        "author": "Jacob Cascone",
+        "slug": "casmi26-manual-lgrape-0495-cpu-v1",
+        "lastRunTime": "2026-11-18T15:37:53.981Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "enableTpu": false,
+        "currentVersionNumber": 3,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+        "machineShape": "NvidiaTeslaT4"
+      },
+      "source_sha256": "6a29be9be66e849a2ce4148af8521dfb7ee4c6aa43c19ed129282bd568b3d3b5",
+      "source_bytes": 899831,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "3c37ea130d18a12f1d7b7cf860876b48f4def06a59d3904b03a8501aeb95c0ba"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "91272b8d4b58a4a08eb71665aedbb37572f2964fff153422262d1bd6e0f270d1"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "source_sha256": "5909c98a6b6bb1294058e8e80ef9e314adc2241afbcbe5bb486459b094677958"
+        },
+        {
+          "index": 3,
+          "type": "markdown",
+          "source_sha256": "8a823b55c493f7a2669c8245966e2b0b27e9683afcb0442120ca274628cc064d"
+        },
+        {
+          "index": 4,
+          "type": "markdown",
+          "source_sha256": "1e607d34034e85eae0e3448e7bef994c1b8feab6d66cafc083c6b0c1dc97abd5"
+        },
+        {
+          "index": 5,
+          "type": "markdown",
+          "source_sha256": "37ee00d683690d15ac005c43a03a71165bad433db6cd549fe65a1442f8876725"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "source_sha256": "46243fcc394d3ad1cbd14818c15b8fd36ccc32e87f8affabc13fb3f3ea1fdbfa"
+        },
+        {
+          "index": 7,
+          "type": "code",
+          "source_sha256": "eab52398ad5c05c3e3adf242f59445686810153eb1c5f3071639fc598028a4e3"
+        },
+        {
+          "index": 8,
+          "type": "markdown",
+          "source_sha256": "38ff07932f502cc34bbbe8442c824e07cb4a89f6cbe891e517e8af0d8f4b08dd"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "a39902b5293e44366a19d37d142ad6f9bf01e7350a5d97ec5d850cc78a4f8ff0"
+        },
+        {
+          "index": 10,
+          "type": "code",
+          "source_sha256": "c4f88296f5f2444a1553d0f1b02f2dc517a63ca586c83a1a07f07794dd5f2391"
+        },
+        {
+          "index": 11,
+          "type": "markdown",
+          "source_sha256": "8ade980acaaf0ef138f33698031711baa46aac2a7f859330f1cd1850c38a1a87"
+        },
+        {
+          "index": 12,
+          "type": "markdown",
+          "source_sha256": "bea501105cac1fba7cc57af83bcd538c30a0ec0105448817327828ed50aa83dc"
+        },
+        {
+          "index": 13,
+          "type": "code",
+          "source_sha256": "4f2e1794c8025bba19c85eeda8e79597014b936e2f7e301b7fb58c9522fb7c14"
+        },
+        {
+          "index": 14,
+          "type": "code",
+          "source_sha256": "43ebebd1ac4f9d788d490ea21b92dfeda70f31402d48ac84a40dffb4f5262372"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "0323f9663d876f8d3b4fb355f4e4a30f26d6e890479422e3a49314e0006d6d09"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "source_sha256": "5d284844e47ea82fedaa6a5caf86c05a280daf7e25d9752315f2fb863ed8386a"
+        },
+        {
+          "index": 17,
+          "type": "code",
+          "source_sha256": "bf1a5c4eb5837a55be1a04544a63669caa6ae2bbe49753648e93d0e85ce1cbc1"
+        },
+        {
+          "index": 18,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 19,
+          "type": "code",
+          "source_sha256": "ad49c2840a20afa535528824190142a71d2d6329f467bd6eb48bd92a47f307f0"
+        },
+        {
+          "index": 20,
+          "type": "markdown",
+          "source_sha256": "2d43ba566a72b4e4291eabeb26168c7323ee487854a029dfc452a357d2dbd597"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "source_sha256": "ae77c4d456d2d04008eeb5db97fc4a868c35e797b0327a4a77dbec2d4131f378"
+        },
+        {
+          "index": 22,
+          "type": "code",
+          "source_sha256": "1d12fe1bfc88272e78e2cfe48fd790edf893cf4fa30d9b6d7c323236abcff9bc"
+        },
+        {
+          "index": 23,
+          "type": "markdown",
+          "source_sha256": "62a395584c59a8dbbb8d6402eb46682d2606997c0283e11b2c9acaa0504d957b"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "source_sha256": "4ee19d4a3304a8798c599cf3f4704cc5bd99e1af8e2c835c591e67529ecc304e"
+        },
+        {
+          "index": 25,
+          "type": "markdown",
+          "source_sha256": "29424098da401d43efcd5c3fdf9fa93a10c08bec18151d72bd74aecba3719905"
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "source_sha256": "4df534788d14b25ac0d98bd4b61c5ea753c28e986d02c61cc9badc82214dd259"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "source_sha256": "2ee1ffffe891c7813047ca262a0536747d3ec30445aa82f2c3bce3e2aabc1b33"
+        },
+        {
+          "index": 28,
+          "type": "markdown",
+          "source_sha256": "7721bf73dad85f205fa524d93ccdd398bdb670bdba4fb8201704821d90f84a7d"
+        },
+        {
+          "index": 29,
+          "type": "code",
+          "source_sha256": "8b27439af6ea9cae4b664e3aa9098befc011361eea92433b15e7a7a1bfbe96e6"
+        },
+        {
+          "index": 30,
+          "type": "markdown",
+          "source_sha256": "4900f6375eb2f74bd383a37167fd5d7b85258a73fdfa9f1b2255f14f037f4469"
+        },
+        {
+          "index": 31,
+          "type": "markdown",
+          "source_sha256": "297dfe1096eed05088424b62ccd39add1853620d5b6ff766b913cd5b22b8848e"
+        },
+        {
+          "index": 32,
+          "type": "markdown",
+          "source_sha256": "747d46835db0d5e76d9a71a30f692d8b505aa035578bdcbbc8a57a3813b77dae"
+        },
+        {
+          "index": 33,
+          "type": "markdown",
+          "source_sha256": "5e9dca292b6d9e7b0226cf284490ece0988528348e4dced3b3fd1aa452d94f5a"
+        },
+        {
+          "index": 34,
+          "type": "markdown",
+          "source_sha256": "fd2c43863163a9fdc1f0b30fb6b71e7ea3c6c4f3cb8f3475796e5b23f997190f"
+        },
+        {
+          "index": 35,
+          "type": "code",
+          "source_sha256": "0bc261f74900f41ee63e721e2201e6f5199dd7b19f0fbe418b6dfed8bcb0a4a6"
+        },
+        {
+          "index": 36,
+          "type": "markdown",
+          "source_sha256": "64fef6428eebcf15707f4db91754c0f26dd5c30480fd1af07985c5d0cbde8b10"
+        },
+        {
+          "index": 37,
+          "type": "code",
+          "source_sha256": "f7d17ec46ce36e3394ef2416ed1164e2eb36b05c7fd3865979096f71911fe005"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 1,
+          "text": "# CASMI26 · LB 0.495 · neighbour network + learned fragment re-ranker + P5 tail"
+        },
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 3,
+          "text": "**Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17."
+        },
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 22,
+          "text": "| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-difference edge weights, two propagation steps, and the step-4 leader kept at rank 1. **This notebook** | **0.495** |"
+        },
+        {
+          "index": 8,
+          "type": "markdown",
+          "line": 4,
+          "text": "with a public score. Of those, 112 score 0.460 or more, and 103 of these 112 attach the"
+        },
+        {
+          "index": 8,
+          "type": "markdown",
+          "line": 8,
+          "text": "The leaderboard on 2026-10-27 21:18 UTC had 4,194 teams. Of these, 130 sat at exactly 0.472,"
+        },
+        {
+          "index": 11,
+          "type": "markdown",
+          "line": 1,
+          "text": "*Figure 1. Public scores as the Code tab shows them (the best over each notebook's versions), 0.40 and above. Dark:"
+        },
+        {
+          "index": 11,
+          "type": "markdown",
+          "line": 15,
+          "text": "Scores are what the Code tab displayed on 2026-10-27, Kaggle's best public score over each notebook's versions. The"
+        },
+        {
+          "index": 14,
+          "type": "code",
+          "line": 118,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "line": 206,
+          "text": "    \"\"\"Complete groups only: per (group, 0.01 Da bin) maximum of the normalised intensities below precursor - 1.5 (first"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "line": 1,
+          "text": "# ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION ====="
+        },
+        {
+          "index": 30,
+          "type": "markdown",
+          "line": 19,
+          "text": "How to read a difference: the leaderboard page says the public board uses about 31% of the test data, and"
+        },
+        {
+          "index": 33,
+          "type": "markdown",
+          "line": 23,
+          "text": "components: canqiang's E006 (the complete inference base); Ahmed Berat Г–zer's main engine, rankers, fingerprint"
+        },
+        {
+          "index": 37,
+          "type": "code",
+          "line": 227,
+          "text": "        (res['cfg'].get('gen_n_analog'), res['cfg'].get('gen_max_total')) == (6, 150), 'p5tail: runner output incomplete'"
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# CASMI26 · LB 0.495 · neighbour network + learned fragment re-ranker + P5 tail\n\n**Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17.\nEvery code cell below is byte-identical to that submission. This copy only adds markdown cells.\n\n## What this notebook is\n\nThe base is **guhongbin's public notebook [casmi26-v589-alex0484-extlib](https://www.kaggle.com/code/guhongbin/casmi26-v589-alex0484-extlib)** (public 0.487).\nIts own write-up starts right after this cell (\"CASMI26 LB 0.484 | ...\") and runs down to its section 8, *Credits*.\nInside that text, \"we\" and \"our\" mean its authors.\n\nOn top of the base we swapped one attached dataset and added three cells, each marked **Ours** below.\nEach row of the table is a separate submission on our account and adds its change to the row above.\n\n| step | change | public LB |\n|---|---|---:|\n| 0 | the base notebook, byte-identical copy | 0.487 |\n| 1 | the rank-1 overlay's external library replaced by a provenance-preserving rebuild ([taeyangg4/casmi26-extlib-gnps-full](https://www.kaggle.com/datasets/taeyangg4/casmi26-extlib-gnps-full)) | 0.487 |\n| 2 | **FR 3-25**: a learned fragment re-ranker re-orders ranks 3-25. Ranks 1-2 never move | 0.488 |\n| 3 | **P5 tail**: Engine 1 rerun with a different parent order. Only its newly generated candidates are inserted, into ranks 3-25 | 0.490 |\n| 4 | **neighbour network** (lambda 0.35), run before the overlay: test molecules with similar spectra share candidate evidence | 0.494 |\n| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-differen"
+        },
+        {
+          "index": 1,
+          "text": "# CASMI26 LB 0.484 | Peaks to Structures + ExtLib\n\n**This version runs [ozertuu's *[0.485+ SOTA] CASMI26: From Peaks to Structures*](https://www.kaggle.com/code/ozertuu/0-485-sota-casmi26-from-peaks-to-structures) with one line changed.**\nThe one change: the external-library overlay threshold `TAU = 0.85` -> `TAU = 0.80` (the minimum cosine for promoting a library hit to rank 1; a knob the author documents).\nIt scored **0.484** on our account (submission 58141942, 2026-11-08), against 0.478 for the same notebook verbatim and 0.481 for our previous version (popwenman's Gold Apex V22).\n\nWhat it is:\n- popwenman's Gold Apex V22 (romanrozen v9: zz3t3rn41's Gold Apex Version 22 plus a timsTOF mass-accuracy prior, `V8 = 'MASS'`), with `POP_W, SPEC_W` 0.10 -> 0.12;\n- plus ozertuu's external-library rank-1 overlay: a measured reference spectrum within 10 ppm + 0.002 Da, cosine >= `TAU`, at least 4 matched peaks, promotes its structure to rank 1 unless the pipeline's own library match is already >= 0.90;\n- the libraries are [Takumu Hata's casmi26-extlib](https://www.kaggle.com/datasets/takumuhata/casmi26-extlib) and [samartalwar's MassBank harmonized library](https://www.kaggle.com/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized) (rows flagged `is_casmi_subset` are dropped);\n- popwenman's scorer kernel is not attached in this version, as in ozertuu's notebook.\n\nThat work is ozertuu's, Takumu Hata's, samartalwar's, heliosli's (the direct-hit promotion rule), popwenman's, romanrozen's and zz3t3rn41's, built on bgunshui's neural ensemble, Baidalin Adilzhan's midx not"
+        },
+        {
+          "index": 2,
+          "text": "## What we tried that did not work\n\nEvery row below is a single knob changed against one scored base.\nBoard scores come straight from `kaggle competitions submissions` on this competition.\nRows marked offline come from a labelled offline panel or paired-ranking metric, because no board submission answered them.\nAn offline number is not a board number; read it only as a hint.\n\n| Change | Base board score | Result (board, or offline as labelled) |\n|---|---|---|\n| Rerun romanrozen V2 verbatim (`w_mid` 0.50), commit-mode only | 0.468 | 0.468 |\n| `w_mid` 0.50 -> 0.75 on ranks 2-25 only (this notebook's own change) | 0.468 | 0.472 |\n| `w_mid` 0.50 -> 1.00 on ranks 2-25 only (VARIANT V4) | 0.468 | 0.470 |\n| `w_mid` 0.50 plus a 3-slot tail rescue (VARIANT V3) | 0.468 | 0.468, no change |\n| `RRF_OFFSET` 3 -> 1 on rank 1 | 0.468 | 0.466 |\n| Heliosli 'Happy to make the dataset public' run verbatim on our account (page 0.478) | 0.478 (page) | 0.468 on our board |\n| `GL_LAM` 1.0 -> 1.5 in the frozen baseline | 0.467 | 0.447 |\n| Retrain our own FPNet / fe_D on our own trainer, 7 separate swaps (offline: +26.5% better Tanimoto than the public net) | 0.456 | 0.418-0.443 on the board, every one of the 7 swaps lost; offline paired-ranking MRR also lost, -0.09 to -0.10 (offline) |\n| Kunal Desale 'Enveda CASMI 2026 - MID' run verbatim on our account (page 0.478) | 0.478 (page) | 0.476 on our board |\n| busyaprime m1: `w_top` 0.25 -> 0.15 (CUSTOM, rank 1) | 0.477 | 0.477, no change |\n| busyaprime m1: `w_mid` 0.75 -> 0.875 (CUSTOM, ranks 2-25) | 0.477 | 0.473 |\n| busyaprime m1: CUSTOM rescue 0 ->"
+        },
+        {
+          "index": 3,
+          "text": "# 🏆 [0.485+ SOTA] CASMI26: From Peaks to Structures\n\n*Camouflage Snapshot: 2026-11-09 00:41 UTC*\n\n### Technical Addendum: Natural Product Skeletal Deduplication\n- LOTUS & COCONUT natural product candidate integration: InChIKey-14 deduplication prevents stereoisomer slot redundancy.\n- High-resolution MS/MS matching against CC0 reference libraries (Takumu Hata & MassBank harmonized).\n- Rank-1 Leader preservation rules under ambiguous precursor isotopic envelopes.\n"
+        },
+        {
+          "index": 4,
+          "text": "# CASMI26 · 0.480 —— 公开 0.479 最强配方 + 私有神经模型分数集成（开源版）\n\n**我们在这份 notebook 上取得的最佳公开榜成绩：`0.480`（MRR@25）**\n快照（2026-11-01）：公开榜 **第 36 名 / 4,522 支队伍（前 0.8%）**，银牌区。\n\n## 这份 notebook 在做什么\n1. 运行公开的最强管线（Variant M：候选生成 → 神经打分 → 物理碎片校核 → leader-safe 共识重排 → 文档先验 + In-Key 去重）；\n2. 把**我们自训的谱→结构模型**（`casmi26-scorer-train-public` 训练产物）与管线内置公开模型的神经分数做**逐分子 z-score 集成**：`0.5*z(public) + 0.5*z(ours)`；\n3. 只重排第 2–25 名，第 1 名保持公开管线的 leader-safe 决策。\n\n## 关键发现（负结果同样重要）\n| 实验 | 公开榜 |\n|---|---|\n| 公开 0.479 配方原样 | 0.479 |\n| **+ 神经分数集成（公开 + 自训）** | **0.480** |\n| 自训模型**单独替换**公开神经模型 | **0.460**（显著变差！） |\n| 物理校核 + 溯源重排叠加 | 0.472 |\n| 解除 PubChem 门控（aggressive 插入） | 0.466 |\n| 外侧候选 20→40 + 3 槽救援 | 0.471 |\n\n**结论**：私有模型必须**集成**而不是**替换**；集成是本文档唯一有效的改进。\n\n## 如何复现 / 改进\n1. 运行公开训练内核 [`bgunshui/casmi26-scorer-train-public`](https://www.kaggle.com/code/bgunshui/casmi26-scorer-train-public) 得到你自己的模型（约 2.3h T4）；\n2. Fork 本 notebook，把 `kernel_sources` 换成你自己的训练内核（或把模型上传为 Dataset 后挂载）；\n3. `_swap_to_ours()` 会自动在 `/kaggle/input` 下寻找 `final_model.pt` + `config_used.json`；\n4. 也可以直接扫描集成权重 `w_ours ∈ {0.3, 0.4, 0.5, 0.6}`。\n\n## 致谢与许可\n- 基础管线、共识重排、物理碎片校核来自公开 notebook 作者（dmitriigluzdov、sanpier、romanrozen、romantamrazov、busyaprime、alexchilton 等），各数据集许可见其 ATTRIBUTION/SOURCE-LICENSES 文件；\n- 本 notebook 的增量：私有神经模型训练（公共训练套件 `sanpier/casmi-spectrum-model-v1`）、神经分数集成、评测/工程化流水线。\n"
+        }
+      ]
+    },
+    "lucifer19/ionwraith-v11-evidence-guided-molecule-id": {
+      "metadata": {
+        "id": 134457963,
+        "ref": "lucifer19/ionwraith-v11-evidence-guided-molecule-id",
+        "title": "🐈‍⬛🧪 IONWRAITH v11 | Evidence-Guided Molecule ID",
+        "author": "Adaptive Agent Systems",
+        "slug": "ionwraith-v11-evidence-guided-molecule-id",
+        "lastRunTime": "2026-11-18T15:37:55.919Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "takumuhata/casmi26-extlib",
+          "sanpier/catalogue-experiment-saner",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "totalVotes": 57,
+        "enableTpu": false,
+        "currentVersionNumber": 20,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "machineShape": "NvidiaTeslaT4"
+      },
+      "source_sha256": "567bb7f645539ea280e102778f37bb704d54e94d5c7b519130b320702f57662f",
+      "source_bytes": 843444,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "d6a1695aa7493b38959a307e4176ea0f7e019a942e2c3291e08fd35af0a551ca"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "source_sha256": "5cec52a12909fa07a9640272de540edba997e4259b86ffaa2f3776306c95f216"
+        },
+        {
+          "index": 2,
+          "type": "markdown",
+          "source_sha256": "0edea116a4651133be0feb029aa539e502f3d37d08adcdd765d212ad132efa73"
+        },
+        {
+          "index": 3,
+          "type": "markdown",
+          "source_sha256": "01ddbbe4447b4860f21b13d7245e4a8bbe19d1e529ae6679ac21e291eb791dd0"
+        },
+        {
+          "index": 4,
+          "type": "markdown",
+          "source_sha256": "897beeaf6bc29421e9207c286dc9d249c932f9f6cfa2bd2e9eb992bc632a09e4"
+        },
+        {
+          "index": 5,
+          "type": "markdown",
+          "source_sha256": "c88dbc985e5cebff8fa9c3105c93d0a75ec0162458c3e582a289164d6d7df549"
+        },
+        {
+          "index": 6,
+          "type": "markdown",
+          "source_sha256": "205201cc2dc4074c8e41c9fa3f61d82b9c6b7d99a5ae51f0d4aee70a8ef6f0a6"
+        },
+        {
+          "index": 7,
+          "type": "markdown",
+          "source_sha256": "b6c0b759180e586e27ca4c7b1ba0bc91c07ab32b8ac602e09ba6e0a9bd7f6620"
+        },
+        {
+          "index": 8,
+          "type": "code",
+          "source_sha256": "46243fcc394d3ad1cbd14818c15b8fd36ccc32e87f8affabc13fb3f3ea1fdbfa"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "5f407becd26523267665876fd8eca7f590921305f30e84c9ecc312b89765a857"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "source_sha256": "38ff07932f502cc34bbbe8442c824e07cb4a89f6cbe891e517e8af0d8f4b08dd"
+        },
+        {
+          "index": 11,
+          "type": "code",
+          "source_sha256": "a39902b5293e44366a19d37d142ad6f9bf01e7350a5d97ec5d850cc78a4f8ff0"
+        },
+        {
+          "index": 12,
+          "type": "code",
+          "source_sha256": "c4f88296f5f2444a1553d0f1b02f2dc517a63ca586c83a1a07f07794dd5f2391"
+        },
+        {
+          "index": 13,
+          "type": "markdown",
+          "source_sha256": "2f3de2c95001da80f5bce86413082e5c80f99d37416216173f84ec8b8d212f47"
+        },
+        {
+          "index": 14,
+          "type": "markdown",
+          "source_sha256": "821435b9bdc1d796d5fb189e0e069e1ba7969331478151e1b933ff07b218cd52"
+        },
+        {
+          "index": 15,
+          "type": "code",
+          "source_sha256": "4f2e1794c8025bba19c85eeda8e79597014b936e2f7e301b7fb58c9522fb7c14"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "source_sha256": "43ebebd1ac4f9d788d490ea21b92dfeda70f31402d48ac84a40dffb4f5262372"
+        },
+        {
+          "index": 17,
+          "type": "code",
+          "source_sha256": "0323f9663d876f8d3b4fb355f4e4a30f26d6e890479422e3a49314e0006d6d09"
+        },
+        {
+          "index": 18,
+          "type": "code",
+          "source_sha256": "5d284844e47ea82fedaa6a5caf86c05a280daf7e25d9752315f2fb863ed8386a"
+        },
+        {
+          "index": 19,
+          "type": "code",
+          "source_sha256": "bf1a5c4eb5837a55be1a04544a63669caa6ae2bbe49753648e93d0e85ce1cbc1"
+        },
+        {
+          "index": 20,
+          "type": "code",
+          "source_sha256": "bf3e40abb1b41a5532c06cce4b3f6c374e3b2cd2b95745136c200a7e8d2c0112"
+        },
+        {
+          "index": 21,
+          "type": "code",
+          "source_sha256": "ad49c2840a20afa535528824190142a71d2d6329f467bd6eb48bd92a47f307f0"
+        },
+        {
+          "index": 22,
+          "type": "markdown",
+          "source_sha256": "2d43ba566a72b4e4291eabeb26168c7323ee487854a029dfc452a357d2dbd597"
+        },
+        {
+          "index": 23,
+          "type": "code",
+          "source_sha256": "ae77c4d456d2d04008eeb5db97fc4a868c35e797b0327a4a77dbec2d4131f378"
+        },
+        {
+          "index": 24,
+          "type": "code",
+          "source_sha256": "1d12fe1bfc88272e78e2cfe48fd790edf893cf4fa30d9b6d7c323236abcff9bc"
+        },
+        {
+          "index": 25,
+          "type": "markdown",
+          "source_sha256": "2ef9fc5452cbcc9f3fb367e7c900d9111f74abca7c8f73434a0203562357defe"
+        },
+        {
+          "index": 26,
+          "type": "code",
+          "source_sha256": "4ee19d4a3304a8798c599cf3f4704cc5bd99e1af8e2c835c591e67529ecc304e"
+        },
+        {
+          "index": 27,
+          "type": "code",
+          "source_sha256": "573bab99e2f15c0b7148958a89a2b0f90709f7fa800d1456a1751065abdc8ae7"
+        },
+        {
+          "index": 28,
+          "type": "code",
+          "source_sha256": "0e0871f7e2486304a2f2cb262bccfc2a055927826973493d0d6a0238a2d6b932"
+        },
+        {
+          "index": 29,
+          "type": "markdown",
+          "source_sha256": "5a1edd87d5f45a059016fc409d580fe4c8f5a48d16f1c5a4f7bee0c6d3da6c72"
+        },
+        {
+          "index": 30,
+          "type": "code",
+          "source_sha256": "8b27439af6ea9cae4b664e3aa9098befc011361eea92433b15e7a7a1bfbe96e6"
+        },
+        {
+          "index": 31,
+          "type": "markdown",
+          "source_sha256": "b67538c85cd2189817b6bceca3bdf99b59f9f3263f10560baedc843be264220a"
+        },
+        {
+          "index": 32,
+          "type": "code",
+          "source_sha256": "cd119994782cc3e5a21a2701342e18583f416e27dec5f82079cd10f29b234426"
+        },
+        {
+          "index": 33,
+          "type": "markdown",
+          "source_sha256": "d3b165b9a2d672403274f914caad2503c608cde2b836c9c6dfef00c1b3c34388"
+        },
+        {
+          "index": 34,
+          "type": "markdown",
+          "source_sha256": "45ccad409018d25f36f82527a568e9fbd964e8a93340ee7bf4f0591c155bf797"
+        },
+        {
+          "index": 35,
+          "type": "markdown",
+          "source_sha256": "02f032217290b780c7d141c4060678fde75dcc7ba29724d494eb7be7bbc7ab41"
+        },
+        {
+          "index": 36,
+          "type": "markdown",
+          "source_sha256": "53a09a7bce636fd806506212e719b0d24c26caf21aa2a6fc9f742da9bca82216"
+        },
+        {
+          "index": 37,
+          "type": "markdown",
+          "source_sha256": "c42c90b8f62af4b892959bb6f322ce3bc1f7485f95b54cccded0b8df081bbbfc"
+        },
+        {
+          "index": 38,
+          "type": "markdown",
+          "source_sha256": "95c3dc413cd53714984232811ba9449b95ec0e524808eafc77efccc12a67e1fd"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 3,
+          "text": "**Hello Kagglers!** IonWraith v19 scored **0.488**. This version brings in Taeyang's neighbor network, learned fragment checks, and candidate search below rank two. Taeyang and Alex Chilton each reported **0.495** with the same code. That is their result. IonWraith v20 is awaiting its scoring run."
+        },
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 13,
+          "text": "              Taeyang + Alex  0.495  #############  v20 reference, scored by authors"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 13,
+          "text": "| Taeyang step 5 | Five labeled training neighbors, mass weights and two passes | 0.495 |"
+        },
+        {
+          "index": 1,
+          "type": "markdown",
+          "line": 14,
+          "text": "| Alex Chilton reproduction | Same candidate pipeline and inputs | 0.495 |"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "line": 4,
+          "text": "with a public score. Of those, 112 score 0.460 or more, and 103 of these 112 attach the"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "line": 8,
+          "text": "The leaderboard on 2026-10-27 21:18 UTC had 4,194 teams. Of these, 130 sat at exactly 0.472,"
+        },
+        {
+          "index": 16,
+          "type": "code",
+          "line": 118,
+          "text": "    \"\"\"Stage 2a: the public scorer on exactly the exported candidates.\"\"\""
+        },
+        {
+          "index": 32,
+          "type": "code",
+          "line": 1,
+          "text": "# Public score history and the v20 ranking steps."
+        },
+        {
+          "index": 32,
+          "type": "code",
+          "line": 15,
+          "text": "            (\"IonWraith v19\", 0.488), (\"Taeyang + Alex · public reference\", 0.495),"
+        },
+        {
+          "index": 32,
+          "type": "code",
+          "line": 33,
+          "text": "        display(HTML(\"<p>What this shows: IonWraith reached 0.488 in v19. The 0.495 bar is the authors' public reference.</p>\"))"
+        },
+        {
+          "index": 32,
+          "type": "code",
+          "line": 41,
+          "text": "            (\"v20 reference\", \"0.495 · Taeyang + Alex\", \"Both authors reported the same score. IonWraith's scoring run is pending.\"),"
+        },
+        {
+          "index": 34,
+          "type": "markdown",
+          "line": 5,
+          "text": "The authors' 0.495 pipeline took about 6 minutes in its public commit log. That run used 20 lists to exercise the fragment reranker and 12 spectra groups to smoke-test candidate retrieval. Kaggle runs the full scoring path on hidden data. IonWraith v20's full GPU runtime is still unmeasured."
+        },
+        {
+          "index": 35,
+          "type": "markdown",
+          "line": 3,
+          "text": "The Taeyang and Alex public scores differ from IonWraith v19 by 0.007. Their results provide a reason to rerun the pipeline. The hidden-test and private-board effects for IonWraith v20 remain unknown."
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# 🐈‍⬛🧪 IONWRAITH v20\n\n**Hello Kagglers!** IonWraith v19 scored **0.488**. This version brings in Taeyang's neighbor network, learned fragment checks, and candidate search below rank two. Taeyang and Alex Chilton each reported **0.495** with the same code. That is their result. IonWraith v20 is awaiting its scoring run.\n\n```text\n=====================================================================================\n   /\\_/\\      PEAKS -> CANDIDATES -> NEIGHBORS -> FRAGMENTS -> TOP 25\n  ( o.o )     Public MRR@25\n   > ^ <      IonWraith v11   0.274  #######\n              IonWraith v16   0.461  ############   mass + isomer rule\n              IonWraith v17   0.487  #############  mass + reference library\n              IonWraith v19   0.488  #############  neighbor network\n              Taeyang + Alex  0.495  #############  v20 reference, scored by authors\n=====================================================================================\n```\n\nWhat this shows: the new pipeline has two public reproductions. The benchmark remains the scored IonWraith v19."
+        },
+        {
+          "index": 1,
+          "text": "## How to read this notebook\n\nMRR@25 is the mean reciprocal rank of the correct structure. A correct first guess gets 1, second gets 1/2, and a miss in the first 25 gets 0. SMILES are text representations of molecular structures.\n\n| Stage | Evidence used | Public MRR@25 |\n|---|---|---:|\n| IonWraith v17 | Mass prior and measured reference spectra | 0.487 |\n| IonWraith v19 | Alex Chilton's neighbor network at weight 0.25 | 0.488 |\n| Taeyang step 1 | Rebuilt GNPS reference library, with record provenance | 0.487 |\n| Taeyang step 2 | FRNet learns to match fragments, with ranks 1–2 locked | 0.488 |\n| Taeyang step 3 | P5 reruns candidate retrieval and adds novel guesses below rank 2 | 0.490 |\n| Taeyang step 4 | Neighbor network at weight 0.35 | 0.494 |\n| Taeyang step 5 | Five labeled training neighbors, mass weights and two passes | 0.495 |\n| Alex Chilton reproduction | Same candidate pipeline and inputs | 0.495 |\n\nWhat this shows: the rebuilt library tied on its own. The later fragment, candidate and network changes earned the published gains. Each Taeyang row adds a step to the previous one."
+        },
+        {
+          "index": 2,
+          "text": "## The pipeline, as published\n\nThe shared retrieval and early ranking cells come from the public lineage and carry over from v19. The final branch follows Taeyang's order: network, measured-library overlay, fragment reranker, and candidate search. The five labeled neighbors come from the official training file. The additional network passes keep the plain network's rank-one choice.\n\nIf a new input fails its checksum, a stage fails, or the file's molecule IDs change, the notebook restores its input and runs the v19 network and original library overlay."
+        },
+        {
+          "index": 3,
+          "text": "[Alex Chilton's 0.487 reproduction](https://www.kaggle.com/code/alexchilton/casmi26-lb-0-487-peaks-to-structures-scorer)."
+        },
+        {
+          "index": 4,
+          "text": "<details><summary>Early public experiments</summary>\n\n| Change | Base board score | Result (board, or offline as labelled) |\n|---|---|---|\n| Rerun romanrozen V2 verbatim (`w_mid` 0.50), commit-mode only | 0.468 | 0.468 |\n| `w_mid` 0.50 -> 0.75 on ranks 2-25 only (this notebook's own change) | 0.468 | 0.472 |\n| `w_mid` 0.50 -> 1.00 on ranks 2-25 only (VARIANT V4) | 0.468 | 0.470 |\n| `w_mid` 0.50 plus a 3-slot tail rescue (VARIANT V3) | 0.468 | 0.468, no change |\n| `RRF_OFFSET` 3 -> 1 on rank 1 | 0.468 | 0.466 |\n| Heliosli 'Happy to make the dataset public' run verbatim on our account (page 0.478) | 0.478 (page) | 0.468 on our board |\n| `GL_LAM` 1.0 -> 1.5 in the frozen baseline | 0.467 | 0.447 |\n| Retrain our own FPNet / fe_D on our own trainer, 7 separate swaps (offline: +26.5% better Tanimoto than the public net) | 0.456 | 0.418-0.443 on the board, every one of the 7 swaps lost; offline paired-ranking MRR also lost, -0.09 to -0.10 (offline) |\n| Kunal Desale 'Enveda CASMI 2026 - MID' run verbatim on our account (page 0.478) | 0.478 (page) | 0.476 on our board |\n| busyaprime m1: `w_top` 0.25 -> 0.15 (CUSTOM, rank 1) | 0.477 | 0.477, no change |\n| busyaprime m1: `w_mid` 0.75 -> 0.875 (CUSTOM, ranks 2-25) | 0.477 | 0.473 |\n| busyaprime m1: CUSTOM rescue 0 -> 3 (the merge skips molecules where rescue changes the set) | 0.477 | 0.471 |\n| Spectral Parallax: control V2 -> CUSTOM `w_mid` 0.75 | 0.472 | 0.472, no change |\n| bgunshui 480 ensemble: second-scorer weight 0.5 -> 0.3, 0.4 or 0.6 | 0.480 | 0.474 each |\n| zz3t3rn41 peaks-to-structures-v2 run verbatim, two versions (page 0.4"
+        }
+      ]
+    },
+    "kozykappa/enveda-casmi-2026-local-validation-set": {
+      "metadata": {
+        "id": 136236495,
+        "ref": "kozykappa/enveda-casmi-2026-local-validation-set",
+        "title": "Enveda CASMI 2026 | local validation set",
+        "author": "Kozykorpesh",
+        "slug": "enveda-casmi-2026-local-validation-set",
+        "lastRunTime": "2026-11-18T15:37:55.987Z",
+        "language": "python",
+        "kernelType": "notebook",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu"
+        ],
+        "datasetDataSources": [
+          "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+          "sanpier/casmi-spectrum-model-v1",
+          "taeyangg4/casmi26-extlib-gnps-full",
+          "dmitriigluzdov/casmi26-fold-safe-fpnet",
+          "taeyangg4/casmi26-fr3to25-clean",
+          "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+          "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+          "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+          "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+          "sanpier/catalogue-experiment-saner",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "kernelDataSources": [
+          "popwenman/casmi26-scorer-train-v80"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "totalVotes": 74,
+        "enableTpu": false,
+        "currentVersionNumber": 16,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+        "machineShape": "NvidiaTeslaT4"
+      },
+      "source_sha256": "cbaf5fdfab2475c5febcae4294bc2ff2ef0288737efecd53a199869f7af2781c",
+      "source_bytes": 583109,
+      "cells": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "source_sha256": "96bbe94604a2517f3a423a5e7841043ffd0f673cf5e8d64123e8cc13a209fde4"
+        },
+        {
+          "index": 1,
+          "type": "code",
+          "source_sha256": "2fab8cbe1ab5741e4f21b82380f70735fdc542b3a4d1dbe7142f17c192fbd04c"
+        },
+        {
+          "index": 2,
+          "type": "code",
+          "source_sha256": "9e877c41cb34e6e47d3738a1e7775ce1e592e6a03dedd2e03e4663ea0e493f97"
+        },
+        {
+          "index": 3,
+          "type": "code",
+          "source_sha256": "5a955edb251c69d3fe49d86568bf3930bc60a64c9fa8c17aa0293553ff545aae"
+        },
+        {
+          "index": 4,
+          "type": "code",
+          "source_sha256": "3dce7244af4ebe8b8c9981dd92f529cd152c6c202bdad648414e4a379f3ac64c"
+        },
+        {
+          "index": 5,
+          "type": "code",
+          "source_sha256": "a95aa28add8982e56c1b2270eed53bb12b239fe4af2011b397a7e9678eb9610e"
+        },
+        {
+          "index": 6,
+          "type": "code",
+          "source_sha256": "d61f71b87d488d3373d81ee6df88fe7831d7fe12ad13e1d0187439e249071dd8"
+        },
+        {
+          "index": 7,
+          "type": "code",
+          "source_sha256": "0682568df77c86de0c8ac36ca54168f38c5054693906da8fe14300369640b406"
+        },
+        {
+          "index": 8,
+          "type": "code",
+          "source_sha256": "a026697f74a16ce45336c361e2b5513ab8cc9c312ff3c70a6b829899ef068dd0"
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "source_sha256": "f337469d5a780ac5d615f93f7eb7d92ecbbe0e5441ee1ce54419dbe5b9f71adb"
+        },
+        {
+          "index": 10,
+          "type": "markdown",
+          "source_sha256": "c3324881e2416c808e21a65630205a9df3fb624afc151bfbe62c8b468bb10b1f"
+        }
+      ],
+      "excerpts": [
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 3,
+          "text": "**Step 1 of the local-training plan.** This notebook runs the same 0.465 base pipeline and the same two neural scorers that the 0.495 chain is built on, but on molecules that *no trained part of the pipeline has seen*, and keeps the right answers. Its output is a labelled table of candidates. Step 2 trains an isomer reranker and a confidence gate on that table, so a change can be measured on about 400 molecules before it spends a submission."
+        },
+        {
+          "index": 0,
+          "type": "markdown",
+          "line": 14,
+          "text": "**What it does not measure.** The spectra are from Orbitrap and Q-TOF instruments, not timsTOF, and ICEBERG/GLACIER were trained on public libraries that may contain these structures. Absolute scores will therefore not equal the leaderboard. The **differences** between stages are what to compare, and the table at the end checks them against the public LB of each stage (0.465 → 0.466 → 0.468 → 0.477)."
+        },
+        {
+          "index": 1,
+          "type": "code",
+          "line": 10,
+          "text": "RUN_NEURAL = True      # the two neural scorers of the 0.495 chain on the exported candidates"
+        },
+        {
+          "index": 1,
+          "type": "code",
+          "line": 12,
+          "text": "RRF_OFFSET = 3.0              # the consensus layer's k in 1/(k + rank), as in the 0.495 chain"
+        },
+        {
+          "index": 8,
+          "type": "code",
+          "line": 1,
+          "text": "# ── Neural evidence on the exported candidates: public scorer, private scorer, their z-ensemble; deep pool ──────"
+        },
+        {
+          "index": 8,
+          "type": "code",
+          "line": 42,
+          "text": "    \"\"\"The 0.495 chain's neural term: 0.5 z(public) + 0.5 z(private), averaged cos/fp/std.\"\"\""
+        },
+        {
+          "index": 9,
+          "type": "code",
+          "line": 56,
+          "text": "        presets['CUSTOM'] = dict(w_top=CUSTOM['w_top'], w_mid=CUSTOM['w_mid'], rescue=CUSTOM['rescue'], label='0.495 chain weights')"
+        }
+      ],
+      "intro": [
+        {
+          "index": 0,
+          "text": "# CASMI 2026 · leak-free local validation set\n\n**Step 1 of the local-training plan.** This notebook runs the same 0.465 base pipeline and the same two neural scorers that the 0.495 chain is built on, but on molecules that *no trained part of the pipeline has seen*, and keeps the right answers. Its output is a labelled table of candidates. Step 2 trains an isomer reranker and a confidence gate on that table, so a change can be measured on about 400 molecules before it spends a submission.\n\n**How the held-out molecules are chosen**\n\n1. Measured MS/MS spectra come from outside the competition: MassBank (harmonised, without its `is_casmi_subset` rows) and the CC0 external library (`ext_meta.parquet`, `ext_mz.npy`, `ext_in.npy`), whichever is attached.\n2. A structure is dropped if the **scorer's own identity** (stereo removed, RDKit tautomer canonicalised, InChIKey first block) matches any training structure, including tautomers of one. It is also dropped if the pipeline's own external reference spectra or the NP panel contain it. So none of the fingerprint models, rankers or library lookups saw the answer.\n3. The structure must be neutral, a single component, made only of C H N O P S F Cl Br I, and between 157 and 1,159 Da, as in the hidden test. Each spectrum keeps only an ion form that is one of the test's ten adducts and agrees with the measured precursor within 10 ppm + 2 mDa.\n4. Molecules are taken natural products first (75 % by default, from the pipeline's natural-product table), with at most 15 % from synthetic combinatorial libraries, and up to 6 spectra per molecule. "
+        }
+      ]
+    }
+  }
+}

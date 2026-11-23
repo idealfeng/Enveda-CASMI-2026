@@ -1,0 +1,8 @@
+{
+  "status": "failed_preserved",
+  "started_at_utc": "2026-11-21T06:00:07.979868+00:00",
+  "renderer_sha256": "90ac80c8528f28c3fe8af9a3a8cde97a62f84b7efd2be84dc5678015d23e60c3",
+  "error_type": "RuntimeError",
+  "message": "Incomplete upstream run: gate_validation_c2_r1 ended with failed",
+  "updated_at_utc": "2026-11-21T06:48:28.109095+00:00"
+}

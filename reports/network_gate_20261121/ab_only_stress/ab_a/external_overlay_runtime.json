@@ -1,0 +1,3060 @@
+{
+  "status": "applied",
+  "mode": "hidden_full",
+  "control_sha256": "f741584a5185dafdccd939360f5d0b77900fc1c84d434cb3940fae7aa985c45b",
+  "base_audit_csv_sha256": "f741584a5185dafdccd939360f5d0b77900fc1c84d434cb3940fae7aa985c45b",
+  "original_function_sha256": "9ceaa95ddda0fb304758c9acd7dd1f256c528fcb4a8304c0152f8b6d8e3e3e76",
+  "library_matching_performed": true,
+  "algorithm": "Alex V12 original TAU=.80, four matched peaks, existing library>=.90 protected; official identity validity guard",
+  "libraries": {
+    "ext_meta.parquet": {
+      "path": "D:\\Paper\\casmi\\runs\\network_followup_20261117\\panel_189_class2_r2\\kaggle\\input\\casmi26-extlib\\ext_meta.parquet",
+      "bytes": 7120766,
+      "sha256": "9b0c2d675612580a4aedbdd3c8891d046fdf864b0805aaef852acc6653f7d37f",
+      "ref": "takumuhata/casmi26-extlib",
+      "version": 2
+    },
+    "ext_mass.parquet": {
+      "path": "D:\\Paper\\casmi\\runs\\network_followup_20261117\\panel_189_class2_r2\\kaggle\\input\\casmi26-extlib\\ext_mass.parquet",
+      "bytes": 7979821,
+      "sha256": "e82a878f3e9f4d19067199d1376231b1663a83d08c512ba8e03d6ae88b7af12e",
+      "ref": "takumuhata/casmi26-extlib",
+      "version": 2
+    },
+    "ext_mz.npy": {
+      "path": "D:\\Paper\\casmi\\runs\\network_followup_20261117\\panel_189_class2_r2\\kaggle\\input\\casmi26-extlib\\ext_mz.npy",
+      "bytes": 102770816,
+      "sha256": "a14f750d46bfca4176110d1a83cc3562944a3ca1e3f1344c94141f6d8d85fad5",
+      "ref": "takumuhata/casmi26-extlib",
+      "version": 2
+    },
+    "ext_in.npy": {
+      "path": "D:\\Paper\\casmi\\runs\\network_followup_20261117\\panel_189_class2_r2\\kaggle\\input\\casmi26-extlib\\ext_in.npy",
+      "bytes": 102770816,
+      "sha256": "e47b359f27d0aacda22f7ef47f8f60f7912136027d70d2bc915890a8d51be841",
+      "ref": "takumuhata/casmi26-extlib",
+      "version": 2
+    },
+    "spectra.parquet": {
+      "path": "D:\\Paper\\casmi\\runs\\network_followup_20261117\\panel_189_class2_r2\\kaggle\\input\\casmi-2026-spectral-library-massbankharmonized\\spectra.parquet",
+      "bytes": 43941912,
+      "sha256": "6ebb46b32ddd344d988c3bdb90e7160d4ce46e6d0b900a1217607aa2234c9477",
+      "ref": "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+      "version": 1
+    }
+  },
+  "rows": 189,
+  "reference_counts": {
+    "A": 200724,
+    "B": 124151
+  },
+  "reference_peak_counts": {
+    "A": 9517816,
+    "B": 4471114
+  },
+  "observation_sites": {
+    "reference_sites": 2,
+    "match_sites": 1
+  },
+  "original_report": {
+    "molecules": 189,
+    "hits": 72,
+    "promoted": 40,
+    "elapsed_s": 17.9
+  },
+  "actual_matches": [
+    {
+      "molecule_id": "cross_020236139fb194a1bb8bc18b",
+      "cosine": 0.5695387558852655,
+      "matched_peaks": 105,
+      "smiles": "O=C(O)CCC/C=C\\C/C=C\\C/C=C\\C/C=C\\CCCCCO",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_0a012352b1a3791e19716574",
+      "cosine": 0.5948604785551684,
+      "matched_peaks": 25,
+      "smiles": "COc1ccc2nc(S(=O)Cc3ncc(C)c(OC)c3C)[nH]c2c1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_13ac14939999cab2a652ae80",
+      "cosine": 0.4605999098899522,
+      "matched_peaks": 29,
+      "smiles": "CC(=O)OC1CC2(C)C3(CO3)C1OC1C=C(C)C(=O)C(O)C12CO",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_194864fcbe372f30fb1ba8e9",
+      "cosine": 0.19347182451887912,
+      "matched_peaks": 20,
+      "smiles": "Cc1cccc(CC(=O)NCCCCCNC(=O)c2cc(C)n(C)n2)c1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_20c031d13d400a0fafa98204",
+      "cosine": 0.1938111565500252,
+      "matched_peaks": 19,
+      "smiles": "C#CC[P+](c1ccccc1)(c1ccccc1)c1ccccc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_20f63538be8a7af9d3ad5c66",
+      "cosine": 0.12041901087610314,
+      "matched_peaks": 4,
+      "smiles": "CC1=NCC[C@@H](C(=O)Nc2ccc(Br)cc2N)N1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_2749f0d7692a7288aa365973",
+      "cosine": 0.9812085815207486,
+      "matched_peaks": 12,
+      "smiles": "CCCCC/C=C\\C/C=C\\CCCCCCCC(=O)OC(COC(=O)CCCCCCCCCCCCCCC)COP(=O)(O)OC1C(O)C(O)C(O)C(O)C1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "cross_30d62cf5882ddc5f84a86552",
+      "cosine": 0.14878498493926626,
+      "matched_peaks": 4,
+      "smiles": "CC(C)(COC(=O)CCC[N+](C)(C)C)C(O)C(=O)NCCC(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_3317d197c83a4a62ceebfd24",
+      "cosine": 0.22683054318672877,
+      "matched_peaks": 42,
+      "smiles": "C#CCCCC(=O)O[C@@H]1CC[C@@]2(C)C(C1)C[C@@H](O)[C@H]1[C@@H]3CC[C@H]([C@H](C)CCC(=O)NCCS(=O)(=O)O)[C@@]3(C)C(=O)C[C@@H]12",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_338d55d7333873d11e830ecb",
+      "cosine": 0.011875478739207032,
+      "matched_peaks": 5,
+      "smiles": "CCN(CC)C(C)CN1c2ccccc2Sc2ccccc21",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_350b33e34e636e77a854910d",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_3a50f1cf94e6f6bc3f60dd10",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_3bd3831e801ef3b37e6a931d",
+      "cosine": 0.104144063749881,
+      "matched_peaks": 4,
+      "smiles": "COc1ccc(OC)c(C(=O)NC2CCCc3ccccc32)c1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_3be003f4811f163d9b993ccd",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_3bf7cdcf118776ef65fd3219",
+      "cosine": 0.7597221732093283,
+      "matched_peaks": 15,
+      "smiles": "CCC(C)C(NCC1(O)OC(CO)C(O)C1O)C(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_3fbdf632ad462da687bea797",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_4049e0df9c531a1f8c8f1674",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_43a6d169e573111bc112c8ee",
+      "cosine": 0.2356070742826537,
+      "matched_peaks": 33,
+      "smiles": "C/C(=C\\C(=O)O[C@@H]1CC[C@@]2(C)[C@@H](C1)C[C@@H](O)[C@@H]1[C@@H]2C[C@H](O)[C@]2(C)[C@@H]([C@H](C)CCC(=O)NCCO)CC[C@@H]12)C(=O)O[C@H]1C[C@@H]2C[C@H](O)CC[C@]2(C)[C@H]2CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)N(CCS(=O)(=O)O)Cc4ccccc4)CC[C@H]3[C@H]12",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_446a3ad15c0ea1e8c32c4b40",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_61ae36002dd1297d3d776c64",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_667580bbcc4cd3d542cb425b",
+      "cosine": 0.2500482485029908,
+      "matched_peaks": 6,
+      "smiles": "CCC(C)CC(=O)OC(CC(=O)O)C[N+](C)(C)C",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_7092dd2113e168c75bd51f4f",
+      "cosine": 0.2957737544911404,
+      "matched_peaks": 18,
+      "smiles": "Cc1cnccc1NC(=O)CCCCCCCCCCC(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_740c052a1c5cb0b6b46588b6",
+      "cosine": 0.35367685451581976,
+      "matched_peaks": 4,
+      "smiles": "COC(=O)C(Cc1ccccc1)NC(=O)C(N)CC(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_748261afb47598dafa357790",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_77cef347dc81d930a04eb465",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_80dbefde05ed4d53d64fbfc4",
+      "cosine": 0.1451653749715861,
+      "matched_peaks": 4,
+      "smiles": "CC(=O)CC(c1ccc(Cl)cc1)c1c(O)c2ccccc2oc1=O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_86c5c90d5ea71ea05565086c",
+      "cosine": 0.09585818976712661,
+      "matched_peaks": 11,
+      "smiles": "CNC(=O)CC1COc2cc(F)ccc2N1C(=O)c1ccc2c(c1)NC(=O)CO2",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_88097038af94b29832c20473",
+      "cosine": 0.15503357006026047,
+      "matched_peaks": 9,
+      "smiles": "O=C(NC(c1ccccc1)C(O)c1ccccc1)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_8f0c5517bf48b4013d07eeec",
+      "cosine": 0.20871270346439869,
+      "matched_peaks": 23,
+      "smiles": "CC1(CN2CCC(n3c(=O)[nH]c4ccccc43)CC2)OCc2ccccc2-n2cccc21",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_93076cebfe7419bd38c44fcc",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_93ed6a274abc8d932f8a1b6b",
+      "cosine": 0.18693667036646472,
+      "matched_peaks": 6,
+      "smiles": "Cc1cccc(CC(=O)OCCCO)c1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_a1e80382c098fdbe93875c69",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_a258ace6da5888aeda91dca3",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_a2d6e46eedf76e363d8c636f",
+      "cosine": 0.9999980037207321,
+      "matched_peaks": 5,
+      "smiles": "O=Cc1cc(Cl)c(O)c(Cl)c1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "cross_a6a6090d6e0309937135a203",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_ad05cbf4873609296a7a3aac",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_bc30b959eec31c79b3d97252",
+      "cosine": 0.6935000495173294,
+      "matched_peaks": 8,
+      "smiles": "CCC(=O)C=Cc1ccc(OC)cc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_be5bcd83ec69fe314f3f9dca",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_c0a0ace5a714b2e41d9b2e4e",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_c8bb6e56550d6246bf084e2c",
+      "cosine": 0.17569426546420808,
+      "matched_peaks": 4,
+      "smiles": "COc1c(O)cc2c(c1O)C1OC(CO)C(O)C(O)C1OC2=O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_c97915a45e4e11a3c027cc2c",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_cb81fdbb77e0a1c7c80f85ef",
+      "cosine": 0.15992843719134614,
+      "matched_peaks": 9,
+      "smiles": "CC(C)=CCC/C(C)=C/CNC(CCCNC(=N)N)C(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_cbe26ebf00d3b6942126bd9d",
+      "cosine": 0.05718981918364806,
+      "matched_peaks": 12,
+      "smiles": "Cc1cc(C)cc(C(=O)N(CCc2ccc(O)c(O)c2)C(=O)c2ccc3ccccc3n2)c1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_cd1d195eef0916c378da330c",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_cebd71ea90a82fc2fdd661a9",
+      "cosine": 0.16501180050493866,
+      "matched_peaks": 9,
+      "smiles": "CCCCCCCCCCCCCCCCCCC(=O)NCC1(CC(=O)O)CCCCC1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_d716a16fa729b3cdbbb8fa15",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_d8126e85e5b44a37f7bc7d42",
+      "cosine": 0.3379588839265496,
+      "matched_peaks": 6,
+      "smiles": "O=C(O[C@@H]1[C@@H](O)[C@H](Oc2cc(O)cc(O)c2C(=O)CCc2ccc(O)cc2)O[C@H](CO)[C@H]1O)c1ccccc1F",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_d8643d5b29c04483542d5db3",
+      "cosine": 0.18523569353585873,
+      "matched_peaks": 8,
+      "smiles": "CCC(C)CC(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_db6ad1e261d41df8d9db0316",
+      "cosine": 0.397214687620279,
+      "matched_peaks": 57,
+      "smiles": "C#CCCC(=O)Nc1ccc(/N=N/c2ccc(N(C)C)cc2)cc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_dc5e4f639df99f33230f949d",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_dd1da7158279bdcff36b5609",
+      "cosine": 0.12995765003023196,
+      "matched_peaks": 14,
+      "smiles": "C=CCCCCCCCCC(=O)Oc1ccc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)cc1OC",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_e071b03eca6de0f326dc4cc4",
+      "cosine": 0.1250124509237051,
+      "matched_peaks": 24,
+      "smiles": "CCC(OC)c1c(O)c(=O)cc(C)n1C",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_e47d504c77b33177f579a9de",
+      "cosine": 0.956356528730585,
+      "matched_peaks": 8,
+      "smiles": "CCCCCCCCOC(=O)c1cc(O)c(O)c(O)c1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "cross_eba167af64ba2a0d92dfb718",
+      "cosine": 0.9999959038671805,
+      "matched_peaks": 15,
+      "smiles": "CCCCCCCCC=CCC=CCC=CCC=CCCC(=O)OC(COC=CCC=CCCCCCCCCCCCCC)COP(=O)(O)OCCN",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "cross_ecaccab8810425d1f43f70bf",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_edc55570526bacadf4215a90",
+      "cosine": 0.2043536309918713,
+      "matched_peaks": 9,
+      "smiles": "CC/C=C\\CC1OC1CC(O)C(O)CCCCCCCC(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_f83ad019bbdad894b897f8bd",
+      "cosine": 0.2977016844574309,
+      "matched_peaks": 13,
+      "smiles": "O=C(CO)N[C@@H](CCCNC(=O)NC(=O)C(O)c1ccccc1)C(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_f96ccdac937687ad71bf57a2",
+      "cosine": 0.21179412709590636,
+      "matched_peaks": 4,
+      "smiles": "NCC(O)CC[C@H](NC(CCCC(=O)O)C(=O)O)C(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_fba5a50596d4c290cd9001b0",
+      "cosine": 0.1564502874164789,
+      "matched_peaks": 11,
+      "smiles": "O=C(CCCCCCCCC(=O)Nc1ncccc1O)NCCc1ccccc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "cross_fe313323e1c8624d7b4ee861",
+      "cosine": 0.1691084829030786,
+      "matched_peaks": 4,
+      "smiles": "Cc1ccccc1OP(=O)(Oc1ccccc1)Oc1ccccc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_00a2fce5fd72bbab2fa2e76c",
+      "cosine": 0.8265043037491762,
+      "matched_peaks": 32,
+      "smiles": "COc1cc2c(cc1OC)C(=O)C(CC1CCN(Cc3ccccc3)CC1)C2",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_00c294877a88d3ab7a2761a2",
+      "cosine": 0.8783745241363716,
+      "matched_peaks": 50,
+      "smiles": "CC(=O)O[C@H]1C(=O)[C@@]2(C)C([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_022b4688e095fa3ed814bcbd",
+      "cosine": 0.31106639153324467,
+      "matched_peaks": 24,
+      "smiles": "CC1(C)O[C@H]2CC(=O)OC[C@]23[C@H]2CC[C@@]4(C)[C@H](c5ccoc5)OC(=O)[C@H]5O[C@]54[C@]2(C)C(=O)C[C@@H]13",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_022d97b97928f38c5fb39df8",
+      "cosine": 0.8464538691239171,
+      "matched_peaks": 29,
+      "smiles": "CS(=O)(=O)c1ccc(C2=C(c3ccccc3)C(=O)OC2)cc1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_0391fa7cd121338303a09c92",
+      "cosine": 0.8866721114638026,
+      "matched_peaks": 33,
+      "smiles": "COc1c2ccoc2c(OC)c2oc(=O)ccc12",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_09aa52879bb835a2802b8319",
+      "cosine": 0.9075697390323193,
+      "matched_peaks": 5,
+      "smiles": "CCCc1nc2c(C)cc(-c3nc4ccccc4n3C)cc2n1Cc1ccc(-c2ccccc2C(=O)O)cc1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_0aa6339fc8448fafe03b9a9d",
+      "cosine": 0.9531911228168615,
+      "matched_peaks": 24,
+      "smiles": "CN1[C@@H]2CC[C@H]1C[C@@H](OC(=O)[C@H](CO)c1ccccc1)C2",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_0b2a26f950245b6add1c692e",
+      "cosine": 0.9628968033826102,
+      "matched_peaks": 14,
+      "smiles": "c1ccc(CNc2[nH]cnc3ncnc2-3)cc1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_0b85b202740b029508a33697",
+      "cosine": 0.9494711867148296,
+      "matched_peaks": 5,
+      "smiles": "Nc1nc2c(ncn2[C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c(=O)[nH]1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_0d31dffaa454308b66fab49d",
+      "cosine": 0.8852879486971559,
+      "matched_peaks": 147,
+      "smiles": "COC(=O)[C@H]1[C@H]2C[C@@H]3c4[nH]c5cc(OC)ccc5c4CCN3C[C@H]2C[C@@H](OC(=O)c2cc(OC)c(OC)c(OC)c2)[C@@H]1OC",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_0e919c2bb929a94877c7f882",
+      "cosine": 0.8241163650649151,
+      "matched_peaks": 9,
+      "smiles": "O=c1c(OC2OCC(O)C(O)C2O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_109d5443194b4fafc5fd165f",
+      "cosine": 0.8893514212521552,
+      "matched_peaks": 9,
+      "smiles": "O=C(O)C=Cc1c[nH]cn1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_10f6d8b341d5ef3363ded5d4",
+      "cosine": 0.7275708685720356,
+      "matched_peaks": 6,
+      "smiles": "COc1ccc(CNC(=O)C=Cc2ccc(O)cc2)cc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_11f0461a7704474fa5d13535",
+      "cosine": 0.9380949147090393,
+      "matched_peaks": 79,
+      "smiles": "COc1cc2c(c3oc(=O)c4c(c13)CCC4=O)C1C=COC1O2",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_12c2aed9ec401ac1d48e4046",
+      "cosine": 0.8229970762020508,
+      "matched_peaks": 27,
+      "smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_169695c479a29652ae6ebaf0",
+      "cosine": 0.8451760842690232,
+      "matched_peaks": 16,
+      "smiles": "Cc1cc(O)c2c(c1)C(=O)c1cc(O)cc(O)c1C2=O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_16f7505b32ee44e41347fee5",
+      "cosine": 0.9319591469389098,
+      "matched_peaks": 8,
+      "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_1808dee8d062bfd9c584a4ab",
+      "cosine": 0.6364055936293548,
+      "matched_peaks": 5,
+      "smiles": "COc1ccc2c(c1)[C@]13CCCC[C@@H]1[C@H](C2)N(C)CC3",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_192b4a49a4b567e679582e8e",
+      "cosine": 0.2661277443869956,
+      "matched_peaks": 12,
+      "smiles": "COc1cc(-c2oc3ccccc3c(=O)c2O)cc(OC)c1OC",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_1a2d0b931e9ef4d4f3eb2f00",
+      "cosine": 0.9031332631173178,
+      "matched_peaks": 13,
+      "smiles": "Cc1ncc([N+](=O)[O-])n1CCO",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_1b196f6cb38f40d9b2db4e7e",
+      "cosine": 0.43083872495653963,
+      "matched_peaks": 80,
+      "smiles": "COC(=O)/C=C/C(=O)O[C@@H]1CC[C@@]2(C)[C@@H](C1)C[C@@H](O)[C@@H]1[C@@H]2C[C@H](O)[C@]2(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]12",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_1ccd15dd586260ed273ca73e",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_20297687bf5843ef6790b294",
+      "cosine": 0.5955132738682704,
+      "matched_peaks": 4,
+      "smiles": "CCC1(O)CC2CN(CCc3c([nH]c4ccccc34)C(C(=O)OC)(c3cc4c(cc3OC)N(C)C3C(O)(C(=O)OC)C(OC(C)=O)C5(CC)C=CCN6CCC43C65)C2)C1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_20f845c0e0b0cdf72d90b706",
+      "cosine": 0.47926291025420775,
+      "matched_peaks": 44,
+      "smiles": "C[C@H]1CCCC=C[C@@H]2C[C@H](O)C[C@H]2[C@H](O)C=CC(=O)O1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_22378afc4a4990cb6446d245",
+      "cosine": 0.7202590306106681,
+      "matched_peaks": 18,
+      "smiles": "O=c1c(O)c(-c2cc(O)c(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_2d37bb2acfdb3edb2a61811a",
+      "cosine": 0.8504653117475155,
+      "matched_peaks": 81,
+      "smiles": "COC(=O)C[C@](O)(CCCC(C)(C)O)C(=O)O[C@@H]1C(OC)=C[C@]23CCCN2CCc2cc4c(cc2[C@H]13)OCO4",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_2d39d80b0d5661453ffb09b2",
+      "cosine": 0.40708652440353427,
+      "matched_peaks": 50,
+      "smiles": "C[C@H](CCC(=O)NCCS(=O)(=O)O)[C@H]1CC[C@H]2[C@@H]3C(=O)CC4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_30ed7493614165522f94abd5",
+      "cosine": 0.7961988918039833,
+      "matched_peaks": 24,
+      "smiles": "CN1C(=O)c2ccccc2NC(=O)C1Cc1ccccc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_378a18b8a732bfa93e701ce0",
+      "cosine": 0.4861091450191429,
+      "matched_peaks": 74,
+      "smiles": "C[C@H](CCC(=O)Oc1ccccc1F)[C@H]1CC[C@H]2[C@@H]3[C@@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC(=O)[C@]12C",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_391f1b7f6171b4d47b1acbc3",
+      "cosine": 0.8213672265487567,
+      "matched_peaks": 20,
+      "smiles": "O=c1cccc2n1C[C@@H]1CNC[C@H]2C1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_3b02f7f02efa3dd82dbc8c3f",
+      "cosine": 0.9542164572794956,
+      "matched_peaks": 6,
+      "smiles": "O=C(O)COCCN1CCN(C(c2ccccc2)c2ccc(Cl)cc2)CC1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_3c9015421ee161e3b8f941af",
+      "cosine": 0.2269230993412566,
+      "matched_peaks": 6,
+      "smiles": "CC(C)NCC(O)COc1ccc(CC(=O)NC(=O)c2ccc(-c3ccccc3)c(F)c2)cc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_3f23e9fa10d6d2078811314e",
+      "cosine": 0.8384116243740446,
+      "matched_peaks": 22,
+      "smiles": "OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_43d1d9fe22a0dc9d19fd58fb",
+      "cosine": 0.8140546732930856,
+      "matched_peaks": 17,
+      "smiles": "Nc1ccccc1C(=O)CC(N)C(=O)O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_444d4e54baedd6ca09959bbb",
+      "cosine": 0.9013378504515696,
+      "matched_peaks": 5,
+      "smiles": "COc1cc(-c2oc3cc(O)cc(O)c3c(=O)c2OC2OC(COC3OC(C)C(O)C(O)C3O)C(O)C(O)C2O)ccc1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_48a5bbd48da2e65f9baa9ee7",
+      "cosine": 0.8626128625067699,
+      "matched_peaks": 14,
+      "smiles": "CC1C(=O)OC2C(O)C34C5CC(C(C)(C)C)C36C(OC(=O)C6O)OC4(C(=O)O5)C12O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_4a0a8cdfa0890f4dbe81d86c",
+      "cosine": 0.9832475365394239,
+      "matched_peaks": 4,
+      "smiles": "NC(Cc1cc(I)c(Oc2ccc(O)cc2)c(I)c1)C(=O)O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_4c5045777521e4f11e2758f2",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_4f4004aa37696a66bf933362",
+      "cosine": 0.8771688495647633,
+      "matched_peaks": 4,
+      "smiles": "O=C(CCc1ccc(O)cc1)c1c(O)cc(O)cc1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_51eff792e8f6c2693d71bbd1",
+      "cosine": 0.2977890851393205,
+      "matched_peaks": 35,
+      "smiles": "CC(C(=O)N[C@@H](Cc1ccccc1)C(=O)O)c1ccc(C(O)C(C)C)cc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_5623108c9dd689eb24da8c4a",
+      "cosine": 0.8475995863876815,
+      "matched_peaks": 84,
+      "smiles": "CC1=C2C(=O)[C@H]3[C@@H](CC=C4C[C@@H](O)CC[C@@]43C)[C@@H]2CC[C@]12O[C@@H]1C[C@H](C)CN[C@H]1[C@H]2C",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_57a34fce3c88bb5e683ca641",
+      "cosine": 0.8436234553290658,
+      "matched_peaks": 11,
+      "smiles": "OCC(O)[C@H](O)[C@@H](O)[C@H](O)CO",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_595fcd0cb24e8e29a13b3289",
+      "cosine": 0.6321480988633603,
+      "matched_peaks": 7,
+      "smiles": "C[C@@]12C[C@@]3(O)O[C@@H](O1)[C@]1(COC(=O)c4ccccc4)[C@H]3C[C@@]12O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_59bac970e871769e716b65bf",
+      "cosine": 0.8110165719909644,
+      "matched_peaks": 19,
+      "smiles": "CN1CC(=O)N2C(Cc3c([nH]c4ccccc34)C2c2ccc3c(c2)OCO3)C1=O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_59d9a9585d3700bf5cfc099e",
+      "cosine": 0.8997448839222039,
+      "matched_peaks": 6,
+      "smiles": "COc1ccc(-c2cc3ccc(O)cc3oc2=O)cc1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_59f50f17f165cf11e9b37882",
+      "cosine": 0.9058400348164114,
+      "matched_peaks": 19,
+      "smiles": "CN1[C@@H]2CCC[C@H]1CC(NC(=O)c1nn(C)c3ccccc13)C2",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_6413ab99580ab0c6c00d3d15",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_6940173964a4c870ad9aef48",
+      "cosine": 0.8503571778505953,
+      "matched_peaks": 16,
+      "smiles": "NC(N)=Nc1nc(CSCC/C(N)=N/S(N)(=O)=O)cs1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_699ea5133938dd7abe1f4927",
+      "cosine": 0.19887558612058714,
+      "matched_peaks": 20,
+      "smiles": "C#CCCC(=O)Nc1ccc(C(c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_6bf1788bcfd5e49ee04a7536",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_6f4b873260fb3ea49ef70cc5",
+      "cosine": 0.7802399711188135,
+      "matched_peaks": 32,
+      "smiles": "CCC(C(=O)C(C)C(O)C(C)CCc1ccc(C)c([O-])c1C(=O)O)C1OC(CC)(C2CCC(O)(CC)C(C)O2)CC1C.[Na+]",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_7119807c0507e1c7896de1b3",
+      "cosine": 0.20835449990283506,
+      "matched_peaks": 24,
+      "smiles": "CC(C)OC(=O)OC1C(CO)OC(n2ccc(NO)nc2=O)C1OC(=O)OC(C)C",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_72d70599834781d6f11c52fa",
+      "cosine": 0.9027516614215946,
+      "matched_peaks": 127,
+      "smiles": "COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_73e3ba4b8ca33cf37019df87",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_749780086bf4474d3cad001f",
+      "cosine": 0.9464207060614678,
+      "matched_peaks": 13,
+      "smiles": "C/C(=C\\CNc1ncnc2[nH]cnc12)CO",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_74ed6bf84ee51425019f795b",
+      "cosine": 0.21211633388915296,
+      "matched_peaks": 35,
+      "smiles": "CCC(=O)Oc1ccc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)cc1OC",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_75fd3712cb7c820d84d4ccb4",
+      "cosine": 0.8321342343131204,
+      "matched_peaks": 11,
+      "smiles": "O=C1c2cccc(O)c2C(=O)c2c(O)cccc21",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_7883faa570ccb9bcdb4220cb",
+      "cosine": 0.9236905365893744,
+      "matched_peaks": 22,
+      "smiles": "COc1ccc(CC2NCC(O)C2OC(C)=O)cc1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_7c13d74dacaa8ef314fd3a18",
+      "cosine": 0.8647406962691545,
+      "matched_peaks": 13,
+      "smiles": "CC[C@H]1OC(=O)[C@H](C)[C@@H](OC2CC(C)(OC)C(O)C(C)O2)[C@H](C)[C@@H](OC2OC(C)CC(N(C)C)C2O)[C@](C)(OC)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_7d839afa465e75e0c7a10751",
+      "cosine": 0.6111162716645682,
+      "matched_peaks": 7,
+      "smiles": "C=C[C@H]1[C@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)OC=C2C(=O)OCC[C@]21O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_8282ed628bdf9e0f50f52f98",
+      "cosine": 0.8525410054380915,
+      "matched_peaks": 10,
+      "smiles": "CC(O)C([NH3+])C(=O)NC(Cc1ccccc1)C(=O)[O-]",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_8438afefb94b33e17eacb0b3",
+      "cosine": 0.6295737799146714,
+      "matched_peaks": 14,
+      "smiles": "CC1CCCC(O)CCCCCc2cc(O)cc(O)c2C(=O)O1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_85e2b5eb7bedea9976f6c6d7",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_861230d0958b4a4a429e6b0e",
+      "cosine": 0.44581762431432537,
+      "matched_peaks": 86,
+      "smiles": "CC(=O)Oc1ccc2c3c1O[C@H]1[C@@H](OC(C)=O)C=C[C@H]4[C@@H](C2)N(C)CC[C@@]341",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_86963a662a02667c29cac46b",
+      "cosine": 0.7701702162289368,
+      "matched_peaks": 5,
+      "smiles": "C[C@@H]1Cc2c(Cl)cc(C(=O)N[C@@H](Cc3ccccc3)C(=O)O)c(O)c2C(=O)O1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_87d04291549f2c7c679a9b63",
+      "cosine": 0.8601347885588534,
+      "matched_peaks": 28,
+      "smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_88527cba056c30ae278bd630",
+      "cosine": 0.4327890539963265,
+      "matched_peaks": 5,
+      "smiles": "COc1c(O)cc2c(c1O)C1OC(CO)C(O)C(O)C1OC2=O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_8859e505b98a9afb37c729ba",
+      "cosine": 0.6471120914398627,
+      "matched_peaks": 13,
+      "smiles": "CC(=O)O[C@H]1C[C@@]2(C)[C@@H](C[C@@H](O)[C@H]3[C@@]4(C)CC[C@@H](O)[C@@H](C)[C@@H]4CC[C@@]32C)/C1=C(\\CCC=C(C)C)C(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_88f8a96e3bee80e4cfb41fd3",
+      "cosine": 0.8901269074827776,
+      "matched_peaks": 17,
+      "smiles": "O=C1CC(c2ccc(O)cc2)Oc2cc(O)cc(O)c21",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_8b38bbc5e8d85b293f45bd7a",
+      "cosine": 0.9322085182441,
+      "matched_peaks": 4,
+      "smiles": "O=C(O)c1ccccc1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_95e64e81240035e08bd90b3f",
+      "cosine": 0.8646014616515989,
+      "matched_peaks": 37,
+      "smiles": "Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_98c4ffa225b6e3ac14ec042d",
+      "cosine": 0.8017153099673956,
+      "matched_peaks": 23,
+      "smiles": "COC1CC(OC2CCC3(C=O)C4CCC5(C)C(C6=CC(=O)OC6)CCC5(O)C4CCC3(O)C2)OC(C)C1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_98e04fc8da38f4695ac409ef",
+      "cosine": 0.9375904015260657,
+      "matched_peaks": 11,
+      "smiles": "O=C(O)C1OC(Oc2cc3oc(-c4ccccc4)cc(=O)c3c(O)c2O)C(O)C(O)C1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_9967dd7f0f0d4ab9e60575e3",
+      "cosine": 0.8557295734792864,
+      "matched_peaks": 38,
+      "smiles": "CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)[C@H](C(=O)O)C(C)C",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_9a4926676bc1a5941c86ca53",
+      "cosine": 0.9524268610241196,
+      "matched_peaks": 18,
+      "smiles": "CC1OC(OCC2OC(Oc3c(-c4ccc(O)c(O)c4)oc4cc(O)cc(O)c4c3=O)C(O)C(O)C2O)C(O)C(O)C1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_9ac3ec1b2f244d8800d1cc9a",
+      "cosine": 0.8179364049755357,
+      "matched_peaks": 13,
+      "smiles": "O=C(O)C1Cc2c([nH]c3ccccc23)CN1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_9aecb93af497dc9bf3464a49",
+      "cosine": 0.34133011482739406,
+      "matched_peaks": 7,
+      "smiles": "CC(C)CCOc1ccc(NC(=S)Nc2ccc(OCCC(C)C)cc2)cc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_9bb5508182cb327069dca933",
+      "cosine": 0.8101855007410322,
+      "matched_peaks": 92,
+      "smiles": "C[C@]12C=CC(=O)C=C1CC[C@H]1[C@@H]3C[C@@H](O)[C@](O)(C(=O)CO)[C@@]3(C)C[C@H](O)[C@@]12F",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_9db8100eeef759f7e25e1d5f",
+      "cosine": 0.9597570984834823,
+      "matched_peaks": 33,
+      "smiles": "CN1[C@@H]2C[C@@H](OC(=O)[C@H](CO)c3ccccc3)C[C@H]1[C@@H]1O[C@@H]12",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_9e72b709d3b4041dfd366488",
+      "cosine": 0.009603676623856451,
+      "matched_peaks": 6,
+      "smiles": "C[C@H](CCC(=O)O[C@@H](C=O)[C@@H](O)[C@H](O)[C@H](O)C(=O)O)[C@H]1CC[C@H]2[C@@H]3C[C@H](O)[C@@H]4C[C@H](OC(=O)CCCc5c[nH]c6ccccc56)CC[C@]4(C)[C@H]3CC[C@]12C",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_a07e5b91c2d11521a3e63cda",
+      "cosine": 0.631804815037656,
+      "matched_peaks": 14,
+      "smiles": "O=c1cc(-c2ccccc2)oc2cc(O)c(O)c(O)c12",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_a24722a5cd5b494dcffc9121",
+      "cosine": 0.909874699214243,
+      "matched_peaks": 101,
+      "smiles": "CN1CCc2cc3c(cc2[C@H]1[C@@H]1OC(=O)c2c1ccc1c2OCO1)OCO3",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_a548b57a7a0874dda1e6f27f",
+      "cosine": 0.752237467892187,
+      "matched_peaks": 35,
+      "smiles": "Cc1ccccc1N1C(=O)c2cc(S(N)(=O)=O)c(Cl)cc2NC1C",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_a7c7e919121b33e92df782b0",
+      "cosine": 0.8531394341617987,
+      "matched_peaks": 21,
+      "smiles": "O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_a8d9fa60872691301a302f52",
+      "cosine": 0.8921448689648264,
+      "matched_peaks": 42,
+      "smiles": "O=c1cc(-c2ccc(O)c(O)c2)oc2c([C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)c(O)cc(O)c12",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_aa38787c13bf10aed9bc3187",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_ab8b55b70021c81ebe9c1a8c",
+      "cosine": 0.8479663955447273,
+      "matched_peaks": 95,
+      "smiles": "COc1ccc(C2CC(=O)c3c(O)cc(O)cc3O2)cc1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_acd5e726979860cd81382159",
+      "cosine": 0.838308673237757,
+      "matched_peaks": 15,
+      "smiles": "COc1cc(-c2cc(=O)c3c(O)cc(O)cc3o2)ccc1O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_ad167ddfdcfb017eb4cc9f2a",
+      "cosine": 0.7550806189759636,
+      "matched_peaks": 17,
+      "smiles": "COc1cc2ccc(=O)oc2c(OC2OC(CO)C(O)C(O)C2O)c1O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_af44703ac9786a5e8ebaff44",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_b19e915e06f84c3effc9fd65",
+      "cosine": 0.6546199696857895,
+      "matched_peaks": 64,
+      "smiles": "CN1[C@@H](CC(=O)c2ccccc2)CCC[C@H]1C[C@H](O)c1ccccc1.Cl",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_b399c379450323ccaeb0723f",
+      "cosine": 0.42648651702303964,
+      "matched_peaks": 29,
+      "smiles": "C#CCCC(=O)Nc1ccc(CCCCC)cc1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_b63315ddf19a14728c5acb17",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_b7eaf6c9bee5918b573461c6",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_b93c0330e2c7c4e578cc5986",
+      "cosine": 0.9183840822060365,
+      "matched_peaks": 16,
+      "smiles": "CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1[C@H](C(=O)O)C[C@@H]2CCC[C@@H]21",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_b98e5c6c1e05f44daa72aa5f",
+      "cosine": 0.9375432270296682,
+      "matched_peaks": 7,
+      "smiles": "COc1ccc2nc(S(=O)Cc3ncc(C)c(OC)c3C)[nH]c2c1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_badb5433d0cb6580c3949fd1",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_bbe06bc00bbc4ad5926afe3b",
+      "cosine": 0.39798813091931773,
+      "matched_peaks": 17,
+      "smiles": "CCC1OC1C/C=C\\C/C=C\\CCCCCCCC(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_bc78ff960857b337bbfb3cb1",
+      "cosine": 0.7376948751518572,
+      "matched_peaks": 26,
+      "smiles": "COc1cc2oc(-c3ccc(O)cc3)cc(=O)c2c(O)c1O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_bdec348293d4e710cc899e83",
+      "cosine": 0.371233454109816,
+      "matched_peaks": 40,
+      "smiles": "CC[C@]1(O)C[C@@H]2CN(CCc3c([nH]c4ccccc34)[C@@](C(=O)OC)(c3cc4c(cc3OC)N(C=O)[C@H]3[C@@](O)(C(=O)OC)[C@H](OC(C)=O)[C@]5(CC)C=CCN6CC[C@@]43[C@@H]65)C2)C1.O=S(=O)(O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_bff78515da326331e9645b91",
+      "cosine": 0.30585507851387045,
+      "matched_peaks": 9,
+      "smiles": "CC1(C)C(=O)Oc2ccc(OS(C)(=O)=O)cc21",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_c312ff61ea22956514487e70",
+      "cosine": 0.8871287922064653,
+      "matched_peaks": 6,
+      "smiles": "COc1ccc(-c2coc3cc(O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)ccc3c2=O)cc1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_cfb78f1fd0e86efaf561d1c8",
+      "cosine": 0.743472161188372,
+      "matched_peaks": 71,
+      "smiles": "C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3C[C@H](O)C4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_cfead42b6712bd3a73435eaa",
+      "cosine": 0.9498046903675369,
+      "matched_peaks": 48,
+      "smiles": "COc1cc2c3c(c1OC)-c1ccccc1C[C@H]3N(C)CC2",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_d5a76ce21c20bfee82bf6259",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_db8113baad90b30c51bf4ecc",
+      "cosine": 0.9598783378485598,
+      "matched_peaks": 8,
+      "smiles": "c1coc(CNc2[nH]cnc3ncnc2-3)c1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_e07ae2813155189c3ec78e01",
+      "cosine": 0.8334066223101918,
+      "matched_peaks": 41,
+      "smiles": "CCC(C)(C)C(=O)O[C@H]1C[C@@H](C)C=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O)CC(=O)O3)[C@H]21",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_e23cf1292def6acada279acd",
+      "cosine": 0.0,
+      "matched_peaks": 0,
+      "smiles": null,
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_e2c514650c006e3a0efd66d0",
+      "cosine": 0.9455752402582173,
+      "matched_peaks": 11,
+      "smiles": "CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1CCC[C@H]1C(=O)O",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_e4a1702fc04c9327857e8669",
+      "cosine": 0.8865746477377762,
+      "matched_peaks": 14,
+      "smiles": "CCC1=C[C@@H]2CN3CCc4c([nH]c5ccccc45)[C@@](C(=O)OC)(C2)[C@@H]13",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_e84c76e4a9c4355c0e0f30e8",
+      "cosine": 0.9043206628197197,
+      "matched_peaks": 14,
+      "smiles": "COc1c(C)c2c(c(O)c1C/C=C(\\C)CCC(=O)O)C(=O)OC2",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_e9ab87f8090111a8e1589964",
+      "cosine": 0.44061279724647634,
+      "matched_peaks": 4,
+      "smiles": "CCNS(=O)(=O)c1ccccc1C",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_f1c892da29761fe78299f983",
+      "cosine": 0.8682718677024502,
+      "matched_peaks": 18,
+      "smiles": "O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_f24ebd472503dc29c91c1711",
+      "cosine": 0.8742927435243669,
+      "matched_peaks": 21,
+      "smiles": "CC(C)[C@H](N)C(=O)OCCOCn1cnc2c(=O)[nH]c(N)nc21",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_f427e192fcae5605ea1f2f91",
+      "cosine": 0.7126547234476442,
+      "matched_peaks": 5,
+      "smiles": "O=c1ccc2cc(O)c(O)cc2o1",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_f56d137746c6346964e6ccef",
+      "cosine": 0.5968609933101414,
+      "matched_peaks": 4,
+      "smiles": "CC(C)CC(NC(=O)CCC(N)C(=O)O)C(=O)O",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_f60945d0883b4f31b9fe0979",
+      "cosine": 0.8567209281857796,
+      "matched_peaks": 83,
+      "smiles": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2c(O)c(O)cc(O)c12",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_f66496f36734efa2414d22d2",
+      "cosine": 0.7898701330839216,
+      "matched_peaks": 74,
+      "smiles": "CC1(C)[C@@H](O)CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(C(=O)O)CC[C@]5(C)CC[C@@]4(C)[C@]3(C)CC[C@@H]12",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_f6971a05f97edc3722e1ed60",
+      "cosine": 0.8031151643736194,
+      "matched_peaks": 23,
+      "smiles": "CN1CCN2c3ncccc3Cc3ccccc3C2C1",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_f74d6bf349aaf5c633f895b8",
+      "cosine": 0.9257019480581079,
+      "matched_peaks": 32,
+      "smiles": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)[C@H]2c1c(O)cc(O)c2c1O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2",
+      "above_threshold": true
+    },
+    {
+      "molecule_id": "np_f898e63b31c5c0f694064449",
+      "cosine": 0.6224015720304145,
+      "matched_peaks": 10,
+      "smiles": "Cn1cnc(N)c2ncnc1-2",
+      "above_threshold": false
+    },
+    {
+      "molecule_id": "np_fa5a31b55f7f3d4c550c4bb6",
+      "cosine": 0.8922886134196824,
+      "matched_peaks": 63,
+      "smiles": "CC[C@H](C)C(=O)O[C@H]1C[C@@H](C)C=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O)CC(=O)O3)[C@H]21",
+      "above_threshold": true
+    }
+  ],
+  "changed_queries": 6,
+  "changed_top1": 6,
+  "invalid_proposals_preserved": 34,
+  "output_sha256": "6fc390b55323a57fa43a6d09036e9ec8b2da60940f2d67751788c9402686c825",
+  "queries_sha256": "10ec9f3abb1e52b676cedc256d66e24859743c9cc6cb15de81c1165f2f1b1639",
+  "details": [
+    {
+      "molecule_id": "cross_020236139fb194a1bb8bc18b",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_0a012352b1a3791e19716574",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_13ac14939999cab2a652ae80",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_189e1065a310d84e580581eb",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_194864fcbe372f30fb1ba8e9",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_20c031d13d400a0fafa98204",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_20f63538be8a7af9d3ad5c66",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_2749f0d7692a7288aa365973",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_30d62cf5882ddc5f84a86552",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_3317d197c83a4a62ceebfd24",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_338d55d7333873d11e830ecb",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_350b33e34e636e77a854910d",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_3a50f1cf94e6f6bc3f60dd10",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_3bd3831e801ef3b37e6a931d",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_3be003f4811f163d9b993ccd",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_3bf7cdcf118776ef65fd3219",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_3fbdf632ad462da687bea797",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_4049e0df9c531a1f8c8f1674",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_43a6d169e573111bc112c8ee",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_446a3ad15c0ea1e8c32c4b40",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_61ae36002dd1297d3d776c64",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_667580bbcc4cd3d542cb425b",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_708860b7f97a5267f0b2b6cb",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_7092dd2113e168c75bd51f4f",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_7406de633fc654614eed670f",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_740c052a1c5cb0b6b46588b6",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_748261afb47598dafa357790",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_77cef347dc81d930a04eb465",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_80dbefde05ed4d53d64fbfc4",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_86c5c90d5ea71ea05565086c",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_88097038af94b29832c20473",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_8f0c5517bf48b4013d07eeec",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_93076cebfe7419bd38c44fcc",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_93ed6a274abc8d932f8a1b6b",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_a1e80382c098fdbe93875c69",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_a258ace6da5888aeda91dca3",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_a2d6e46eedf76e363d8c636f",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_a6a6090d6e0309937135a203",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_ad05cbf4873609296a7a3aac",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_bc30b959eec31c79b3d97252",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_be5bcd83ec69fe314f3f9dca",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_c0a0ace5a714b2e41d9b2e4e",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_c8bb6e56550d6246bf084e2c",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_c97915a45e4e11a3c027cc2c",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_cb81fdbb77e0a1c7c80f85ef",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_cbe26ebf00d3b6942126bd9d",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_cd1d195eef0916c378da330c",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_cebd71ea90a82fc2fdd661a9",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_d716a16fa729b3cdbbb8fa15",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_d8126e85e5b44a37f7bc7d42",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_d8643d5b29c04483542d5db3",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_db6ad1e261d41df8d9db0316",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_dc5e4f639df99f33230f949d",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_dd1da7158279bdcff36b5609",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_e071b03eca6de0f326dc4cc4",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_e47d504c77b33177f579a9de",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_eba167af64ba2a0d92dfb718",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_ecaccab8810425d1f43f70bf",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_edc55570526bacadf4215a90",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_f83ad019bbdad894b897f8bd",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_f96ccdac937687ad71bf57a2",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_fba5a50596d4c290cd9001b0",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "cross_fe313323e1c8624d7b4ee861",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_00a2fce5fd72bbab2fa2e76c",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_00c294877a88d3ab7a2761a2",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_022b4688e095fa3ed814bcbd",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_022d97b97928f38c5fb39df8",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_0391fa7cd121338303a09c92",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_09aa52879bb835a2802b8319",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_0aa6339fc8448fafe03b9a9d",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_0b2a26f950245b6add1c692e",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_0b85b202740b029508a33697",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_0d31dffaa454308b66fab49d",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_0e919c2bb929a94877c7f882",
+      "proposed_changed": true,
+      "accepted_changed": true,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": true,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_109d5443194b4fafc5fd165f",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_10f6d8b341d5ef3363ded5d4",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_11f0461a7704474fa5d13535",
+      "proposed_changed": true,
+      "accepted_changed": true,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": true,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_12c2aed9ec401ac1d48e4046",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_169695c479a29652ae6ebaf0",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_16f7505b32ee44e41347fee5",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_1808dee8d062bfd9c584a4ab",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_192b4a49a4b567e679582e8e",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_1a2d0b931e9ef4d4f3eb2f00",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_1b196f6cb38f40d9b2db4e7e",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_1ccd15dd586260ed273ca73e",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_20297687bf5843ef6790b294",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_20f845c0e0b0cdf72d90b706",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_22378afc4a4990cb6446d245",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_2d37bb2acfdb3edb2a61811a",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_2d39d80b0d5661453ffb09b2",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_30ed7493614165522f94abd5",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_378a18b8a732bfa93e701ce0",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_391f1b7f6171b4d47b1acbc3",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_3b02f7f02efa3dd82dbc8c3f",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_3c9015421ee161e3b8f941af",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_3f23e9fa10d6d2078811314e",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_43d1d9fe22a0dc9d19fd58fb",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_444d4e54baedd6ca09959bbb",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_48a5bbd48da2e65f9baa9ee7",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_4a0a8cdfa0890f4dbe81d86c",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_4c5045777521e4f11e2758f2",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_4f4004aa37696a66bf933362",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_51eff792e8f6c2693d71bbd1",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_5623108c9dd689eb24da8c4a",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_57a34fce3c88bb5e683ca641",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_595fcd0cb24e8e29a13b3289",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_59bac970e871769e716b65bf",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_59d9a9585d3700bf5cfc099e",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_59f50f17f165cf11e9b37882",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_6413ab99580ab0c6c00d3d15",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_6940173964a4c870ad9aef48",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_699ea5133938dd7abe1f4927",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_6bf1788bcfd5e49ee04a7536",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_6f4b873260fb3ea49ef70cc5",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_7119807c0507e1c7896de1b3",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_72d70599834781d6f11c52fa",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_73e3ba4b8ca33cf37019df87",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_749780086bf4474d3cad001f",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_74ed6bf84ee51425019f795b",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_75fd3712cb7c820d84d4ccb4",
+      "proposed_changed": true,
+      "accepted_changed": true,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": true,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_7883faa570ccb9bcdb4220cb",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_7c13d74dacaa8ef314fd3a18",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_7d839afa465e75e0c7a10751",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_8282ed628bdf9e0f50f52f98",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_8438afefb94b33e17eacb0b3",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_85e2b5eb7bedea9976f6c6d7",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_861230d0958b4a4a429e6b0e",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_86963a662a02667c29cac46b",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_87d04291549f2c7c679a9b63",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_88527cba056c30ae278bd630",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_8859e505b98a9afb37c729ba",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_88f8a96e3bee80e4cfb41fd3",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_897ce211228d067ba67568c6",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_8b38bbc5e8d85b293f45bd7a",
+      "proposed_changed": true,
+      "accepted_changed": true,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": true,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_91652761ea2062292fe03c45",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_95e64e81240035e08bd90b3f",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_98c4ffa225b6e3ac14ec042d",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_98e04fc8da38f4695ac409ef",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_9967dd7f0f0d4ab9e60575e3",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_9a4926676bc1a5941c86ca53",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_9ac3ec1b2f244d8800d1cc9a",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_9aecb93af497dc9bf3464a49",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_9bb5508182cb327069dca933",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_9db8100eeef759f7e25e1d5f",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_9e72b709d3b4041dfd366488",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_a07e5b91c2d11521a3e63cda",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_a24722a5cd5b494dcffc9121",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_a548b57a7a0874dda1e6f27f",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_a7c7e919121b33e92df782b0",
+      "proposed_changed": true,
+      "accepted_changed": true,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": true,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_a8d9fa60872691301a302f52",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_aa38787c13bf10aed9bc3187",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_ab8b55b70021c81ebe9c1a8c",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_acd5e726979860cd81382159",
+      "proposed_changed": true,
+      "accepted_changed": true,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": true,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_ad167ddfdcfb017eb4cc9f2a",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_af44703ac9786a5e8ebaff44",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_b19e915e06f84c3effc9fd65",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_b399c379450323ccaeb0723f",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_b63315ddf19a14728c5acb17",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_b7eaf6c9bee5918b573461c6",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_b93c0330e2c7c4e578cc5986",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_b98e5c6c1e05f44daa72aa5f",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_badb5433d0cb6580c3949fd1",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_bbe06bc00bbc4ad5926afe3b",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_bc78ff960857b337bbfb3cb1",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_bdec348293d4e710cc899e83",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_bff78515da326331e9645b91",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_c26f22a313e760b707c5b31a",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_c312ff61ea22956514487e70",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_cfb78f1fd0e86efaf561d1c8",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_cfead42b6712bd3a73435eaa",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_d5a76ce21c20bfee82bf6259",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_db8113baad90b30c51bf4ecc",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_e07ae2813155189c3ec78e01",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_e23cf1292def6acada279acd",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_e2c514650c006e3a0efd66d0",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_e4a1702fc04c9327857e8669",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_e785ab52c888a7046ece3e91",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_e84c76e4a9c4355c0e0f30e8",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_e9ab87f8090111a8e1589964",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_f1c892da29761fe78299f983",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_f24ebd472503dc29c91c1711",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_f427e192fcae5605ea1f2f91",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_f56d137746c6346964e6ccef",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_f60945d0883b4f31b9fe0979",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_f66496f36734efa2414d22d2",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_f6971a05f97edc3722e1ed60",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_f74d6bf349aaf5c633f895b8",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_f898e63b31c5c0f694064449",
+      "proposed_changed": false,
+      "accepted_changed": false,
+      "proposed_top1_changed": false,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": false,
+      "official_identities_valid": true
+    },
+    {
+      "molecule_id": "np_fa5a31b55f7f3d4c550c4bb6",
+      "proposed_changed": true,
+      "accepted_changed": false,
+      "proposed_top1_changed": true,
+      "accepted_top1_changed": false,
+      "validity_guard_preserved_control": true,
+      "official_identities_valid": true
+    }
+  ],
+  "checks": {
+    "control_bound": true,
+    "original_function_pin": true,
+    "original_consumed_control": true,
+    "all_library_pins": true,
+    "both_reference_sources_loaded": true,
+    "exact_ids_order": true,
+    "official_identities_valid": true,
+    "actual_hit_count_bound": true,
+    "actual_promotion_count_bound": true
+  }
+}

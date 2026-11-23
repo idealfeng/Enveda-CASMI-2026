@@ -1,0 +1,41 @@
+{
+  "id": 145852993,
+  "ref": "rishabhbafnaiiitd/multimodal-ms-ms-congener-networks-synthesis",
+  "title": "Multimodal MS/MS: Congener Networks & Synthesis",
+  "current_version_number": 5,
+  "last_run_time": "2026-11-18 05:52:37.511000",
+  "total_votes": 0,
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "akitomaruo/casmi2026-reference-library",
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "bgunshui/casmi26-scorer-v2-model",
+    "aryanawasthiteykik/casmi26-e180-not-in-train",
+    "takumuhata/casmi26-extlib",
+    "nakhun/casmi26-extlib2",
+    "sanpier/catalogue-experiment-saner",
+    "qwertykeypadapple/casmi26-lotus-candidates",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_data_sources": [],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4",
+  "status": "downloaded",
+  "source_sha256": "5701f5a69586e5c60a9b2a56888e50faf3f2d1d7a92740d44a2816a88928491b",
+  "source_bytes": 866736,
+  "source_path": "reports/network_gate_validation_20261121/public_evidence/new_sources/rishabhbafnaiiitd__multimodal-ms-ms-congener-networks-synthesis/source.ipynb",
+  "execution_performed": false
+}

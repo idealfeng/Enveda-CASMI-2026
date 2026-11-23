@@ -1,0 +1,29 @@
+{
+  "datasetFiles": [
+    {
+      "name": "BUILD.json",
+      "creationDate": "2026-11-09T16:46:28.721Z",
+      "totalBytes": 947
+    },
+    {
+      "name": "SHA256SUMS",
+      "creationDate": "2026-11-09T16:46:28.665Z",
+      "totalBytes": 318
+    },
+    {
+      "name": "ext_in.npy",
+      "creationDate": "2026-11-09T16:46:30.823Z",
+      "totalBytes": 101673600
+    },
+    {
+      "name": "ext_meta.parquet",
+      "creationDate": "2026-11-09T16:46:29.197Z",
+      "totalBytes": 7551470
+    },
+    {
+      "name": "ext_mz.npy",
+      "creationDate": "2026-11-09T16:46:30.103Z",
+      "totalBytes": 101673600
+    }
+  ]
+}

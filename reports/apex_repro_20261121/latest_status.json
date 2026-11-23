@@ -1,0 +1,28 @@
+{
+  "status": "monitoring",
+  "pid": 12384,
+  "started_at_utc": "2026-11-21T15:48:28.438662+00:00",
+  "manifest_sha256": "67982bb74bf1b9f3c5613f8b09c438d4d8001a8537c6ed24dbaee1202dd494d7",
+  "max_seconds": 43200,
+  "poll_interval_seconds": 45,
+  "read_only": true,
+  "new_run_or_submission_performed": false,
+  "checked_at_utc": "2026-11-21T19:43:45.534952+00:00",
+  "baseline_public_score": 0.495,
+  "branches": [
+    {
+      "branch": "apex0498_gnps_filter",
+      "target": "stormseye/casmi26-apex0498-gnps-filter-1121",
+      "actual_target": "stormseye/casmi26-apex-sovereign-gnps-filter-1121",
+      "submission_ref": 58676384,
+      "status": "PENDING",
+      "public_score": null,
+      "public_score_available": false,
+      "checked_at_utc": "2026-11-21T19:43:45.533485+00:00",
+      "error_description_present": false
+    }
+  ],
+  "best_this_batch": null,
+  "best_overall_public_score": 0.495,
+  "all_branches_terminal": false
+}

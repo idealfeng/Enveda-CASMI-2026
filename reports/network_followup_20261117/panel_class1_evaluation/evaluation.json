@@ -1,0 +1,728 @@
+{
+  "status": "completed_official_identity_diagnostic",
+  "n": 200,
+  "reference_mode": "class1",
+  "canary_only": false,
+  "official_rdkit": "2026.03.3",
+  "summaries": {
+    "all": {
+      "A": {
+        "n": 200,
+        "mrr": 0.9049166666666666,
+        "top1": 171,
+        "top25": 196
+      },
+      "B": {
+        "n": 200,
+        "mrr": 0.9065833333333333,
+        "top1": 172,
+        "top25": 196
+      },
+      "C": {
+        "n": 200,
+        "mrr": 0.9065833333333333,
+        "top1": 172,
+        "top25": 196
+      }
+    },
+    "with_neighbors": {
+      "A": {
+        "n": 44,
+        "mrr": 0.8587121212121211,
+        "top1": 34,
+        "top25": 44
+      },
+      "B": {
+        "n": 44,
+        "mrr": 0.8662878787878788,
+        "top1": 35,
+        "top25": 44
+      },
+      "C": {
+        "n": 44,
+        "mrr": 0.8662878787878788,
+        "top1": 35,
+        "top25": 44
+      }
+    },
+    "isolated": {
+      "A": {
+        "n": 156,
+        "mrr": 0.9179487179487179,
+        "top1": 137,
+        "top25": 152
+      },
+      "B": {
+        "n": 156,
+        "mrr": 0.9179487179487179,
+        "top1": 137,
+        "top25": 152
+      },
+      "C": {
+        "n": 156,
+        "mrr": 0.9179487179487179,
+        "top1": 137,
+        "top25": 152
+      }
+    },
+    "AB_hit": {
+      "A": {
+        "n": 35,
+        "mrr": 0.9666666666666668,
+        "top1": 33,
+        "top25": 35
+      },
+      "B": {
+        "n": 35,
+        "mrr": 0.9666666666666668,
+        "top1": 33,
+        "top25": 35
+      },
+      "C": {
+        "n": 35,
+        "mrr": 0.9666666666666668,
+        "top1": 33,
+        "top25": 35
+      }
+    },
+    "AB_no_hit_evaluated": {
+      "A": {
+        "n": 91,
+        "mrr": 0.8423076923076924,
+        "top1": 70,
+        "top25": 87
+      },
+      "B": {
+        "n": 91,
+        "mrr": 0.8478021978021979,
+        "top1": 71,
+        "top25": 87
+      },
+      "C": {
+        "n": 91,
+        "mrr": 0.8478021978021979,
+        "top1": 71,
+        "top25": 87
+      }
+    },
+    "AB_protected": {
+      "A": {
+        "n": 74,
+        "mrr": 0.9527027027027027,
+        "top1": 68,
+        "top25": 74
+      },
+      "B": {
+        "n": 74,
+        "mrr": 0.9504504504504504,
+        "top1": 68,
+        "top25": 74
+      },
+      "C": {
+        "n": 74,
+        "mrr": 0.9504504504504504,
+        "top1": 68,
+        "top25": 74
+      }
+    },
+    "AB_skipped_other": {
+      "A": {
+        "n": 0,
+        "mrr": null,
+        "top1": 0,
+        "top25": 0
+      },
+      "B": {
+        "n": 0,
+        "mrr": null,
+        "top1": 0,
+        "top25": 0
+      },
+      "C": {
+        "n": 0,
+        "mrr": null,
+        "top1": 0,
+        "top25": 0
+      }
+    },
+    "panel:cross": {
+      "A": {
+        "n": 100,
+        "mrr": 0.897,
+        "top1": 86,
+        "top25": 96
+      },
+      "B": {
+        "n": 100,
+        "mrr": 0.8953333333333333,
+        "top1": 86,
+        "top25": 96
+      },
+      "C": {
+        "n": 100,
+        "mrr": 0.8953333333333333,
+        "top1": 86,
+        "top25": 96
+      }
+    },
+    "panel:np": {
+      "A": {
+        "n": 100,
+        "mrr": 0.9128333333333333,
+        "top1": 85,
+        "top25": 100
+      },
+      "B": {
+        "n": 100,
+        "mrr": 0.9178333333333333,
+        "top1": 86,
+        "top25": 100
+      },
+      "C": {
+        "n": 100,
+        "mrr": 0.9178333333333333,
+        "top1": 86,
+        "top25": 100
+      }
+    },
+    "evaluation_split:development": {
+      "A": {
+        "n": 160,
+        "mrr": 0.8998958333333332,
+        "top1": 136,
+        "top25": 157
+      },
+      "B": {
+        "n": 160,
+        "mrr": 0.8998958333333332,
+        "top1": 136,
+        "top25": 157
+      },
+      "C": {
+        "n": 160,
+        "mrr": 0.8998958333333332,
+        "top1": 136,
+        "top25": 157
+      }
+    },
+    "evaluation_split:holdout": {
+      "A": {
+        "n": 40,
+        "mrr": 0.925,
+        "top1": 35,
+        "top25": 39
+      },
+      "B": {
+        "n": 40,
+        "mrr": 0.9333333333333333,
+        "top1": 36,
+        "top25": 39
+      },
+      "C": {
+        "n": 40,
+        "mrr": 0.9333333333333333,
+        "top1": 36,
+        "top25": 39
+      }
+    }
+  },
+  "comparisons": {
+    "all": {
+      "B_minus_A": {
+        "n": 200,
+        "mean_delta": 0.0016666666666666666,
+        "query_bootstrap_interval": [
+          -0.006666666666666667,
+          0.01
+        ],
+        "improved": 2,
+        "worsened": 2,
+        "unchanged": 196,
+        "top1_repairs": 2,
+        "top1_losses": 1,
+        "graph_components": 160,
+        "largest_component": 32,
+        "component_bootstrap_sensitivity_interval": [
+          -0.00847457627118644,
+          0.009652509652509652
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 200,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 200,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 160,
+        "largest_component": 32,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    },
+    "with_neighbors": {
+      "B_minus_A": {
+        "n": 44,
+        "mean_delta": 0.007575757575757574,
+        "query_bootstrap_interval": [
+          -0.030303030303030307,
+          0.04924242424242424
+        ],
+        "improved": 2,
+        "worsened": 2,
+        "unchanged": 40,
+        "top1_repairs": 2,
+        "top1_losses": 1,
+        "graph_components": 4,
+        "largest_component": 32,
+        "component_bootstrap_sensitivity_interval": [
+          -0.08823529411764706,
+          0.024752475247524754
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 44,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 44,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 4,
+        "largest_component": 32,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    },
+    "isolated": {
+      "B_minus_A": {
+        "n": 156,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 156,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 156,
+        "largest_component": 1,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 156,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 156,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 156,
+        "largest_component": 1,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    },
+    "AB_hit": {
+      "B_minus_A": {
+        "n": 35,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 35,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 25,
+        "largest_component": 8,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 35,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 35,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 25,
+        "largest_component": 8,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    },
+    "AB_no_hit_evaluated": {
+      "B_minus_A": {
+        "n": 91,
+        "mean_delta": 0.005494505494505495,
+        "query_bootstrap_interval": [
+          -0.01098901098901099,
+          0.027472527472527472
+        ],
+        "improved": 2,
+        "worsened": 1,
+        "unchanged": 88,
+        "top1_repairs": 2,
+        "top1_losses": 1,
+        "graph_components": 76,
+        "largest_component": 15,
+        "component_bootstrap_sensitivity_interval": [
+          -0.0189873417721519,
+          0.025423728813559324
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 91,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 91,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 76,
+        "largest_component": 15,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    },
+    "AB_protected": {
+      "B_minus_A": {
+        "n": 74,
+        "mean_delta": -0.0022522522522522527,
+        "query_bootstrap_interval": [
+          -0.006756756756756757,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 1,
+        "unchanged": 73,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 63,
+        "largest_component": 9,
+        "component_bootstrap_sensitivity_interval": [
+          -0.005747126436781609,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 74,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 74,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 63,
+        "largest_component": 9,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    },
+    "panel:cross": {
+      "B_minus_A": {
+        "n": 100,
+        "mean_delta": -0.0016666666666666668,
+        "query_bootstrap_interval": [
+          -0.005,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 1,
+        "unchanged": 99,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 97,
+        "largest_component": 4,
+        "component_bootstrap_sensitivity_interval": [
+          -0.0047169811320754715,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 100,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 100,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 97,
+        "largest_component": 4,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    },
+    "panel:np": {
+      "B_minus_A": {
+        "n": 100,
+        "mean_delta": 0.005,
+        "query_bootstrap_interval": [
+          -0.01,
+          0.02
+        ],
+        "improved": 2,
+        "worsened": 1,
+        "unchanged": 97,
+        "top1_repairs": 2,
+        "top1_losses": 1,
+        "graph_components": 66,
+        "largest_component": 28,
+        "component_bootstrap_sensitivity_interval": [
+          -0.019230769230769232,
+          0.0196078431372549
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 100,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 100,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 66,
+        "largest_component": 28,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    },
+    "evaluation_split:development": {
+      "B_minus_A": {
+        "n": 160,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          -0.009375,
+          0.009375
+        ],
+        "improved": 1,
+        "worsened": 1,
+        "unchanged": 158,
+        "top1_repairs": 1,
+        "top1_losses": 1,
+        "graph_components": 124,
+        "largest_component": 28,
+        "component_bootstrap_sensitivity_interval": [
+          -0.010638297872340425,
+          0.007042253521126761
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 160,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 160,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 124,
+        "largest_component": 28,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    },
+    "evaluation_split:holdout": {
+      "B_minus_A": {
+        "n": 40,
+        "mean_delta": 0.008333333333333333,
+        "query_bootstrap_interval": [
+          -0.0125,
+          0.0375
+        ],
+        "improved": 1,
+        "worsened": 1,
+        "unchanged": 38,
+        "top1_repairs": 1,
+        "top1_losses": 0,
+        "graph_components": 37,
+        "largest_component": 4,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.021739130434782608
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      },
+      "C_minus_B": {
+        "n": 40,
+        "mean_delta": 0.0,
+        "query_bootstrap_interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 40,
+        "top1_repairs": 0,
+        "top1_losses": 0,
+        "graph_components": 37,
+        "largest_component": 4,
+        "component_bootstrap_sensitivity_interval": [
+          0.0,
+          0.0
+        ],
+        "uncertainty_scope": "Descriptive fixed-cohort resampling; shared graph and pretrained exposure prevent clean independent generalization claims."
+      }
+    }
+  },
+  "truth_sha256": "08c239b4fd8d5dd87bc1175a65c511073da01a4e2df0474080f7e1727dd7b26d",
+  "bindings": {
+    "runs/network_followup_20261117/panel_class1_r3/kaggle/working/champion_e1_mask_install.json": "30197ddee500f283f578856ab678732517523976c087d3abc43d5027ea01a744",
+    "runs/network_followup_20261117/panel_class1_r3/kaggle/working/champion_e2_mask_install.json": "6e3870d397cbb757b2f67cdd3503f1ed909f0948da9072356c81a1e65ee05652",
+    "runs/network_followup_20261117/panel_class1_r3/kaggle/working/champion_pubchem_mask_install.json": "1c534b2a9d006bad3873a600477f2e3b45ba9f9284ec54493c4985788b3c8092",
+    "runs/network_followup_20261117/panel_class1_r3/kaggle/working/validation_e1_reference_audit.json": "3d95553b6cff17c33da87a1caeabb9853a19c60f389bbd8f70d1e558bc9cc804",
+    "runs/network_followup_20261117/panel_class1_r3/kaggle/working/validation_e2_reference_audit.json": "377498ac728ab279b80caa9b7fb1e296d2ff0d9308376d403dbdd836265bee05",
+    "runs/network_followup_20261117/panel/manifest.json": "0aa7041ab9232d63fc653260f87e21227e0494200a0ab167cb6a950f14358b2d",
+    "runs/network_followup_20261117/panel/queries.parquet": "194524a2ab64357d5d737e435bad7b7c5e01beaf3a50b4b17dc99e1d811e1c8a",
+    "runs/network_followup_20261117/panel/query_duplicate_exclusion_rows.parquet": "5910c884179cbf848f0cd2285aac15a43304e83f11ee9b0b64c837073da65928",
+    "runs/network_followup_20261117/panel/class2_exclusion_keys.json": "36b95d9f9c6e5260f82a6eba23258b840ee8dc43ce5729735a8b506bdc0bf1f6",
+    "runs/network_followup_20261117/panel/truth.csv": "08c239b4fd8d5dd87bc1175a65c511073da01a4e2df0474080f7e1727dd7b26d",
+    "runs/network_followup_20261117/panel_class1_r3/preparation.json": "77279da74ee229e96deb4d19a1e56242e91b4393381de8de68500fb1891c73ee",
+    "scripts/replay_network_tails_20261117.py": "7464f7a2ece7b3a19311f732c2f6a4b14d76a3dae59215674e4c8eb7326accba",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/submission.csv": "f0377e9779089c714ce28238bb8e10af7803b86969c551ee7e56b1b5299b6948",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/configuration.json": "a5cd62c3d194f2c78630f3d4e991c0575558ac31c372d4b4df462463703c5a20",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/verification.json": "e36a87db38a087b9cdfca4375f4911ae2016afebf5769cc6c66c8acd4da99db9",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/cell32_AB.py": "2bba7068e388be0d0c822333ec83b00aa1d2cc5db205790bf7a85566db0b01f5",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/apex_extlib_audit.json": "cafb36f829c998430e0e1c606f7113558d4d3a919ad0a0ac15db9eeb8b5581a3",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/batch_variant_audit.json": "98951c3c066ec1f6e86ab55b8ad8e9208720e6bc9fea410c6a4fc20d62f2285d",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/external_overlay_audit.json": "3b852c056e78e496350806431f77ed22cc1ab42ee1a19679bc45fb4ce1128044",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/guarded_tail_audit.json": "3aca3240f2c1c58feab66550ca7b1b7d090215ea1e071be10084d1da1b64a2cd",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/external_overlay_runtime.json": "3d33dcb0a36fcb1adeecfc6f5d5e8962249d6ea2aa7cac701932c42ed47cf541",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/submission_external_control.csv": "3c4b7a9d525e0fb8deb355c299c8bf10611d0e01f80f5509d82e163f26b8a9e6",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/champion_AB_reference_mask.json": "904fa1e5a022121f480ffa003c704c6897c0caff77fdb2598c04abab2fcbc712",
+    "runs/network_followup_20261117/panel_class1_r3/tails/A/champion_AB_mask_install.json": "5674cf537b30b081963ee9c104931c61f22abfb6bb09209c3cd28258c3b68403",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/submission.csv": "266758c7f087b8baca1b8f9179e3c314889d8271ac5012d7f4c10cd27716f80f",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/configuration.json": "8065b10defd36e9b0c6ada6fdfe430e4667a77c30fc22977c6f2b586f75bb709",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/verification.json": "57518e66537d9824f6e86eed951bdd5f9182cae338975e348a2db0d54c5f5740",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/cell32_network.py": "683e6aa37aa0c6fef7e704ee4bc8cd9f8368f131e20212844407b0dbde9adba3",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/cell33_AB.py": "01b50c2be2ab19dbfdf3c7bbf691085db5710e67e4d23e1ad5f222fdea5b8bd2",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/cell34_chain_observer.py": "73da26b28b20071c4bcc0b971bf0afc3d818e7367d1eebb132f3973cd4b8886c",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/apex_extlib_audit.json": "506511384c53d9109b372d106dd17ad4ea747733a059908af0e258c751c69d16",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/batch_variant_audit.json": "98951c3c066ec1f6e86ab55b8ad8e9208720e6bc9fea410c6a4fc20d62f2285d",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/champion_network_audit.json": "3c8b8864ce5a40ce9ff5bcbbed5f8350d6226b46c6ca592ca08eef3b10132379",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/external_overlay_audit.json": "318e3ff0fb903cb28e8fed05317dee3be81edc82dd497db163bebc0b1525712b",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/guarded_tail_audit.json": "3aca3240f2c1c58feab66550ca7b1b7d090215ea1e071be10084d1da1b64a2cd",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/network_audit.json": "35bec916bc9c2e214fee2e875e46a126aad535dfd0127c83d6a66c5406511f3a",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/external_overlay_runtime.json": "bec0b9b3f4c06d2f7589cbec5c211c24e3da78cd76d635b0c0e1aed9e71a58fb",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/submission_external_control.csv": "2060754dd17245a16fdbef18bacad6608f7537029c0d27e28a1c53aea600e621",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/champion_AB_reference_mask.json": "904fa1e5a022121f480ffa003c704c6897c0caff77fdb2598c04abab2fcbc712",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/champion_AB_mask_install.json": "5674cf537b30b081963ee9c104931c61f22abfb6bb09209c3cd28258c3b68403",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/network_runtime.json": "eb199321667c0e2739cf86102e1743ca07cd1667569778df7e24430ba8a8c8c6",
+    "runs/network_followup_20261117/panel_class1_r3/tails/B/network_control.csv": "3c4b7a9d525e0fb8deb355c299c8bf10611d0e01f80f5509d82e163f26b8a9e6",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/submission.csv": "266758c7f087b8baca1b8f9179e3c314889d8271ac5012d7f4c10cd27716f80f",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/configuration.json": "a834c92662f1cc73b2d81974e61b00f16bbb31d8f124932fe9a45375aab9328e",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/verification.json": "9f2d44e60643146f0a90c7bb9d7b760c7de8d300e05f7afd9cb7ec830c121e29",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/cell32_AB.py": "c1cb8879a655505af48982d825f6487137a0f7439ac16f3bfa7e438707c3db2a",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/cell32_network_after_AB.py": "0a9d7923774dba8519a19f1c750cee0e63e6820a3748bec730f02a95a34c76f4",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/apex_extlib_audit.json": "f048855c457684448b62b12e34e7258cd51bdac0104df16d159b7cbf9b7a843c",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/batch_variant_audit.json": "98951c3c066ec1f6e86ab55b8ad8e9208720e6bc9fea410c6a4fc20d62f2285d",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/external_overlay_audit.json": "bf8ae5d83eeff5040b12d7c73aef701c3ba8f3c2f461328cab0e3234e109fe02",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/guarded_tail_audit.json": "3aca3240f2c1c58feab66550ca7b1b7d090215ea1e071be10084d1da1b64a2cd",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/network_audit.json": "9de8be96dffaef53d8a949c03a14c45b138354c307dc95268cb90708e4540221",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/external_overlay_runtime.json": "f7e52de47726515b108e867a937cd4e042094d75da4a0318d8e83f7714bd085a",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/submission_external_control.csv": "3c4b7a9d525e0fb8deb355c299c8bf10611d0e01f80f5509d82e163f26b8a9e6",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/champion_AB_reference_mask.json": "904fa1e5a022121f480ffa003c704c6897c0caff77fdb2598c04abab2fcbc712",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/champion_AB_mask_install.json": "5674cf537b30b081963ee9c104931c61f22abfb6bb09209c3cd28258c3b68403",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/network_runtime.json": "c0cb21b58434b3ab5640283dad01f29f3b3e5def74596292d983129f14e8f56f",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/network_control.csv": "f0377e9779089c714ce28238bb8e10af7803b86969c551ee7e56b1b5299b6948",
+    "runs/network_followup_20261117/panel_class1_r3/tails/C/diagnostic_recipe.json": "51db09b33713fee50717856cf72dbd76767e2ca649a7661b2074558ca36ace63",
+    "runs/network_followup_20261117/panel_class1_r3/configuration.json": "51d543203c6d64e2c33ac8534ea1cacd810d938debc78340dd9bb21138288191",
+    "runs/network_followup_20261117/panel_class1_r3/verification.json": "bd684023d9bc37825c61f046ce1b170574249f1813358f707e5346543c06f08b",
+    "runs/network_followup_20261117/panel_class1_r3/tails/verification.json": "357b0752bf843a5d9f79316b9cb89180cda5984d5fff1cff5bd7a55a36914685",
+    "runs/network_followup_20261117/panel_class1_r3/kaggle/input/enveda-CASMI26-molecule-id-mass-spectra/test.parquet": "5ea486c7d039d16a3c4bd55fbd6cdcb2194f77d7e8ff8d0c335136c2c16d362a",
+    "runs/network_followup_20261117/panel_class1_r3/graph/nodes.csv": "f3e709cc9fd352f4ef979af2875fb318c76a19bb9f5bd11d68ee6a58c018edd0",
+    "runs/network_followup_20261117/panel_class1_r3/graph/edges.csv": "0227402f4ba586602ad16573e988191f9999f72aca8c66279d3d037f67264448",
+    "runs/network_followup_20261117/panel_class1_r3/graph/summary.json": "087e030a978c96c984d6cf3bf793cad5fea2e5fa5af8d9008e2ead4109eb3692",
+    "runs/network_followup_20261117/panel/evaluation_split.json": "de23ea033cbeeea8c7e4ab73d3ed7360a9db7444edaffcfe377c137ecb797e87"
+  },
+  "labels_parsed_after_prediction_seal": true,
+  "public_score": null,
+  "private_gain_verified": false,
+  "pretrained_exposure": true,
+  "graph_query_dependency": true,
+  "complete_hidden_query_attribution": false,
+  "full_parent_initialization_executed": true
+}

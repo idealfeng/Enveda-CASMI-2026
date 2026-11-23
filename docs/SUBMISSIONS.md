@@ -1,6 +1,6 @@
 # 正式提交结果索引
 
-生成时间（UTC）：2026-11-17T04:15:56.346842+00:00。数据来自已保存的官方读回快照；此脚本不联网，PENDING不是零分，ERROR不是有效分。
+生成时间（UTC）：2026-11-23T14:41:40.584983+00:00。数据来自已保存的官方读回快照；此脚本不联网，PENDING不是零分，ERROR不是有效分。
 
 本表包含已确认提交编号，不包含只创建Notebook但未正式提交的草稿。来源与参数解释见 [失败与经验](LESSONS.md) 和 [实验路线](EXPERIMENTS.md)。
 
@@ -48,7 +48,12 @@
 | 58341597 | stormseye/casmi26-mean-prefix1-ab-1114 | COMPLETE | 0.470 | 2026-11-15T03:20:12.367336+00:00 | [快照](../reports/optimization_20261114/mean_prefix1_ab/score.json) |
 | 58341606 | stormseye/casmi26-library-consensus-early-1114 | COMPLETE | 0.488 | 2026-11-15T03:20:16.939762+00:00 | [快照](../reports/optimization_20261114/library_consensus_early/score.json) |
 | 58435031 | stormseye/casmi26-fiora-tims500-isomers-1116 | COMPLETE | 0.285 | 2026-11-17T03:57:01.309169+00:00 | [快照](../reports/optimization_20261116_fiora/fiora_tims500_fullslots/score.json) |
-| 58455482 | stormseye/casmi26-rogers0492-reproduction-1117 | PENDING | — | 2026-11-17T04:13:46.459898+00:00 | [快照](../reports/public_network_20261117/rogers_repro/score.json) |
-| 58455510 | stormseye/casmi26-champion-network-before-ab-1117 | PENDING | — | 2026-11-17T04:13:48.043628+00:00 | [快照](../reports/public_network_20261117/champion_network/score.json) |
+| 58455482 | stormseye/casmi26-rogers0492-reproduction-1117 | COMPLETE | 0.492 | 2026-11-17T15:22:19.042181+00:00 | [快照](../reports/public_network_20261117/rogers_repro/score.json) |
+| 58455510 | stormseye/casmi26-champion-network-before-ab-1117 | COMPLETE | 0.492 | 2026-11-17T15:22:20.887646+00:00 | [快照](../reports/public_network_20261117/champion_network/score.json) |
+| 58652294 | stormseye/casmi26-taey0495-gnps-filter-1121 | COMPLETE | 0.495 | 2026-11-21T13:51:49.347910+00:00 | [快照](../reports/public_repro_20261121/taey0495_gnps_filter/score.json) |
+| 58676384 | stormseye/casmi26-apex-sovereign-gnps-filter-1121 | COMPLETE | 0.495 | 2026-11-22T07:57:08.812021+00:00 | [快照](../reports/apex_repro_20261121/apex0498_gnps_filter/score.json) |
+| 58715019 | stormseye/casmi26-taey-0495-aprior-only-1122 | COMPLETE | 0.498 | 2026-11-22T15:13:20.653606+00:00 | [快照](../reports/aprior_repro_20261122/taey0495_aprior/score.json) |
+| 58715304 | stormseye/casmi26-taey0495-p5-site-1122 | COMPLETE | 0.495 | 2026-11-22T15:38:55.149067+00:00 | [快照](../reports/p5_site_repro_20261122/taey0495_p5_site/score.json) |
+| 58783014 | stormseye/casmi26-goodpjw505-v7-1123 | PENDING | — | 2026-11-23T14:41:06.600964+00:00 | [快照](../reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json) |
 
 唯一提升账本：[improvement_ledger.json](../reports/improvement_ledger.json)；本索引不会修改它或推断Private收益。

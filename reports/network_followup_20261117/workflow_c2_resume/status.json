@@ -1,0 +1,18 @@
+{
+  "status": "completed_local_diagnostics",
+  "started_at_utc": "2026-11-18T12:50:44.572818+00:00",
+  "process_id": 402,
+  "no_cloud_or_submission": true,
+  "no_training": true,
+  "automatic_retry": false,
+  "completed_runs": [
+    "panel_class1_r3",
+    "panel_class2_r2"
+  ],
+  "active_run": "/mnt/d/Paper/casmi/runs/network_followup_20261117/panel_class2_r2",
+  "updated_at_utc": "2026-11-18T13:28:35.323709+00:00",
+  "last_complete_outer_cell": 29,
+  "finished_at_utc": "2026-11-18T13:44:36.902663+00:00",
+  "public_gain_claimed": false,
+  "formal_submissions_performed": false
+}

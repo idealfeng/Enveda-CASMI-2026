@@ -1,0 +1,6 @@
+{
+  "reference_mode": "class1",
+  "work_root": "D:\\Paper\\casmi\\reports\\network_gate_20261121\\ab_only_stress\\ab_a",
+  "queries_file": "D:\\Paper\\casmi\\runs\\network_followup_20261117\\panel_189_class2_r2\\kaggle\\input\\enveda-CASMI26-molecule-id-mass-spectra\\test.parquet",
+  "inference_queries_file": "D:\\Paper\\casmi\\runs\\network_followup_20261117\\panel_189_class2_r2\\kaggle\\input\\enveda-CASMI26-molecule-id-mass-spectra\\test.parquet"
+}

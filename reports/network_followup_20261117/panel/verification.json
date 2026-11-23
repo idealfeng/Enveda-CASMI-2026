@@ -1,0 +1,80 @@
+{
+  "status": "passed_frozen_panel_and_graph_audit",
+  "artifact_sha_checked": 16,
+  "manifest_sha256": "0aa7041ab9232d63fc653260f87e21227e0494200a0ab167cb6a950f14358b2d",
+  "queries": 200,
+  "spectra": 1008,
+  "locked_and_old48_disjoint": true,
+  "split160_40": true,
+  "official_schema_exact": true,
+  "selected_rows_covered_by_both_masks": true,
+  "coverage": [
+    {
+      "panel": "np",
+      "split": "development",
+      "n": 80,
+      "supported": 76,
+      "with_neighbors": 35
+    },
+    {
+      "panel": "np",
+      "split": "holdout",
+      "n": 20,
+      "supported": 17,
+      "with_neighbors": 3
+    },
+    {
+      "panel": "np",
+      "split": "all",
+      "n": 100,
+      "supported": 93,
+      "with_neighbors": 38
+    },
+    {
+      "panel": "cross",
+      "split": "development",
+      "n": 80,
+      "supported": 72,
+      "with_neighbors": 5
+    },
+    {
+      "panel": "cross",
+      "split": "holdout",
+      "n": 20,
+      "supported": 16,
+      "with_neighbors": 1
+    },
+    {
+      "panel": "cross",
+      "split": "all",
+      "n": 100,
+      "supported": 88,
+      "with_neighbors": 6
+    },
+    {
+      "panel": "all",
+      "split": "development",
+      "n": 160,
+      "supported": 148,
+      "with_neighbors": 40
+    },
+    {
+      "panel": "all",
+      "split": "holdout",
+      "n": 40,
+      "supported": 33,
+      "with_neighbors": 4
+    },
+    {
+      "panel": "all",
+      "split": "all",
+      "n": 200,
+      "supported": 181,
+      "with_neighbors": 44
+    }
+  ],
+  "runtime_reference_masks_verified": false,
+  "models_executed": false,
+  "efficacy_measured": false,
+  "caveat": "Holdout has only four nodes with neighbors; cannot establish stable network generalization."
+}

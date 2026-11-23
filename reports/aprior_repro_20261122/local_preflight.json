@@ -1,0 +1,12 @@
+{
+  "status": "local_preflight_passed",
+  "manifest": "submission/aprior_repro_20261122/manifest.json",
+  "manifest_sha256": "bf3c1bd4dce41c0be6b9e03906b7820abde1791a377b7d1d79730a6b08b104ff",
+  "branch_sha256": "1482eafac4a21374be3128a2289592c2cffb2e79c3aa5aa19dba9235f625a9e0",
+  "notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "metadata_sha256": "c6cd7dfbadf10fab9156046d74763f51c9bbc05a70b1a7215fda90cbb11044f4",
+  "recipe_sha256": "a71b187e2bc1fa308b9bc44de92dec14634a049d1fdc1d237cee2676b578cb62",
+  "builder_sha256": "3c9d04040f018b5cd4614a7dfbcda606c76f1ff7e10ccc51a05df6389c607fa1",
+  "cloud_launched": false,
+  "competition_submission_performed": false
+}

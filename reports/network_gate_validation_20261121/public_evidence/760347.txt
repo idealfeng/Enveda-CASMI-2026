@@ -1,0 +1,108 @@
+[Code & Write-up] Multimodal MS/MS: Transductive Congener Networks & Spectral Library Synthesis
+
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760347
+
+Author: Rishabh Bafna
+
+Posted: 2026-11-19T09:55:58.963Z
+
+Hi everyone,
+
+I'm sharing an end-to-end, open-source pipeline that combines physical mass spectrometer calibration, dual-neural representation matching, transductive congener molecular networking, and multi-library experimental spectral synthesis.
+
+Notebook: Multimodal MS/MS: Congener Networks & Synthesis
+
+The notebook is built to be modular, fast (under 3 min commit runtime, full evaluation during scoring reruns), and thoroughly documented with publication-grade visualizations.
+
+
+Core Methodology & Architectural Highlights
+
+1. Empirical timsTOF Mass Drift Calibration (-1.5 ppm)
+
+High-resolution timsTOF instruments exhibit subtle systematic drift during acquisition. By calibrating precursor $m/z$ with an empirical offset of $-1.5\text{ ppm}$ and applying a strict $\pm 3.0\text{ ppm}$ tolerance window across 10 adduct channels ($[\text{M}+\text{H}]^+$, $[\text{M}-\text{H}]^-$, $[\text{M}+\text{Na}]^+$, $[\text{M}+\text{NH}_4]^+$, etc.), candidate formula search spaces shrink significantly while preserving true targets.
+
+2. Dual-Neural Variant M Fusion
+
+Instead of relying on a single neural backbone, we integrate two complementary models:
+
+
+casmi-spectrum-model-v1
+
+casmi26-scorer-train-v80
+
+
+Using reciprocal-rank fusion with optimal weights ($w_{\text{top}} = 0.25, w_{\text{mid}} = 0.75$) and isotropic documentation tri-priors (POP_W=0.12, SPEC_W=0.12, NP_W=0.12).
+
+3. Learned Isomer Reranking (Romanrozen v8)
+
+Isobaric same-formula metabolites are disambiguated using a learned fragment decision boundary trained on heavy-atom bond cuts and neutral-loss distributions ($-\text{H}_2\text{O}, -\text{CO}, -\text{CO}_2$).
+
+4. Transductive $N-1c$ Congener Molecular Networking
+
+Metabolites rarely exist in isolation; biological samples naturally contain biosynthetic congener families. We construct a transductive graph over test spectra where edges represent shared-fragment cosine similarity ($\tau \ge 0.60$). Spectral evidence propagates across related metabolites using a quartic similarity kernel ($w^4, \lambda = 0.35$), elevating chemically plausible congeners.
+
+5. $FR\ 3-25$ Fragment Substructure Reranker & $P5$ Tail Densification
+
+
+FR 3-25: Re-scores connectivity features on ranks 3–25 while locking ranks 1–2 byte-for-byte to protect high-confidence leaders.
+
+P5 Tail: Generates and inserts transformable Engine 1 analog candidates into reclaimed tail positions (ranks 20–25).
+
+
+6. Multi-Library Spectral Synthesis with InChIKey-14 Skeleton Protection
+
+We sweep across 1,243,552 consolidated experimental spectra:
+
+
+casmi26-extlib (CC0 experimental spectra)
+
+casmi-2026-spectral-library-massbankharmonized
+
+casmi26-extlib2 (GNPS2 + MassBank + MSnLib memory-mapped arrays)
+
+casmi2026-reference-library (Reference Library v2)
+
+casmi26-e180-not-in-train
+
+train.parquet competition ground truth
+
+
+Decision Rail: Matches require same polarity, $\Delta m/z \le 10\text{ ppm} + 0.002\text{ Da}$, square-root cosine $\ge 0.80$, and $\ge 4$ matched peaks. If the incumbent Rank 1 candidate already matches the 14-character planar skeleton (InChIKey-14), it is preserved. If novel, the verified structure is promoted to Rank 1 with the incumbent pinned at Rank 2.
+
+
+Included Visualizations
+
+The notebook includes full interactive matplotlib plots:
+
+
+Figure 1: Dual-pane MS/MS Mirror Plot with structural peak attribution.
+
+Figure 2 & 3: timsTOF Precursor Mass Accuracy drift distributions and 10-channel adduct prevalence.
+
+Figure 4: Transductive Congener Network Topology displaying cluster structure across test metabolites.
+
+Figure 5: End-to-end 7-stage architecture diagram.
+
+
+
+Feel free to fork, experiment, and build on this! If you find this breakdown and notebook helpful for your experiments, an upvote is greatly appreciated!
+
+Good luck to everyone in the competition!
+
+
+Comment: Rishabh Bafna
+
+Update: I have also released a complementary implementation extending Helios Li's public baseline findings:
+Multimodal MS/MS: Joint Gating & Synthesis
+
+Key additions:
+
+
+Multi-view joint gating with formula-level candidate pruning.
+
+Direct integration of takumuhata/casmi26-extlib and reference libraries under InChIKey-14 skeleton preservation.
+
+Fast 2-minute commit mode with complete end-to-end evaluation during competition rescoring.
+
+
+Both notebooks are fully public, reproducible, and self-contained. Check them out and feel free to fork or discuss!

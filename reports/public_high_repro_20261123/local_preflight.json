@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-goodpjw505-v7-1123",
+  "version": 1,
+  "notebook_sha256": "e0ad5c19cf06a269aad3dd2cf94814b3188795b7393afe4f19a06f30b89c92e4",
+  "checks": {
+    "public_source_bound": true,
+    "all_cells_compiled": true,
+    "original_cell_order_and_contents": true,
+    "overlay_reversible": true,
+    "same_mounted_source_refs": true
+  }
+}

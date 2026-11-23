@@ -1,0 +1,40 @@
+{
+  "status": "completed_diagnostic",
+  "scope": "old .492 B plus APRIOR late component, nonlocked 189",
+  "queries": 189,
+  "metrics": {
+    "baseline": {
+      "mrr": 0.8528950761591186,
+      "top1": 146,
+      "recall": 187
+    },
+    "e180x": {
+      "mrr": 0.7541026541185399,
+      "top1": 127,
+      "recall": 187
+    }
+  },
+  "set_counts": {
+    "e180": 182941,
+    "other": 95157,
+    "natural": 483364,
+    "tier_a": 209849,
+    "tier_b": 26418,
+    "common_exempt": 13153,
+    "solo_to_a": 27753,
+    "tables": [
+      "pool_meta",
+      "natural_products"
+    ],
+    "sets_s": 1.8
+  },
+  "changed_lists": 82,
+  "changed_heads": 21,
+  "repaired": 1,
+  "harmed": 20,
+  "improved": 1,
+  "worsened": 23,
+  "delta_mrr": -0.0987924220405787,
+  "truth_sha256": "c4a37344afe5ec153c70a29223bcabe2cb191e80a9b65b66773ea2a63471fa16",
+  "seconds": 14.85899999999674
+}

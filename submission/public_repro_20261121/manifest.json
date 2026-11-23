@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "public_repro_20261121",
+  "state_root": "reports/public_repro_20261121",
+  "max_submissions": 1,
+  "baseline_public_score": 0.492,
+  "branches": [
+    {
+      "name": "taey0495_gnps_filter",
+      "target": "stormseye/casmi26-taey0495-gnps-filter-1121",
+      "version": 1,
+      "description": "CASMI26 Taey V2 0495 reproduction GNPS provenance filter 1121",
+      "stage_dir": "submission/public_repro_20261121/taey0495_gnps_filter",
+      "notebook_sha256": "7564c1339257b266d39557b47c8a7b875495b70d287622940c4c6a5fbc238495",
+      "metadata_sha256": "bbb9ff129f9d35401f1dd2fcd512415d7b5edf632514d98b93591566529829bc",
+      "validation_mode": "smoke",
+      "static_review_path": "submission/public_repro_20261121/taey0495_gnps_filter/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "taey_repro_audit.json",
+          "expected_fields": {
+            "branch": "taey0495_gnps_filter",
+            "version": 1,
+            "mode": "visible_smoke",
+            "upstream_source_sha256": "82a14431a2b4c59d9fe0f3d1423519747f9a77d8f8e2d5eb010aab7a6610152a"
+          },
+          "required_true_checks": [
+            "official_csv_order",
+            "official_rdkit",
+            "public_and_v80_exact_weights",
+            "network_fixed_d_l1",
+            "raw_ab_completed",
+            "fragment_assets_exact",
+            "p5_final_csv_bound",
+            "expected_stage_scope",
+            "gnps_provenance_filtered"
+          ]
+        }
+      ]
+    }
+  ]
+}

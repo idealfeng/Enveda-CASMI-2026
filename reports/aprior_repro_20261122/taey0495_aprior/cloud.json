@@ -1,0 +1,18 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-taey0495-aprior-1122",
+  "version": 1,
+  "branch_sha256": "1482eafac4a21374be3128a2289592c2cffb2e79c3aa5aa19dba9235f625a9e0",
+  "notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "metadata_sha256": "c6cd7dfbadf10fab9156046d74763f51c9bbc05a70b1a7215fda90cbb11044f4",
+  "requested_at_utc": "2026-11-22T07:58:41.430370+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-11-22T07:58:45.784134+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false,
+  "actual_target": "stormseye/casmi26-taey-0495-aprior-only-1122",
+  "reconciled_by_read_at": "2026-11-22T07:59:02.041225+00:00",
+  "reconciliation_server_source_sha256": "de136c7c096565aea3641540036dae3c6125e1936a9fb4a2c21c6bed22d7398f"
+}

@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-taey0495-aprior-1122",
+  "version": 1,
+  "branch_sha256": "1482eafac4a21374be3128a2289592c2cffb2e79c3aa5aa19dba9235f625a9e0",
+  "submission_ref": 58715019,
+  "actual_target": "stormseye/casmi26-taey-0495-aprior-only-1122",
+  "status": "COMPLETE",
+  "public_score": "0.498",
+  "public_score_available": true,
+  "error_description_present": false,
+  "checked_at_utc": "2026-11-22T15:13:20.653606+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

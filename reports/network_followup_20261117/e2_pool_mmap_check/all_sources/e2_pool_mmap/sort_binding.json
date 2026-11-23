@@ -1,0 +1,8 @@
+{
+  "order_sha256": "23c379d6c0f22ef64cdef873fd530df1f1419b4a3935e9323d5f1d82ca697b6a",
+  "finite_count": 10,
+  "selected_count": 10,
+  "stable_sort": "mergesort",
+  "sentinel": 1e+18,
+  "finite_filter_replacement_used": false
+}

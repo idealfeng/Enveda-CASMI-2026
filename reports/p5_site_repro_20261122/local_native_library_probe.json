@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "scope": "real_native_enveda_cache_with_handmade_candidate_tape",
+  "cache_receipt": "runs/shared_spec_cache/cache_complete.json",
+  "train_structs": "assets/kaggle/ahmedberatozer/casmi26-v2-pool/v1/train_structs.parquet",
+  "synthetic_association": true,
+  "no_labels_loaded": true,
+  "site_reranking_claim": false,
+  "observed": {
+    "apigenin": {
+      "sid": 1056,
+      "library_spectrum_indices": [],
+      "single_energy_conditions": {}
+    },
+    "daidzein": {
+      "sid": 2508,
+      "library_spectrum_indices": [],
+      "single_energy_conditions": {}
+    }
+  },
+  "seconds": 0.75,
+  "generated_at_utc": "2026-11-22T08:04:22.760674+00:00",
+  "cache_scalar_reference_rows": 573106,
+  "cache_parent_ids_with_two_compatible_ce": 173977,
+  "first_three_native_exports_exact": [
+    {
+      "sid": 107,
+      "n_spectra": 6,
+      "native_conditions": {
+        "[M+H]+": [
+          20.0,
+          40.0,
+          60.0
+        ],
+        "[M-H]-": [
+          20.0,
+          40.0,
+          60.0
+        ]
+      }
+    },
+    {
+      "sid": 122,
+      "n_spectra": 2,
+      "native_conditions": {
+        "[M+H]+": [
+          40.0,
+          60.0
+        ]
+      }
+    },
+    {
+      "sid": 1866,
+      "n_spectra": 3,
+      "native_conditions": {
+        "[M+H]+": [
+          20.0,
+          40.0,
+          60.0
+        ]
+      }
+    }
+  ]
+}

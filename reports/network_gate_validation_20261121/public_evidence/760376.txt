@@ -1,0 +1,59 @@
+Clarification on three external spectral libraries: licensing, reproducibility, and CASMI/NIST records
+
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760376
+
+Author: Kurapapa
+
+Posted: 2026-11-19T12:48:11.878Z
+
+Hi CASMI 2026 organizers,
+
+Thank you for organizing this competition.
+
+We are considering a post-processing method that compares test spectra with publicly available reference spectra and may promote a candidate structure to rank 1 when spectral similarity exceeds a defined threshold.
+
+Before using this approach, we would appreciate clarification on the eligibility of the following public Kaggle datasets:
+
+samartalwar/casmi-2026-spectral-library-massbankharmonized — Described as derived from MassBank, with per-record licensing information. The dataset declares CC BY-NC-SA 4.0.
+
+taeyangg4/casmi26-extlib-gnps-full — Described as combining GNPS, MassBank, MoNA, and other sources. Its documentation references BUILD.json, SHA256SUMS, and per-record provenance information. The dataset declares CC BY-NC-SA 4.0.
+
+takumuhata/casmi26-extlib — Declares CC0 1.0. We could not find sufficient source provenance or generation instructions in the available dataset description.
+
+We have four questions:
+
+
+Non-commercial licensing and prize eligibility
+
+
+In Discussion 745615, non-commercially licensed open datasets were described as permitted if they comply with the other competition rules.
+
+Does using a CC BY-NC-SA 4.0 dataset also preserve prize eligibility, assuming all other rules are satisfied?
+
+
+End-to-end reproducibility
+
+
+Discussions 754292 and 754610 address reproducibility requirements.
+
+Would dataset 3 be acceptable if its generation code is unavailable but the dataset file and a sufficiently detailed build description are provided? Or is executable generation code required?
+
+
+GNPS-NIST14-MATCHES records
+
+
+According to the description of dataset 2, it contains 117 records derived from GNPS-NIST14-MATCHES.
+
+Given the NIST-related ruling in Discussion 744470, are these records permitted, or must they be excluded?
+
+
+Historical CASMI records
+
+
+Some reference records are marked is_casmi_subset, referring to historical CASMI datasets.
+
+Is excluding these records mandatory under the competition rules? We currently intend to exclude them.
+
+We would like to ensure that any external reference data used in our final submission complies with the competition's licensing, reproducibility, and data-usage requirements.
+
+Thank you for your guidance.

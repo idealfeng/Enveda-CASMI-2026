@@ -1,0 +1,28 @@
+{
+  "status": "passed_read_only_observer_and_graph_parity",
+  "cases": {
+    "existing_production2": {
+      "edges": 0,
+      "changed_queries": 0,
+      "changed_top1": 0,
+      "exact_original_csv_bytes": true,
+      "graph_prefix_matches_full_original_graph": true,
+      "candidate_rows": 50
+    },
+    "synthetic_edge_fixture": {
+      "edges": 1,
+      "changed_queries": 2,
+      "changed_top1": 1,
+      "exact_original_csv_bytes": true,
+      "graph_prefix_matches_full_original_graph": true,
+      "candidate_rows": 50
+    }
+  },
+  "official_rdkit_version": "2026.03.3",
+  "source_normalized_utf8_sha256": "33153de76fccebe4ed2325bea7649573219e4cfb964483cd5c335ac7dc7e93b8",
+  "observer_module_sha256": "9a0843873d83a9bc55306e9a43e2a1749bc70c3e538b07d522d0d3a7977795d7",
+  "labels_read": false,
+  "efficacy_metrics_computed": false,
+  "synthetic_fixture_not_effect_evidence": true,
+  "full_production_executed": false
+}

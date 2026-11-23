@@ -1,0 +1,92 @@
+{
+  "ref": "govindupadhyay1307/casmi26-exp330-0-505-sovereign-master",
+  "status": "source_saved",
+  "version": 1,
+  "source_sha256": "33b53caa638d5f806240288bb712b9cc3f56f24acbe387d3e423bb56bf0ed838",
+  "bytes": 954107,
+  "cells": 48,
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "model_sources": null,
+  "evidence": [
+    {
+      "index": 0,
+      "hits": [
+        "# \ud83d\udc51 CASMI26 Exp330: Sovereign Apex 0.505+ Master Stack",
+        "## 0.500 Gold Bedrock + Base-Peak Intensity APRIOR (Adduct + Intensity Regressor) + P5-then-FR + UNIQ 1.1 + E180X Synthetic Decoy Guardian",
+        "**Target**: Push past 0.500 into 0.505+ / Top-100 Global Leaderboard!"
+      ]
+    },
+    {
+      "index": 2,
+      "hits": [
+        "**Public LB 0.498** (MRR@25), submission 58655983 of 2026-11-21, made from a private copy with exactly these pipeline cells;"
+      ]
+    },
+    {
+      "index": 3,
+      "hits": [
+        "| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-difference edge weights, two propagation steps, and the step-4 leader kept at rank 1. **This notebook** | **0.495** |",
+        "| [taeyangg4/casmi26-fr3to25-clean](https://www.kaggle.com/datasets/taeyangg4/casmi26-fr3to25-clean) | FRNet fragment re-ranker weights, trained with our own training script (included) on the competition train set. Negatives also come from public structure databases. `model.py` and `fragfeat.py` are agentili's public FR code, unchanged; its weights"
+      ]
+    },
+    {
+      "index": 4,
+      "hits": [
+        "It scored **0.484** on our account (submission 58141942, 2026-11-08), against 0.478 for the same notebook verbatim and 0.481 for our previous version (popwenman's Gold Apex V22)."
+      ]
+    },
+    {
+      "index": 7,
+      "hits": [
+        "- \u57fa\u7840\u7ba1\u7ebf\u3001\u5171\u8bc6\u91cd\u6392\u3001\u7269\u7406\u788e\u7247\u6821\u6838\u6765\u81ea\u516c\u5f00 notebook \u4f5c\u8005\uff08dmitriigluzdov\u3001sanpier\u3001romanrozen\u3001romantamrazov\u3001busyaprime\u3001alexchilton \u7b49\uff09\uff0c\u5404\u6570\u636e\u96c6\u8bb8\u53ef\u89c1\u5176 ATTRIBUTION/SOURCE-LICENSES \u6587\u4ef6\uff1b"
+      ]
+    },
+    {
+      "index": 11,
+      "hits": [
+        "same dataset, Dmitrii Gluzdov's v4g reproduction assets (Figure 1). Most of the top of the Code tab is one pipeline",
+        "copying. The gold line was rank 18 at 0.477, and first place was 0.513. No member of the top"
+      ]
+    },
+    {
+      "index": 36,
+      "hits": [
+        "  [LB [0.468] balanced acquisition evidence](https://www.kaggle.com/code/kozykappa/lb-0-468-balanced-acquisition-evidence) first, for the reproducible V2 consensus pipeline, the",
+        "| [dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets) | Dmitrii Gluzdov (a collection of other authors' public files, each folder with its own notices) | models, candidate sets and engine code of the pipeline | CC BY-NC-SA 4.0; each folder keeps its s"
+      ]
+    },
+    {
+      "index": 46,
+      "hits": [
+        "| 58528646 | none: taeyangg4's notebook run verbatim | 0.495 |",
+        "| 58529158 | + UNIQ 1.0 (library rule only) | 0.495 |",
+        "| 58588574 | + UNIQ 1.1 (FPNet fallback for duplicate leaders without references, margin 0.10) | 0.495 |",
+        "| 58588597 | + UNIQ 1.1 (margin 0.0: every duplicate group decided) | 0.495 |"
+      ]
+    },
+    {
+      "index": 47,
+      "hits": [
+        "| 0.500 APEX external-library overlay cell | ozertuu, with heliosli's direct-hit rank-1 rule and Takumu Hata's external library (CC0) | external-library rank-1 promotion (we added the marked checks) | as on their pages |",
+        "| [casmi26-attributed-v4g-reproduction-assets](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets) | Dmitrii Gluzdov (collection of other authors' files) | pipeline models, candidate pool, `casmi` package of Ahmed Berat \u00d6zer | CC BY-NC-SA 4.0; each folder keeps its source licence |"
+      ]
+    }
+  ],
+  "read_only": true,
+  "observed_at_utc": "2026-11-23T09:22:55.193684+00:00"
+}

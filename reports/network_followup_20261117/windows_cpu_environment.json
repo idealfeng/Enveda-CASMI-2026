@@ -1,0 +1,26 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "pyarrow": "19.0.1",
+    "rdkit": "2026.3.3",
+    "Pillow": "13.0.0",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "tzdata": "2026.6"
+  },
+  "old48_identity_control_matches": 48,
+  "new_model_or_training": false,
+  "purpose": "CPU cohort preparation and pinned network graph only; not Linux full inference",
+  "wheels": {
+    "numpy-2.2.6-cp312-cp312-win_amd64.whl": "c1f9540be57940698ed329904db803cf7a402f3fc200bfe599334c9bd84a40b2",
+    "pandas-2.2.3-cp312-cp312-win_amd64.whl": "59ef3764d0fe818125a5097d2ae867ca3fa64df032331b7e0917cf5d7bf66b13",
+    "pillow-13.0.0-cp312-cp312-win_amd64.whl": "ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b",
+    "pyarrow-19.0.1-cp312-cp312-win_amd64.whl": "5bd1618ae5e5476b7654c7b55a6364ae87686d4724538c24185bbb2952679960",
+    "python_dateutil-4.0.0-py3-none-any.whl": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+    "pytz-2026.6-py2.py3-none-any.whl": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+    "rdkit-2026.3.3-cp312-cp312-win_amd64.whl": "1f6333feb1267efe31040fbd61397f80d05af01d922fa539fb97243057ce90a8",
+    "tzdata-2026.6-py2.py3-none-any.whl": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+  }
+}

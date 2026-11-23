@@ -1,0 +1,20 @@
+{
+  "status": "evaluation_complete",
+  "started_at_utc": "2026-11-18T15:01:31.245144+00:00",
+  "code_sha256": "51cda5bd2de70b3ea2fc66e83629e3b233b8766c86182504c817ef1f2d3020ad",
+  "stage": "done",
+  "updated_at_utc": "2026-11-18T17:19:25.848897+00:00",
+  "current_run": "runs/network_followup_20261117/panel_189_class2_r2",
+  "supervisor": "runs/network_followup_20261117/panel_189_class2_r2/supervisor_result.json",
+  "command": [
+    "runuser",
+    "-u",
+    "storm",
+    "--",
+    "bash",
+    "-lc",
+    "source scripts/linux_env.sh && export PYTHONPATH=/mnt/d/Paper/casmi/.cache/rdkit-official-linux-2026033:/mnt/d/Paper/casmi && exec /mnt/d/Paper/casmi/.venv-linux/bin/python -u scripts/evaluate_independent_network_20261118.py --run-root /mnt/d/Paper/casmi/runs/network_followup_20261117/panel_189_class2_r2 --out /mnt/d/Paper/casmi/reports/network_followup_20261118/evaluation"
+  ],
+  "stage_log": "score_abc_and_placebos.log",
+  "result_sha256": "41c6a5e384e4d976e5a86143e38ab97b689e60553afb0cb7d0984efcc839b6e4"
+}

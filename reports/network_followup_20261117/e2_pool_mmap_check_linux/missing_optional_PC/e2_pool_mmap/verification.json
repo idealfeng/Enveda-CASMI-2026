@@ -1,0 +1,89 @@
+{
+  "status": "completed_disk_backed_pool",
+  "started_at_utc": "2026-11-17T17:41:58.968152+00:00",
+  "requested_workers": 1,
+  "used_workers": 0,
+  "fingerprint_schedule": "single-process original kernel in original training-row order",
+  "block_rows": 2,
+  "helper_sha256": "286a94e7395ef36d5944ae3208f572f0cf7988f44527fd46494fd99eb368b45c",
+  "original_engine_sha256": "e461349b37f5097fa2c2e52cedc0716e6fa26567513bab0bb3841cc37e1d5b4f",
+  "original_fp_and_mass_sha256": "1f15cfa4a092835371fb3f3107381dfee1ce30087a23accea0b323b74d7d1294",
+  "all_sources_retained": true,
+  "source_reference_limit_changed": false,
+  "candidate_or_ranking_parameters_changed": false,
+  "live_library_unchanged": true,
+  "full_scale_equivalence_verified": false,
+  "memory_before": {
+    "VmHWM": "162624 kB",
+    "VmRSS": "162624 kB",
+    "VmSwap": "0 kB",
+    "Threads": "5"
+  },
+  "pubchemlite": {
+    "status": "skipped_as_original",
+    "exception": "FileNotFoundError",
+    "message": "Explicit optional-source fixture"
+  },
+  "source_rows": [
+    4,
+    2
+  ],
+  "source_union_rows": 6,
+  "training_rows": 3,
+  "packed_fp_bytes_per_row": 867,
+  "source_files": [
+    {
+      "path": "/mnt/d/Paper/casmi/reports/network_followup_20261117/e2_pool_mmap_check_linux/missing_optional_PC/coco/coco_meta.pkl",
+      "bytes": 84,
+      "sha256": "52ab728f0a745b1c41db9597fe5ba68f2cc40b51d70ac2f9a18169ab4fc3c476"
+    },
+    {
+      "path": "/mnt/d/Paper/casmi/reports/network_followup_20261117/e2_pool_mmap_check_linux/missing_optional_PC/coco/coco_fp.npy",
+      "bytes": 3596,
+      "sha256": "82731dffdc6b8956af86061485d1590b725109e5ed345c76df5f9a367ad616a7"
+    },
+    {
+      "path": "/mnt/d/Paper/casmi/reports/network_followup_20261117/e2_pool_mmap_check_linux/missing_optional_PC/coco/coco_mass.npy",
+      "bytes": 160,
+      "sha256": "7ea4e85ccbf199cc4d129dcf595fbaf59ffcd3e8a6a26d12ac893d19cc7e9a19"
+    },
+    {
+      "path": "/mnt/d/Paper/casmi/reports/network_followup_20261117/e2_pool_mmap_check_linux/missing_optional_PC/bio/bio_meta.pkl",
+      "bytes": 71,
+      "sha256": "6a52eb752c519292a14b6071b940a93494b9c2ee3ee011fa60b1bfd7e8959f2f"
+    },
+    {
+      "path": "/mnt/d/Paper/casmi/reports/network_followup_20261117/e2_pool_mmap_check_linux/missing_optional_PC/bio/bio_fp.npy",
+      "bytes": 2729,
+      "sha256": "d5100231fb298f862ed015cbd4daa8de8986600fc4021c09d25d0cce94869dac"
+    },
+    {
+      "path": "/mnt/d/Paper/casmi/reports/network_followup_20261117/e2_pool_mmap_check_linux/missing_optional_PC/bio/bio_mass.npy",
+      "bytes": 152,
+      "sha256": "8c7b1a225c4bf893e541ccb97aa6d599fb947ca35b9e7de39f506df46ec5853e"
+    }
+  ],
+  "training_processed": 2,
+  "training_valid": 2,
+  "memory_latest": {
+    "VmHWM": "162808 kB",
+    "VmRSS": "162804 kB",
+    "VmSwap": "0 kB",
+    "Threads": "5"
+  },
+  "completed_at_utc": "2026-11-17T17:41:59.058496+00:00",
+  "elapsed_seconds": 0.0903566480000002,
+  "pool_structures": 8,
+  "final_fp_sha256": "50d7def22763ecdb98c83a9ce162085bc025112689760c5b72c215c44203b192",
+  "final_mass_sha256": "ffc6736dd074dfd6fb7db0d2a8871ff015242e6c207ca47db942353fbbef585e",
+  "memory_after": {
+    "VmHWM": "162832 kB",
+    "VmRSS": "162812 kB",
+    "VmSwap": "0 kB",
+    "Threads": "5"
+  },
+  "final_fp_storage": "new D-backed writable npy memmap",
+  "original_parent_kernel_state_restored": true,
+  "numeric_kernel_changed": false,
+  "note": "Completion of this hook is not a whole pipeline or model equivalence claim."
+}

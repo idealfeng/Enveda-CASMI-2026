@@ -1,0 +1,89 @@
+{
+  "observed_at_utc": "2026-11-21T15:41:57.974099+00:00",
+  "read_only": true,
+  "public_leaderboard": {
+    "pages": [
+      {
+        "count": 100,
+        "lowest_visible_score": "0.497"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.495"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.495"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.495"
+      },
+      {
+        "count": 100,
+        "lowest_visible_score": "0.495"
+      }
+    ],
+    "matched_public_aliases": [
+      {
+        "score": "0.498",
+        "submissionDate": "2026-11-21T07:28:06.963Z",
+        "alias": "goodpjw2008",
+        "public_safe_submissions": [
+          {
+            "id": 58655983,
+            "dateSubmitted": "2026-11-21T07:23:37.263Z",
+            "publicScore": "0.498"
+          }
+        ]
+      }
+    ]
+  },
+  "aprior_visible_audits": {
+    "aprior_audit.json": {
+      "error": "HTTPError",
+      "http_status": 404
+    },
+    "uniq_audit.json": {
+      "error": "HTTPError",
+      "http_status": 404
+    }
+  },
+  "known_topic_readbacks": [
+    {
+      "id": 760683,
+      "title": "Hosted AI assistants (e.g. Claude Code, ChatGPT): which competition materials may be sent to them?",
+      "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760683",
+      "comment_count": 1,
+      "latest_comment_date": "2026-11-20T15:33:15.453Z"
+    },
+    {
+      "id": 760347,
+      "title": "[Code & Write-up] Multimodal MS/MS: Transductive Congener Networks & Spectral Library Synthesis",
+      "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760347",
+      "comment_count": 1,
+      "latest_comment_date": "2026-11-19T09:57:19.417Z"
+    },
+    {
+      "id": 760172,
+      "title": "Gotcha for forked public kernels: a silent IS_RERUN / scoring-detection switch",
+      "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760172",
+      "comment_count": 0,
+      "latest_comment_date": ""
+    },
+    {
+      "id": 750330,
+      "title": "Clarification regarding permitted external data sources",
+      "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/750330",
+      "comment_count": 3,
+      "latest_comment_date": "2026-11-19T16:12:30.273Z"
+    },
+    {
+      "id": 756893,
+      "title": "Are shipped ranker tables without a public generator reproducible?",
+      "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756893",
+      "comment_count": 4,
+      "latest_comment_date": "2026-11-17T13:22:15.557Z"
+    }
+  ]
+}

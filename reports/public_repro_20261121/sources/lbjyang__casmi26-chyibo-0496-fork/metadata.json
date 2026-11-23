@@ -1,0 +1,38 @@
+{
+  "id": 146282220,
+  "ref": "lbjyang/casmi26-chyibo-0496-fork",
+  "title": "casmi26 chyibo 0496 fork",
+  "current_version_number": 2,
+  "last_run_time": "2026-11-18 05:21:52.729000",
+  "total_votes": 0,
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "heliosli/casmi26-rr-v3",
+    "heliosli/casmi26-frigid-e1",
+    "heliosli/casmi26-joint-ranker",
+    "heliosli/casmi26-m5-v2d",
+    "heliosli/casmi26-pxv2-deploy",
+    "heliosli/casmi26-rt-np",
+    "sanpier/catalogue-experiment-saner"
+  ],
+  "kernel_data_sources": [],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4",
+  "status": "downloaded",
+  "source_sha256": "c68e7d2c2656787256caa263af0bd3c3b270af348b8b27fe60ab7276afa68020",
+  "source_bytes": 771162,
+  "source_path": "reports/public_repro_20261121/sources/lbjyang__casmi26-chyibo-0496-fork/source.ipynb",
+  "execution_performed": false
+}

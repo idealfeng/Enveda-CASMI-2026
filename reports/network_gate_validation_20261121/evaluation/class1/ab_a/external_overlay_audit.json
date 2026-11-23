@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "branch": "independent_gate_class1",
+  "recipe_sha256": "5fc1c8cb1e27bd9e555090fcf437d0c9bfe02a0f8371811da286d2f3a4d4efd1",
+  "mode": "hidden_full",
+  "checks": {
+    "base_audit_passed": true,
+    "control_bound": true,
+    "final_bound": true,
+    "source_function_pin": true,
+    "exact_ids_schema": true,
+    "official_identities_valid": true,
+    "library_file_pins": true,
+    "runtime_checks": true,
+    "actual_external_matching": true,
+    "both_sources_observed": true,
+    "query_hash": true,
+    "unique_observed_queries": true,
+    "actual_matches_consumed": true,
+    "actual_hit_counts": true,
+    "actual_promotion_counts": true,
+    "original_input_bound": true
+  },
+  "csv_sha256": "48259305aa95fdb342f4367e9a1dfd80ef77e76fa89739c4b0359c4ec68c2d71",
+  "control_sha256": "1f03c51c11c3ea311f7077fcf0233fd6add734ac710033fc644400e471438d63",
+  "runtime_report_sha256": "3596ebfcb310be0be16401f42b1a085034394ef4c6f7927d24282489ea6f403e",
+  "reference_counts": {
+    "A": 200724,
+    "B": 124160
+  },
+  "hits": 0,
+  "changed_top1": 0,
+  "invalid_proposals_preserved": 0,
+  "visible_models_executed": null
+}

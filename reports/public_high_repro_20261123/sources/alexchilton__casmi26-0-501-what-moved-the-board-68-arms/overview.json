@@ -1,0 +1,105 @@
+[
+  {
+    "index": 0,
+    "text": "# CASMI26 0.501 | What Moved the Board: 68 Arms\n\nThis notebook runs the pipeline that scores **0.501** on the public board, with its code cells unchanged: the newer version of goodpjw2008's [enveda-casmi-stack-aprior-uniq-lb-0-498](https://www.kaggle.com/code/goodpjw2008/enveda-casmi-stack-aprior-uniq-lb-0-498).\nThat is omerfarukmerey's [casmi26-0-500-aprior-stack-fr-after-p5-tail](https://www.kaggle.com/code/omerfarukmerey/casmi26-0-500-aprior-stack-fr-after-p5-tail) (goodpjw2008's 0.498 stack with the FR 3-25 cell moved after the P5 tail) plus goodpjw2008's E180X rule: a candidate that is an enveda-180 train structure and not a natural product goes to the end of every list.\nThe 0.498 stack is taeyangg4's [casmi26-lb-0-495-network-fr-p5-tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail) (0.495) plus checks in the external-library overlay, APRIOR (an adduct-pattern prior on ranks 2-25) and UNIQ (one structure per test molecule).\nThe code is theirs; we ran it on our account, where it scored **0.501** (submission 58744488), the same number the author reports (58713970).\nOur previous version carried one change of ours, `_AP_KEEP1 = False` (0.499 on the 0.",
+    "hits": [
+      "# CASMI26 0.501 | What Moved the Board: 68 Arms",
+      "This notebook runs the pipeline that scores **0.501** on the public board, with its code cells unchanged: the newer version of goodpjw2008's [enveda-casmi-stack-aprior-uniq-lb-0-498](https://www.kaggle.com/code/goodpjw2008/enveda-casmi-stack-aprior-uniq-lb-0-498).",
+      "The code is theirs; we ran it on our account, where it scored **0.501** (submission 58744488), the same number the author reports (58713970).",
+      "Our previous version carried one change of ours, `_AP_KEEP1 = False` (0.499 on the 0.498 code, 58688693). This version does not: that change on the 0.501 code is a separate submission, not scored yet."
+    ]
+  },
+  {
+    "index": 1,
+    "text": "## Where we are\n\n- **Board (2026-11-23 04:00 UTC):** 0.501 (submission 58744488, goodpjw2008's E180X version run unchanged). We have not re-read the rank since 2026-11-15; then the silver line was 0.488, the gold line 0.503 (rank 20) and the leader 0.549.\n- **What was learned:** of 68 one-knob arms on a fixed base, 4 gained more than +0.002 and the largest gain was +0.006. 39 fell, and the largest loss was -0.047 (a neural weight pushed too far).\n  Our board best moved mostly by running other authors' new public notebooks, not by tuning a known one.\n- **The last arms** sat on the 0.498 base: `_AP_KEEP1` False gained +0.001 (0.499), `_AP_LAM` 1.0 lost -0.002 (0.496). The six before them, on the 0.495 base, did not beat it. All are in the table at the end, with the ideas we tested offline and dropped.\n- **What can still be achieved:** the gold line (0.503 on 2026-11-15) is 0.002 above us, less than one molecule moving from rank 2 to rank 1.\n- **The private board** uses other spectra; a tuned knob that won +0.002 here can lose it there. Our final picks will favour the arms that moved most, not the ones that tied.\n",
+    "hits": [
+      "- **Board (2026-11-23 04:00 UTC):** 0.501 (submission 58744488, goodpjw2008's E180X version run unchanged). We have not re-read the rank since 2026-11-15; then the silver line was 0.488, the gold line 0.503 (rank 20) and the leader 0.549.",
+      "- **What can still be achieved:** the gold line (0.503 on 2026-11-15) is 0.002 above us, less than one molecule moving from rank 2 to rank 1."
+    ]
+  },
+  {
+    "index": 3,
+    "text": "",
+    "hits": [
+      "# Enveda CASMI | Stack + E180X + APRIOR + UNIQ | LB 0.501",
+      "**Public LB 0.501** (MRR@25), submission 58713970 of 2026-11-22, made from a private copy with exactly these pipeline cells;",
+      "The notebook this one builds on is omerfarukmerey's [CASMI26 0.500 | APRIOR Stack + FR after P5 Tail](https://www.kaggle.com/code/omerfarukmerey/casmi26-0-500-aprior-stack-fr-after-p5-tail)",
+      "(**0.500**), which is version 3 of this notebook (0.498) with one cell moved. Honest size: +0.001 over 0.500 on a",
+      "| **order, not ours** | **FR after P5** (omerfarukmerey, cell marked *Arsokan fp5*): taeyangg4's FR 3-25 re-ranker runs after the P5 tail, so it also orders the candidates P5 inserts; with a session guard at 8.2 h. Taken verbatim from the 0.500 notebook: every code cell below except *Ours: E180X* is byte for byte that notebook's |"
+    ]
+  },
+  {
+    "index": 4,
+    "text": "",
+    "hits": [
+      "| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-difference edge weights, two propagation steps, and the step-4 leader kept at rank 1. **This notebook** | **0.495** |",
+      "| [taeyangg4/casmi26-fr3to25-clean](https://www.kaggle.com/datasets/taeyangg4/casmi26-fr3to25-clean) | FRNet fragment re-ranker weights, trained with our own training script (included) on the competition train set. Negatives also come from public structure databases. `model.py` and `fragfeat.py` are agentili's public FR code, unchanged; its weights"
+    ]
+  },
+  {
+    "index": 7,
+    "text": "",
+    "hits": [
+      "same dataset, Dmitrii Gluzdov's v4g reproduction assets (Figure 1). Most of the top of the Code tab is one pipeline",
+      "copying. The gold line was rank 18 at 0.477, and first place was 0.513. No member of the top"
+    ]
+  },
+  {
+    "index": 29,
+    "text": "",
+    "hits": [
+      "  [LB [0.468] balanced acquisition evidence](https://www.kaggle.com/code/kozykappa/lb-0-468-balanced-acquisition-evidence) first, for the reproducible V2 consensus pipeline, the",
+      "| [dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets) | Dmitrii Gluzdov (a collection of other authors' public files, each folder with its own notices) | models, candidate sets and engine code of the pipeline | CC BY-NC-SA 4.0; each folder keeps its s"
+    ]
+  },
+  {
+    "index": 40,
+    "text": "",
+    "hits": [
+      "| 58528646 | none: taeyangg4's notebook run verbatim | 0.495 |",
+      "| 58529158 | + UNIQ 1.0 (library rule only) | 0.495 |",
+      "| 58588574 | + UNIQ 1.1 (FPNet fallback for duplicate leaders without references, margin 0.10) | 0.495 |",
+      "| 58588597 | + UNIQ 1.1 (margin 0.0: every duplicate group decided) | 0.495 |",
+      "| 58615999 | + UNIQ 1.1 (0.10) + overlay checks | 0.495 |",
+      "| 58638441 | + UNIQ 1.1 (0.0) + overlay checks | 0.495 |",
+      "| 58641177 | the same with the external-library rank-1 overlay switched OFF | 0.488 |",
+      "| 58655983 | + UNIQ 1.1 (0.0) + overlay checks + APRIOR, ranks 2-25 | 0.498 |",
+      "| 58656134 | the same + APRIOR-G: the prior may change rank 1 | 0.459 |",
+      "| 58673064 | 58655983 rerun from the public notebook (its version 3) | 0.498 |",
+      "| 58693974 | 58655983 + E180X (version 4 of this notebook, not submitted from it) | 0.499 |",
+      "| (theirs) | omerfarukmerey: version 3 + FR after P5 | 0.500 |",
+      "| **58713970** | **version 3 + FR after P5 + E180X (this notebook)** | **0.501** |",
+      "tail and measured 0.496 on the 0.495 base and 0.500 on version 3 of this notebook. We take the moved cell verbatim."
+    ]
+  },
+  {
+    "index": 41,
+    "text": "",
+    "hits": [
+      "| 0.500 APEX external-library overlay cell | ozertuu, with heliosli's direct-hit rank-1 rule and Takumu Hata's external library (CC0) | external-library rank-1 promotion (we added the marked checks) | as on their pages |",
+      "| [CASMI26 0.500 \\| APRIOR Stack + FR after P5 Tail](https://www.kaggle.com/code/omerfarukmerey/casmi26-0-500-aprior-stack-fr-after-p5-tail) | omerfarukmerey | the FR-after-P5 order (cell *Arsokan fp5*, verbatim) | Apache 2.0 (Kaggle default) |",
+      "| [casmi26-attributed-v4g-reproduction-assets](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets) | Dmitrii Gluzdov (collection of other authors' files) | pipeline models, candidate pool (also E180X's COCONUT keys), `casmi` package of Ahmed Berat \u00d6zer | CC BY-NC-SA 4.0; each folder keeps its source licence |"
+    ]
+  },
+  {
+    "index": 42,
+    "text": "",
+    "hits": [
+      "185 scored submissions of 189 rows, best public score 0.501, 2026-09-15 to 2026-11-23.",
+      "| 39 | 2026-11-06 | 58062843 | 0.481 | +0.001 | copy: popwenman Gold Apex V22 (V8 = MASS) |",
+      "| 40 | 2026-11-08 | 58141942 | 0.484 | +0.003 | ours: ozertuu notebook with extlib overlay TAU 0.85 -> 0.80 |",
+      "| 41 | 2026-11-10 | 58185447 | 0.487 | +0.003 | copy: guhongbin v589-alex0484-extlib |",
+      "| 42 | 2026-11-13 | 58314720 | 0.488 | +0.001 | copy: analyticaobscura casmi-2026 (adds N-1c network rerank) |",
+      "| 43 | 2026-11-15 | 58380172 | 0.492 | +0.004 | copy: rogersjohnson casmi26-l4-lam035 (N-1c LAM 0.25 -> 0.35) |",
+      "| 44 | 2026-11-18 | 58517542 | 0.495 | +0.003 | copy: taeyangg4 casmi26-lb-0-495-network-fr-p5-tail (guhongbin v589 + GNPS extlib rebuild + FR 3-25 + P5 tail + N-1c D-L1) |",
+      "| 45 | 2026-11-21 | 58677356 | 0.498 | +0.003 | copy: goodpjw2008 enveda-casmi-stack-aprior-uniq-lb-0-498 (taeyangg4 0.495 + overlay checks + APRIOR + UNIQ) |",
+      "| 46 | 2026-11-21 | 58688693 | 0.499 | +0.001 | ours: `_AP_KEEP1` True -> False on the 0.498 copy (APRIOR may change rank 1) |",
+      "| 47 | 2026-11-22 | 58744488 | 0.501 | +0.002 | copy: goodpjw2008 stack-aprior-uniq, E180X version (omerfarukmerey FR after P5 + E180X) |",
+      "Base: ref 58677356, score 0.498.",
+      "| 58688693 | 2026-11-21 | APRIOR `_AP_KEEP1` (prior may change rank 1) | True -> False | 0.499 | +0.001 |",
+      "| 58700901 | 2026-11-22 | APRIOR `_AP_LAM` (weight of the adduct-pattern log-likelihood) | 0.5 -> 1.0 | 0.496 | -0.002 |",
+      "Base: ref 58517542, score 0.495.",
+      "| 58540277 | 2026-11-19 | network `_NNET_LOCK1` (D may change rank 1) | True -> False | 0.491 | -0.004 |"
+    ]
+  }
+]

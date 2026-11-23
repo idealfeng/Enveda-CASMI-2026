@@ -1,0 +1,17 @@
+{
+  "status": "finished",
+  "started_at_utc": "2026-11-17T17:07:11.479761+00:00",
+  "command": [
+    "D:\\Paper\\casmi\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "import sys; print('STDOUT_PROBE'); print('STDERR_PROBE',file=sys.stderr)"
+  ],
+  "cwd": "D:\\Paper\\casmi",
+  "identity": {
+    "pid": 15628,
+    "proc_disappeared": true
+  },
+  "returncode": 0,
+  "finished_at_utc": "2026-11-17T17:07:11.524970+00:00"
+}

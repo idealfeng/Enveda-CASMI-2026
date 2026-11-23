@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-taey0495-p5-site-1122",
+  "version": 1,
+  "actual_target": "stormseye/casmi26-taey0495-p5-site-1122",
+  "branch_sha256": "2954a21710ddd2d5e90ddb56707fef10da1b7d0aa33755fe4c1607143ecc3181",
+  "notebook_sha256": "6e735bff83e512d9d6dd637e53f92b97c94f0ece4f87783608971e75a1e8b055",
+  "checked_at_utc": "2026-11-22T10:01:08.573046+00:00",
+  "checks": {
+    "csv_schema_and_official_identities": true,
+    "version_source_private_offline": true,
+    "observer:p5_site_audit.json": true
+  },
+  "files": [
+    {
+      "name": "submission.csv",
+      "bytes": 153619,
+      "sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0"
+    },
+    {
+      "name": "p5_site_audit.json",
+      "bytes": 1572,
+      "sha256": "62b39788b9c6b5a620620777f60b431ab2e58731eb7f0e744a4745d32d4200eb"
+    }
+  ],
+  "csv": {
+    "rows": 400,
+    "rdkit": "2026.03.3",
+    "duplicate_identity_rows": []
+  },
+  "submission_sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0",
+  "total_bytes": 155191,
+  "validation_mode": "smoke",
+  "scope": "visible_smoke_only_not_hidden_score",
+  "signed_urls_persisted": false,
+  "read_only": true,
+  "competition_submission_performed": false
+}

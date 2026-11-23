@@ -1,0 +1,18 @@
+{
+  "id": 760397,
+  "read_only": true,
+  "checked_at_utc": "2026-11-21T05:51:00.369609+00:00",
+  "topic": {
+    "id": 760397,
+    "title": "Retrained FPNet weights and the DreaMS base checkpoint: OK to use?",
+    "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760397",
+    "postDate": "2026-11-19T14:24:36.210Z",
+    "authorName": "OncuKayalar",
+    "authorUrl": "https://www.kaggle.com/terranx",
+    "forumName": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+    "forumId": 11293906,
+    "content": "<p>Hi David, Marie,</p>\n<p>Two quick questions on reproducibility, both about weights that many public notebooks mount.</p>\n<p>1) The dataset ahmedberatozer/casmi26-training-code has the training scripts for the shared FPNet checkpoints. The author is upfront in the README that it's not a bit-exact recipe: two seeds weren't recorded, a few launch commands were rebuilt from saved arguments, and some scripts were edited after the runs. If I retrain with those scripts on train.parquet plus COCONUT and submit my own weights, is that fine under the reproducibility rule? And is using the released weights directly, with that dataset cited as the training code, also fine, or not?</p>\n<p>2) One of those checkpoints is fine-tuned (on train.parquet only) from the official DreaMS self-supervised checkpoint, ssl_model.ckpt. You said on 10-13 that DreaMS is OK as long as the weights aren't derived from NIST. I've seen it mentioned that the checkpoint's config lists a NIST20 set among its probing datasets. I haven't been able to confirm that myself. Do you consider that base checkpoint NIST-derived? Is a model fine-tuned from it acceptable?</p>\n<p>A yes/no on each would be plenty. Thanks!</p>"
+  },
+  "comments": [],
+  "comments_truncated": false
+}

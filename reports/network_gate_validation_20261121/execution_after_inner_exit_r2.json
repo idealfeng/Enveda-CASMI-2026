@@ -1,0 +1,11 @@
+{
+  "status": "shared_head_complete",
+  "stage": "ready_for_tail",
+  "started_at_utc": "2026-11-21T13:54:50.993351+00:00",
+  "code_sha256": "efb25e1295a5de70cf227da80697fa0ab4495aee9d9223c624b0cb40b04f05c9",
+  "source_run": "runs/network_followup_20261117/gate_validation_c2_r1",
+  "current_run": "runs/network_followup_20261117/gate_validation_c2_outer_r2",
+  "updated_at_utc": "2026-11-21T13:59:22.074303+00:00",
+  "shared_head_verification_sha256": "4fbbeb680890eb6d4958cda4702390706df782146c7540def58bf17f4ccc15fa",
+  "seconds": 271.075060149
+}

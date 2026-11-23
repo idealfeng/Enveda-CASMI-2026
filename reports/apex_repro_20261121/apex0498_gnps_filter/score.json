@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-apex0498-gnps-filter-1121",
+  "version": 1,
+  "branch_sha256": "e75c7b435c82fcb17508644452283fdd3bee103cf4592ea27598a16257f1c8ac",
+  "submission_ref": 58676384,
+  "actual_target": "stormseye/casmi26-apex-sovereign-gnps-filter-1121",
+  "status": "COMPLETE",
+  "public_score": "0.495",
+  "public_score_available": true,
+  "error_description_present": false,
+  "checked_at_utc": "2026-11-22T07:57:08.812021+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

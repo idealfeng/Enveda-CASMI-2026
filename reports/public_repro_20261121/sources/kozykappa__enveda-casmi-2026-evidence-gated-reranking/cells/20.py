@@ -1,0 +1,1 @@
+snap('pre_network')   # v15: answer snapshot (refill pool for the finishing step, fallback for the safety net)

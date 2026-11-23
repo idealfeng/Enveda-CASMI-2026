@@ -1,0 +1,44 @@
+{
+  "id": 146299652,
+  "ref": "kingdamon/casmi26-wsp-cycle-8-dual-encoder-inference",
+  "title": "CASMI26 WSP Cycle 8 Dual-Encoder Inference",
+  "current_version_number": 1,
+  "last_run_time": "2026-11-18 05:32:14.558000",
+  "total_votes": 0,
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "prvsiyan/casmi26-ranker-features",
+    "prvsiyan/casmi26-fp-models-v2",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "megayak/casmi26-simulated-ranker-rows",
+    "ahmedberatozer/casmi26-fpnet-full1",
+    "ahmedberatozer/casmi26-glacier",
+    "ahmedberatozer/casmi26-iceberg",
+    "ahmedberatozer/casmi26-pubchem-tier",
+    "ahmedberatozer/casmi26-v2-pool",
+    "ahmedberatozer/casmi26-v3-models",
+    "ahmedberatozer/casmi26-v4b-models",
+    "prvsiyan/chebi-lipidmaps-casmi26",
+    "prvsiyan/coconut-casmi26-candidates",
+    "hengck23/hengck23-dreams-enveda-casmi26",
+    "metric/rdkit-2026-3-3-wheel",
+    "eveliaveldrine/rdkit-wheels"
+  ],
+  "kernel_data_sources": [
+    "",
+    ""
+  ],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4",
+  "status": "downloaded",
+  "source_sha256": "2578234f82ca41e43a8abeb7ca9bd9b2e1c6bc8657764445a770c6424173061a",
+  "source_bytes": 170436,
+  "source_path": "reports/public_repro_20261121/sources/kingdamon__casmi26-wsp-cycle-8-dual-encoder-inference/source.ipynb",
+  "execution_performed": false
+}

@@ -1,0 +1,55 @@
+{
+  "status": "pass",
+  "source_sha256": "bbc3c82b4bd846ed4686a2d51ab87275015d783e448e9db43487f76b39be51b3",
+  "fixture": "synthetic",
+  "matching_published_sort_randomized_cases": 500,
+  "seed": 0,
+  "summary": {
+    "queries": 3,
+    "changed_lists": 1,
+    "settings": {
+      "gamma": 1.5,
+      "lambda": 0.5,
+      "keep_rank_1": true
+    },
+    "baseline": {
+      "mrr_at_25": 0.4444444444444444,
+      "top1_accuracy": 0.3333333333333333,
+      "recall_at_25": 0.6666666666666666
+    },
+    "aprior_2to25": {
+      "mrr_at_25": 0.5,
+      "top1_accuracy": 0.3333333333333333,
+      "recall_at_25": 0.6666666666666666
+    },
+    "paired_difference": {
+      "mrr_at_25": 0.05555555555555558,
+      "top1_accuracy": 0.0,
+      "recall_at_25": 0.0
+    },
+    "sha256": {
+      "candidates": "b582ea398cbe09ceaaad11e44513cc6fde07712110ce9dcbc8cfb48cf5100e0f",
+      "log_likelihoods": "453fff6cb934157bc300e848abc0f82859a2a5890dc01bd05c09d361484833b5",
+      "truth": "00cb4219b50523bfc33c3e27d62885ecee4515a12a2ae4901552abb5e8c41274",
+      "prediction": "6509678f5d53b09232830b6961541a0165b4b727adb9df3168ec58a3f98c5d62",
+      "replay_source": "bbc3c82b4bd846ed4686a2d51ab87275015d783e448e9db43487f76b39be51b3"
+    }
+  },
+  "paired": [
+    {
+      "molecule_id": "x",
+      "baseline_rank": "3",
+      "aprior_rank": "2"
+    },
+    {
+      "molecule_id": "y",
+      "baseline_rank": "1",
+      "aprior_rank": "1"
+    },
+    {
+      "molecule_id": "z",
+      "baseline_rank": "0",
+      "aprior_rank": "0"
+    }
+  ]
+}

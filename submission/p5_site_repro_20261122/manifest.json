@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "p5_site_repro_20261122",
+  "state_root": "reports/p5_site_repro_20261122",
+  "max_submissions": 1,
+  "baseline_public_score": 0.495,
+  "branches": [
+    {
+      "name": "taey0495_p5_site",
+      "target": "stormseye/casmi26-taey0495-p5-site-1122",
+      "version": 1,
+      "description": "CASMI26 Taey0495 with deterministic P5 site evidence 1122",
+      "stage_dir": "submission/p5_site_repro_20261122/taey0495_p5_site",
+      "validation_mode": "smoke",
+      "notebook_sha256": "6e735bff83e512d9d6dd637e53f92b97c94f0ece4f87783608971e75a1e8b055",
+      "metadata_sha256": "133715d3881bee979ae4354cf07b95c17123b7e274ab46defffb8c5e3ed69293",
+      "static_review_path": "submission/p5_site_repro_20261122/taey0495_p5_site/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "p5_site_audit.json",
+          "expected_fields": {
+            "branch": "taey0495_p5_site",
+            "version": 1,
+            "mode": "visible_smoke",
+            "core_sha256": "64c9638b3f73723b84dfc078e44f978849d2f2927ba4f3e7eb07dc71d04cd899",
+            "runtime_sha256": "7404b2e202667c18af94f4c2cb9a41f570a8ec8f596d74756aac67de76f87479",
+            "runner_sha256": "070881a08922d16580ca20d3725ca46b8d71e0c4a3e3b0c8250d4782aaddbc11"
+          },
+          "required_true_checks": [
+            "native_parent_stage_passed",
+            "p5_tape_bound",
+            "native_sidecar_bound",
+            "positive_and_abstention_canary",
+            "all_original_candidates_and_top_two_kept",
+            "expected_scoring_scope",
+            "final_csv_bound"
+          ]
+        }
+      ]
+    }
+  ]
+}

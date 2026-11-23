@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "command": [
+    "runuser",
+    "-u",
+    "storm",
+    "--",
+    "bash",
+    "-lc",
+    "source /mnt/d/Paper/casmi/scripts/linux_env.sh && exec /mnt/d/Paper/casmi/.venv-linux/bin/python -u scripts/replay_network_tails_20261117.py --run-root /mnt/d/Paper/casmi/runs/network_followup_20261117/canary_class2_r4"
+  ],
+  "started_at_utc": "2026-11-17T18:14:04.169129+00:00",
+  "new_submission_performed": false,
+  "returncode": 0,
+  "finished_at_utc": "2026-11-17T18:18:59.533058+00:00"
+}

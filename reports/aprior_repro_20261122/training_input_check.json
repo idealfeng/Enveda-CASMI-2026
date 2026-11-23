@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "scope": "input_sample_only_no_model_fit",
+  "train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "eligible_unique_identities": 179693,
+  "seed": 0,
+  "sample_smiles_parsed": 60000,
+  "sampled_molecules": 60000,
+  "positive_per_classifier": {
+    "[M+H]+": 55890,
+    "[M-H]-": 22011,
+    "[M+CH2O2-H]-": 3423,
+    "[M+Na]+": 2941
+  },
+  "rdkit_version": "2025.09.3",
+  "elapsed_seconds": 9.769
+}

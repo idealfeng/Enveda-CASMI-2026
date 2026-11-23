@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-taey0495-aprior-1122",
+  "version": 1,
+  "actual_target": "stormseye/casmi26-taey-0495-aprior-only-1122",
+  "branch_sha256": "1482eafac4a21374be3128a2289592c2cffb2e79c3aa5aa19dba9235f625a9e0",
+  "notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "checked_at_utc": "2026-11-22T09:53:12.883422+00:00",
+  "checks": {
+    "csv_schema_and_official_identities": true,
+    "version_source_private_offline": true,
+    "observer:taey_repro_audit.json": true,
+    "observer:aprior_repro_audit.json": true
+  },
+  "files": [
+    {
+      "name": "submission.csv",
+      "bytes": 153619,
+      "sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0"
+    },
+    {
+      "name": "taey_repro_audit.json",
+      "bytes": 1663,
+      "sha256": "31bc99fa192b84621b793b435d9c4b5d9bf233742e0af76c296f94e10d7c27b8"
+    },
+    {
+      "name": "aprior_repro_audit.json",
+      "bytes": 1841,
+      "sha256": "1cbec20ef3f00220900c38ecffc8907a587eab8a7a7a4527f6fb21945b3e7d44"
+    }
+  ],
+  "csv": {
+    "rows": 400,
+    "rdkit": "2026.03.3",
+    "duplicate_identity_rows": []
+  },
+  "submission_sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0",
+  "total_bytes": 157123,
+  "validation_mode": "smoke",
+  "scope": "visible_smoke_only_not_hidden_score",
+  "signed_urls_persisted": false,
+  "read_only": true,
+  "competition_submission_performed": false
+}

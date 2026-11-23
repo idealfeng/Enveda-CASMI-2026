@@ -1,0 +1,25 @@
+[
+  {
+    "index": 1,
+    "text": "# \ud83c\udfc6 CASMI 2026: 0.501 - 0.502 SOTA Pipeline \u2014 Dual-Neural, Post-P5 Fragment Re-Ranking, APRIOR, UNIQ 1.1, NPX & E180X\n\n**Target Public LB 0.501 - 0.502 (MRR@25)** \u2014 State-of-the-Art Dual-Neural & Learned Natural-Product Structural Priors.\n\n---\n\n### Executive Architecture & Pipeline Execution Chain\n\nThis notebook upgrades our verified public 0.498 / 0.500 Sovereign pipeline with the complete 0.501 / 0.502 dual natural-product prior stack:\n\n$$\\text{Consensus Base} \\longrightarrow \\text{P5 Tail} \\longrightarrow \\text{FR 3-25} \\longrightarrow \\text{APRIOR} \\longrightarrow \\text{UNIQ 1.1} \\longrightarrow \\mathbf{NPX} \\longrightarrow \\mathbf{E180X}$$\n\n1. **P5 Tail Candidate Generation (Ranks 3\u201325):** Injects transformable-first structural analogs into candidate pools where consensus coverage is sparse.\n2. **Post-P5 Learned Fragment Re-Ranker (`FR 3-25`, $W=3.0$):** Neural fragment match scoring operates *after* P5 Tail, re-scoring newly injected analogs while locking ranks 1\u20132 byte-identical.\n3. **APRIOR Empirical Adduct Pattern Prior (Ranks 2\u201325, $\\lambda=0.5, \\gamma=1.5$):** Gradient-boosted log-likelihood of ionization pattern matching across 60,000 enveda-180 molecules, preserving ra",
+    "hits": [
+      "# \ud83c\udfc6 CASMI 2026: 0.501 - 0.502 SOTA Pipeline \u2014 Dual-Neural, Post-P5 Fragment Re-Ranking, APRIOR, UNIQ 1.1, NPX & E180X",
+      "**Target Public LB 0.501 - 0.502 (MRR@25)** \u2014 State-of-the-Art Dual-Neural & Learned Natural-Product Structural Priors.",
+      "This notebook upgrades our verified public 0.498 / 0.500 Sovereign pipeline with the complete 0.501 / 0.502 dual natural-product prior stack:"
+    ]
+  },
+  {
+    "index": 2,
+    "text": "## Section 1: Configuration, Session & Hardware Environment\nConfigures consensus blending weights, fast-commit dry-run behavior, workspace paths, and Kaggle T4 GPU session time guards.",
+    "hits": []
+  },
+  {
+    "index": 40,
+    "text": "",
+    "hits": [
+      "This 0.501 - 0.502 pipeline integrates validated open research from across the CASMI 2026 community:",
+      "- **omerfarukmerey (Arsokan `fp5`):** Discovery and validation that running `FR 3-25` after `P5 Tail` (`P5 Tail -> FR 3-25 -> APRIOR -> UNIQ 1.1`) lifts the public leaderboard to **0.500**.",
+      "- **kozykappa:** Discovery and implementation of NPX learned natural-product likeness model and dual NPX+E180X structural prior targeting **0.501 - 0.502**."
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "ref": "ozertuu/0-498-casmi26-dual-neural-physical-isomer",
+  "status": "source_saved",
+  "version": 58,
+  "source_sha256": "0d4e5962a7569fd8c5f6d014dc914e0644d40a47f643e0517a80093bbeef7c15",
+  "bytes": 1005169,
+  "cells": 41,
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "model_sources": null,
+  "evidence": [
+    {
+      "index": 1,
+      "hits": [
+        "# \ud83c\udfc6 CASMI 2026: 0.501 - 0.502 SOTA Pipeline \u2014 Dual-Neural, Post-P5 Fragment Re-Ranking, APRIOR, UNIQ 1.1, NPX & E180X",
+        "**Target Public LB 0.501 - 0.502 (MRR@25)** \u2014 State-of-the-Art Dual-Neural & Learned Natural-Product Structural Priors.",
+        "This notebook upgrades our verified public 0.498 / 0.500 Sovereign pipeline with the complete 0.501 / 0.502 dual natural-product prior stack:"
+      ]
+    },
+    {
+      "index": 40,
+      "hits": [
+        "This 0.501 - 0.502 pipeline integrates validated open research from across the CASMI 2026 community:",
+        "- **omerfarukmerey (Arsokan `fp5`):** Discovery and validation that running `FR 3-25` after `P5 Tail` (`P5 Tail -> FR 3-25 -> APRIOR -> UNIQ 1.1`) lifts the public leaderboard to **0.500**.",
+        "- **kozykappa:** Discovery and implementation of NPX learned natural-product likeness model and dual NPX+E180X structural prior targeting **0.501 - 0.502**."
+      ]
+    }
+  ],
+  "read_only": true,
+  "observed_at_utc": "2026-11-23T09:22:52.364746+00:00"
+}

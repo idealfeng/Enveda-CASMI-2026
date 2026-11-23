@@ -1,0 +1,61 @@
+{
+  "observed_at_utc": "2026-11-21T15:42:29.787109+00:00",
+  "read_only": true,
+  "datasets": {
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized": {
+      "id": 12067949,
+      "currentVersionNumber": 1,
+      "licenseName": "CC BY-NC-SA 4.0"
+    },
+    "sanpier/casmi-spectrum-model-v1": {
+      "id": 12807110,
+      "currentVersionNumber": 1,
+      "licenseName": "Apache 2.0"
+    },
+    "taeyangg4/casmi26-extlib-gnps-full": {
+      "id": 13212649,
+      "currentVersionNumber": 1,
+      "licenseName": "CC BY-NC-SA 4.0"
+    },
+    "dmitriigluzdov/casmi26-fold-safe-fpnet": {
+      "id": 12294307,
+      "currentVersionNumber": 5,
+      "licenseName": "Other (specified in description)"
+    },
+    "taeyangg4/casmi26-fr3to25-clean": {
+      "id": 13341221,
+      "currentVersionNumber": 1,
+      "licenseName": "CC BY-NC-SA 4.0"
+    },
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table": {
+      "id": 12286675,
+      "currentVersionNumber": 10,
+      "licenseName": "Other (specified in description)"
+    },
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark": {
+      "id": 12288074,
+      "currentVersionNumber": 10,
+      "licenseName": "Other (specified in description)"
+    },
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior": {
+      "id": 12284543,
+      "currentVersionNumber": 13,
+      "licenseName": "Other (specified in description)"
+    },
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets": {
+      "id": 12249083,
+      "currentVersionNumber": 9,
+      "licenseName": "CC BY-NC-SA 4.0"
+    },
+    "sanpier/catalogue-experiment-saner": {
+      "id": 12823240,
+      "currentVersionNumber": 1,
+      "licenseName": "Unknown"
+    },
+    "metric/rdkit-2026-3-3-wheel": {
+      "id": 11951175,
+      "currentVersionNumber": 1,
+      "licenseName": "Unknown"
+    }
+  }
+}

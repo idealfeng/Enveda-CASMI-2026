@@ -1,0 +1,28 @@
+Can we use open source LLMs as part of the pipeline?
+
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760387
+
+Author: istinetz
+
+Posted: 2026-11-19T13:21:36.960Z
+
+I'm considering finetuning a tiny open weights LLM, such as qwen 0.8b. 
+
+Would this be considered a legal submission, given that I cannot verify the exact training data?
+
+
+Comment: You WeiLin
+
+Wow — what a pleasant surprise to find someone thinking along the same lines!
+
+On your question, the host David Healey said (30 Oct): "pre-built datasets are fine to use as long as they are free and openly accessible and they were not trained on or built from proprietary data", and later added on 4 Nov in the same post: "Intermediates also need to be reproducible. All solutions need to be fully provenanced to their data." He also stated on 11 Nov that "Intermediate data and models need to be reproducible." The winner license is Open Source - MIT, so the solution must be open-source and reproducible. (For reference, NIST is explicitly disallowed.)
+
+link：
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/753662
+
+That said, I have to be honest — my own attempt didn't go well. I tried fine-tuning Qwen 4B and the result wasn't anything to write home about.
+
+
+  Comment: istinetz
+
+Yes, this is exactly why I'm asking. I cannot fully provenance qwen to the data, but it's not a dataset like NIST, it's an LLM

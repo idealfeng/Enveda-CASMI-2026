@@ -1,0 +1,32 @@
+{
+  "status": "finished",
+  "started_at_utc": "2026-11-17T17:09:07.309165+00:00",
+  "command": [
+    "/mnt/d/Paper/casmi/.venv-linux/bin/python",
+    "-B",
+    "-c",
+    "import time; print('PARTIAL_BEFORE_TIMEOUT',flush=True); time.sleep(20)"
+  ],
+  "cwd": "/mnt/d/Paper/casmi",
+  "identity": {
+    "pid": 453,
+    "stat": "453 (python) R 358 335 335 34816 335 4194304 25 0 0 0 0 0 0 0 20 0 1 0 6846 9428992 119 18446744073709551615 4325376 7352253 140731881657024 0 0 0 0 0 0 0 0 0 17 19 0 0 0 0 0 10653128 12216448 834707456 140731881660710 140731881660830 140731881660830 140731881664462 0\n",
+    "cmdline": [
+      "/mnt/d/Paper/casmi/.venv-linux/bin/python",
+      "-B",
+      "-c",
+      "import time; print('PARTIAL_BEFORE_TIMEOUT',flush=True); time.sleep(20)"
+    ],
+    "status": {
+      "Name": "python",
+      "Pid": "453",
+      "PPid": "358",
+      "NSpid": "453",
+      "VmHWM": "600 kB",
+      "VmRSS": "600 kB",
+      "VmSwap": "0 kB"
+    }
+  },
+  "returncode": -9,
+  "finished_at_utc": "2026-11-17T17:09:08.342089+00:00"
+}

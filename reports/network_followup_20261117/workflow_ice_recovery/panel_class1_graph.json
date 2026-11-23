@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "command": [
+    "runuser",
+    "-u",
+    "storm",
+    "--",
+    "bash",
+    "-lc",
+    "source /mnt/d/Paper/casmi/scripts/linux_env.sh && exec /mnt/d/Paper/casmi/.venv-linux/bin/python -u scripts/network_followup_audit_20261117.py --test /mnt/d/Paper/casmi/runs/network_followup_20261117/panel_class1_r3/kaggle/input/enveda-CASMI26-molecule-id-mass-spectra/test.parquet --out /mnt/d/Paper/casmi/runs/network_followup_20261117/panel_class1_r3/graph"
+  ],
+  "started_at_utc": "2026-11-18T10:51:26.516302+00:00",
+  "new_submission_performed": false,
+  "returncode": 0,
+  "finished_at_utc": "2026-11-18T10:51:40.766902+00:00"
+}

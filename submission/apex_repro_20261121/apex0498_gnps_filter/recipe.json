@@ -1,0 +1,69 @@
+{
+  "branch": "apex0498_gnps_filter",
+  "upstream": "jtheyogi/enveda-casmi26-apex-0498-sovereign",
+  "upstream_version": 1,
+  "upstream_source_sha256": "01760bd86908fa5a6f0a784405a4b6bff7a0b8f41b7199c36fd828fca234b738",
+  "same_source": {
+    "ref": "k3rn3l/casmi26-v606-apex498",
+    "version": 2,
+    "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf"
+  },
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+  "official_title_claim": 0.498,
+  "verified_apex_public_score": null,
+  "comparison_ref": 58652294,
+  "comparison_public": 0.495,
+  "comparison_recipe_sha256": "1467c639683d3d3972724d1b1f3a472246de12bbe3e92db32d1ea62cecfd2f9e",
+  "original_code_cells": 19,
+  "notebook_adaptation": "117 GNPS NIST-annotated entries excluded using the identical Taey hook. Runtime observations and credits added. Original ranker code unchanged.",
+  "lotus": {
+    "ref": "qwertykeypadapple/casmi26-lotus-candidates",
+    "version": 2,
+    "sha256": "7684b51f72a2d4c073a8d2435fff14cce0a0e7364ac7904101b8f93990f0ac2f",
+    "rows": 149983,
+    "bytes": 6992756,
+    "columns": [
+      "smiles",
+      "inchikey14",
+      "formula",
+      "monoisotopic_mass",
+      "source"
+    ],
+    "filename": "candidates_lotus.parquet",
+    "local_path": "assets/kaggle/qwertykeypadapple/casmi26-lotus-candidates/v2/candidates_lotus.parquet",
+    "receipt_sha256": "079f88f549fc753f81c8c8920172305f346b7f70f6d2896eb6c3a443bf296868"
+  },
+  "pubchem_prior_sha256": "33955e2fb32d3e8b6d030f5585f7823097194829f434df90f8214be44b7ba764",
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+    "sanpier/casmi-spectrum-model-v1/1",
+    "taeyangg4/casmi26-extlib-gnps-full/1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+    "taeyangg4/casmi26-fr3to25-clean/1",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+    "sanpier/catalogue-experiment-saner/1",
+    "qwertykeypadapple/casmi26-lotus-candidates/2",
+    "metric/rdkit-2026-3-3-wheel/1"
+  ],
+  "original_gnps_provenance_policy_changed": true,
+  "local_metric": "2026.03.3",
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80/1"
+  ],
+  "fr_sha256": {
+    "model.py": "b6276a285903181455df40bfe1215788f31f3ed6466066152efa68d2f21f596d",
+    "fragfeat.py": "7b54023d89617fafebbd052e500dba30a7825d8e6893e8bf6567fe11ab7f8ecf",
+    "fr_model.pt": "4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df"
+  },
+  "gnps_sha256": {
+    "ext_meta.parquet": "617e14729dfb7eeca9ea4c4f27d4d7616b280d218ea281ba139ec09bbeb04de6",
+    "ext_mz.npy": "ff0e5fd070320793721b3c2457e9f4e76ad42115f5d53730195021671b7be481",
+    "ext_in.npy": "a47fe1d8f270d73eae9ca2d3e59eb618d55a8c1a3801ea1b7abd797c2caa61eb"
+  },
+  "massbank_sha256": "6ebb46b32ddd344d988c3bdb90e7160d4ce46e6d0b900a1217607aa2234c9477",
+  "public_model_sha256": "44436b2daec64373e66f9120dd2389c24fc83dd9430ebeeac18e3cb49dcb9642",
+  "v80_model_sha256": "c08d2101154d057890de088be63834eb622468892a3b842512fdc5a65e02ff46"
+}

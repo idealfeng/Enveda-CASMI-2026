@@ -1,0 +1,35 @@
+{
+  "id": 760387,
+  "read_only": true,
+  "checked_at_utc": "2026-11-21T05:51:01.916418+00:00",
+  "topic": {
+    "id": 760387,
+    "title": "Can we use open source LLMs as part of the pipeline?",
+    "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760387",
+    "postDate": "2026-11-19T13:21:36.960Z",
+    "authorName": "istinetz",
+    "authorUrl": "https://www.kaggle.com/istinetz",
+    "votes": 3,
+    "commentCount": 2,
+    "forumName": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+    "forumId": 11293906,
+    "content": "<p>I'm considering finetuning a tiny open weights LLM, such as qwen 0.8b. </p>\n<p>Would this be considered a legal submission, given that I cannot verify the exact training data? </p>"
+  },
+  "comments": [
+    {
+      "id": 3556985,
+      "authorName": "You WeiLin",
+      "postDate": "2026-11-19T15:18:24.813Z",
+      "content": "<p>Wow — what a pleasant surprise to find someone thinking along the same lines!</p>\n<p>On your question, the host David Healey said (30 Oct): \"pre-built datasets are fine to use as long as they are free and openly accessible and they were not trained on or built from proprietary data\", and later added on 4 Nov in the same post: \"Intermediates also need to be reproducible. All solutions need to be fully provenanced to their data.\" He also stated on 11 Nov that \"Intermediate data and models need to be reproducible.\" The winner license is Open Source - MIT, so the solution must be open-source and reproducible. (For reference, NIST is explicitly disallowed.)</p>\n<p>link：\n<a href=\"https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/753662\" target=\"_blank\">https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/753662</a></p>\n<p>That said, I have to be honest — my own attempt didn't go well. I tried fine-tuning Qwen 4B and the result wasn't anything to write home about.</p>",
+      "replies": [
+        {
+          "id": 3557386,
+          "authorName": "istinetz",
+          "postDate": "2026-11-20T11:53:36.770Z",
+          "content": "<p>Yes, this is exactly why I'm asking. I cannot fully provenance qwen to the data, but it's not a dataset like NIST, it's an LLM</p>"
+        }
+      ]
+    }
+  ],
+  "comments_truncated": false
+}

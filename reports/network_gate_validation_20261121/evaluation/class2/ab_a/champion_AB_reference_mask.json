@@ -1,0 +1,13 @@
+{
+  "status": "runtime_reference_filter_observed",
+  "reference_mode": "class2",
+  "counters": {
+    "A_considered": 200724,
+    "A_kept": 200724,
+    "B_considered": 124160,
+    "B_kept": 124160
+  },
+  "query_signature_count": 686,
+  "no_reference_spectrum_ID_claim": true,
+  "content_signature_limitation": "Equality at declared float32/quantized representation; unmatched is not proof of independent acquisition. B retains production synthetic precursor."
+}

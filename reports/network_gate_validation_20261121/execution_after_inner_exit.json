@@ -1,0 +1,12 @@
+{
+  "status": "failed_preserved",
+  "stage": "running_frozen_outer",
+  "started_at_utc": "2026-11-21T13:53:13.469355+00:00",
+  "code_sha256": "20dd642fd8eef3ab63ba23bc68d5e33c2dcdee32165790d8d922e19e52e8d97c",
+  "source_run": "runs/network_followup_20261117/gate_validation_c2_r1",
+  "current_run": "runs/network_followup_20261117/gate_validation_c2_outer_r1",
+  "updated_at_utc": "2026-11-21T13:54:05.889908+00:00",
+  "error": "Command '['runuser', '-u', 'storm', '--', 'bash', '-lc', 'source scripts/linux_env.sh && export PYTHONPATH=/mnt/d/Paper/casmi/runs/network_followup_20261117/gate_validation_c2_outer_r1/resource_site && exec .venv-linux/bin/python -u /mnt/d/Paper/casmi/scripts/recover_gate_validation_outer_20261121.py --resume-outer']' returned non-zero exit status 1.",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Paper/casmi/scripts/recover_gate_validation_outer_20261121.py\", line 194, in worker\n    subprocess.run([*unprivileged, tail], check=True, cwd=ROOT, stdout=log,\n  File \"/usr/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['runuser', '-u', 'storm', '--', 'bash', '-lc', 'source scripts/linux_env.sh && export PYTHONPATH=/mnt/d/Paper/casmi/runs/network_followup_20261117/gate_validation_c2_outer_r1/resource_site && exec .venv-linux/bin/python -u /mnt/d/Paper/casmi/scripts/recover_gate_validation_outer_20261121.py --resume-outer']' returned non-zero exit status 1.\n",
+  "seconds": 52.414419217
+}

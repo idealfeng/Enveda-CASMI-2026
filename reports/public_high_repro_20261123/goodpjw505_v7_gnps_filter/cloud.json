@@ -1,0 +1,19 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-goodpjw505-v7-1123",
+  "version": 1,
+  "branch_sha256": "e81ecf2a5b3129b7782766285102e2c02ef6f81fb9d9a092185fc0fc3d132c4a",
+  "notebook_sha256": "e0ad5c19cf06a269aad3dd2cf94814b3188795b7393afe4f19a06f30b89c92e4",
+  "metadata_sha256": "6264b95e338e9af789d93a20cb82cf3b066385c4f9e5e8fb0b0c883637731647",
+  "requested_at_utc": "2026-11-23T14:31:21.273509+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-11-23T14:31:33.709989+00:00",
+  "observed_version": 0,
+  "response_error_present": true,
+  "invalid_sources_present": false,
+  "server_error_summary": "The operation was canceled.",
+  "actual_target": "stormseye/casmi26-goodpjw505-v7-1123",
+  "reconciled_by_read_at": "2026-11-23T14:32:11.070785+00:00",
+  "reconciliation_server_source_sha256": "d92297ef140fe396c3a167e9c0c27144e1d56661e226aac7d557b72264a240e5"
+}

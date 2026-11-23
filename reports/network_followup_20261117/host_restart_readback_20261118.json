@@ -1,0 +1,23 @@
+﻿{
+    "checked_at_utc":  "2026-11-18T04:17:54.3993848Z",
+    "source":  "Windows System event log, event 1074",
+    "events":  [
+                   {
+                       "time_local":  "2026-11-18 03:13:50",
+                       "time_utc":  "2026-11-17T19:13:50.1002342Z",
+                       "id":  1074,
+                       "provider":  "User32",
+                       "message":  "The process C:\\Windows\\servicing\\TrustedInstaller.exe (FENG_COMPUTER) has initiated the 重启 of computer FENG_COMPUTER on behalf of user NT AUTHORITY\\SYSTEM for the following reason: 操作系统: 升级(计划内)\r\n Reason Code: 0x80020003\r\n Shutdown Type: 重启\r\n Comment: "
+                   },
+                   {
+                       "time_local":  "2026-11-18 03:14:33",
+                       "time_utc":  "2026-11-17T19:14:33.7577688Z",
+                       "id":  1074,
+                       "provider":  "User32",
+                       "message":  "The process C:\\Windows\\servicing\\TrustedInstaller.exe (FENG_COMPUTER) has initiated the 重启 of computer FENG_COMPUTER on behalf of user NT AUTHORITY\\SYSTEM for the following reason: 操作系统: 升级(计划内)\r\n Reason Code: 0x80020003\r\n Shutdown Type: 重启\r\n Comment: "
+                   }
+               ],
+    "wsl_processes_found":  0,
+    "guest_restarted_by_this_status_check":  false,
+    "experiments_restarted_by_this_status_check":  false
+}

@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-taey0495-gnps-filter-1121",
+  "version": 1,
+  "branch_sha256": "5295d0724f1ca72a3d1b7edd8ec64b6703464c392375847e060775b3d7bccab6",
+  "submission_ref": 58652294,
+  "actual_target": "stormseye/casmi26-taey0495-gnps-filter-1121",
+  "status": "COMPLETE",
+  "public_score": "0.495",
+  "public_score_available": true,
+  "error_description_present": false,
+  "checked_at_utc": "2026-11-21T13:51:49.347910+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

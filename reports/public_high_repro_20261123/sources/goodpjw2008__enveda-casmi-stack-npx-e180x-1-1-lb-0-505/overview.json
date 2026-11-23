@@ -1,0 +1,78 @@
+[
+  {
+    "index": 1,
+    "text": "# Enveda CASMI | Stack + NPX + E180X 1.1 | LB 0.505\n\n**Public LB 0.505** (MRR@25), submission 58749432 of 2026-11-23, made from a private copy with exactly these pipeline cells;\nthis version of the notebook is submitted as well, and the Code tab shows the best score over this notebook's versions.\nIt is kozykappa's [CASMI26 LB 0.505](https://www.kaggle.com/code/kozykappa/casmi26-lb-0-505) (formerly *casmi26-0501(0502)-e180x-npx*; public 0.505), which is version 5 of this notebook (0.501:\nomerfarukmerey's [CASMI26 0.500 | APRIOR Stack + FR after P5 Tail](https://www.kaggle.com/code/omerfarukmerey/casmi26-0-500-aprior-stack-fr-after-p5-tail) + our E180X 1.0) plus kozykappa's NPX cell, with\none cell changed: our E180X 1.1 in place of 1.0 (on version 5 alone, 1.1 scored 0.501). Honest size: +0.005 over the 0.500\nnotebooks on a ~125-molecule public board, where one molecule moving from rank 2 to rank 1 is about 0.004 and reruns of the same\ncode vary by about \u00b10.002. It is one run. **Against kozykappa's notebook it is a tie (0.505 = 0.505)**: E180X 1.1 itself moves nothing measurable on this board, as on version 5 (0.501 = 0.501). What this version adds is the combination, published with ",
+    "hits": [
+      "# Enveda CASMI | Stack + NPX + E180X 1.1 | LB 0.505",
+      "**Public LB 0.505** (MRR@25), submission 58749432 of 2026-11-23, made from a private copy with exactly these pipeline cells;",
+      "It is kozykappa's [CASMI26 LB 0.505](https://www.kaggle.com/code/kozykappa/casmi26-lb-0-505) (formerly *casmi26-0501(0502)-e180x-npx*; public 0.505), which is version 5 of this notebook (0.501:",
+      "omerfarukmerey's [CASMI26 0.500 | APRIOR Stack + FR after P5 Tail](https://www.kaggle.com/code/omerfarukmerey/casmi26-0-500-aprior-stack-fr-after-p5-tail) + our E180X 1.0) plus kozykappa's NPX cell, with",
+      "one cell changed: our E180X 1.1 in place of 1.0 (on version 5 alone, 1.1 scored 0.501). Honest size: +0.005 over the 0.500",
+      "code vary by about \u00b10.002. It is one run. **Against kozykappa's notebook it is a tie (0.505 = 0.505)**: E180X 1.1 itself moves nothing measurable on this board, as on version 5 (0.501 = 0.501). What this version adds is the combination, published with its full write-up, and the record of what did and did not move.",
+      "| **order, not ours** | **FR after P5** (omerfarukmerey, cell marked *Arsokan fp5*): taeyangg4's FR 3-25 re-ranker runs after the P5 tail, so it also orders the candidates P5 inserts; with a session guard at 8.2 h. Taken verbatim from the 0.500 notebook |",
+      "| ours, 0.501 | **E180X 1.0** (version 5 of this notebook, first published in version 4; kozykappa's NPX notebook runs it): the hidden test comes from biological extracts, while the train file's `enveda-180` library is a synthetic-compound library: 4 of its 182,941 structures are LOTUS natural products and none of the 250 `enveda-np-examples` is in"
+    ]
+  },
+  {
+    "index": 2,
+    "text": "# CASMI26 \u00b7 LB 0.495 \u00b7 neighbour network + learned fragment re-ranker + P5 tail\n\n**Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17.\nEvery code cell below is byte-identical to that submission. This copy only adds markdown cells.\n\n## What this notebook is\n\nThe base is **guhongbin's public notebook [casmi26-v589-alex0484-extlib](https://www.kaggle.com/code/guhongbin/casmi26-v589-alex0484-extlib)** (public 0.487).\nIts own write-up starts right after this cell (\"CASMI26 LB 0.484 | ...\") and runs down to its section 8, *Credits*.\nInside that text, \"we\" and \"our\" mean its authors.\n\nOn top of the base we swapped one attached dataset and added three cells, each marked **Ours** below.\nEach row of the table is a separate submission on our account and adds its change to the row above.\n\n| step | change | public LB |\n|---|---|---:|\n| 0 | the base notebook, byte-identical copy | 0.487 |\n| 1 | the rank-1 overlay's external library replaced by a provenance-preserving rebuild ([taeyangg4/casmi26-extlib-gnps-full](https://www.kaggle.com/datasets/taeyangg4/casmi26-extlib-gnps-full)) | 0.487 |\n| 2 | **FR 3-25**: a learned fragment re-ranker re-orders ranks 3",
+    "hits": [
+      "| 5 | network variant D-L1: known-structure nodes from `train.parquet`, mass-difference edge weights, two propagation steps, and the step-4 leader kept at rank 1. **This notebook** | **0.495** |",
+      "| [taeyangg4/casmi26-fr3to25-clean](https://www.kaggle.com/datasets/taeyangg4/casmi26-fr3to25-clean) | FRNet fragment re-ranker weights, trained with our own training script (included) on the competition train set. Negatives also come from public structure databases. `model.py` and `fragfeat.py` are agentili's public FR code, unchanged; its weights"
+    ]
+  },
+  {
+    "index": 3,
+    "text": "",
+    "hits": [
+      "It scored **0.484** on our account (submission 58141942, 2026-11-08), against 0.478 for the same notebook verbatim and 0.481 for our previous version (popwenman's Gold Apex V22)."
+    ]
+  },
+  {
+    "index": 7,
+    "text": "",
+    "hits": [
+      "same dataset, Dmitrii Gluzdov's v4g reproduction assets (Figure 1). Most of the top of the Code tab is one pipeline",
+      "copying. The gold line was rank 18 at 0.477, and first place was 0.513. No member of the top"
+    ]
+  },
+  {
+    "index": 32,
+    "text": "",
+    "hits": [
+      "  [LB [0.468] balanced acquisition evidence](https://www.kaggle.com/code/kozykappa/lb-0-468-balanced-acquisition-evidence) first, for the reproducible V2 consensus pipeline, the",
+      "| [dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets) | Dmitrii Gluzdov (a collection of other authors' public files, each folder with its own notices) | models, candidate sets and engine code of the pipeline | CC BY-NC-SA 4.0; each folder keeps its s"
+    ]
+  },
+  {
+    "index": 45,
+    "text": "",
+    "hits": [
+      "| 58528646 | none: taeyangg4's notebook run verbatim | 0.495 |",
+      "| 58529158 | + UNIQ 1.0 (library rule only) | 0.495 |",
+      "| 58588574 | + UNIQ 1.1 (FPNet fallback for duplicate leaders without references, margin 0.10) | 0.495 |",
+      "| 58588597 | + UNIQ 1.1 (margin 0.0: every duplicate group decided) | 0.495 |",
+      "| 58615999 | + UNIQ 1.1 (0.10) + overlay checks | 0.495 |",
+      "| 58638441 | + UNIQ 1.1 (0.0) + overlay checks | 0.495 |",
+      "| 58641177 | the same with the external-library rank-1 overlay switched OFF | 0.488 |",
+      "| 58655983 | + UNIQ 1.1 (0.0) + overlay checks + APRIOR, ranks 2-25 | 0.498 |",
+      "| 58656134 | the same + APRIOR-G: the prior may change rank 1 | 0.459 |",
+      "| 58673064 | 58655983 rerun from the public notebook (its version 3) | 0.498 |",
+      "| 58693974 | 58655983 + E180X 1.0 (version 4 of this notebook, not submitted from it) | 0.499 |",
+      "| (theirs) | omerfarukmerey: version 3 + FR after P5 | 0.500 |",
+      "| 58713970 | version 3 + FR after P5 + E180X 1.0 (version 5 of this notebook) | 0.501 |",
+      "| 58727112 | 58713970 rerun from the public notebook (its version 5) | 0.501 |",
+      "| 58726151 | kozykappa's 0.500 stack (APRIOR v2 training + lossless finishing) + E180X 1.0 | 0.501 |"
+    ]
+  },
+  {
+    "index": 46,
+    "text": "",
+    "hits": [
+      "| 0.500 APEX external-library overlay cell | ozertuu, with heliosli's direct-hit rank-1 rule and Takumu Hata's external library (CC0) | external-library rank-1 promotion (we added the marked checks) | as on their pages |",
+      "| [CASMI26 0.500 \\| APRIOR Stack + FR after P5 Tail](https://www.kaggle.com/code/omerfarukmerey/casmi26-0-500-aprior-stack-fr-after-p5-tail) | omerfarukmerey | the FR-after-P5 order (cell *Arsokan fp5*, verbatim) | Apache 2.0 (Kaggle default) |",
+      "| [CASMI26 LB 0.505](https://www.kaggle.com/code/kozykappa/casmi26-lb-0-505) (formerly casmi26-0501(0502)-e180x-npx) | kozykappa | the NPX cell and its note (verbatim); the notebook this version changes one cell of | Apache 2.0 (Kaggle default) |",
+      "| [casmi26-attributed-v4g-reproduction-assets](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets) | Dmitrii Gluzdov (collection of other authors' files) | pipeline models, candidate pool (also E180X's COCONUT keys), `casmi` package of Ahmed Berat \u00d6zer | CC BY-NC-SA 4.0; each folder keeps its source licence |"
+    ]
+  }
+]

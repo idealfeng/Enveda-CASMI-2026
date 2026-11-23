@@ -1,0 +1,22 @@
+{
+  "scope": "non_tautomer_canonical_InChIKey14_direct_overlap_diagnostic_only",
+  "output_sha256": "47257ce6f77d68439dea5d116fe713f1ed05845d4b1a850c526138f4fb2dd79a",
+  "raw_training_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "resolution": "matches can be a lower bound on exposure; outside enveda-180 and tautomer relations are not covered",
+  "exact_key_overlap_in_60000": 4,
+  "exact_key_overlap_in_eligible_enveda180": 14,
+  "total": 189,
+  "by_group": {
+    "cross": {
+      "n": 63,
+      "training_key_overlap": 4,
+      "eligible_enveda180_key_overlap": 14
+    },
+    "np": {
+      "n": 126,
+      "training_key_overlap": 0,
+      "eligible_enveda180_key_overlap": 0
+    }
+  },
+  "rdkit_version": "2026.03.3"
+}

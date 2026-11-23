@@ -1,0 +1,967 @@
+{
+  "as_at_utc": "2026-11-21T05:21:27.400817+00:00",
+  "scoreDescending": [
+    {
+      "ref": "heliosli/casmi26-0-496-public-demo",
+      "title": "casmi26- 0.496 - public demo",
+      "last_run_time": "2026-11-19 15:58:58.570000",
+      "total_votes": 104,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "flexonafft/casmi26-anchored-spectral-network",
+      "title": "CASMI26: Anchored Spectral Network",
+      "last_run_time": "2026-11-19 13:15:52.527000",
+      "total_votes": 94,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "kozykappa/enveda-casmi-2026-evidence-gated-reranking",
+      "title": "Enveda CASMI 2026 | Evidence-gated reranking",
+      "last_run_time": "2026-11-20 22:13:19.097000",
+      "total_votes": 74,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "pablodiegoo/enveda-casmi26-starter-notebook",
+      "title": "Enveda CASMI26 Starter Notebook",
+      "last_run_time": "2026-11-20 18:17:20.357000",
+      "total_votes": 44,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "evgendvorkin/spectra-to-structures-deep-eda-molecular-clues",
+      "title": "🧬Spectra to Structures Deep EDA & Molecular Clues",
+      "last_run_time": "2026-11-19 12:22:57.713000",
+      "total_votes": 125,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "ozertuu/0-492-casmi26-dual-neural-physical-isomer",
+      "title": "👑 0.492+ CASMI26 Dual-Neural & Physical Isomer",
+      "last_run_time": "2026-11-19 20:38:26.937000",
+      "total_votes": 40,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "mathleteutd/casmi26-0-495-network-10-train-anchors",
+      "title": "CASMI26 | 0.495 Network + 10 Train Anchors",
+      "last_run_time": "2026-11-19 05:46:13.350000",
+      "total_votes": 98,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "mathleteutd/casmi26-0-495-network-20-train-anchors",
+      "title": "CASMI26 | 0.495 Network + 20 Train Anchors",
+      "last_run_time": "2026-11-19 16:48:50.840000",
+      "total_votes": 3,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "alexchilton/casmi26-0-495-what-moved-the-board-60-arms",
+      "title": "CASMI26 0.495 | What Moved the Board: 60 Arms",
+      "last_run_time": "2026-11-18 22:03:29.573000",
+      "total_votes": 62,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "sachchidanandadaki/casmi26",
+      "title": "Casmi26",
+      "last_run_time": "2026-11-21 04:45:40.640000",
+      "total_votes": 50,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "taeyangg4/casmi26-lb-0-495-network-fr-p5-tail",
+      "title": "CASMI26 LB 0.495 Network + FR + P5 Tail",
+      "last_run_time": "2026-11-18 11:33:04.693000",
+      "total_votes": 90,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "chyibo/enveda-casmi-0495-fork",
+      "title": "Enveda CASMI 0495 Fork",
+      "last_run_time": "2026-11-18 15:31:52.087000",
+      "total_votes": 8,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "adityaraj0612/casmi26-exp319-sovereign-0495-apex",
+      "title": "casmi26 exp319 sovereign 0495 apex",
+      "last_run_time": "2026-11-18 17:10:03.653000",
+      "total_votes": 9,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jtheyogi/enveda-casmi26-apex-0498-sovereign",
+      "title": "Enveda CASMI26 Apex 0498 Sovereign",
+      "last_run_time": "2026-11-18 17:32:55.173000",
+      "total_votes": 9,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "k3rn3l/casmi26-v606-apex498",
+      "title": "casmi26 v606 apex498",
+      "last_run_time": "2026-11-18 19:49:37.117000",
+      "total_votes": 4,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "gedouluhui/casmi26-0-495-apex-v80-repro",
+      "title": "CASMI26 0.495 APEX v80 repro",
+      "last_run_time": "2026-11-18 22:28:14.837000",
+      "total_votes": 2,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "goodpjw2008/enveda-casmi-stack-uniq-probes-lb-0-495",
+      "title": "Enveda CASMI | Stack + UNIQ + Probes | LB 0.495",
+      "last_run_time": "2026-11-20 00:13:50.870000",
+      "total_votes": 1,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jiyuhao1213/casmi26-v85",
+      "title": "casmi26-v85",
+      "last_run_time": "2026-11-19 01:43:20.313000",
+      "total_votes": 5,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi260495apexv80repro",
+      "title": "casmi26-auto-casmi260495apexv80repro",
+      "last_run_time": "2026-11-19 02:21:36.357000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "cosmorin/muse-guard-enveda-20261119-0495-repro",
+      "title": "Muse Guard Enveda 20261119 0495 repro",
+      "last_run_time": "2026-11-19 02:50:15.333000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "adityaraj0612/casmi26-exp320-sovereign-0498-apex",
+      "title": "casmi26 exp320 sovereign 0498 apex",
+      "last_run_time": "2026-11-19 03:55:17.563000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "nguynhucng/casmi26-tae495-v1",
+      "title": "CASMI26 tae495 v1",
+      "last_run_time": "2026-11-19 05:02:08.517000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "zz3t3rn41/casmi26-peaks-to-structures-v9",
+      "title": "casmi26-peaks-to-structures-v9",
+      "last_run_time": "2026-11-19 09:15:28.753000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jiyuhao1213/casmi26-v98",
+      "title": "casmi26-v98",
+      "last_run_time": "2026-11-19 09:18:35.760000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "k3rn3l/casmi26-v608-exp320",
+      "title": "casmi26 v608 exp320",
+      "last_run_time": "2026-11-19 11:12:54.040000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "adityaraj0612/casmi26-exp321-sovereign-gold-zenith",
+      "title": "casmi26 exp321 sovereign gold zenith",
+      "last_run_time": "2026-11-19 11:50:16.760000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "moranzavdi/casmi26-v147-t495-trainret",
+      "title": "casmi26 v147 t495 trainret",
+      "last_run_time": "2026-11-19 14:53:09.010000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "moranzavdi/casmi26-v148-dualtier-tr",
+      "title": "casmi26 v148 dualtier tr",
+      "last_run_time": "2026-11-19 15:10:36.597000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "wangmingye0829/v97-net495",
+      "title": "v97-net495",
+      "last_run_time": "2026-11-19 17:10:05.800000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "mraz1006/casmi26-v5-apex2-60arms-enveda-180-promotion",
+      "title": "casmi26 v5 apex2 (60arms + Enveda-180 promotion)",
+      "last_run_time": "2026-11-19 17:31:33.437000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi260495network20trainancho",
+      "title": "casmi26-auto-casmi260495network20trainancho",
+      "last_run_time": "2026-11-20 02:10:26.650000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "kchuang/casmi26-e220-frigid-ins1",
+      "title": "CASMI26 E220 FRIGID ins1",
+      "last_run_time": "2026-11-20 02:45:42.950000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "kchuang/casmi26-e220-frigid-ins2",
+      "title": "CASMI26 E220 FRIGID ins2",
+      "last_run_time": "2026-11-20 02:54:11.887000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi260495network10trainancho",
+      "title": "casmi26-auto-casmi260495network10trainancho",
+      "last_run_time": "2026-11-20 03:24:14.993000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "adityaraj0612/casmi26-exp323-anchors10-zenith",
+      "title": "casmi26 exp323 anchors10 zenith",
+      "last_run_time": "2026-11-20 04:30:34.253000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "kchuang/casmi26-e230-frigid-v3",
+      "title": "casmi26 e230 frigid v3",
+      "last_run_time": "2026-11-20 04:37:17.507000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "kchuang/casmi26-e230-frigid-v4",
+      "title": "casmi26 e230 frigid v4",
+      "last_run_time": "2026-11-20 04:37:25.550000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "mathleteutd/casmi26-overlay-tau-0-75-10-network-anchors",
+      "title": "CASMI26 | Overlay TAU 0.75 + 10 Network Anchors",
+      "last_run_time": "2026-11-20 05:13:01.217000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "mathleteutd/casmi26-one-structure-per-molecule-network",
+      "title": "CASMI26 | One Structure per Molecule + Network",
+      "last_run_time": "2026-11-20 05:20:40.097000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "mathleteutd/casmi26-0-495-network-wider-anchor-search",
+      "title": "CASMI26 | 0.495 Network, Wider Anchor Search",
+      "last_run_time": "2026-11-20 05:20:44.367000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "lbjyang/casmi26-taey-0-495-fork",
+      "title": "casmi26 taey 0.495 fork",
+      "last_run_time": "2026-11-20 07:01:27.270000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26onestructurepermolecule",
+      "title": "casmi26-auto-casmi26onestructurepermolecule",
+      "last_run_time": "2026-11-20 07:52:42.423000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jiyuhao1213/casmi26-v103",
+      "title": "casmi26-v103",
+      "last_run_time": "2026-11-20 09:35:52.503000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "adityaraj0612/casmi26-exp324-sovereign-gold-zenith",
+      "title": "casmi26 exp324 sovereign gold zenith",
+      "last_run_time": "2026-11-20 10:34:21.650000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "borisbezmenov/casmi26-x24-nop5",
+      "title": "casmi26 x24 nop5",
+      "last_run_time": "2026-11-20 16:39:44.863000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "mohitnehete2005/casmi26-apex-500-sota-sovereign-gold-v8",
+      "title": "CASMI26 Apex 500 SOTA Sovereign Gold V8",
+      "last_run_time": "2026-11-20 15:27:41.497000",
+      "total_votes": 1,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "hananfish/casmi26-0495-taey-mount",
+      "title": "casmi26-0495-taey-mount",
+      "last_run_time": "2026-11-21 04:24:20.340000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "borisbezmenov/casmi26-x15-n1c-035",
+      "title": "casmi26 x15 n1c 035",
+      "last_run_time": "2026-11-20 16:39:39.533000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "zz3t3rn41/casmi26-peaks-to-structures-v8",
+      "title": "casmi26-peaks-to-structures-v8",
+      "last_run_time": "2026-11-19 08:32:53.973000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "moranzavdi/casmi26-v149-t495-topk3",
+      "title": "casmi26 v149 t495 topk3",
+      "last_run_time": "2026-11-19 15:27:01.440000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jiyuhao1213/casmi26-v100",
+      "title": "casmi26-v100",
+      "last_run_time": "2026-11-20 01:53:03.520000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "bill123987/casmi495lam40",
+      "title": "casmi495lam40",
+      "last_run_time": "2026-11-20 10:34:57.727000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "heetp0/notebook0b6a5a21c6",
+      "title": "notebook0b6a5a21c6",
+      "last_run_time": "2026-11-20 16:50:18.330000",
+      "total_votes": 18,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "zz3t3rn41/casmi26-peaks-to-structures-v2",
+      "title": "casmi26-peaks-to-structures-v2",
+      "last_run_time": "2026-11-17 11:35:18.987000",
+      "total_votes": 132,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "ozertuu/casmi26-starter-notebook",
+      "title": "CASMI26 - STARTER NOTEBOOK",
+      "last_run_time": "2026-11-15 22:15:53.607000",
+      "total_votes": 16,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "rogersjohnson/casmi26-l4-lam035",
+      "title": "casmi26-l4-lam035",
+      "last_run_time": "2026-11-15 01:32:51.990000",
+      "total_votes": 61,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "adityaraj0612/casmi26-exp308-network-lam035-apex",
+      "title": "casmi26 exp308 network lam035 apex",
+      "last_run_time": "2026-11-15 17:42:21.100000",
+      "total_votes": 8,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "rogersjohnson/casmi26-p5-placebo",
+      "title": "casmi26-p5-placebo",
+      "last_run_time": "2026-11-16 00:17:10.677000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "huangkx666/enveda-p2s-lam035",
+      "title": "enveda p2s lam035",
+      "last_run_time": "2026-11-16 00:21:22.377000",
+      "total_votes": 1,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "amethyst/casmi26-lb-0-488-fork-verbatim",
+      "title": "CASMI26 LB 0.488 Fork Verbatim",
+      "last_run_time": "2026-11-17 22:26:08.097000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    }
+  ],
+  "dateRun": [
+    {
+      "ref": "sachchidanandadaki/casmi26",
+      "title": "Casmi26",
+      "last_run_time": "2026-11-21 04:45:40.640000",
+      "total_votes": 50,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "hananfish/casmi26-0495-taey-mount",
+      "title": "casmi26-0495-taey-mount",
+      "last_run_time": "2026-11-21 04:24:20.340000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-envedacasmi2026evidencegatedre",
+      "title": "casmi26-auto-envedacasmi2026evidencegatedre",
+      "last_run_time": "2026-11-21 03:42:51.613000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26wspcycle8dualencoderinf",
+      "title": "casmi26-auto-casmi26wspcycle8dualencoderinf",
+      "last_run_time": "2026-11-21 03:21:50.783000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26chyibo0496fork",
+      "title": "casmi26-auto-casmi26chyibo0496fork",
+      "last_run_time": "2026-11-21 02:46:08.147000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmifoxanalogpropagation",
+      "title": "casmi26-auto-casmifoxanalogpropagation",
+      "last_run_time": "2026-11-21 02:10:26.530000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "ccuuuuy/casmi26-0-492-test-set-network-rerank",
+      "title": "CASMI26 0.492 | Test-Set Network Rerank",
+      "last_run_time": "2026-11-21 01:26:07.283000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "prvsiyan/casmi-fox-analog-propagation",
+      "title": "CASMI Fox Analog Propagation",
+      "last_run_time": "2026-11-21 01:24:58.687000",
+      "total_votes": 4,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26exp325genuineunlockzeni",
+      "title": "casmi26-auto-casmi26exp325genuineunlockzeni",
+      "last_run_time": "2026-11-21 00:44:46.850000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "kingdamon/casmi26-wsp-cycle-8-dual-encoder-inference",
+      "title": "CASMI26 WSP Cycle 8 Dual-Encoder Inference",
+      "last_run_time": "2026-11-21 00:33:02.817000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26x15n1c035",
+      "title": "casmi26-auto-casmi26x15n1c035",
+      "last_run_time": "2026-11-21 00:07:39.323000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "rushikeshpundkar/notebook9ef1cf0c62",
+      "title": "notebook9ef1cf0c62",
+      "last_run_time": "2026-11-20 23:33:11.810000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26x24nop5",
+      "title": "casmi26-auto-casmi26x24nop5",
+      "last_run_time": "2026-11-20 23:26:51.007000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "lbjyang/casmi26-chyibo-0496-fork",
+      "title": "casmi26 chyibo 0496 fork",
+      "last_run_time": "2026-11-20 23:09:10.313000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "zohrab/casmi-denovo-tutorial-notebook",
+      "title": "CASMI denovo tutorial notebook",
+      "last_run_time": "2026-11-20 22:58:01.787000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26publicfork0465baseliner",
+      "title": "casmi26-auto-casmi26publicfork0465baseliner",
+      "last_run_time": "2026-11-20 22:56:09.863000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "arsen123/casmi26-v4-trainret-public",
+      "title": "casmi26 v4 trainret public",
+      "last_run_time": "2026-11-20 22:26:35.847000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi260495taeymount",
+      "title": "casmi26-auto-casmi260495taeymount",
+      "last_run_time": "2026-11-20 22:17:20.633000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "kozykappa/enveda-casmi-2026-evidence-gated-reranking",
+      "title": "Enveda CASMI 2026 | Evidence-gated reranking",
+      "last_run_time": "2026-11-20 22:13:19.097000",
+      "total_votes": 74,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "coltondowning/mass-spec-for-non-chemists",
+      "title": "Mass spec for non-chemists",
+      "last_run_time": "2026-11-20 21:10:06.383000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "w2261501099/casmi-2026-cpu-spectral-library-baseline",
+      "title": "CASMI 2026 — CPU spectral-library baseline",
+      "last_run_time": "2026-11-20 20:34:16.450000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26wspcycle7dualencoderinf",
+      "title": "casmi26-auto-casmi26wspcycle7dualencoderinf",
+      "last_run_time": "2026-11-20 20:22:36.973000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-titancasmisotafusionwindow40ic",
+      "title": "casmi26-auto-titancasmisotafusionwindow40ic",
+      "last_run_time": "2026-11-20 19:59:54.587000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-envedacasmistackuniqprobeslb04",
+      "title": "casmi26-auto-envedacasmistackuniqprobeslb04",
+      "last_run_time": "2026-11-20 19:18:28.453000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-multimodalmsmscongenernetworks",
+      "title": "casmi26-auto-multimodalmsmscongenernetworks",
+      "last_run_time": "2026-11-20 18:37:38.813000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "pablodiegoo/enveda-casmi26-starter-notebook",
+      "title": "Enveda CASMI26 Starter Notebook",
+      "last_run_time": "2026-11-20 18:17:20.357000",
+      "total_votes": 44,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-multimodalmsmsjointgatingsynth",
+      "title": "casmi26-auto-multimodalmsmsjointgatingsynth",
+      "last_run_time": "2026-11-20 17:57:55.127000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "dalezhong/casmi26-public-fork-0-465-baseline-recipe",
+      "title": "casmi26 public fork 0 465 baseline recipe",
+      "last_run_time": "2026-11-20 17:51:13.313000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "adityaraj0612/casmi26-exp325-genuine-unlock-zenith",
+      "title": "casmi26 exp325 genuine unlock zenith",
+      "last_run_time": "2026-11-20 17:23:14.600000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26exp322multimodalsynthes",
+      "title": "casmi26-auto-casmi26exp322multimodalsynthes",
+      "last_run_time": "2026-11-20 17:22:11.297000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "heetp0/notebook0b6a5a21c6",
+      "title": "notebook0b6a5a21c6",
+      "last_run_time": "2026-11-20 16:50:18.330000",
+      "total_votes": 18,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26v101",
+      "title": "casmi26-auto-casmi26v101",
+      "last_run_time": "2026-11-20 16:43:15.583000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "borisbezmenov/casmi26-x24-nop5",
+      "title": "casmi26 x24 nop5",
+      "last_run_time": "2026-11-20 16:39:44.863000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "borisbezmenov/casmi26-x15-n1c-035",
+      "title": "casmi26 x15 n1c 035",
+      "last_run_time": "2026-11-20 16:39:39.533000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "chyibo/enveda-casmi-0496-fork",
+      "title": "Enveda CASMI 0496 Fork",
+      "last_run_time": "2026-11-20 16:30:04.657000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-envedacasmi26starternotebook",
+      "title": "casmi26-auto-envedacasmi26starternotebook",
+      "last_run_time": "2026-11-20 16:09:01.907000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26e230frigidv5",
+      "title": "casmi26-auto-casmi26e230frigidv5",
+      "last_run_time": "2026-11-20 15:29:47.913000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "mohitnehete2005/casmi26-apex-500-sota-sovereign-gold-v8",
+      "title": "CASMI26 Apex 500 SOTA Sovereign Gold V8",
+      "last_run_time": "2026-11-20 15:27:41.497000",
+      "total_votes": 1,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26e230frigidv6",
+      "title": "casmi26-auto-casmi26e230frigidv6",
+      "last_run_time": "2026-11-20 14:50:57.933000",
+      "total_votes": 1,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-v103swap60",
+      "title": "casmi26-auto-v103swap60",
+      "last_run_time": "2026-11-20 14:11:35.147000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "florianhuber/matchms-1-introduction",
+      "title": "matchms_1_introduction",
+      "last_run_time": "2026-11-20 13:33:17.363000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26v102",
+      "title": "casmi26-auto-casmi26v102",
+      "last_run_time": "2026-11-20 13:29:15.167000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26v103",
+      "title": "casmi26-auto-casmi26v103",
+      "last_run_time": "2026-11-20 12:49:39.017000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "kingdamon/casmi26-wsp-cycle-7-dual-encoder-inference",
+      "title": "CASMI26 WSP Cycle 7 Dual-Encoder Inference",
+      "last_run_time": "2026-11-20 12:30:12.260000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26v105clean",
+      "title": "casmi26-auto-casmi26v105clean",
+      "last_run_time": "2026-11-20 12:11:47.847000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi495taey",
+      "title": "casmi26-auto-casmi495taey",
+      "last_run_time": "2026-11-20 11:33:41.370000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26heliosli0496fork",
+      "title": "casmi26-auto-casmi26heliosli0496fork",
+      "last_run_time": "2026-11-20 10:50:27.547000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "bill123987/casmi495lam40",
+      "title": "casmi495lam40",
+      "last_run_time": "2026-11-20 10:34:57.727000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "adityaraj0612/casmi26-exp324-sovereign-gold-zenith",
+      "title": "casmi26 exp324 sovereign gold zenith",
+      "last_run_time": "2026-11-20 10:34:21.650000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "bill123987/casmi495prov",
+      "title": "casmi495prov",
+      "last_run_time": "2026-11-20 10:25:59.020000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26taey0495fork",
+      "title": "casmi26-auto-casmi26taey0495fork",
+      "last_run_time": "2026-11-20 10:10:29.683000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "bill123987/casmi495taey",
+      "title": "casmi495taey",
+      "last_run_time": "2026-11-20 09:54:20.017000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jiyuhao1213/casmi26-v105-clean",
+      "title": "casmi26-v105-clean",
+      "last_run_time": "2026-11-20 09:47:01.327000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jiyuhao1213/casmi26-v103",
+      "title": "casmi26-v103",
+      "last_run_time": "2026-11-20 09:35:52.503000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jiyuhao1213/casmi26-v102",
+      "title": "casmi26-v102",
+      "last_run_time": "2026-11-20 08:23:34.397000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-casmi26onestructurepermolecule",
+      "title": "casmi26-auto-casmi26onestructurepermolecule",
+      "last_run_time": "2026-11-20 07:52:42.423000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "jacobcascone/casmi26-auto-envedacasmi26alexchiltonreprod",
+      "title": "casmi26-auto-envedacasmi26alexchiltonreprod",
+      "last_run_time": "2026-11-20 07:21:49.297000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "wangmingye0829/v103-swap60",
+      "title": "v103-swap60",
+      "last_run_time": "2026-11-20 07:06:49.660000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "lbjyang/casmi26-taey-0-495-fork",
+      "title": "casmi26 taey 0.495 fork",
+      "last_run_time": "2026-11-20 07:01:27.270000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    },
+    {
+      "ref": "lbjyang/casmi26-heliosli-0-496-fork",
+      "title": "casmi26 heliosli 0.496 fork",
+      "last_run_time": "2026-11-20 06:58:38.710000",
+      "total_votes": 0,
+      "public_score": null,
+      "best_score": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "observed_date_beijing": "2026-11-25",
+  "read_only": true,
+  "official_public_team_submissions": [
+    {"team_id": 16949478, "author": "ishankarnick", "ref": 58766113, "public_score": "0.509", "submitted_utc": "2026-11-23T07:20:20.850Z"},
+    {"team_id": 16918583, "author": "goodpjw2008", "ref": 58839350, "public_score": "0.509", "submitted_utc": "2026-11-24T16:16:30Z"},
+    {"team_id": 16926646, "team": "Shehab Alshehabi", "ref": 58744604, "public_score": "0.554"},
+    {"team_id": 16961619, "team": "Legends", "ref": 58853656, "public_score": "0.551"},
+    {"team_id": 16971738, "team": "democat", "ref": 58796170, "public_score": "0.546"},
+    {"team_id": 17109816, "team": "Johnny Lee", "ref": 58852357, "public_score": "0.545"},
+    {"team_id": 17063194, "team": "Oleksandr Parfionov", "ref": 58855999, "public_score": "0.542"}
+  ],
+  "ishan_source": {
+    "ref": "ishankarnick/casmi26-lb-0-509-47-7m-virtual-natural-products",
+    "kernel_id": 146818455,
+    "api": "kernels.KernelsApiService/GetKernel",
+    "requested_version": 1,
+    "returned_version": 1,
+    "version_one_raw_source_sha256": "fda55a37d565cfe7ea623a1b7ae053ac3a9ad0397cf953685610f334e9519355",
+    "cached_version": 3,
+    "cached_source_sha256": "5f2557c2ddd8a134f272ae06f52bc32b9751dfbc4510ebf708950e9cd9814f0e",
+    "identical_code_cells": 24,
+    "code_cells_joint_json_sha256": "047be71dbf05a19c90a950de235f6d90af268c31a79c301057d85ba43e889338",
+    "binding": "The public notebook identifies V1 and submission 58766113. The official team endpoint independently confirms the submission and displayed score.",
+    "author_only_no_vt": {"ref": 58800618, "public_score": "0.505"}
+  },
+  "own_official_readback": "../public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json"
+}

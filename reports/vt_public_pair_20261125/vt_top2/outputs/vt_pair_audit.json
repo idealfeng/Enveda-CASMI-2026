@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checks": {
+    "official_csv": true,
+    "official_rdkit": true,
+    "actual_vt_execution": true,
+    "bound_vt_config": true,
+    "bound_input_files": true,
+    "expected_run_scope": true,
+    "requested_top2": true
+  },
+  "branch": "vt_top2",
+  "version": 1,
+  "upstream_source_sha256": "5f2557c2ddd8a134f272ae06f52bc32b9751dfbc4510ebf708950e9cd9814f0e",
+  "mode": "visible_vt_smoke",
+  "query_rows": 400,
+  "vt_returned": 12,
+  "vt_neural_scored": 12,
+  "changed_lists": 12,
+  "final_sha256": "2645e1464b7e274c7bb6453df00beb729e5f9348cc31abf3ef7eb2d8aa0a7604"
+}

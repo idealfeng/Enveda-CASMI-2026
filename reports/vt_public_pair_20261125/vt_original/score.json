@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-vt-509-public-reproduction-1125",
+  "version": 1,
+  "branch_sha256": "0f8aa549c304f0feaba42b4d83f6d5d9a1cec4f9d09c795bc1fab465cb7a0e4f",
+  "submission_ref": 58879146,
+  "actual_target": "stormseye/casmi26-vt-509-public-reproduction-1125",
+  "status": "COMPLETE",
+  "public_score": "0.509",
+  "public_score_available": true,
+  "error_description_present": false,
+  "checked_at_utc": "2026-11-25T15:53:35.303463+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

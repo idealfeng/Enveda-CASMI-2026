@@ -1,0 +1,73 @@
+{
+  "scope": "C2 component replay on 0.498-derived parent with its pinned caches",
+  "truth_sha256": "c4a37344afe5ec153c70a29223bcabe2cb191e80a9b65b66773ea2a63471fa16",
+  "predictions_seal_sha256": "8a6f62ec5b6bda026484a6db51dfeea4e45c41e9ee0ef71a5e1cc3138b554e7a",
+  "official_metric_rdkit": "2026.03.3",
+  "n": 189,
+  "paired_bootstrap_seed": 20261125,
+  "arms": {
+    "base": {
+      "mrr_at_25": 0.8556709017026477,
+      "top1_accuracy": 0.7724867724867724,
+      "top1_count": 146,
+      "recall_at_25": 0.9894179894179894,
+      "recall_count": 187,
+      "n": 189
+    },
+    "vt_public": {
+      "mrr_at_25": 0.8325914918646746,
+      "top1_accuracy": 0.7619047619047619,
+      "top1_count": 144,
+      "recall_at_25": 0.9894179894179894,
+      "recall_count": 187,
+      "n": 189
+    },
+    "vt_keep_top2": {
+      "mrr_at_25": 0.8456284549016377,
+      "top1_accuracy": 0.7724867724867724,
+      "top1_count": 146,
+      "recall_at_25": 0.9894179894179894,
+      "recall_count": 187,
+      "n": 189
+    }
+  },
+  "paired": {
+    "vt_public": {
+      "delta_mrr_at_25": -0.02307940983797291,
+      "paired_query_bootstrap_ci95": [
+        -0.039289679077690765,
+        -0.010641017101961138
+      ],
+      "improved": 0,
+      "harmed": 18,
+      "unchanged": 171,
+      "recovered_top1": 0,
+      "lost_top1": 2,
+      "gained_recall": 0,
+      "lost_recall": 0
+    },
+    "vt_keep_top2": {
+      "delta_mrr_at_25": -0.010042446801009875,
+      "paired_query_bootstrap_ci95": [
+        -0.0165627101633785,
+        -0.0046280218899266545
+      ],
+      "improved": 0,
+      "harmed": 13,
+      "unchanged": 176,
+      "recovered_top1": 0,
+      "lost_top1": 0,
+      "gained_recall": 0,
+      "lost_recall": 0
+    }
+  },
+  "raw_vt_window_recovered_base_misses": {
+    "cross_3fbdf632ad462da687bea797": false,
+    "cross_ad05cbf4873609296a7a3aac": false
+  },
+  "base_misses_in_vt_shortlist": [],
+  "base_misses_in_eligible_vt_shortlist": [],
+  "vt_shortlist_recall_count": 0,
+  "scored_candidate_count": 8965,
+  "paired_ranks_sha256": "8bf429b2060c6bb7aec7a8c6759ed8aa97e00d231d7c63a1602099e547b92b52"
+}

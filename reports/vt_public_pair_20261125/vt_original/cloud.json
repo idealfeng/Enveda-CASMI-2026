@@ -1,0 +1,15 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-vt-509-public-reproduction-1125",
+  "version": 1,
+  "branch_sha256": "0f8aa549c304f0feaba42b4d83f6d5d9a1cec4f9d09c795bc1fab465cb7a0e4f",
+  "notebook_sha256": "ccf6d55f1707af327e28c4673eb0b9af485333f08a3f60dfe462588b72ddb0f7",
+  "metadata_sha256": "d594ea477bb47d334d1810f588de8e28b22516334e531e85163c350357a60fd0",
+  "requested_at_utc": "2026-11-25T08:49:22.782155+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-11-25T08:49:27.028355+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false
+}

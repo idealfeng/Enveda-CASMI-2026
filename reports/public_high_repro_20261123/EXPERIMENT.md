@@ -1,5 +1,7 @@
 # 11 月 23 日公开 0.505 V7 复现
 
+11 月 25 日 16:17（北京时间）官方读回 **58783014＝0.505，COMPLETE，无错误**。相对团队原最佳 0.498 显示提升 0.007，归于整套 V7 复现。各组件的独立贡献和 Private 收益待验证。[终态回执](goodpjw505_v7_gnps_filter/score.json)
+
 Kaggle 公开队伍提交接口确认原作者 goodpjw2008 的 **58749432＝0.505**。公开 V7 的 SHA256 为 `a7e9b7f609ed56a24e67d90eea23ed522e5fe9ec21da9de4fb04f73e1d45eddb`，作者说明其私有计分版使用相同执行单元。Kaggle 公开接口可独立确认提交编号、分数和 V7 源码。私有提交源码的等价关系来自作者说明。团队作对照的是 APRIOR 单项 **58715019＝0.498**。[官方公开回执](sources/official_binding.json) · [原始 Notebook](https://www.kaggle.com/code/goodpjw2008/enveda-casmi-stack-npx-e180x-1-1-lb-0-505) · [团队 .498](../aprior_repro_20261122/taey0495_aprior/score.json)
 
 V7 将 FR 放在 P5 后面，对 P5 新插入的候选也做碎片排序。随后依次执行 APRIOR、UNIQ、NPX 和 E180X 1.1。AB 还增加质量和身份校验，并允许较弱匹配进第 2 位。NPX 重新训练天然产物分类器，E180X 按训练库和天然产物数据库的结构来源下调部分候选。原 11 个公开数据集和 V80 附件均在团队已有配方中。复现保留原单元、配置与顺序，沿用团队过滤 117 条带 NIST 匹配注释 GNPS 记录的口径，并追加一项运行核验。

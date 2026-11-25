@@ -1,6 +1,6 @@
 # 正式提交结果索引
 
-生成时间（UTC）：2026-11-23T14:41:40.584983+00:00。数据来自已保存的官方读回快照；此脚本不联网，PENDING不是零分，ERROR不是有效分。
+生成时间（UTC）：2026-11-25T15:53:35.378673+00:00。数据来自已保存的官方读回快照；此脚本不联网，PENDING不是零分，ERROR不是有效分。
 
 本表包含已确认提交编号，不包含只创建Notebook但未正式提交的草稿。来源与参数解释见 [失败与经验](LESSONS.md) 和 [实验路线](EXPERIMENTS.md)。
 
@@ -54,6 +54,8 @@
 | 58676384 | stormseye/casmi26-apex-sovereign-gnps-filter-1121 | COMPLETE | 0.495 | 2026-11-22T07:57:08.812021+00:00 | [快照](../reports/apex_repro_20261121/apex0498_gnps_filter/score.json) |
 | 58715019 | stormseye/casmi26-taey-0495-aprior-only-1122 | COMPLETE | 0.498 | 2026-11-22T15:13:20.653606+00:00 | [快照](../reports/aprior_repro_20261122/taey0495_aprior/score.json) |
 | 58715304 | stormseye/casmi26-taey0495-p5-site-1122 | COMPLETE | 0.495 | 2026-11-22T15:38:55.149067+00:00 | [快照](../reports/p5_site_repro_20261122/taey0495_p5_site/score.json) |
-| 58783014 | stormseye/casmi26-goodpjw505-v7-1123 | PENDING | — | 2026-11-23T14:41:06.600964+00:00 | [快照](../reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json) |
+| 58783014 | stormseye/casmi26-goodpjw505-v7-1123 | COMPLETE | 0.505 | 2026-11-25T08:17:30.865686+00:00 | [快照](../reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json) |
+| 58878001 | stormseye/casmi26-vt-509-protect-top-two-1125 | COMPLETE | 0.511 | 2026-11-25T15:37:13.702012+00:00 | [快照](../reports/vt_public_pair_20261125/vt_top2/score.json) |
+| 58879146 | stormseye/casmi26-vt-509-public-reproduction-1125 | COMPLETE | 0.509 | 2026-11-25T15:53:35.303463+00:00 | [快照](../reports/vt_public_pair_20261125/vt_original/score.json) |
 
 唯一提升账本：[improvement_ledger.json](../reports/improvement_ledger.json)；本索引不会修改它或推断Private收益。

@@ -1,6 +1,6 @@
 # 项目导航：先从这里找
 
-2026-11-23 官方只读复核，**当前团队最高 Public MRR@25 为 0.498**，APRIOR 单项 58715019 已 COMPLETE。P5 位点 58715304 为 0.495，与 Taey 和 Apex 同分。原作者公开 0.505 V7 正在独立复现。[APRIOR 正式分数](reports/aprior_repro_20261122/taey0495_aprior/score.json) · [两项单因素](reports/independent_modules_20261122/EXPERIMENT.md) · [公开 0.505 复现](reports/public_high_repro_20261123/EXPERIMENT.md)
+截至 2026-11-25 晚间官方读回，**团队最高 Public MRR@25 为 0.511**。VT Top‑2 保护版 58878001 和 VT 原版 58879146（0.509）均已 COMPLETE。0.505 的 58783014 是前冠军，0.498 的 58715019 仍是历史 FR／NPX 与 VT 组件回放的冻结对照。[VT 正式分数](reports/vt_public_pair_20261125/dispatch_status.json) · [冻结配方](submission/vt_public_pair_20261125/manifest.json)
 
 | 想找什么 | 去哪里 |
 | --- | --- |

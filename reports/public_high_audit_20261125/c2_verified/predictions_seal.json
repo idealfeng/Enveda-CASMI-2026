@@ -1,0 +1,17 @@
+{
+  "candidate_tape_sha256": "d7bed348740ee939d3016ace7cc661e8280d45dfe80d95a3855f517fa8660a2c",
+  "lists_sha256": {
+    "vt_public": "c4cac4e0b3a7bdb731aac9cdaf29b648f643fc16e3931fdf5690a8a98ee5a576",
+    "vt_keep_top2": "5531d2949ef18163922515665b1b01a84b642e0daeb17929610fb39b1b3b7720"
+  },
+  "gate_sha256": "3dcde1794f7265eeecef8a7e3dcbe79f606b80bf13b5032f0a02997a61e55528",
+  "neural_scored": 186,
+  "query_count": 189,
+  "eligible": 118,
+  "queries_with_vt_candidates": 186,
+  "head_changes": {
+    "vt_public": 6,
+    "vt_keep_top2": 0
+  },
+  "read_evaluation_truth": false
+}

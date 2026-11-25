@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-23T14:41:40.584983+00:00",
+  "updated_at_utc": "2026-11-25T15:53:35.378673+00:00",
   "submissions": [
     {
       "submission_ref": 58021256,
@@ -581,13 +581,37 @@
       "submission_ref": 58783014,
       "target": "stormseye/casmi26-goodpjw505-v7-1123",
       "branch": null,
-      "status": "PENDING",
-      "public_score": null,
+      "status": "COMPLETE",
+      "public_score": 0.505,
       "error_description_present": false,
-      "checked_at_utc": "2026-11-23T14:41:06.600964+00:00",
+      "checked_at_utc": "2026-11-25T08:17:30.865686+00:00",
       "evidence": "reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json",
-      "reported_public_score": null,
-      "valid_scored_result": false
+      "reported_public_score": "0.505",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 58878001,
+      "target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.511,
+      "error_description_present": false,
+      "checked_at_utc": "2026-11-25T15:37:13.702012+00:00",
+      "evidence": "reports/vt_public_pair_20261125/vt_top2/score.json",
+      "reported_public_score": "0.511",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 58879146,
+      "target": "stormseye/casmi26-vt-509-public-reproduction-1125",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.509,
+      "error_description_present": false,
+      "checked_at_utc": "2026-11-25T15:53:35.303463+00:00",
+      "evidence": "reports/vt_public_pair_20261125/vt_original/score.json",
+      "reported_public_score": "0.509",
+      "valid_scored_result": true
     }
   ]
 }

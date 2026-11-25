@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-vt-509-public-reproduction-1125",
+  "version": 1,
+  "notebook_sha256": "ccf6d55f1707af327e28c4673eb0b9af485333f08a3f60dfe462588b72ddb0f7",
+  "checks": {
+    "public_source_pin": true,
+    "code_compiles": true,
+    "exact_upstream_restored": true,
+    "native_nist_exclusion": true,
+    "bound_mount_list": true
+  }
+}

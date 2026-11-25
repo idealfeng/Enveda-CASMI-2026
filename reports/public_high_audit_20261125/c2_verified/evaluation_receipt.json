@@ -1,0 +1,9 @@
+{
+  "method": "Safe heavy-atom composition prefilter across all nonlocked truths",
+  "source_configuration_sha256": "70e586f3beeb322124cd6fda1eb8851cee57533cfa7e4215b2d0f6caa2462e84",
+  "source_seal_sha256": "8a6f62ec5b6bda026484a6db51dfeea4e45c41e9ee0ef71a5e1cc3138b554e7a",
+  "baseline_sha256": "705a9d958ad9e277924711f92daf317f4b924af36dca196f107d98abcf7589dc",
+  "metric_source_sha256": "e8e9dea166c6053af186fadf69f2de0d6982b6b00ee66d8072afeba7af4587e5",
+  "evaluator_sha256": "ab9c04c56d1e607da8110afde28a50d9c8db06740bb35e4248f96a458099de08",
+  "metrics_sha256": "1a7bf997fe1752a665fc31e735bf0b1e118ed305f6e2e9867129f1cd8f83b0bc"
+}

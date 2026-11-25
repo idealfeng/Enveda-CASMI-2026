@@ -1,0 +1,73 @@
+{
+  "pid": 43980,
+  "manifest_sha256": "32c1c55bdcec189b129947db279923147393abb573751ad04edbe5e36e66b274",
+  "started_at_utc": "2026-11-25T09:01:15.858172+00:00",
+  "status": "finished",
+  "poll_seconds": 45,
+  "phases": [
+    {
+      "branch": "vt_original",
+      "phase": "accepted",
+      "ref": 58879146
+    },
+    {
+      "branch": "vt_top2",
+      "phase": "accepted",
+      "ref": 58878001
+    }
+  ],
+  "scoring": {
+    "checked_at_utc": "2026-11-25T15:53:35.304468+00:00",
+    "baseline_public_score": 0.505,
+    "branches": [
+      {
+        "branch": "vt_original",
+        "target": "stormseye/casmi26-vt-509-public-reproduction-1125",
+        "actual_target": "stormseye/casmi26-vt-509-public-reproduction-1125",
+        "submission_ref": 58879146,
+        "status": "COMPLETE",
+        "public_score": 0.509,
+        "public_score_available": true,
+        "checked_at_utc": "2026-11-25T15:53:35.303463+00:00",
+        "error_description_present": false
+      },
+      {
+        "branch": "vt_top2",
+        "target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+        "actual_target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+        "submission_ref": 58878001,
+        "status": "COMPLETE",
+        "public_score": 0.511,
+        "public_score_available": true,
+        "checked_at_utc": "2026-11-25T15:37:13.702012+00:00",
+        "error_description_present": false
+      }
+    ],
+    "best_this_batch": {
+      "branch": "vt_top2",
+      "actual_target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+      "submission_ref": 58878001,
+      "public_score": 0.511
+    },
+    "best_overall_public_score": 0.511,
+    "all_branches_terminal": true,
+    "read_only": true,
+    "new_run_or_submission_performed": false
+  },
+  "checked_at_utc": "2026-11-25T15:53:40.953481+00:00",
+  "index_checks": [
+    {
+      "args": [],
+      "exit_code": 0,
+      "output": "{\"models\": 446, \"unique_model_contents\": 43, \"submissions\": 51, \"identical_weight_groups\": 22}\n"
+    },
+    {
+      "args": [
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "{\"status\": \"passed\", \"models_checked\": 446}\n"
+    }
+  ],
+  "finished_at_utc": "2026-11-25T15:53:40.953481+00:00"
+}

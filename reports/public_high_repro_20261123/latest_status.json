@@ -1,5 +1,5 @@
 {
-  "status": "monitoring",
+  "status": "completed_from_bound_readback",
   "pid": 42632,
   "started_at_utc": "2026-11-23T14:41:04.809008+00:00",
   "manifest_sha256": "59cad7752433b7fe90dea0c3378bd160c7d105e2a33511a239dc0c7512d9d1e3",
@@ -7,7 +7,7 @@
   "poll_interval_seconds": 45,
   "read_only": true,
   "new_run_or_submission_performed": false,
-  "checked_at_utc": "2026-11-23T14:41:53.103785+00:00",
+  "checked_at_utc": "2026-11-25T08:17:30.865686+00:00",
   "baseline_public_score": 0.498,
   "branches": [
     {
@@ -15,14 +15,14 @@
       "target": "stormseye/casmi26-goodpjw505-v7-1123",
       "actual_target": "stormseye/casmi26-goodpjw505-v7-1123",
       "submission_ref": 58783014,
-      "status": "PENDING",
-      "public_score": null,
-      "public_score_available": false,
-      "checked_at_utc": "2026-11-23T14:41:53.102781+00:00",
+      "status": "COMPLETE",
+      "public_score": "0.505",
+      "public_score_available": true,
+      "checked_at_utc": "2026-11-25T08:17:30.865686+00:00",
       "error_description_present": false
     }
   ],
-  "best_this_batch": null,
-  "best_overall_public_score": 0.498,
-  "all_branches_terminal": false
+  "best_this_batch": 0.505,
+  "best_overall_public_score": 0.505,
+  "all_branches_terminal": true
 }

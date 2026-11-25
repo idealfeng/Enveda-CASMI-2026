@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "vt_public_pair_20261125",
+  "state_root": "reports/vt_public_pair_20261125",
+  "max_submissions": 2,
+  "baseline_public_score": 0.505,
+  "branches": [
+    {
+      "name": "vt_original",
+      "target": "stormseye/casmi26-vt-509-public-reproduction-1125",
+      "version": 1,
+      "description": "CASMI26 VT 509 public reproduction 1125",
+      "stage_dir": "submission/vt_public_pair_20261125/vt_original",
+      "notebook_sha256": "ccf6d55f1707af327e28c4673eb0b9af485333f08a3f60dfe462588b72ddb0f7",
+      "metadata_sha256": "d594ea477bb47d334d1810f588de8e28b22516334e531e85163c350357a60fd0",
+      "validation_mode": "smoke",
+      "static_review_path": "submission/vt_public_pair_20261125/vt_original/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "vt_pair_audit.json",
+          "expected_fields": {
+            "branch": "vt_original",
+            "version": 1,
+            "upstream_source_sha256": "5f2557c2ddd8a134f272ae06f52bc32b9751dfbc4510ebf708950e9cd9814f0e",
+            "mode": "visible_vt_smoke"
+          },
+          "required_true_checks": [
+            "official_csv",
+            "official_rdkit",
+            "actual_vt_execution",
+            "bound_vt_config",
+            "bound_input_files",
+            "expected_run_scope",
+            "requested_top2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "vt_top2",
+      "target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+      "version": 1,
+      "description": "CASMI26 VT 509 protect top two 1125",
+      "stage_dir": "submission/vt_public_pair_20261125/vt_top2",
+      "notebook_sha256": "9c13a4ddafbe44ad35a7976c05b10581d13d8a1a3f1260813b3b05f13965116c",
+      "metadata_sha256": "668265e478579b71cf041bfb357a4f5bfb09c1b628e956e8850847d714178a64",
+      "validation_mode": "smoke",
+      "static_review_path": "submission/vt_public_pair_20261125/vt_top2/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "vt_pair_audit.json",
+          "expected_fields": {
+            "branch": "vt_top2",
+            "version": 1,
+            "upstream_source_sha256": "5f2557c2ddd8a134f272ae06f52bc32b9751dfbc4510ebf708950e9cd9814f0e",
+            "mode": "visible_vt_smoke"
+          },
+          "required_true_checks": [
+            "official_csv",
+            "official_rdkit",
+            "actual_vt_execution",
+            "bound_vt_config",
+            "bound_input_files",
+            "expected_run_scope",
+            "requested_top2"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at_beijing": "2026-11-23 17:22",
+  "updated_at_beijing": "2026-11-25 23:53",
   "metric": "Kaggle displayed public MRR@25",
-  "current_best": 0.498,
-  "current_best_ref": 58715019,
-  "co_best_refs": [58715019],
+  "current_best": 0.511,
+  "current_best_ref": 58878001,
+  "co_best_refs": [58878001],
   "records": [
     {
       "date_beijing": "2026-11-05",
@@ -374,9 +374,59 @@
       "evidence": "reports/aprior_repro_20261122/taey0495_aprior/score.json",
       "result_report": "reports/independent_modules_20261122/EXPERIMENT.md",
       "next_tests": ["冻结 .498 作为单项比较父版", "锁定更新公开版本的源码、挂载和正式得分"]
+    },
+    {
+      "verified_at_utc": "2026-11-25T08:17:30.865686+00:00",
+      "verified_date_beijing": "2026-11-25 16:17",
+      "before": 0.498,
+      "after": 0.505,
+      "ref": 58783014,
+      "target": "stormseye/casmi26-goodpjw505-v7-1123",
+      "version": 1,
+      "public_score_raw": "0.505",
+      "status": "COMPLETE",
+      "error_description_present": false,
+      "comparison_ref": 58715019,
+      "notebook_sha256": "e0ad5c19cf06a269aad3dd2cf94814b3188795b7393afe4f19a06f30b89c92e4",
+      "recipe_path": "submission/public_high_repro_20261123/goodpjw505_v7_gnps_filter/recipe.json",
+      "recipe_sha256": "65c3a012bb4ec08aec1c53ac213307fbdef1dc8b187280bc83a073c1619a4cfb",
+      "manifest_path": "submission/public_high_repro_20261123/manifest.json",
+      "manifest_sha256": "59cad7752433b7fe90dea0c3378bd160c7d105e2a33511a239dc0c7512d9e1e3",
+      "source": "公开 goodpjw V7 整套复现，执行 AB 质量与身份校验、弱命中第 2 位、FR after P5、APRIOR、UNIQ、NPX 和 E180X 1.1，保留团队 GNPS 参考过滤。",
+      "global_best_step_displayed_delta": 0.007,
+      "attribution_limit": "多个阶段同时变化，+0.007 是整套配方相对 .498 的 Public 显示差。逐项贡献、独立泛化和 Private 收益尚未核实。",
+      "private_gain_verified": false,
+      "evidence": "reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json",
+      "result_report": "reports/public_high_repro_20261123/EXPERIMENT.md"
+    },
+    {
+      "date_beijing": "2026-11-25",
+      "before": 0.505,
+      "after": 0.511,
+      "ref": 58878001,
+      "target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+      "version": 1,
+      "public_score_raw": "0.511",
+      "status": "COMPLETE",
+      "error_description_present": false,
+      "comparison_ref": 58783014,
+      "paired_control_ref": 58879146,
+      "paired_control_public": 0.509,
+      "paired_displayed_delta": 0.002,
+      "global_best_step_displayed_delta": 0.006,
+      "notebook_sha256": "9c13a4ddafbe44ad35a7976c05b10581d13d8a1a3f1260813b3b05f13965116c",
+      "recipe_path": "submission/vt_public_pair_20261125/vt_top2/recipe.json",
+      "recipe_sha256": "bdc74fd2f3ccc8d5817ae3be6667a4bfa46e6c27768012b34c5cd6cdca031124",
+      "manifest_path": "submission/vt_public_pair_20261125/manifest.json",
+      "manifest_sha256": "32c1c55bdcec189b129947db279923147393abb573751ad04edbe5e36e66b274",
+      "source": "Ishan VT 公开配方复现后将 VT 最早插入槽位从第 1 改为第 3。原版 58879146 同批正式完成。",
+      "attribution_limit": "相对旧冠军的 +0.006 为整套配方显示差。同批原版和保护版的 +0.002 对应单项 pmin 变更。逐题影响、独立验证和 Private 收益仍未知。",
+      "private_gain_verified": false,
+      "evidence": "reports/vt_public_pair_20261125/vt_top2/score.json",
+      "result_report": "reports/vt_public_pair_20261125/EXPERIMENT.md"
     }
   ],
-  "latest_api_reverification": "reports/aprior_repro_20261122/taey0495_aprior/score.json",
+  "latest_api_reverification": "reports/vt_public_pair_20261125/dispatch_status.json",
   "research_decisions": [
     {
       "date_beijing": "2026-11-10",
@@ -441,6 +491,22 @@
       "best_public": 0.498,
       "scored_refs": [58715019, 58715304],
       "evidence": "reports/independent_modules_20261122/dispatch_status.json"
+    },
+    {
+      "batch_id": "public_high_repro_20261123",
+      "date_beijing": "2026-11-25",
+      "status": "complete_new_best",
+      "best_public": 0.505,
+      "scored_refs": [58783014],
+      "evidence": "reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json"
+    },
+    {
+      "batch_id": "vt_public_pair_20261125",
+      "date_beijing": "2026-11-25",
+      "status": "complete_new_best",
+      "best_public": 0.511,
+      "scored_refs": [58879146, 58878001],
+      "evidence": "reports/vt_public_pair_20261125/dispatch_status.json"
     }
   ]
 }

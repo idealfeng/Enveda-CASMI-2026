@@ -1,0 +1,138 @@
+{
+  "branch": "vt_original",
+  "rule": {
+    "mode": "score",
+    "c": 1.0,
+    "c1": 1.5,
+    "pmin": 1,
+    "kmax": 10,
+    "strat": "notrestpos",
+    "fill": [
+      3,
+      8
+    ],
+    "cmp1": true
+  },
+  "config": {
+    "BUDGET_S": 6000,
+    "NEURAL": [
+      [
+        "casmi26-scorer-v2-model/**/final_model.pt",
+        0.125
+      ],
+      [
+        "casmi-scorer-x1full/**/final_model.pt",
+        0.375
+      ]
+    ],
+    "W_TF": 0,
+    "W_NP": 0,
+    "W_LP": 0.25,
+    "LP": "vt_lp_e1.npy"
+  },
+  "assets": {
+    "vt_mass.npy": {
+      "sha256": "f0ab996ef48e857b67e76653bb661eb70d6e68d337fc2158a38e1367af5fced0",
+      "bytes": 381619264
+    },
+    "vt_npar.npy": {
+      "sha256": "81c064a6eef24f1d5ddcdcd29c46624c1f21f7e4a4906a6cecb34077438502fa",
+      "bytes": 95404912
+    },
+    "vt_off.npy": {
+      "sha256": "3cc5ce99218f54ab0e56fce2d53df86af632db594bead0f480f0d5b63a07a395",
+      "bytes": 381619272
+    },
+    "vt_pc.npy": {
+      "sha256": "a80ffdcdc8272567c16488351c821b9096a9ab6098f3fe5f8c183a1b8c3e6397",
+      "bytes": 47702520
+    },
+    "vt_smiles.npy": {
+      "sha256": "987e60aeb4f49c25c4cdba303765a1cf591922b375aec72fae2712381d29ab1a",
+      "bytes": 3248720130
+    },
+    "vt_tfmask.npy": {
+      "sha256": "ac993eab7b4d53121837327d3570142fbcbfbe90cdace27ad6b6238f81fb54f0",
+      "bytes": 381619264
+    },
+    "vt_tf_names.json": {
+      "sha256": "8fc2d1f723321e2e7770a3bf7bb93d3fb0573af0f364c170bf5cc046c4b8c386",
+      "bytes": 636
+    },
+    "vt_lp_e1.npy": {
+      "sha256": "3f25f53c76536fcfb8a1d04477c64b134d83bf0f758155f8e4ba9c9ac3ef26a4",
+      "bytes": 95404912
+    },
+    "casmi-scorer-x1full/**/final_model.pt": {
+      "sha256": "67dcec2aafe2020abf4e2d1f8ac489ca5b22c3266cd691a89cb2976f63cd8a15",
+      "bytes": 11872818
+    },
+    "casmi-scorer-x1full/**/config_used.json": {
+      "sha256": "587afcb75c8cda2ca27ed28e404508936c840308cb422761a5ad19e515e523c2",
+      "bytes": 825
+    },
+    "casmi26-scorer-v2-model/**/final_model.pt": {
+      "sha256": "c08d2101154d057890de088be63834eb622468892a3b842512fdc5a65e02ff46",
+      "bytes": 11872818
+    },
+    "casmi26-scorer-v2-model/**/config_used.json": {
+      "sha256": "5ed9578966792110846b3bf7c11a34d8247fa8e57d168b37124d208924fd9524",
+      "bytes": 836
+    },
+    "casmi26-v3-models/**/fpnet_0.pt": {
+      "sha256": "edccf479a2a2e53461a06bc5e1aee4341b22abb32302c4f6d2c45281000d742a",
+      "bytes": 198790165
+    },
+    "casmi26-v3-models/**/fpnet_1.pt": {
+      "sha256": "6f60a22b3c3b21aa48d47328bb9523bdf07cc004bfb72966e0f9713507c24f2e",
+      "bytes": 198790165
+    },
+    "fpnet_fold0.pt": {
+      "sha256": "ddf6eaaa8e541a16e3f0357ed30f0346e529054f75d5619aedb6024dcb1bd7f0",
+      "bytes": 198789484
+    },
+    "casmi26-v2-pool/**/fp_bits.npy": {
+      "sha256": "c3869e86449d6fed6e79e9655f8a7d35bd55c3138ecddfc1dae5072627e78677",
+      "bytes": 41032
+    },
+    "casmi26-v2-pool/**/pool_fp.npy": {
+      "sha256": "f02d91eeb4e2be5687ce678c199aa09a3acda1e821478372fc23fd1c7edf55e8",
+      "bytes": 908986707
+    },
+    "casmi26-v2-pool/**/pool_meta.parquet": {
+      "sha256": "82b8c40315611289b9a4004b3af18d6d3402b3cd5baa4ee5723da07b7e2f6bb0",
+      "bytes": 36692358
+    }
+  },
+  "source_sha256": "5f2557c2ddd8a134f272ae06f52bc32b9751dfbc4510ebf708950e9cd9814f0e",
+  "claimed_author_public": 0.509,
+  "author_submission": 58766113,
+  "source_code_digest": "047be71dbf05a19c90a950de235f6d90af268c31a79c301057d85ba43e889338",
+  "source_version": 3,
+  "equivalent_scored_code_version": 1,
+  "builder_sha256": "211322f5765d084f050b2f28cccebbb65c9ed8516099a2c9b715ddc71a88133d",
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+    "sanpier/casmi-spectrum-model-v1/1",
+    "taeyangg4/casmi26-extlib-gnps-full/1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+    "taeyangg4/casmi26-fr3to25-clean/1",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+    "bgunshui/casmi26-scorer-v2-model/1",
+    "ishankarnick/casmi-scorer-x1full/1",
+    "ishankarnick/casmi26-vt0/1",
+    "ishankarnick/casmi26-vtlp/2",
+    "sanpier/catalogue-experiment-saner/1",
+    "metric/rdkit-2026-3-3-wheel/1"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80/1"
+  ],
+  "image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "comparison_team_ref": 58783014,
+  "run_scope": "Public fast visible path plus actual 12-query VT inference. Full hidden rerun.",
+  "branch_difference": "Original VT pmin 1 versus protected pmin 3. Shared observation only."
+}

@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+  "version": 1,
+  "branch_sha256": "eaddbbb66cbfb613091bdfd0ad7f8a57c0ad791ec8cf816025bac9fa9c33ba63",
+  "submission_ref": 58878001,
+  "actual_target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+  "status": "COMPLETE",
+  "public_score": "0.511",
+  "public_score_available": true,
+  "error_description_present": false,
+  "checked_at_utc": "2026-11-25T15:37:13.702012+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

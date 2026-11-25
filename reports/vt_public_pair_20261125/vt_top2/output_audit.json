@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+  "version": 1,
+  "actual_target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+  "branch_sha256": "eaddbbb66cbfb613091bdfd0ad7f8a57c0ad791ec8cf816025bac9fa9c33ba63",
+  "notebook_sha256": "9c13a4ddafbe44ad35a7976c05b10581d13d8a1a3f1260813b3b05f13965116c",
+  "checked_at_utc": "2026-11-25T08:58:43.382571+00:00",
+  "checks": {
+    "csv_schema_and_official_identities": true,
+    "version_source_private_offline": true,
+    "observer:vt_pair_audit.json": true
+  },
+  "files": [
+    {
+      "name": "submission.csv",
+      "bytes": 155304,
+      "sha256": "2645e1464b7e274c7bb6453df00beb729e5f9348cc31abf3ef7eb2d8aa0a7604"
+    },
+    {
+      "name": "vt_pair_audit.json",
+      "bytes": 592,
+      "sha256": "8092fc9ad3b052a80741a892cbf493daec580f29b3d012b8d2a33d3a89142a4a"
+    }
+  ],
+  "csv": {
+    "rows": 400,
+    "rdkit": "2026.03.3",
+    "duplicate_identity_rows": []
+  },
+  "submission_sha256": "2645e1464b7e274c7bb6453df00beb729e5f9348cc31abf3ef7eb2d8aa0a7604",
+  "total_bytes": 155896,
+  "validation_mode": "smoke",
+  "scope": "visible_smoke_only_not_hidden_score",
+  "signed_urls_persisted": false,
+  "read_only": true,
+  "competition_submission_performed": false
+}

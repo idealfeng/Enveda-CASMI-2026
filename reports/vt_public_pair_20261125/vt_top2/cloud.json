@@ -1,0 +1,15 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+  "version": 1,
+  "branch_sha256": "eaddbbb66cbfb613091bdfd0ad7f8a57c0ad791ec8cf816025bac9fa9c33ba63",
+  "notebook_sha256": "9c13a4ddafbe44ad35a7976c05b10581d13d8a1a3f1260813b3b05f13965116c",
+  "metadata_sha256": "668265e478579b71cf041bfb357a4f5bfb09c1b628e956e8850847d714178a64",
+  "requested_at_utc": "2026-11-25T08:49:22.032229+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-11-25T08:49:25.705697+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false
+}

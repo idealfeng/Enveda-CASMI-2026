@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-25T08:58:48.533192+00:00",
+  "target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+  "version": 1,
+  "actual_target": "stormseye/casmi26-vt-509-protect-top-two-1125",
+  "branch_sha256": "eaddbbb66cbfb613091bdfd0ad7f8a57c0ad791ec8cf816025bac9fa9c33ba63",
+  "notebook_sha256": "9c13a4ddafbe44ad35a7976c05b10581d13d8a1a3f1260813b3b05f13965116c",
+  "server_source_sha256": "9c13a4ddafbe44ad35a7976c05b10581d13d8a1a3f1260813b3b05f13965116c",
+  "checks": {
+    "target": true,
+    "version": true,
+    "private": true,
+    "offline": true,
+    "gpu": true,
+    "source_contents": true,
+    "dataset_sources": true,
+    "kernel_sources": true,
+    "competition_sources": true,
+    "no_model_source_dependencies": true
+  },
+  "session_status": "COMPLETE",
+  "failure_message_present": false,
+  "read_only": true,
+  "source_raw_bytes_equal": true,
+  "source_binding_method": "Join cell.source lists; every other Notebook JSON field must remain equal.",
+  "requested_dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+    "sanpier/casmi-spectrum-model-v1/1",
+    "taeyangg4/casmi26-extlib-gnps-full/1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+    "taeyangg4/casmi26-fr3to25-clean/1",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+    "bgunshui/casmi26-scorer-v2-model/1",
+    "ishankarnick/casmi-scorer-x1full/1",
+    "ishankarnick/casmi26-vt0/1",
+    "ishankarnick/casmi26-vtlp/2",
+    "sanpier/catalogue-experiment-saner/1",
+    "metric/rdkit-2026-3-3-wheel/1"
+  ],
+  "observed_dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "bgunshui/casmi26-scorer-v2-model",
+    "ishankarnick/casmi-scorer-x1full",
+    "ishankarnick/casmi26-vt0",
+    "ishankarnick/casmi26-vtlp",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "requested_kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80/1"
+  ],
+  "observed_kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "numeric_source_versions_read_back": false
+}

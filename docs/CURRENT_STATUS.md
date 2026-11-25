@@ -1,8 +1,8 @@
 ﻿# 当前交接状态
 
-2026-11-21 更新。先读此页，再按链接继续；旧可行性计划不能覆盖实际结果。
+2026-11-26 更新。先读此页，再按链接继续。
 
-- **当前正式最高 0.498，58715019**。冻结 Taey 0.495 后只加保首位的 APRIOR 尾部重排。P5 位点 58715304、Taey 58652294 和 Apex 58676384 均为 0.495。11 月 23 日启动公开 0.505 V7 整版复现。[正式回执](../reports/aprior_repro_20261122/taey0495_aprior/score.json) · [两项单因素](../reports/independent_modules_20261122/EXPERIMENT.md) · [0.505 复现](../reports/public_high_repro_20261123/EXPERIMENT.md)
+- **当前正式最高 0.511，58878001**。VT Top‑2 保护与 VT 原版 58879146（0.509）均 COMPLETE。相对上一冠军 58783014（0.505）提升 0.006，同批把 VT 最早插入从第 1 调至第 3 提升 0.002。后续冠军对照绑定 58878001 的 VT 后最终名单及同跑 `main_rank`。[正式回执](../reports/vt_public_pair_20261125/dispatch_status.json) · [新高归因](../reports/vt_public_pair_20261125/EXPERIMENT.md#正式结果)
 
 - **11/18 的 200 题 A/B/C 本地诊断已完成**。C1 MRR@25 为 0.904917／0.906583／0.906583，C2 为 0.854396／0.855836／0.858336。C2 中 AB 后加网络相对 AB 前的 +0.002500 全部来自开发集一题升首，40 题保留部分顺序同分。[最终读回](../reports/network_followup_20261117/RESUME_20261118.md) · [C2 评分](../reports/network_followup_20261117/panel_class2_evaluation/REPORT.md)
 - **历史对照 0.492 / 58455482、58455510**。11/17 北京时间 23:22 两版均 COMPLETE、0.492，无错误。旧 0.488 的 58156482 配方保留，Notebook SHA256 `2bb94c91b176f95dfdff52f08781443ffee004c20d06aeb30efb14d0c0112fc7`。[.492 正式结果及归因](../reports/public_network_20261117/ROUND_RESULT_20261117.md) · [.488 固定 Notebook](../submission/optimization_20261109/mass_guarded_extlib/notebook.ipynb)

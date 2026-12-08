@@ -1,0 +1,57 @@
+{
+  "checked_at_utc": "2026-12-08T13:20:55.267288+00:00",
+  "ref": "swx7ppj/casmi26-e1-multispectrum-adjudication-541",
+  "scriptVersionId": 379518194,
+  "source_sha256": "e9e44375c5f1fd5bb65db9389ecdca7c04d846b6670de48a3852b42b3baa5495",
+  "read_only": true,
+  "notebook_executed_locally": false,
+  "candidate_scope": "author visible smoke",
+  "output_inventory_checked": 200,
+  "pages": 1,
+  "selected_outputs": {
+    "000-v66ag-proof.json": {
+      "downloaded": true,
+      "sha256": "f794df33eb13fadd2c587cfe0e5958afe4b1b5f0fe9a913d79b08f2413e58d38",
+      "bytes": 154,
+      "version_verified": true
+    },
+    "cand_pool_summary.csv": {
+      "downloaded": true,
+      "sha256": "4c45fe48b8d8deaea8e89066862baa2dc5d2fdbd22783508e41db737ced9be64",
+      "bytes": 3196,
+      "version_verified": true
+    },
+    "e160_0524_strat_k1_6p_h1n1_audit.json": {
+      "downloaded": true,
+      "sha256": "c16d87bf60a1cfd70076af97ff49c4933c216660c1b956cf664929dee032180d",
+      "bytes": 1055,
+      "version_verified": true
+    },
+    "e1_diag.json": {
+      "downloaded": true,
+      "sha256": "b2040229a09594c25d915451aa67d6457037d4d67367db4c30031d6314555b8d",
+      "bytes": 32221,
+      "version_verified": true
+    },
+    "e1_frozen_spectra.parquet": {
+      "downloaded": false,
+      "name": "e1_frozen_spectra.parquet",
+      "version_verified": true
+    },
+    "e1_outsider_spectra.parquet": {
+      "downloaded": false,
+      "name": "e1_outsider_spectra.parquet",
+      "version_verified": true
+    }
+  },
+  "visible_e1_summary": {
+    "rows": 12,
+    "paired_spectra": 14,
+    "group_gate_passed": 0,
+    "swaps": 0,
+    "cache_status": {
+      "frozen": "ok",
+      "outsider": "ok"
+    }
+  }
+}

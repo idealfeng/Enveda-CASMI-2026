@@ -1,0 +1,108 @@
+{
+  "status": "ready_official_train_and_505_AB_disjoint_within_audited_scope",
+  "base_submission": 58783014,
+  "seed": 20261125,
+  "rdkit": "2026.03.3",
+  "numpy": "2.2.6",
+  "pyarrow": "19.0.1",
+  "input_sha256": {
+    "validation/datasets.py": "e9c9333172c1f47ce0f5506e12bd575c41cac702194bdc4fc12502e5f3d49861",
+    "validation/metric.py": "e8e9dea166c6053af186fadf69f2de0d6982b6b00ee66d8072afeba7af4587e5",
+    "scripts/audit_extlib2_novel_identity_candidates_20261114.py": "ddd096e19110eb0533bd46c8ce010e9bf81beebaf27c05bc3ab34b3bbcb7a2f7",
+    "scripts/audit_extlib2_increment_20261114.py": "c3b32fa349ca4979c1a51ccb1570cd004448e316243009eae03ce9d48a68125b",
+    "runs/validation_pilot_20261104/manifest.json": "a017e81c54a15cbec8a88abf36d569f7dcf44ba846391a6cbb26a1497ea505be",
+    "runs/validation_pilot_v2_20261104/manifest.json": "8e1ab36f2d8b7f800aa88baf845c0ffdc3790d36bdcabbb6d465ace05a571b09",
+    "runs/validation_pilot_v2_20261104/dataset_integrity_report.json": "f291f19dd265dfe605069638a1cbb2b61c976871e7debd507bdee16df668caef",
+    "reports/train_update_npx_audit_20261125/train_audit_receipt.json": "61037d8becb89fda3d25f9fd1850d92b532d41aeda30942716c822eb360ee85b",
+    "reports/extlib2_increment_20261114/bounded_official_identity_audit.json": "e56e82b403702e280ba913023344e2fdb116c64936f6e745e95c96b120e410e5",
+    "reports/extlib2_increment_20261114/spectrum_overlap_complete.json": "db8fc497466fabef2091a6e936cdcc81e9f7e93f631ae48454fff006c5209c3c",
+    "runs/extlib2_increment_20261114/novel_candidate_identity_rows.parquet": "401929d9a400f03b11c15bfca3d9efb576911b2c70dabb7d8ef57ddd7f8151ed",
+    "runs/extlib2_increment_20261114/spectrum_membership.parquet": "c0799a89a269cec35d0e9f6ab1d23d7269b667695b98620e7eb007ff4758fe3d",
+    "assets/kaggle/nakhun/casmi26-extlib2/v1/extlib2/ext2_in_flat.npy": "7f28b12469a15ed577b66537867153e78fbcf10c155e94332d758e26f95c1c0c",
+    "assets/kaggle/nakhun/casmi26-extlib2/v1/extlib2/ext2_meta.parquet": "85a20dc86673da64298656a04b6e0fcd651cba9752d0afade913caa428a75b26",
+    "assets/kaggle/nakhun/casmi26-extlib2/v1/extlib2/ext2_mz_flat.npy": "0f1026d394c7973e81196f4223c0f29e79bbd3339c3cbd77f2fd8765fa402c9b",
+    "assets/kaggle/nakhun/casmi26-extlib2/v1/extlib2/ext2_offsets.npy": "c71347dfb182e73e58bf0b782eee7b9cd49e6dc0e43a64b485699eac881e6e60",
+    "assets/kaggle/taeyangg4/casmi26-extlib-gnps-full/v1/ext_meta.parquet": "617e14729dfb7eeca9ea4c4f27d4d7616b280d218ea281ba139ec09bbeb04de6",
+    "assets/kaggle/taeyangg4/casmi26-extlib-gnps-full/v1/ext_mz.npy": "ff0e5fd070320793721b3c2457e9f4e76ad42115f5d53730195021671b7be481",
+    "assets/kaggle/taeyangg4/casmi26-extlib-gnps-full/v1/ext_in.npy": "a47fe1d8f270d73eae9ca2d3e59eb618d55a8c1a3801ea1b7abd797c2caa61eb",
+    "assets/kaggle/samartalwar/casmi-2026-spectral-library-massbankharmonized/v1/spectra.parquet": "6ebb46b32ddd344d988c3bdb90e7160d4ce46e6d0b900a1217607aa2234c9477",
+    "reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/binding.json": "117441d144b018d75fb3d9b4385619a6c84e11dbec4b705f31d8b72c2d82a9cd",
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-v3-models/code/casmi/chem.py": "99474f23d8a67040b0c0f8c70e73592a6f7f656f50103e350ca473451e2169f1"
+  },
+  "script_sha256": "f952042ee4d339d9f64bb1f991b129edecac2f757bf014af0421abef6f45745b",
+  "official_train_sha256_from_byte_receipt": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "locked_role": {
+    "locked_identities": 250,
+    "files_or_keys_opened": false,
+    "frozen_split_sha256_from_manifest": "7126c55aebbc33505d1659797550d0d90cbb3014e3116862cf75cdde0c3e7ee0",
+    "proof": "Original validation/datasets.py freeze_splits defines the locked role as official metric identities selected solely from official train. The pinned bounded extlib2 audit verified absence from the matching complete train catalogue. Only role metadata and checksums were read."
+  },
+  "candidate_stage": {
+    "source_extlib2_rows": 1365,
+    "source_extlib2_identities": 115,
+    "chemically_valid_rows": 1365,
+    "production_gnps_audit": {
+      "metadata_rows": 198581,
+      "distinct_smiles": 150265,
+      "composition_matched_smiles": 1200,
+      "matching_identities": 0,
+      "precursor_compatible_peak_rows_checked": 635,
+      "source_accessions_present": 198581,
+      "strict_matching_signatures": 0,
+      "quantized_matching_signatures": 0
+    },
+    "exclusions_by_reason": {
+      "kept": 1365
+    }
+  },
+  "holdout": {
+    "molecules": 115,
+    "spectra": 1365,
+    "molecules_by_source": {
+      "MassBank": 114,
+      "GNPS2:GNPS-SELLECKCHEM-FDA-PART2": 1
+    },
+    "spectra_by_adduct": {
+      "[M-H]-": 450,
+      "[M+H]+": 915
+    },
+    "spectra_by_instrument": {
+      "LC-ESI-QTOF": 90,
+      "LC-ESI-QFT": 1274,
+      "LC-ESI-qTof": 1
+    }
+  },
+  "acquisition_duplicate_signatures": {
+    "strict": "Positive finite peaks sorted by mz; max-normalized intensity and mz cast float32; mode and float32 precursor; B uses its ACTUAL deployed synthesized H precursor.",
+    "quantized": "Top128 by normalized intensity, sorted mz; mz rounded1e-4Da/intensity1e-5; mode and precursor rounded1e-3Da. Equality is a possible transformed duplicate, not proof; inequality is not proof of independent acquisition."
+  },
+  "validity": {
+    "precursor_mass_agreement": "absolute error <= 0.002 Da + 10 ppm of structure exact mass",
+    "minimum_positive_finite_peaks": 3,
+    "allowed_adducts": [
+      "[M+H]+",
+      "[M+NH4]+",
+      "[M-H2O+H]+",
+      "[M-2H2O+H]+",
+      "[M+Na]+",
+      "[M+K]+",
+      "[M-H]-",
+      "[M-H2O-H]-",
+      "[M+CH2O2-H]-",
+      "[M+Cl]-"
+    ],
+    "per_identity_spectra_cap": null
+  },
+  "limitations": [
+    "Original source accession IDs, collision energies and absolute intensities are unavailable in the extlib2 release. Synthetic spectrum IDs bind to exact publisher row numbers only.",
+    "An archived full official-train strict / quantized peak audit and a pinned local production GNPS audit are available. These signatures do not exclude all differently processed or reacquired near duplicates.",
+    "Canonical query identities are absent from official train, historical AB and the replacement production GNPS-A; training-positive, training-negative, monitoring and pretraining manifests for every ranker component are unavailable.",
+    "This is heavily MassBank / QFT sourced. The cohort has a different instrument and collision-energy distribution from the competition and does not establish fully model-independent generalization."
+  ],
+  "output_sha256": {
+    "test.parquet": "c680a147af862fb5558264c1e94f2bcf734b1525cfee8984feb436b35ee385e8",
+    "sample_submission.csv": "454cb583dfe53c10330e57735bdf6913a5b17096838a1c073636092efe359dd1",
+    "truth.csv": "a718db09f78238203c71a90709e746becf505021e22a5d7526f25e31e0f67486",
+    "source_row_audit.csv": "9362d6058cabdd8f37cd28e3fb9cc7700e0969972751e656d3d9a77e2b69c2a5"
+  }
+}

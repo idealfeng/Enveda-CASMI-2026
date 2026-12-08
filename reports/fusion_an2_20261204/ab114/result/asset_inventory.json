@@ -1,0 +1,120 @@
+{
+  "champion": {
+    "ref": 59325918,
+    "public_score": "0.521",
+    "actual_target": "stormseye/casmi26-as355-v2-public-reproduction-1203",
+    "status": "COMPLETE",
+    "checked_at_utc": "2026-12-04T09:55:01.761846+00:00",
+    "error_description_present": false,
+    "notebook_sha256": "36cd7e4185c3fa9ec666857b3eda3685cac04d9f4728d2f2d8b137a25a1a751d",
+    "expected_version": 1,
+    "binding_status": "passed",
+    "recipe_sha256": "c8ca63a92a3f797d652ad6e2ac06a08947743799974337bb77df59b85ff7d4d3",
+    "metadata_sha256": "0bbd71536b24de537126d1ea38061a5bf61f1c46cc168ddf1615ff5cf0cf1ecd",
+    "frozen_path": "submission/public_high_submit_20261203/as355_v2"
+  },
+  "prediction_tapes": [
+    {
+      "path": "reports/public_high_submit_20261203/as355_v2/outputs/submission.csv",
+      "scope": "team_visible_fast_static",
+      "sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04",
+      "rows": 400,
+      "unique_ids": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/fusion_an2_20261204/author_tapes/as355/submission.csv",
+      "scope": "author_v2_visible",
+      "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "rows": 400,
+      "unique_ids": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/fusion_an2_20261204/author_tapes/as355/submission_pre_icegl2.csv",
+      "scope": "author_v2_visible",
+      "sha256": "f34c80c386b7c9be0c9d2c589efdb21a56b7102fac57c83c43e36493fd5bb341",
+      "rows": 400,
+      "unique_ids": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/fusion_an2_20261204/author_tapes/as355/submission_before_vt.csv",
+      "scope": "author_v2_visible",
+      "sha256": "522206f48dbdc3e6e26762f1f505757edfeb591cafadd5f6107c2a7df8a521e4",
+      "rows": 400,
+      "unique_ids": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/public_high_repro_20261203/component_replay/as355_ranked.csv",
+      "scope": "local_sodium_component",
+      "sha256": "a4d536c1d1f7f861b8e24a0571c96e665ee3fe44e2a67268cf4ad0aa9d72c98a",
+      "rows": 6,
+      "unique_ids": 6,
+      "overlap_with_114": 0
+    }
+  ],
+  "author_inventory_path": "reports/fusion_an2_20261204/author_tapes/as355/receipt.json",
+  "author_inventory_sha256": "72899449efe7e136dfac248f105ec2e30a7b0b95bd0134e9169088be63915c5d",
+  "author_inventory_count": 1985,
+  "author_published_fit_names": [],
+  "mechanics_receipt_sha256": "7537f696ce32a2d8e5ecb67ede3c91bae8b7b3ea2ce48cce81a5bb42c13bcd55",
+  "mechanics": {
+    "scope": "synthetic mechanics fixture before ICE+GL",
+    "labels_read": false,
+    "fixture_rows": 15,
+    "source_b_identical_to_executed_gli_cell": true,
+    "reference_io_adapter": "copy published temporary output over fixture CSV in the Windows sandbox",
+    "tested": [
+      "inverse lexical tie break",
+      "finite hidden gates",
+      "ties-to-even top share",
+      "raw/official tautomer alias",
+      "rank-two move",
+      "rank-25 eviction",
+      "direct-match shield",
+      "stable canonical dedup",
+      "donor identity mismatch",
+      "leader unchanged",
+      "SHA256 seal"
+    ],
+    "gli_source_sha256": "35996eb7b49110b3516f6f1819933074bd963af0ca3c30ae1210c7552f86c4cf",
+    "gli_source_cell": 36,
+    "replay_sha256": "5aea494b8e9f5fe611ce6132f5fa4fb122dd972fc0fd013ce1bb0ccb94221520",
+    "check_sha256": "44abfae61d1353ea944d779a43a6ab27f1f4d62f5a7225aac15566be2a129afb",
+    "rdkit_version": "2026.03.3",
+    "summary": {
+      "queries": 15,
+      "eligible": 10,
+      "chosen": 5,
+      "gate_counts": {
+        "chosen": 5,
+        "eligible_outside_top_share": 5,
+        "direct_match_shield": 1,
+        "below_prediction_floor": 1,
+        "no_smiles_for_top_analog": 1,
+        "no_analog_record": 1,
+        "no_analog_candidate": 1
+      },
+      "a0_differs_from_a": 1,
+      "b_differs_from_a": 4,
+      "b0_differs_from_a0": 4,
+      "chosen_actions_differ": 1,
+      "selected_donor_raw_identity_mismatch": 0,
+      "b_actions": {
+        "inserted": 3,
+        "moved": 1,
+        "already_top_two": 1,
+        "not_chosen": 10
+      },
+      "b0_actions": {
+        "moved": 2,
+        "inserted": 2,
+        "already_top_two": 1,
+        "not_chosen": 10
+      },
+      "input_leaders_preserved": true
+    }
+  }
+}

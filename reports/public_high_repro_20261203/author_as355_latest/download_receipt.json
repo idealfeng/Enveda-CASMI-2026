@@ -1,0 +1,11 @@
+{
+  "url": "https://www.kaggle.com/api/v1/kernels/pull?userName=kozykappa&kernelSlug=casmi26-lb-0-521-isomer-fusion-as355",
+  "downloaded_at_utc": "2026-12-03T14:11:19.544751+00:00",
+  "version": 2,
+  "ref": "kozykappa/casmi26-lb-0-521-isomer-fusion-as355",
+  "source_sha256": "397e402ae8804fb922a283316fdc79776159beff5cacce6cba24b6007e4f3536",
+  "api_sha256": "b5629cf3cbe84794180bc450911650a2ae6ce1d93a1611a00a20dcbd69fcaea3",
+  "api_bytes": 2129380,
+  "executed": false,
+  "assets_downloaded": false
+}

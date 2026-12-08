@@ -1,0 +1,17 @@
+inchikey14 in train is not the metric key
+
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/762746
+
+Author: Vaibhav Mahore
+
+Posted: 2026-11-28T21:34:41.570Z
+
+The metric strips stereo, canonicalizes the tautomer, then takes the InChIKey first block. The inchikey14 column skips the tautomer step.
+
+In a sample of 5,006 structures, 1.82% get a different key and 0.90% have a tautomer twin under another inchikey14.
+
+GroupKFold on inchikey14 split 16 of 21 twin groups across folds. Grouping on connected components split 0.
+
+The notebook has the exact MRR@25 check and the fold helper, CPU only.
+
+https://www.kaggle.com/code/vaibhavmahore/casmi-2026-tautomer-trap-exact-mrr-25-harness

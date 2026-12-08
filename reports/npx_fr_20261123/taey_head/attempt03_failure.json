@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error": "Traceback (most recent call last):\n  File \"D:\\Paper\\casmi\\scripts\\replay_taey_heads_20261123.py\", line 208, in <module>\n    execute()\n  File \"D:\\Paper\\casmi\\scripts\\replay_taey_heads_20261123.py\", line 158, in execute\n    raise ValueError(f\"Network fell back: {scope['_nnet_audit']}\")\nValueError: Network fell back: {'version': 'L1-1.1.0', 'arm': 'D', 'lock1': True, 'lambda_value': 0.35, 'cap_s': 1800.0, 'status': 'failed closed: original bytes kept', 'exception': 'ModuleNotFoundError(\"No module named \\'scipy\\'\")', 'elapsed_s': 374.23499999998603}\n",
+  "code_sha256": "4840bf9e1d23d2913ad9a77cbae9587bc72836b990167abbcf5bd09ab90052e5"
+}

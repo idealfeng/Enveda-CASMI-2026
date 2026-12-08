@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "public_gate_raw_keys": 250,
+  "public_gate_raw_keys_sha256": "509c64ac964ea56343ca8aa186aaae94c79ed13467281f17b7b5057af58c06db",
+  "sample_manifest_sha256": "d9dc75227a7f6a7ef9b3274cd7d2fe8c7ad803fc6908cbba1e1693e6bb447282",
+  "overlap": 0,
+  "key_column": "inchikey14",
+  "gate_source": "enveda-np-examples",
+  "gate_molecule_smiles_or_spectra_used": false,
+  "original_overlap": 18,
+  "original_audit_sha256": "f0f84221fcdf8799556fd98aeb19b5aeb742fbf78e980d85b5b7b7d44d90a21f"
+}

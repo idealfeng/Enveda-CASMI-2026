@@ -1,0 +1,11 @@
+{
+  "total_candidates": 4682,
+  "saturated_logit_gt_4": 3532,
+  "saturated_rate": 0.754378,
+  "movable_correct_tail": 41,
+  "movable_correct_saturated": 40,
+  "movable_correct_saturated_rate": 0.97561,
+  "tail_formula": "score = -1.5 ln(rank) + 0.35 clip(logit p_np, -4, 4)",
+  "lambda_": 0.35,
+  "clip_bound": 4.0
+}

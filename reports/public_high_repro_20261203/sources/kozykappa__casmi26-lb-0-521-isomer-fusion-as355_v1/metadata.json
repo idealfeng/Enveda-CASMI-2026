@@ -1,0 +1,50 @@
+{
+  "id": 149247335,
+  "ref": "kozykappa/casmi26-lb-0-521-isomer-fusion-as355",
+  "title": "CASMI26 LB[0.521] Isomer Fusion AS355",
+  "author": "Kydyrbek Kozykorpesh",
+  "slug": "casmi26-lb-0-521-isomer-fusion-as355",
+  "lastRunTime": "2026-11-30T14:12:35.520Z",
+  "language": "python",
+  "kernelType": "notebook",
+  "isPrivate": false,
+  "enableGpu": true,
+  "enableInternet": false,
+  "categoryIds": [
+    "gpu"
+  ],
+  "datasetDataSources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "bgunshui/casmi26-scorer-v2-model",
+    "ishankarnick/casmi-scorer-x1full",
+    "ishankarnick/casmi26-vt0",
+    "ishankarnick/casmi26-vtlp",
+    "ishankarnick/casmi26-vtpid",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernelDataSources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "competitionDataSources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "totalVotes": 38,
+  "enableTpu": false,
+  "currentVersionNumber": 1,
+  "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machineShape": "NvidiaTeslaT4",
+  "source_sha256": "2cc5bb0bdbf9c93bf2b861c7f8ce801925faa73c3ace3dfb1cdfa5f17cf1088f",
+  "requested_version": 1,
+  "queried_at_utc": "2026-12-03T14:12:36.050499+00:00",
+  "api": "kernels.KernelsApiService/GetKernel",
+  "source_size": 904553
+}

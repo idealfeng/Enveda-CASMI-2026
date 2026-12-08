@@ -1,0 +1,10 @@
+{
+  "scope": "compiled production extension, not an end-to-end V7 execution",
+  "baseline_sha256": "e0ad5c19cf06a269aad3dd2cf94814b3188795b7393afe4f19a06f30b89c92e4",
+  "new_notebook_sha256": "5afda52432a99ae51b5f7db18eae4fc64e38877ce51c05a9e5e99dc170423209",
+  "original_cells_identical": true,
+  "default_mode": "off",
+  "production_config_sha256": "9a07cd5bebdf36cfb47666815d77a4c1b52b1bc40407d99fba6ec70523ad5c5b",
+  "implementation_sha256": "dd67b85146d5ad709f8205bd84aab7da479e0bda9613fc91083a14d310be8770",
+  "builder_sha256": "9fba3c1ae9804fa2d1953efc74769c0f2c1214373a3707033f7dec6b003d3831"
+}

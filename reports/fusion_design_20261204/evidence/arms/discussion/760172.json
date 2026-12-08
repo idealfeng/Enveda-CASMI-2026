@@ -1,0 +1,18 @@
+{
+  "id": 760172,
+  "read_only": true,
+  "checked_at_utc": "2026-12-04T10:25:19.467028+00:00",
+  "topic": {
+    "id": 760172,
+    "title": "Gotcha for forked public kernels: a silent IS_RERUN / scoring-detection switch",
+    "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760172",
+    "postDate": "2026-11-18T19:08:49.427Z",
+    "authorName": "Jacob Cascone",
+    "authorUrl": "https://www.kaggle.com/jacobcascone",
+    "forumName": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+    "forumId": 11293906,
+    "content": "<p>Sharing something that cost me a few wasted submissions: if you fork a public kernel here, don't trust a status of COMPLETE by itself.Some notebooks silently skip their expensive real inference pipeline unless they detect Kaggle's own competition-scoring environment, gated behind something like an IS_RERUN or KAGGLE_IS_COMPETITION_RERUN flag. That detection logic breaks the moment you fork the notebook under your own account, since the flag's effective value changes. Net result: it still runs, still says COMPLETE, but quietly takes the cheap no-op path instead of the real one.Worth grepping for that pattern before spending a submission on any fork, and forcing the real branch if you find it. Also worth hash-diffing your output file against everything you've already submitted, which caught two differently-named forks on my end that produced byte-identical outputs\n. Curious if anyone has found other silent fallback patterns in the public kernels here.</p>"
+  },
+  "comments": [],
+  "comments_truncated": false
+}

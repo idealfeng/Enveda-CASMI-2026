@@ -1,0 +1,13 @@
+molecule_id,query_source,raw_candidates,canonical_candidates,raw_truth_rank,canonical_truth_rank,eligible,selected,top_analog_correct
+extlib2_00fabb9230ce00bc9af3e82b,MassBank,0,0,,,False,False,False
+extlib2_05572cd2c5cc0198d1643cc8,MassBank,31,31,,,False,False,False
+extlib2_08b6d9093206fb045e55508c,MassBank,157,157,,,False,False,False
+extlib2_0c088d0f3e69560d0ce69cdf,MassBank,5,5,,,False,False,False
+extlib2_0cee1ec9537918c62d834a5c,MassBank,0,0,,,False,False,False
+extlib2_13ac05df11c084b39cf560cf,MassBank,4,4,,,False,False,False
+extlib2_14045d0920e059cc7d458ac4,MassBank,20,20,,,False,False,False
+extlib2_14744066d517a979b4616c8f,MassBank,6,6,,,False,False,False
+extlib2_21474b86f74bdde80695638e,MassBank,153,153,1,1,True,True,True
+extlib2_26cb8ccd41583770704d530c,MassBank,69,69,,,False,False,False
+extlib2_2a376771091bd16c93df4ded,MassBank,122,122,,,False,False,False
+extlib2_2d9d09e4123e27acf3d1465c,MassBank,1,1,,,True,False,False

@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "historical_notebook_sha256": "2bb94c91b176f95dfdff52f08781443ffee004c20d06aeb30efb14d0c0112fc7",
+  "historical_c2_receipt_sha256": "267a8fbd457a40cebfbbd8ebe1ef07e7bde5552935ed2bfa63df3682a7edbd42",
+  "parent_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "original_inner_sha256": "d1e757c2b71b46e6e8a5777f14302a4737d0fdbcd56d8365093c039b93c5fd88",
+  "embedded_modules": {
+    "runner.py": {
+      "sha256": "86b74f3b4cd5767a2cbe1d291735c292b66b4fbf286a705c6cb777a1865883db",
+      "exact_bytes": true
+    },
+    "export_evidence.py": {
+      "sha256": "d4ec36a9f6216d2607fff4f481bc465dbc8fbc616ec4b24f12932e4c5e546e19",
+      "exact_bytes": true
+    },
+    "neural_scores.py": {
+      "sha256": "cb9e4d6732992e3310e951533fd0c644d3b515134ad03768c35e5a86551267d2",
+      "exact_bytes": true
+    },
+    "submission.py": {
+      "sha256": "d0027a893b1bfefe8066ede4f625c584fe0d4fa16bfe4bee32265ef34a7f007c",
+      "exact_bytes": true
+    },
+    "ranking.py": {
+      "sha256": "6f909cd7e41e88387c23109b93dd590885d2283509804279a58c624a758987d7",
+      "exact_bytes": true
+    },
+    "bundle.py": {
+      "sha256": "8595ef16ead9c9e6ac34a3398bff4b748f5668cdc517c396be18100a5b745cea",
+      "exact_bytes": true
+    },
+    "consensus.py": {
+      "sha256": "9e67ab49a852404587e62ca84e0fc551d70ce68ec8f7a47739aada6ca08d3989",
+      "exact_bytes": true
+    },
+    "outsiders.py": {
+      "sha256": "4dcf6c2b9c9b7be3ac8f7a616683495430fcb4e0c25b449684d132daaa8e7b5c",
+      "exact_bytes": true
+    }
+  },
+  "exact_compute_cell_mapping": [
+    {
+      "historical_cell": 12,
+      "parent_cell": 14,
+      "sha256": "43ebebd1ac4f9d788d490ea21b92dfeda70f31402d48ac84a40dffb4f5262372",
+      "exact_bytes": true
+    },
+    {
+      "historical_cell": 13,
+      "parent_cell": 15,
+      "sha256": "0323f9663d876f8d3b4fb355f4e4a30f26d6e890479422e3a49314e0006d6d09",
+      "exact_bytes": true
+    },
+    {
+      "historical_cell": 14,
+      "parent_cell": 16,
+      "sha256": "5d284844e47ea82fedaa6a5caf86c05a280daf7e25d9752315f2fb863ed8386a",
+      "exact_bytes": true
+    },
+    {
+      "historical_cell": 15,
+      "parent_cell": 17,
+      "sha256": "bf1a5c4eb5837a55be1a04544a63669caa6ae2bbe49753648e93d0e85ce1cbc1",
+      "exact_bytes": true
+    }
+  ],
+  "only_configuration_line": "POP_W, SPEC_W, NP_W changed from 0.10, 0.10, 0.12 to 0.12, 0.12, 0.12; reapplied by Taey PXM.",
+  "cached_neural_weight_pins": {
+    "public": {
+      "features.py": "a97ad9b3ab3711517864d56e497e1672cb29bb05683c72b52db9f9b0a17b1455",
+      "model.py": "2547418857386d1c2513fd1ab6c70961e6a96e73d9d495bbfe3052197e69dc39",
+      "config.json": "563fb2a2a81ca48ea094f9ab78c157a48a6e9a5503e85e6ce8f0fb3615c1cc03",
+      "final_model.pt": "44436b2daec64373e66f9120dd2389c24fc83dd9430ebeeac18e3cb49dcb9642"
+    },
+    "ours": {
+      "features.py": "a97ad9b3ab3711517864d56e497e1672cb29bb05683c72b52db9f9b0a17b1455",
+      "model.py": "2547418857386d1c2513fd1ab6c70961e6a96e73d9d495bbfe3052197e69dc39",
+      "config.json": "563fb2a2a81ca48ea094f9ab78c157a48a6e9a5503e85e6ce8f0fb3615c1cc03",
+      "final_model.pt": "c08d2101154d057890de088be63834eb622468892a3b842512fdc5a65e02ff46"
+    }
+  }
+}

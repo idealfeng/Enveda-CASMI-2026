@@ -1,0 +1,17 @@
+{
+  "status": "component_coverage_only",
+  "n": 115,
+  "donors_with_candidates": 75,
+  "unranked_no_candidate": 40,
+  "canonical_candidates": 3715,
+  "valid_hit_at_200": 5,
+  "canonical_hit_at_25": 5,
+  "top_analog_correct": 2,
+  "eligible": 7,
+  "selected": 4,
+  "eligible_top_correct": 1,
+  "selected_top_correct": 1,
+  "full_as355_paired_metrics": null,
+  "truth_sha256": "a718db09f78238203c71a90709e746becf505021e22a5d7526f25e31e0f67486",
+  "predictions_seal_sha256": "d283d6381d3c7ad2b68d220988960615d3e3f17710c86399c9313215b9e36c53"
+}

@@ -1,0 +1,10 @@
+{
+  "n_queries_with_g": 186,
+  "isomer_error_queries": 40,
+  "correct_queries": 145,
+  "isomer_error_correctable": 35,
+  "isomer_error_correctable_rate": 0.875,
+  "correct_preserved": 142,
+  "correct_preserved_rate": 0.9793,
+  "correct_harmed": 3
+}

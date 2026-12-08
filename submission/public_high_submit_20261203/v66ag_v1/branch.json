@@ -1,0 +1,28 @@
+{
+  "name": "v66ag_v1",
+  "target": "stormseye/casmi26-v66ag-v1-0517-public-repro-1203",
+  "version": 1,
+  "description": "CASMI26 V66AG V1 0517 public reproduction 1203",
+  "stage_dir": "submission/public_high_submit_20261203/v66ag_v1",
+  "notebook_sha256": "b603b0c3b01bc71e096c46dc078a50469708965d939079bac66191ca456be079",
+  "metadata_sha256": "3ffc2603fb39ee81cf17bfd79304dc39264deab7a56d7613d23b61fb04ae7db7",
+  "static_review_path": "submission/public_high_submit_20261203/v66ag_v1/static_review.json",
+  "validation_mode": "fast_static",
+  "required_runtime_audits": [
+    {
+      "name": "v66ag_v1_audit.json",
+      "expected_fields": {
+        "branch": "v66ag_v1",
+        "version": 1,
+        "mode": "fast_static",
+        "upstream_source_sha256": "e9e35c495980edbed410fe831fa6674f434782ebc4a67bb327ddb1c60b0cf100"
+      },
+      "required_true_checks": [
+        "dynamic_csv",
+        "public_analog_payload",
+        "public_vt_parent_input",
+        "run_scope"
+      ]
+    }
+  ]
+}

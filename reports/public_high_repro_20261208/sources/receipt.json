@@ -1,0 +1,50 @@
+[
+  {
+    "ref": "sanpier/casmi26-lb-0-531-neural-rank-1-swap",
+    "current_version_number": 2,
+    "cell_count": 43,
+    "source_sha256": "266918c6cc6284dadb3c9c4c7dc36ff913508ca76e2efc615a132f3aef06d5e9",
+    "source_path": "reports/public_high_repro_20261208/sources/sanpier__casmi26-lb-0-531-neural-rank-1-swap_v2/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "ozertuu/casmi26-public-lb-0-531-neural-rank-1-swap-on",
+    "current_version_number": 237,
+    "cell_count": 63,
+    "source_sha256": "ed0d878bcf4f12b2ccbfa11e9a2bbc65116acbc89b4c63ea9e0e93a2166745aa",
+    "source_path": "reports/public_high_repro_20261208/sources/ozertuu__casmi26-public-lb-0-531-neural-rank-1-swap-on_v237/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "mizeroluckygall/casmi26-six-model-fusion-neural-rank-1-swap",
+    "current_version_number": 2,
+    "cell_count": 63,
+    "source_sha256": "ed0d878bcf4f12b2ccbfa11e9a2bbc65116acbc89b4c63ea9e0e93a2166745aa",
+    "source_path": "reports/public_high_repro_20261208/sources/mizeroluckygall__casmi26-six-model-fusion-neural-rank-1-swap_v2/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "banany338/casmi26-0-522-explained-ice-gl-rank-1-lock",
+    "current_version_number": 26,
+    "cell_count": 41,
+    "source_sha256": "0bff19ac5ba13745cbb84b47f4247177fd50f1591e3c17862bc93f2f22219a3a",
+    "source_path": "reports/public_high_repro_20261208/sources/banany338__casmi26-0-522-explained-ice-gl-rank-1-lock_v26/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "banany338/casmi26-0-531-explained-small-experiments",
+    "current_version_number": 2,
+    "cell_count": 41,
+    "source_sha256": "6d7f80c6364aa147c156bc3addec65916e4b25d77d63e25f0be1d56524838e99",
+    "source_path": "reports/public_high_repro_20261208/sources/banany338__casmi26-0-531-explained-small-experiments_v2/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "alexchilton/casmi26-0-527-what-moved-the-board-79-arms",
+    "current_version_number": 21,
+    "cell_count": 45,
+    "source_sha256": "d6b193c61ea2856dd2ef3d91a9ac6b3963234a2edf57b8b1b07c2bd7b2b35b8e",
+    "source_path": "reports/public_high_repro_20261208/sources/alexchilton__casmi26-0-527-what-moved-the-board-79-arms_v21/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  }
+]

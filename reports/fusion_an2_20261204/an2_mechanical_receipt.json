@@ -1,0 +1,57 @@
+{
+  "scope": "synthetic mechanics fixture before ICE+GL",
+  "labels_read": false,
+  "fixture_rows": 15,
+  "source_b_identical_to_executed_gli_cell": true,
+  "reference_io_adapter": "copy published temporary output over fixture CSV in the Windows sandbox",
+  "tested": [
+    "inverse lexical tie break",
+    "finite hidden gates",
+    "ties-to-even top share",
+    "raw/official tautomer alias",
+    "rank-two move",
+    "rank-25 eviction",
+    "direct-match shield",
+    "stable canonical dedup",
+    "donor identity mismatch",
+    "leader unchanged",
+    "SHA256 seal"
+  ],
+  "gli_source_sha256": "35996eb7b49110b3516f6f1819933074bd963af0ca3c30ae1210c7552f86c4cf",
+  "gli_source_cell": 36,
+  "replay_sha256": "5aea494b8e9f5fe611ce6132f5fa4fb122dd972fc0fd013ce1bb0ccb94221520",
+  "check_sha256": "44abfae61d1353ea944d779a43a6ab27f1f4d62f5a7225aac15566be2a129afb",
+  "rdkit_version": "2026.03.3",
+  "summary": {
+    "queries": 15,
+    "eligible": 10,
+    "chosen": 5,
+    "gate_counts": {
+      "chosen": 5,
+      "eligible_outside_top_share": 5,
+      "direct_match_shield": 1,
+      "below_prediction_floor": 1,
+      "no_smiles_for_top_analog": 1,
+      "no_analog_record": 1,
+      "no_analog_candidate": 1
+    },
+    "a0_differs_from_a": 1,
+    "b_differs_from_a": 4,
+    "b0_differs_from_a0": 4,
+    "chosen_actions_differ": 1,
+    "selected_donor_raw_identity_mismatch": 0,
+    "b_actions": {
+      "inserted": 3,
+      "moved": 1,
+      "already_top_two": 1,
+      "not_chosen": 10
+    },
+    "b0_actions": {
+      "moved": 2,
+      "inserted": 2,
+      "already_top_two": 1,
+      "not_chosen": 10
+    },
+    "input_leaders_preserved": true
+  }
+}

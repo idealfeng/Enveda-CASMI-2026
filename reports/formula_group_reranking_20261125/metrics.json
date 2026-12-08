@@ -1,0 +1,13 @@
+{
+  "status": "blocked_before_formal_scoring",
+  "parent_submission": 58783014,
+  "parent_official_public_mrr_at_25": 0.505,
+  "formal_cohort": "ExtLib2 115 queries, with audited official-train and deployed reference exclusion; full-model fit exposure unknown",
+  "formal_arms": {"A": null, "B": null, "C": null},
+  "formal_pairwise_confidence_intervals": null,
+  "per_query_formal_scoring_csv": null,
+  "required": "Complete nonlocked V7 output and bound inner Main evidence, with genuine frozen APRIOR and NPX fit state",
+  "completed_artifacts": ["independence_audit.json", "training_exposure.csv", "holdout/audit.json", "mechanical_verification.json", "production_config.json"],
+  "fit_performed": false,
+  "kaggle_submission_performed": false
+}

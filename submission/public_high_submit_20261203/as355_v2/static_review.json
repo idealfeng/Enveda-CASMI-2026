@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-as355-v2-public-reproduction-1203",
+  "version": 1,
+  "notebook_sha256": "36cd7e4185c3fa9ec666857b3eda3685cac04d9f4728d2f2d8b137a25a1a751d",
+  "checks": {
+    "exact_author_snapshot": true,
+    "visible_only_wrapper": true,
+    "source_cell_order_preserved": true,
+    "hidden_code_exact": true,
+    "complete_dataset_ids_bound": true,
+    "t4_and_image_pinned": true
+  }
+}

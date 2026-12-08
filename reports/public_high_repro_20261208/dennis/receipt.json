@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-08T13:14:59.985199+00:00",
+  "read_only_source_download": true,
+  "ref": "dennis6886/casmi26-candidate-rank-stability",
+  "source_version": 12,
+  "source_sha256": "92ae2324f0a38d88fd8657db4faa3ca38256314c6f5af9242054383014c04f5e",
+  "code_cells": 40,
+  "code_cells_joint_json_sha256": "f8ec3e9adcf44818f0fe0b76002f29dbaae9e465ae0e8497abf3e8c586df8a59",
+  "alex_ref": "alexchilton/casmi26-0-527-what-moved-the-board-79-arms",
+  "alex_version": 21,
+  "alex_source_sha256": "d6b193c61ea2856dd2ef3d91a9ac6b3963234a2edf57b8b1b07c2bd7b2b35b8e",
+  "alex_v21_code_equal": true,
+  "reported_reproduction_ref": 59460879,
+  "reported_reproduction_score": "0.527",
+  "score_source": "Alexchilton V21 documentation; score requires separate official ID verification",
+  "artifacts_read": "public source and output names only; no executions or submissions"
+}

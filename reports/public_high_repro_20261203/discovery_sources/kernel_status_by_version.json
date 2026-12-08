@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-03T14:13:47.021421+00:00",
+  "results": {
+    "kozy521_v1": {
+      "ref": "kozykappa/casmi26-lb-0-521-isomer-fusion-as355/1",
+      "status": "COMPLETE"
+    },
+    "kozy521_v2": {
+      "ref": "kozykappa/casmi26-lb-0-521-isomer-fusion-as355/2",
+      "status": "COMPLETE"
+    },
+    "kozy520_v6": {
+      "ref": "kozykappa/casmi26-lb-0-520-v66ag-overlay-ice-gl/6",
+      "status": "COMPLETE"
+    },
+    "rudra521_v1": {
+      "ref": "koushikrudra/lb-0-521-casmi-overlay-gli/1",
+      "status": "COMPLETE"
+    },
+    "jose517_v1": {
+      "ref": "josepedrosolano/casmi26-v66ag/1",
+      "status": "COMPLETE"
+    }
+  }
+}

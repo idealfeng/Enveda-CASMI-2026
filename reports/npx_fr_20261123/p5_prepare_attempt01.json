@@ -1,0 +1,10 @@
+{
+  "status": "failed_preflight",
+  "step": "check_inputs",
+  "error": "ValueError: Frozen C2 configuration differs",
+  "cause": "The initial launcher literal omitted part of the historical configuration SHA256.",
+  "correction": "Rechecked the actual configuration bytes and independently matched the historical launch binding before restarting.",
+  "verified_configuration_sha256": "fff7ee7a5b031ddd59f6f3a86eb94580b32b2d7b2c9dc76873146c60c9ac0efe",
+  "p5_engine_executed": false,
+  "frozen_artifacts_changed": false
+}

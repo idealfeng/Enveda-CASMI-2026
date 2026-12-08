@@ -1,0 +1,18 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-gli-v1-repro-1203",
+  "version": 1,
+  "branch_sha256": "c9ed262d790a4cefb1e49f3bcc2186cd48d493f649e1623ce5a50b4744e99803",
+  "notebook_sha256": "87f51c82f587f031652455860d91949ec47fcc3b7fde3cb7ddde0ddb9ad88e21",
+  "metadata_sha256": "c263a6df5bb6e983df7d1cfd1bbb6c6d6e8fd350b6127d0097bb9760a84c1bb7",
+  "requested_at_utc": "2026-12-03T14:39:13.743169+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-12-03T14:39:18.474219+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false,
+  "actual_target": "stormseye/casmi26-gli-v1-reproduction-1203",
+  "reconciled_by_read_at": "2026-12-03T14:39:39.089781+00:00",
+  "reconciliation_server_source_sha256": "ef91e4cb2de630a61ac75a3600af96c1571a746157289b99023a95d7367947c6"
+}

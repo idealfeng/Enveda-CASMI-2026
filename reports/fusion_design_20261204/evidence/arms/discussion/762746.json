@@ -1,0 +1,18 @@
+{
+  "id": 762746,
+  "read_only": true,
+  "checked_at_utc": "2026-12-04T10:25:19.418049+00:00",
+  "topic": {
+    "id": 762746,
+    "title": "inchikey14 in train is not the metric key",
+    "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/762746",
+    "postDate": "2026-11-28T21:34:41.570Z",
+    "authorName": "Vaibhav Mahore",
+    "authorUrl": "https://www.kaggle.com/vaibhavmahore",
+    "forumName": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+    "forumId": 11293906,
+    "content": "<p>The metric strips stereo, canonicalizes the tautomer, then takes the InChIKey first block. The inchikey14 column skips the tautomer step.</p>\n<p>In a sample of 5,006 structures, 1.82% get a different key and 0.90% have a tautomer twin under another inchikey14.</p>\n<p>GroupKFold on inchikey14 split 16 of 21 twin groups across folds. Grouping on connected components split 0.</p>\n<p>The notebook has the exact MRR@25 check and the fold helper, CPU only.</p>\n<p><a href=\"https://www.kaggle.com/code/vaibhavmahore/casmi-2026-tautomer-trap-exact-mrr-25-harness\" target=\"_blank\">https://www.kaggle.com/code/vaibhavmahore/casmi-2026-tautomer-trap-exact-mrr-25-harness</a></p>"
+  },
+  "comments": [],
+  "comments_truncated": false
+}

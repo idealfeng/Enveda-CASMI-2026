@@ -1,0 +1,32 @@
+{
+  "library_max": {
+    "tie": 23
+  },
+  "ice": {
+    "NA": 8,
+    "truth": 4,
+    "tie": 8,
+    "leader": 3
+  },
+  "gl": {
+    "NA": 5,
+    "leader": 7,
+    "tie": 9,
+    "truth": 2
+  },
+  "neural_score": {
+    "tie": 12,
+    "truth": 8,
+    "leader": 3
+  },
+  "neural_cos": {
+    "tie": 12,
+    "truth": 8,
+    "leader": 3
+  },
+  "main_rank": {
+    "leader": 11,
+    "tie": 11,
+    "truth": 1
+  }
+}

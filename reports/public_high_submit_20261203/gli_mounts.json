@@ -1,0 +1,1282 @@
+{
+  "at_utc": "2026-12-03T14:35:57.540760+00:00",
+  "origin": "koushikrudra/lb-0-521-casmi-overlay-gli/1",
+  "datasets": [
+    {
+      "ref": "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+      "metadata": {
+        "id": 12067949,
+        "ref": "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+        "subtitle": "139K harmonized MS/MS spectra + fingerprints for CASMI 2026 structure retrieval",
+        "creatorName": "Samar Talwar",
+        "totalBytes": 47886892,
+        "lastUpdated": "2026-09-17T21:16:16.477Z",
+        "downloadCount": 4294,
+        "licenseName": "CC BY-NC-SA 4.0",
+        "description": "# CASMI 2026 Reference Spectral Library (MassBank, harmonized)\n\n**Built for:** [Enveda CASMI 2026 \u2014 Molecule ID From Mass Spectra](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra)\n\nA cleaned, standardized, ML-ready version of the public **MassBank** MS/MS spectral\nlibrary \u2014 the reference library most structure-elucidation baselines (spectral\nmatching, retrieval, candidate reranking) need and nobody had packaged for this\ncompetition yet.\n\n## What's inside\n\n| File | Contents |\n|---|---|\n| `spectra.parquet` | 139,744 MS/MS spectra: precursor m/z, adduct, ion mode, collision energy, retention time (where available), full peak lists (`mzs`, `intensities`), and full source attribution per record |\n| `structures_with_fingerprints.parquet` | 20,204 unique structures (by InChIKey): canonical SMILES, molecular formula, exact mass, **precomputed Morgan (1024-bit ECFP4) and MACCS fingerprints** (hex-packed bit vectors) for fast candidate retrieval/similarity search |\n| `spectra_preview.csv` | First 2,000 spectra (metadata only, no peak arrays) for quick browsing |\n\n## Why this matters for CASMI 2026\n\nThe competition task is: given an MS/MS spectrum, predict the 2D structure\n(SMILES). Every retrieval-based or reranking approach needs:\n1. A reference library of **known spectrum \u2192 structure pairs** to match against.\n2. **Precomputed molecular fingerprints** for fast candidate similarity scoring.\n\nThis dataset gives you both, already harmonized into one schema, so you don't\nhave to write a MassBank parser yourself.\n\nBonus: **648 spectra are from the actual CASMI 2012 and CASMI 2016 challenge\nsubsets** within MassBank \u2014 directly relevant historical structure-elucidation\nbenchmark data, flagged via `is_casmi_subset=True`.\n\n## Coverage\n\n- 139,744 spectra across 61 contributing institutions (Eawag, RIKEN, BAFG, University of Tokyo, and more)\n- 20,204 unique structures\n- Positive (98k) and negative (41k) ion mode\n- Precursor m/z range: 46 \u2013 2465\n- ~104k spectra include retention time\n\n## Provenance & licensing \u2014 read before using\n\nThis is a derivative compilation of public **MassBank** records\n(https://github.com/MassBank/MassBank-data), which aggregates contributions\nfrom many labs under **mixed Creative Commons licenses** (CC0, CC BY, CC BY-SA,\nCC BY-NC, CC BY-NC-SA). The **license for every individual spectrum is preserved**\nin the `license` column, along with `authors`, `publication`, and `copyright`\nwhere the original record provided them \u2014 **check the per-record license\nbefore using a given spectrum outside a research/competition context**, since\nmany are non-commercial only.\n\nRecords originally licensed **CC-*-ND (No Derivatives)** were excluded\nentirely (149 records) since a reformatted derivative dataset cannot legally\nbe redistributed under that license.\n\nThis dataset itself is shared for **research and competition use**, matching\nthe most common upstream license terms (CC BY-NC-SA). If you use it, please\nalso credit the original MassBank contributing institutions listed in the\n`source_institution` / `authors` columns of the record(s) you rely on.\n\n## Build pipeline (reproducible)\n\n1. Clone `MassBank/MassBank-data` (public GitHub repo, ~141k records).\n2. Parse each MassBank flat-file record into structured fields (compound,\n   spectrum metadata, peak list).\n3. Canonicalize SMILES and derive InChIKey with RDKit; drop unparseable\n   structures.\n4. Drop ND-licensed records.\n5. Deduplicate structures by InChIKey; compute Morgan(2,1024) and MACCS\n   fingerprints per unique structure.\n6. Export to Parquet.\n\n## Suggested uses\n\n- Baseline: cosine/modified-cosine spectral similarity search against this\n  library to retrieve candidate structures for a query spectrum.\n- Fingerprint-based candidate reranking once you have a shortlist from mass/formula filtering.\n- Training data / pretraining signal for spectrum embedding models.\n- Benchmarking against the embedded CASMI 2012/2016 subset.",
+        "ownerName": "Samar Talwar",
+        "ownerRef": "samartalwar",
+        "kernelCount": 1112,
+        "title": "CASMI 2026 Spectral Library (MassBank,harmonized)",
+        "viewCount": 1716,
+        "voteCount": 24,
+        "currentVersionNumber": 1,
+        "usabilityRating": 1,
+        "tags": [
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "science and technology",
+            "name": "science and technology",
+            "description": "",
+            "fullPath": "subject > science and technology",
+            "competitionCount": 13,
+            "datasetCount": 4855,
+            "scriptCount": 1686,
+            "totalCount": 6554
+          },
+          {
+            "ref": "research",
+            "name": "research",
+            "description": "Research is our endeavor to systematically increase our knowledge about the world. Whether it's undertaken by greats like Einstein or underpaid graduate students, you'll find the fruits of their labor in this tag plus the kernels that make their work reproducible.",
+            "fullPath": "subject > science and technology > research",
+            "competitionCount": 33,
+            "datasetCount": 3619,
+            "scriptCount": 1559,
+            "totalCount": 5211
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28977,
+            "totalCount": 30539
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-09-17T21:16:16.477Z",
+            "creatorName": "Samar Talwar",
+            "creatorRef": "casmi-2026-spectral-library-massbankharmonized",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/12067949/19749666/6aea25de523cf70ac54af125d89102a2/dataset-thumbnail.png?t=2026-09-17-21-21-10"
+      }
+    },
+    {
+      "ref": "sanpier/casmi-spectrum-model-v1",
+      "metadata": {
+        "id": 12807110,
+        "ref": "sanpier/casmi-spectrum-model-v1",
+        "subtitle": "Pretrained mass-spectrum models and training artifacts for CASMI 2026 molecular",
+        "creatorName": "Saner Turhaner",
+        "totalBytes": 55917850,
+        "lastUpdated": "2026-10-23T17:40:23.580Z",
+        "downloadCount": 33950,
+        "licenseName": "Apache 2.0",
+        "description": "# CASMI Spectrum Model v1\n\n## Overview\n\nPretrained neural-network model artifacts developed for the **Enveda CASMI 2026 \u2013 Molecule ID From Mass Spectra** Kaggle competition.\n\nThe release supports computational mass spectrometry workflows, including learning molecular information from tandem mass spectra (MS/MS) and supporting candidate molecular structure identification.\n\nThe dataset provides model checkpoints and associated training resources for reuse in experimental inference, molecular ranking, and ensemble pipelines.\n\n## Intended Use\n\n- Molecular structure identification from tandem mass spectra.\n- Model inference and experimental candidate ranking.\n- Integration into ensemble or reranking pipelines.\n- Reproducibility research and comparison of mass-spectrum modeling approaches.\n- Participation in Enveda CASMI 2026, subject to competition rules.\n\n## Model Artifacts\n\nThe release contains pretrained PyTorch checkpoints (`.pt`) and supporting training artifacts.\n\nThe associated configuration and preprocessing resources document the model setup and expected input representations. Consult the actual checkpoint and configuration files for architecture-specific details.\n\n## Preprocessing and Input Schema\n\nThe competition's molecular structure data includes the `normalized_smiles` field.\n\nAn earlier `prepare.py` implementation accepted `smiles` and `canonical_smiles`, but did not recognize `normalized_smiles`. Supporting `normalized_smiles` as an additional SMILES input alias resolves this schema compatibility issue.\n\nThis compatibility correction should not be interpreted as independently verified reproduction of the released checkpoint.\n\nThe published `.pt` files are pretrained artifacts. Exact training-run provenance should be distinguished from compatibility changes to preprocessing scripts.\n\n## License\n\n**Apache License 2.0**\n\nThe original PyTorch checkpoints, author-created training scripts, configurations, and supporting artifacts distributed in this release are licensed under the Apache License, Version 2.0.\n\nThis permits use, modification, distribution, and inference, including use in CASMI 2026 submissions, provided applicable competition rules are followed.\n\nThird-party dependencies, datasets, and any externally sourced components remain subject to their respective licenses.\n\nFull license: https://www.apache.org/licenses/LICENSE-2.0\n\n## Limitations\n\n- Model outputs are predictions and should not be treated as definitive chemical structure identifications.\n- Performance may vary across molecular classes, experimental conditions, collision energies, and ionization modes.\n- Competition performance does not necessarily generalize to independent experimental datasets.\n- The release does not guarantee exact training reproducibility without the corresponding original producer revision and training-run records.\n\n## Attribution\n\nDeveloped and published by Saner Turhaner (kaggle.com/sanpier) for research and experimentation in the Enveda CASMI 2026 competition.",
+        "ownerName": "Saner Turhaner",
+        "ownerRef": "sanpier",
+        "kernelCount": 1614,
+        "title": "casmi_spectrum_model_v1",
+        "topicCount": 1,
+        "viewCount": 2799,
+        "voteCount": 27,
+        "currentVersionNumber": 1,
+        "usabilityRating": 0.8235294,
+        "tags": [
+          {
+            "ref": "pre-trained model",
+            "name": "pre-trained model",
+            "description": "",
+            "fullPath": "admin > pre-trained model",
+            "competitionCount": 2,
+            "datasetCount": 692131,
+            "scriptCount": 301,
+            "totalCount": 692434
+          },
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "deep learning",
+            "name": "deep learning",
+            "description": "",
+            "fullPath": "technique > deep learning",
+            "competitionCount": 104,
+            "datasetCount": 7346,
+            "scriptCount": 20247,
+            "totalCount": 27697
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28977,
+            "totalCount": 30539
+          },
+          {
+            "ref": "pytorch",
+            "name": "pytorch",
+            "description": "",
+            "fullPath": "packages > pytorch",
+            "competitionCount": 18,
+            "datasetCount": 1248,
+            "scriptCount": 5381,
+            "totalCount": 6647
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-10-23T17:40:23.580Z",
+            "creatorName": "Saner Turhaner",
+            "creatorRef": "casmi-spectrum-model-v1",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/12807110/21146315/2807761fff630621251f468e039c3e2c/dataset-thumbnail.png?t=2026-11-01-16-28-02"
+      }
+    },
+    {
+      "ref": "taeyangg4/casmi26-extlib-gnps-full",
+      "metadata": {
+        "id": 13212649,
+        "ref": "taeyangg4/casmi26-extlib-gnps-full",
+        "subtitle": "Rank-1 overlay reference spectra with per-row source ids",
+        "creatorName": "Taeyang",
+        "totalBytes": 210899935,
+        "lastUpdated": "2026-11-09T16:46:26.997Z",
+        "downloadCount": 4126,
+        "licenseName": "CC BY-NC-SA 4.0",
+        "description": "Provenance-preserving rebuild of the external MS/MS reference spectra used by the CASMI 2026 rank-1 library overlay, used by the notebook https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail (public LB 0.495).\n\nFiles: ext_meta.parquet (one row per reference spectrum: inchikey14, normalized_smiles, adduct, ionization_mode, instrument_type, precursor_mz, source_library, source_id, licence), ext_mz.npy and ext_in.npy (float32 [N,128] peaks, m/z ascending, sqrt(intensity/max), zero padded), BUILD.json, SHA256SUMS.\n\nRows: 198,581 spectra of 147,414 structures. 194,652 rows come from GNPS MULTIPLEX-SYNTHESIS-LIBRARY-ALL (one spectrum per InChIKey-14 and adduct). The other 3,929 rows were recovered from public GNPS libraries, MassBank, MoNA, MSnLib, MS2DeepScore and MassSpecGym releases. Every row keeps its source library and record id (GNPS CCMSLIB accession or the library's record id) and its licence note. 117 rows come from GNPS's public GNPS-NIST14-MATCHES library; there are no spectra from the NIST library itself.\n\nLicence: CC BY-NC-SA 4.0 for this compilation. Upstream terms apply per row: GNPS deposited spectra CC0; MassBank per record (CC BY or CC BY-NC-SA); MoNA CC BY 4.0; other libraries as published by their providers.",
+        "ownerName": "Taeyang",
+        "ownerRef": "taeyangg4",
+        "kernelCount": 669,
+        "title": "CASMI26 extlib rebuilt from GNPS (provenance)",
+        "viewCount": 292,
+        "currentVersionNumber": 1,
+        "usabilityRating": 0.5294118,
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-11-09T16:46:26.997Z",
+            "creatorName": "Taeyang",
+            "creatorRef": "casmi26-extlib-gnps-full",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-101.png-11932883/dataset-thumbnail.png"
+      }
+    },
+    {
+      "ref": "dmitriigluzdov/casmi26-fold-safe-fpnet",
+      "metadata": {
+        "id": 12294307,
+        "ref": "dmitriigluzdov/casmi26-fold-safe-fpnet",
+        "subtitle": "Five FPNet checkpoints, each trained without one identity fold",
+        "creatorName": "Dmitrii Gluzdov",
+        "totalBytes": 1071751236,
+        "lastUpdated": "2026-10-21T14:41:29.677Z",
+        "downloadCount": 99437,
+        "licenseName": "Other (specified in description)",
+        "description": "FPNet reads a mass spectrum, predicts the molecule's fingerprint [a list of yes/no structural features] and ranks the candidate structures of the right mass by how well their fingerprints match. This dataset holds five FPNet models. Each was trained without one of the five [identity-disjoint folds](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-identity-disjoint-validation-folds) and without the 250 natural products of the [panel benchmark](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-natural-product-panel-benchmark), so every training molecule has a model that has never seen it. On those never-seen molecules the models rank the right structure first for 68% of them (67\u201369% across the five folds), against 97% on molecules they were trained on: a score on seen molecules says little about new ones.\n\n![Share of molecules whose correct structure ranks first, averaged over the five models: 97% for molecules each model was trained on, 89% for the public v4g FPNet on fold-0 molecules it was trained on, 68% for molecules of each model's left-out fold and 33% for never-seen natural products.](https://raw.githubusercontent.com/Gluzdov-Dmitrii/Enveda-CASMI-2026/main/kaggle-datasets/casmi26-fold-safe-fpnet/seen_vs_unseen.png)\n\n## How to use it\n\n- **Validate without leakage.** Score molecules of fold k with model k and fit everything else on the other four folds. The public FPNet of the v4g pipeline was trained on all of them and ranks 89% of fold-0 molecules first, a number that does not carry over to new molecules.\n- **Add them to an ensemble.** Averaging the standardised scores of the five models and adding half of the average to the public FPNet score of a PubChem search keeps the panel replay level with the single fold-0 model (MRR@25 0.964 against 0.965, one of 250 molecules lower); the panel is too easy to separate them, so judge such a change on new molecules or on the leaderboard.\n- **Retrain on another split.** `make_split.py` builds the exclusion list for any fold and `train_fivefold.py` reproduces the training runs.\n\n## Quick start\n\nThe example reads the dataset from either supported Kaggle mount location and prints the numbers of the figure for each model.\n\n```python\nimport json\nfrom pathlib import Path\nslug = 'casmi26-fold-safe-fpnet'\nD = next(p for p in (Path('/kaggle/input/datasets/dmitriigluzdov') / slug, Path('/kaggle/input') / slug) if p.is_dir())\nfor k in range(5):\n    r = json.loads((D / f'fivefold_retrieval_fold{k}.json').read_text())\n    print(f'model {k}:', {s: round(r[s]['top1'], 3) for s in ('train', 'hold', 'np')})   # seen, left-out fold, natural products\n```\n\n## What is inside\n\n| File | Contents |\n|---|---|\n| `fpnet_fold0.pt` \u2026 `fpnet_fold4.pt` | Five models; model k was trained without the fold-k molecules and the panel natural products. |\n| `split.parquet` | The 55,367 structures left out of the fold-0 model and the reason: fold 0 (55,102) or panel (265). |\n| `fp_bits.npy`, `MODEL_INPUTS.json` | Which fingerprint bits the models predict and which model code loads them. |\n| `train_fivefold.py`, `train_fpnet.py`, `make_split.py`, `train_fold0.log`, `fold0_history.json` \u2026 `fold4_history.json` | Training scripts, split builder, training log and learning curves. |\n| `fivefold_retrieval_fold0.json` \u2026 `fivefold_retrieval_fold4.json`, `eval_ckpt.py`, `results_eval_fold0.json`, `results_eval_public_A.json` | The evaluation behind the figure, for each model and for the public v4g FPNet. |\n| `check_inputs_fold0.json` \u2026 `check_inputs_fold4.json`, `input_subgroup_diagnostics_fold0.csv` \u2026 `_fold4.csv`, `FIVEFOLD_VALIDATION.json` | Checks that each model's left-out molecules were really left out and that its inputs match the original preprocessing. |\n| `eval_prior.py`, `results_prior_fold0.json` | How the PubChem documentation prior changes those ranks. |\n| `panel_logits.npz`, `panel_fpnet_scores.parquet`, `panel_fpnet_per_molecule.csv`, `PANEL_REPLAY_PUBLIC.json` | Cached predictions for the panel natural products and the replay of the notebook's PubChem channel. |\n| `audit_public_split.py`, `SPLIT_AUDIT.json`, `identity_audit.json` | Checks that no left-out molecule is in the training set. |\n| `MANIFEST_FIVEFOLD.json`, `SHA256SUMS_FIVEFOLD.txt`, `FILE_DESCRIPTIONS_FIVEFOLD.json` | File list with hashes and descriptions of the five-fold files. |\n\n## How the evaluation works\n\nFor each molecule, up to eight spectra of one polarity are merged, and every structure of the public candidate pool within 10 ppm of its mass becomes a candidate (a median of 95). The model's predicted fingerprint scores the candidates and the rank of the right structure is recorded. The right structure is always among the candidates here, so the numbers measure ranking, not candidate coverage. Each set has 3,000 sampled molecule\u2013polarity groups; the natural products have 499.\n\n## How it was made\n\nThe models use the public FPNet architecture and are trained to rank the true structure ahead of nearby alternatives, with spectrum sampling, peak perturbations and mixed-precision training. Models 1\u20134 repeat the recipe of model 0 with the same number of training steps (82,855), one seed each. Molecules with related ring systems can still be on both sides; the scaffold folds of the identity-disjoint folds dataset separate those as well.\n\n## Updates\n\n- **2026-10-21:** Added the models for folds 1\u20134 with their learning curves, input checks and evaluations.\n- **2026-10-19:** Added the model-input contract, audited panel exclusions and cached public panel comparisons.\n\n## Licence and credits\n\nThe checkpoints and competition-derived files remain subject to the [competition data terms](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/data): **non-commercial use with attribution**. The training loop and evaluation scripts are Apache-2.0; added audit/replay helpers are also Apache-2.0. Copied code and bit indices retain their original notices.\n\nThe architecture, data access and selected fingerprint bits are by [Ahmed Berat \u00d6zer](https://www.kaggle.com/code/ahmedberatozer/casmi26-v4g-inference); the bits were copied unchanged from his public candidate collection. The training kit, checkpoints and audit are by Dmitrii Gluzdov. Documentation-based comparisons use [PubChem Popularity Prior](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior) under its source-specific terms. Competition spectra were provided by Enveda. No new spectra or hidden-test labels were added, and panel results do not establish a competition-test gain.",
+        "ownerName": "Dmitrii Gluzdov",
+        "ownerRef": "dmitriigluzdov",
+        "kernelCount": 1687,
+        "title": "CASMI26 Fold-Safe FPNet: Training and Checkpoints",
+        "viewCount": 3234,
+        "voteCount": 34,
+        "currentVersionNumber": 5,
+        "usabilityRating": 1,
+        "tags": [
+          {
+            "ref": "pre-trained model",
+            "name": "pre-trained model",
+            "description": "",
+            "fullPath": "admin > pre-trained model",
+            "competitionCount": 2,
+            "datasetCount": 692131,
+            "scriptCount": 301,
+            "totalCount": 692434
+          },
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "deep learning",
+            "name": "deep learning",
+            "description": "",
+            "fullPath": "technique > deep learning",
+            "competitionCount": 104,
+            "datasetCount": 7346,
+            "scriptCount": 20247,
+            "totalCount": 27697
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28977,
+            "totalCount": 30539
+          },
+          {
+            "ref": "pytorch",
+            "name": "pytorch",
+            "description": "",
+            "fullPath": "packages > pytorch",
+            "competitionCount": 18,
+            "datasetCount": 1248,
+            "scriptCount": 5381,
+            "totalCount": 6647
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 5,
+            "creationDate": "2026-10-21T14:41:29.677Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-fold-safe-fpnet",
+            "versionNotes": "Five fold-safe FPNet models: folds 1-4 added (each trained without one identity fold and the 250 panel molecules), with learning curves, input checks and per-fold evaluations; card updated",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 4,
+            "creationDate": "2026-10-20T16:19:47.853Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-fold-safe-fpnet",
+            "versionNotes": "Card: what the held-out checkpoint shows and how to use it, new figure; README.md matches the card; data unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 3,
+            "creationDate": "2026-10-20T15:32:36.243Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-fold-safe-fpnet",
+            "versionNotes": "README.md now matches the dataset card; all data files unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 2,
+            "creationDate": "2026-10-19T10:01:20.157Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-fold-safe-fpnet",
+            "versionNotes": "Public panel logits and scores with audited exclusions and fingerprint-bit contract",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-09-30T16:14:23.977Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-fold-safe-fpnet",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/12294307/21016096/217e0826172c4c4bf8e2aa68aa0fd344/dataset-thumbnail.png?t=2026-10-20-17-31-03"
+      }
+    },
+    {
+      "ref": "taeyangg4/casmi26-fr3to25-clean",
+      "metadata": {
+        "id": 13341221,
+        "ref": "taeyangg4/casmi26-fr3to25-clean",
+        "subtitle": "FRNet fragment re-ranker weights trained on the competition train set",
+        "creatorName": "Taeyang",
+        "totalBytes": 3196899,
+        "lastUpdated": "2026-11-14T13:12:14.013Z",
+        "downloadCount": 5358,
+        "licenseName": "CC BY-NC-SA 4.0",
+        "description": "FRNet fragment re-ranker weights for the CASMI 2026 ranks 3-25 rerank cell of https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p5-tail (public LB 0.495).\n\nfr_model.pt was trained with our own training script fr_train_clean_v1.py (included) on the Enveda CASMI 2026 competition train set. Each query is one train structure with its spectra. Negatives are same-formula and near-mass structures from the train set, from free public structure databases (COCONUT, LOTUS, PubChemLite, ChEBI, LIPID MAPS, NPAtlas and other public natural-product and metabolite lists) and from the pipeline's candidate pool. Best epoch 9, 767,942 parameters, validation group MRR 0.8892 on 4% of the train structures held out by InChIKey-14. train_provenance.json, train_result.json and train_log.jsonl record input SHA-256s, arguments, library versions and the training curve; SOURCE.md has the details.\n\nmodel.py and fragfeat.py are unchanged copies of the public FR code in agentili/casmi26-fr-reranker-blend (architecture and feature code only; its weights are not used). fr_config.json holds the inference constants of the rerank cell (ranks 1-2 kept, ranks 3-25 re-ordered with W 3.0).\n\nLicence: CC BY-NC-SA 4.0. The weights are trained on the competition data (CC BY-NC 4.0), so use them non-commercially and with attribution.",
+        "ownerName": "Taeyang",
+        "ownerRef": "taeyangg4",
+        "kernelCount": 678,
+        "title": "CASMI26 FR 3-25 reranker (train-set weights)",
+        "topicCount": 1,
+        "viewCount": 343,
+        "voteCount": 1,
+        "currentVersionNumber": 1,
+        "usabilityRating": 0.5625,
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-11-14T13:12:14.013Z",
+            "creatorName": "Taeyang",
+            "creatorRef": "casmi26-fr3to25-clean",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-4.png-11932883/dataset-thumbnail.png"
+      }
+    },
+    {
+      "ref": "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+      "metadata": {
+        "id": 12286675,
+        "ref": "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+        "subtitle": "152,717 natural products: chemical class, organisms, scorer keys, PubChem counts",
+        "creatorName": "Dmitrii Gluzdov",
+        "totalBytes": 136005626,
+        "lastUpdated": "2026-10-23T18:06:50.593Z",
+        "downloadCount": 52519,
+        "licenseName": "Other (specified in description)",
+        "description": "This table brings together 153,964 known natural products from LOTUS and NPAtlas with their chemical class, the organisms they were reported from and the number of papers describing them, keyed by the competition's scorer key; most are also in PubChem, but PubChem links only 38.4% of them to a PubMed article, while LOTUS records the source literature for 98.6%. Use it to favour known and well-documented natural products when several candidates fit a spectrum equally well, as the [data notebook](https://www.kaggle.com/code/dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures) does. It also shows which compound classes have few spectra in the competition training file: only 8.0% of these natural products have one, from 4.6% of terpenoids, the largest class, to 22.1% of carbohydrates.\n\n![Known natural products grouped by chemical pathway, with the share having competition training spectra shown in each bar.](https://raw.githubusercontent.com/Gluzdov-Dmitrii/Enveda-CASMI-2026/main/kaggle-datasets/casmi26-natural-product-knowledge-table/pathway_coverage.png)\n\n## How to use it\n\n- **Rank candidates.** Give known natural products and those with more references a small bonus. The data notebook adds +1.0 for COCONUT, LOTUS or NPAtlas membership and 0.5\u00b7ln(1 + LOTUS references) to its PubChem-channel score; the [popularity dataset](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior) holds both as arrays aligned to its PubChem tier (`pc_np.npy`, `pc_lotus_refs.npy`).\n- **Look up a mass.** List the known natural products within a few ppm of a neutral mass, with class, organisms and references (example below).\n- **Find gaps in the training data.** Group by `np_pathway` or `np_class` and compare `in_casmi_train`: the first figure shows which classes a model has hardly seen.\n- **Check sugar losses.** `sugar_and_acyl_units/` tells which structures carry sugars and which training spectra show their losses: a hexose loss is a fairly reliable sign of a hexoside (precision 0.59 in positive and 0.71 in negative mode), acyl losses are not, and a simple ranking bonus built on them did not improve the panel.\n- **Extend a spectral library.** `external_reference_spectra/` adds 1,384 public spectra that are not near-duplicates of training spectra.\n\n## Quick start\n\nThe example reads the dataset from either supported Kaggle mount location.\n\n```python\nfrom pathlib import Path\nimport pandas as pd\nslug = 'casmi26-natural-product-knowledge-table'\nD = next(p for p in (Path('/kaggle/input/datasets/dmitriigluzdov') / slug, Path('/kaggle/input') / slug) if p.is_dir())\nnatural_products = pd.read_parquet(D / 'natural_products.parquet')\nprint(natural_products[['np_pathway', 'kingdoms', 'in_casmi_train']].head())\n```\n\nFor example, a neutral mass of 192.064476 Da from the public panel can be searched within 10 ppm [parts per million]. The three matching records include one reported from Vaccinium, Actinidia and Lotus, supported by 59 references. The rows show chemical classes, reported genera [groups of related species] and reference counts; an empty result means no match in this table, rather than proof that a candidate is not natural.\n\n```python\nneutral_mass = 192.064476\nmatches = natural_products[(natural_products.mono_mass - neutral_mass).abs() <= neutral_mass * 10e-6]\nprint(matches[['ik14', 'np_class', 'top_genera', 'n_references']].head())\n```\n\n![Known natural-product matches and other PubChem structures within 10 ppm of three measured public panel masses.](https://raw.githubusercontent.com/Gluzdov-Dmitrii/Enveda-CASMI-2026/main/kaggle-datasets/casmi26-natural-product-knowledge-table/mass_window_use.png)\n\nThe figure counts distinct source connectivity keys in each PubChem mass window; \u201cother\u201d means absent from this LOTUS/NPAtlas table, and does not establish biological origin.\n\n## What is inside\n\n| Main file | What it contains |\n|---|---|\n| `natural_products.parquet` | This table describes 153,964 structures, their classes, organisms, documentation and training-data coverage. |\n| `lotus_structure_genus.parquet` | This table links structures to reported genera [groups of related species] and supporting references. |\n| `natural_products.csv`, `lotus_structure_genus.csv` | These CSV copies contain the same rows for Kaggle preview and spreadsheets. |\n| `candidate_joins.parquet` | This table identifies matching rows in the public structure collections. |\n| `build_np.py`, `SUMMARY.json`, `JOIN_NOTES.json` | These files provide the build code, summary counts and explanations of changed matches. |\n| `descriptors.parquet`, `DESCRIPTOR_METHOD.json` | These files add molecular properties, a model score for natural-product likeness, ring-system summaries and counts of structures sharing a formula. |\n| `external_reference_spectra/` | 1,384 public MassBank, MoNA and GNPS reference spectra of 782 structures that are not near-duplicates of training spectra (110 of the structures have no training spectrum at all), with each record's source and licence. |\n| `sugar_and_acyl_units/` | Counts of O-glycosidic sugars (hexose, deoxyhexose, pentose, uronic acid), hexose\u2013deoxyhexose disaccharides, acyl esters (galloyl, caffeoyl, feruloyl, sinapoyl, malonyl), sulfate and phosphate for every structure of this table and of the public candidate pool, and the sugar and acyl losses observed in each of the 2,539,608 training spectra, with the rules and checks. |\n\nEach main-table row represents an InChIKey connectivity block [the first 14 InChIKey characters, identifying atom connections without their spatial arrangement]. The separate scorer key follows the competition\u2019s structure-standardisation rule. Only 8.0% of the records have a competition training spectrum, so the table is useful for studying molecules without that reference evidence.\n\nThe candidate [a possible molecular answer] joins point into the pool [the public training/natural-product collection], the PubChem tier [the mass-sorted PubChem collection] and PubChemLite. The original membership flags are retained; the new explicit joins differ for one record, which is listed rather than silently changed.\n\nColumn definitions, build steps and validation are in `TECHNICAL_NOTES.md`.\n\n## How it was made\n\nLOTUS and NPAtlas provide broad open natural-product coverage with organism and literature links; COCONUT structures are already in the candidate pool. The build merges the LOTUS frozen release of 2026-04-13 with NPAtlas v2024_09 (retrieved 2026-09-30 and checked again on 2026-10-20). RDKit [software for working with molecular structures] recalculates the structures, formulas, masses and competition scorer keys. PubChem supplies documentation counts, and the public candidate collection and validation assignments supply coverage flags. The candidate joins make matches to each collection explicit while preserving the original table.\n\n## Updates\n\n- **2026-10-20, second update:** Moved to the LOTUS frozen release of 2026-04-13: 153,964 structures (2,569 added, 1,322 removed), refreshed organisms, references and classes, and 25 corrected scorer keys; added sugar and acyl unit counts and observed losses (`sugar_and_acyl_units/`).\n- **2026-10-20:** Added public reference spectra not present in the competition training file; the training file already contains 99.4% of the eligible public MassBank, MoNA, GNPS and MSnLib records.\n- **2026-10-19, second update:** Added molecular descriptors, natural-product likeness, ring-system summaries and formula ambiguity counts; restored the two CSV views and the build script, which were missing from the previous version.\n- **2026-10-19:** Added explicit candidate matches and source checks.\n\n## Licence and credits\n\nThe LOTUS frozen export of 2026-04-13 on [Zenodo](https://doi.org/10.5281/zenodo.19360665) is CC BY 4.0; credit the [LOTUS initiative](https://lotus.naturalproducts.net/) and [Rutz et al., eLife 2022](https://doi.org/10.7554/eLife.70780). NPAtlas is [CC BY-NC 4.0](https://www.npatlas.org/download); cite [van Santen et al., Nucleic Acids Research 2022](https://doi.org/10.1093/nar/gkab941) wherever the `npatlas_*` columns are used. The compilation follows the most restrictive component terms: **non-commercial use with attribution**. Retain snapshot-specific source and competition-derived restrictions.\n\nChemical pathway, superclass and class labels come from [NPClassifier, Kim et al., 2021](https://doi.org/10.1021/acs.jnatprod.1c00399), distributed with LOTUS. Documentation comes from [PubChem](https://pubchem.ncbi.nlm.nih.gov/), U.S. National Library of Medicine; cite [Kim et al., PubChem 2025 update](https://doi.org/10.1093/nar/gkae1059) and retain source-specific rights. Pool membership refers to [Ahmed Berat \u00d6zer\u2019s training/COCONUT collection](https://www.kaggle.com/datasets/ahmedberatozer/casmi26-v2-pool); training membership refers to Enveda\u2019s competition data. No competition spectra or test data are included.\n\nDescriptor calculations use RDKit (BSD 3-Clause) and the [Ertl et al. natural-product likeness model](https://doi.org/10.1021/ci700286x).\n\nThe external reference spectra come from MassBank (MassBank-data release 2026.03; MassBank contributors), MoNA (Fiehn Lab, UC Davis, and original submitters) and GNPS (contributing laboratories and submitters); record-level licences (CC BY 4.0, CC0 1.0) and original attributions are kept with every spectrum and summarised in `external_reference_spectra/LICENCES.md`.\n",
+        "ownerName": "Dmitrii Gluzdov",
+        "ownerRef": "dmitriigluzdov",
+        "kernelCount": 1679,
+        "title": "CASMI26 Natural Product Knowledge Table",
+        "viewCount": 2726,
+        "voteCount": 34,
+        "currentVersionNumber": 10,
+        "usabilityRating": 1,
+        "tags": [
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28977,
+            "totalCount": 30539
+          },
+          {
+            "ref": "plants",
+            "name": "plants",
+            "description": "Datasets don't grow on trees but you will find plant-related datasets and kernels here.",
+            "fullPath": "subject > earth and nature > plants",
+            "competitionCount": 69,
+            "datasetCount": 653,
+            "scriptCount": 184,
+            "totalCount": 906
+          },
+          {
+            "ref": "biotechnology",
+            "name": "biotechnology",
+            "description": "Biotechnology is the use of living systems and organisms to develop or make products.",
+            "fullPath": "subject > science and technology > biotechnology",
+            "competitionCount": 18,
+            "datasetCount": 596,
+            "scriptCount": 278,
+            "totalCount": 892
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 10,
+            "creationDate": "2026-10-23T18:06:50.593Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "spectra_chemistry/: measured example spectra, fragmentation tree, element and neutral-loss tables, physical-rule measurements",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 9,
+            "creationDate": "2026-10-22T09:27:53.113Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "Added spectra_chemistry/: element census, spectrum formula annotation, neutral losses and fragment ions, fragment catalogue coverage, a fragmentation graph and physical checks",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 8,
+            "creationDate": "2026-10-20T18:50:28.557Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "LOTUS 2026-04-13 refresh (153,964 structures; 25 scorer keys corrected); sugar and acyl unit counts and observed losses; licence CC BY 4.0",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 7,
+            "creationDate": "2026-10-20T15:53:47.330Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "Card: class coverage of the training file in About, LOTUS licence corrected to CC BY 4.0; README.md matches the card; data unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 6,
+            "creationDate": "2026-10-20T15:42:33.063Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "Card: what the table adds to PubChem and how to use it; README.md matches the card; data unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 5,
+            "creationDate": "2026-10-20T11:42:41.360Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "Public MassBank/MoNA/GNPS reference spectra not in the competition training file (1,384 spectra, 782 structures); 99.4% of eligible public records are already in training",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 4,
+            "creationDate": "2026-10-19T18:08:21.440Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "Molecular descriptors, NP-likeness, scaffolds and formula isomer counts; CSV views and build script restored; simpler card with technical notes",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 3,
+            "creationDate": "2026-10-19T09:56:12.010Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "Explicit public-pool, tier and PubChemLite joins; NPAtlas terms corrected to CC BY-NC 4.0",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 2,
+            "creationDate": "2026-10-04T12:38:40.247Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "Add CSV copies of both tables for preview and spreadsheets, and an at-a-glance README section; Parquet files unchanged.",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-09-30T08:17:53.730Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-knowledge-table",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/12286675/21015171/44221620dfad6949a13091419d0b716f/dataset-thumbnail.png?t=2026-10-20-17-43-23"
+      }
+    },
+    {
+      "ref": "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+      "metadata": {
+        "id": 12288074,
+        "ref": "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+        "subtitle": "250 timsTOF natural products with full candidate tables and leak-free folds",
+        "creatorName": "Dmitrii Gluzdov",
+        "totalBytes": 233058969,
+        "lastUpdated": "2026-10-20T18:45:09.140Z",
+        "downloadCount": 39867,
+        "licenseName": "Other (specified in description)",
+        "description": "This dataset lets you test a ranking idea in seconds, without a GPU, on the 250 molecules that resemble the hidden test most: natural products measured by Enveda on timsTOF instruments, together with every candidate structure the public pipeline considered for each of them and the scores it gave. Two rules of the [data notebook](https://www.kaggle.com/code/dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures) were chosen on it: in the PubChem search the fingerprint model alone reaches MRR@25 0.51 and preferring well-documented structures raises it to 0.95, and when the answer is missing from the candidate pool, moving the best PubChem proposal up raises 0.36 to 0.72. The absolute numbers are optimistic because these molecules are in the training file, so trust the difference between two rules rather than a score on its own.\n\n![Test a ranking rule in seconds: in the PubChem search the fingerprint model alone gives 0.512 and preferring well-documented structures 0.951; with the answer missing from the pool the main list gives 0.361 and moving the best PubChem proposal up 0.718; a fingerprint model ranks the right structure first for 42% of these molecules if it never saw them and for 89% once trained on them.](https://raw.githubusercontent.com/Gluzdov-Dmitrii/Enveda-CASMI-2026/main/kaggle-datasets/casmi26-natural-product-panel-benchmark/what_it_found.png)\n\n## How to use it\n\n- **Try a rule.** Re-sort the cached candidates in `pubchem_candidates.parquet` or `main_candidates.parquet` with your own score and compare MRR@25 with the current rule; the Quick start does this for the PubChem search.\n- **Pick a threshold.** The stored merge results count how many molecules a rule moves up and down; the notebook's rule for moving a PubChem proposal up (`S > 6` and `pop \u2265 5`) was picked this way.\n- **Check a model on molecules it has not seen.** Fingerprint models whose training code leaves this library out put the right structure first for 42% of the molecules; a model trained on them does so for 89%. Cached predictions of FPNet A+B and the [fold-safe FPNet](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-fold-safe-fpnet), which never saw these molecules, are included.\n- **Validate on the whole training file.** `casmi26-identity-disjoint-validation-folds/` is an unchanged copy of the [identity-disjoint folds](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-identity-disjoint-validation-folds).\n\n## The three situations\n\nThe main list was replayed in three situations that hide more and more of the answer.\n\n| Situation | What is hidden | Like a test molecule that\u2026 | Main list MRR@25 |\n|---|---|---|---:|\n| Other reference | its own spectra in this library | has a reference spectrum from another instrument | 0.980 |\n| No reference | every reference spectrum of it | is a known structure without any reference spectrum | 0.988 |\n| Not in the pool | all its spectra and its structure in the pool | is only in PubChem, or is new | 0.361 |\n\nThe first two scores are almost perfect because the ranking models have probably seen these molecules in training; 0.988 against 0.980 is two or three molecules, which is noise. The third is still 0.361 because the pipeline rebuilds some answers by editing the structures of similar library compounds, which works better for these well-known natural products than it would for new chemistry.\n\n## Quick start\n\nThe example reads the dataset from either supported Kaggle mount location and replays the PubChem search with the fingerprint score alone and with a preference for well-documented structures.\n\n```python\nfrom pathlib import Path\nimport numpy as np\nimport pandas as pd\nslug = 'casmi26-natural-product-panel-benchmark'\nD = next(p for p in (Path('/kaggle/input/datasets/dmitriigluzdov') / slug, Path('/kaggle/input') / slug) if p.is_dir())\ncand = pd.read_parquet(D / 'pubchem_candidates.parquet')   # every PubChem candidate of every panel molecule\ncand = cand[np.isfinite(cand.fpnet_score)]\n\ndef mrr25(score):                                           # a scoring rule -> MRR@25 of the PubChem search\n    out = []\n    for _, g in cand.assign(s=score).groupby('molecule', observed=True):\n        g = g[~g.in_pool | g.is_truth].sort_values('s', ascending=False)\n        ident = np.where(g.scorer_key != '', g.scorer_key, g.connectivity)\n        first = ~pd.Series(ident).duplicated().values        # one guess per scored identity\n        rank = np.flatnonzero(g.is_truth.values[first])\n        out.append(1 / (rank[0] + 1) if len(rank) and rank[0] < 25 else 0)\n    return np.mean(out + [0] * (250 - len(out)))\n\nz = cand.groupby('molecule', observed=True).fpnet_score.transform(lambda x: (x - x.mean()) / x.std())\nprint(mrr25(z), mrr25(z + 0.25 * (cand.log_substances + cand.log_pubmed)))   # 0.512 and 0.969\n```\n\nThis simplified replay scores the whole mass window; the notebook's 5,000-row shortlist gives 0.951 for the second rule.\n\n## What is inside\n\n| File | Contents |\n|---|---|\n| `panel.parquet` | The 250 molecules: measured masses, spectrum counts and candidate-window sizes. |\n| `pubchem_candidates.parquet` | All 1.94 million PubChem candidates of the panel molecules with fingerprint and documentation scores. |\n| `main_candidates.parquet` | The main list's candidates (pool and generated structures) with ranker scores for the three situations. |\n| `pubchem_signals.parquet`, `pubchemlite_annotations.parquet` | Documentation and natural-product annotations aligned to the candidates. |\n| `panel_logits.npz`, `panel_fpnet_scores.parquet`, `panel_fpnet_per_molecule.csv` | Fingerprint predictions for the panel by FPNet A+B and the fold-safe FPNet, and the candidate scores they give. |\n| `panel_difficulty.parquet`, `DIFFICULTY_METHOD.json` | Per-molecule difficulty: candidate counts, tied ranks, reference coverage and chemical class. |\n| `results_*.json`, `prior_rule_summary.csv`, `PANEL_REPLAY_PUBLIC.json` | The recorded comparisons behind the figure. |\n| `replay_public_priors.py`, `summarize_panel_fpnet.py`, `*_eval.py` | Scripts that reproduce them without a GPU. |\n| `casmi26-identity-disjoint-validation-folds/` | Unchanged copy of the identity-disjoint folds dataset. |\n\nColumn definitions, build steps and validation are in `TECHNICAL_NOTES.md`.\n\n## How it was made\n\nThe panel was drawn from the `enveda-np-examples` library of the training file, and the public pipeline of Ahmed Berat \u00d6zer produced the candidate lists and scores. The scripts replay candidate selection, scoring and list merging from these tables; the replays follow the earlier single-engine configuration of the notebook, without the ICEBERG and GLACIER re-ordering. The panel was used to choose thresholds, so its differences describe this panel and transfer to other chemistry is untested. 249 of the 250 answers are in COCONUT: these are well-documented natural products, which favours documentation priors.\n\n## Updates\n\n- **2026-10-20, second update:** Natural-product flags, LOTUS references and classes moved to the LOTUS frozen release of 2026-04-13; the replays that use them change by at most one molecule.\n- **2026-10-19, second update:** Added per-molecule difficulty diagnostics and refreshed the nested folds folder to match the standalone folds dataset byte for byte.\n- **2026-10-19:** Added self-contained documentation replay, source-aligned annotations and cached model comparisons.\n- **2026-10-13:** Added the complete identity-based validation assignments for the competition training file.\n\n## Licence and credits\n\nIdentifiers, masses, answer formulas, scores and validation assignments remain under the [competition data terms](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/data). The added replay helper is Apache-2.0. No spectra or hidden-test data are distributed. PubChem and other annotations retain their source-specific terms.\n\nCredit Enveda for the panel data; [Ahmed Berat \u00d6zer](https://www.kaggle.com/ahmedberatozer) for the public pipeline, FPNet models, candidate collections and LightGBM rankers; and [Sorokina et al., COCONUT](https://doi.org/10.1186/s13321-020-00478-9) for the natural-product structures. PubChem documentation is credited to the U.S. National Library of Medicine and [Kim et al.](https://doi.org/10.1093/nar/gkae1059). The LOTUS frozen export is the 2026-04-13 release ([Zenodo 19360665](https://doi.org/10.5281/zenodo.19360665)), CC BY 4.0; credit [Rutz et al.](https://doi.org/10.7554/eLife.70780) and the LOTUS contributors; NPAtlas specifies CC BY-NC 4.0 ([van Santen et al.](https://doi.org/10.1093/nar/gkab941)), with snapshot-specific attribution retained. PubChemLite and its candidate files are credited to [Schymanski et al., 2021](https://doi.org/10.1186/s13321-021-00489-0), cosmicbe and franciscoangulo under CC0.\n",
+        "ownerName": "Dmitrii Gluzdov",
+        "ownerRef": "dmitriigluzdov",
+        "kernelCount": 1666,
+        "title": "CASMI26 Natural-Product Panel Benchmark",
+        "viewCount": 2700,
+        "voteCount": 28,
+        "currentVersionNumber": 10,
+        "usabilityRating": 1,
+        "tags": [
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "deep learning",
+            "name": "deep learning",
+            "description": "",
+            "fullPath": "technique > deep learning",
+            "competitionCount": 104,
+            "datasetCount": 7346,
+            "scriptCount": 20247,
+            "totalCount": 27697
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28977,
+            "totalCount": 30539
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 10,
+            "creationDate": "2026-10-20T18:45:09.140Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "LOTUS 2026-04-13 refresh of the natural-product flags, LOTUS references and classes; replays rerun (changes of at most one molecule); LOTUS licence CC BY 4.0",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 9,
+            "creationDate": "2026-10-20T17:17:25.780Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "Card rewritten in plain words; README.md matches the card; data unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 8,
+            "creationDate": "2026-10-20T17:12:09.773Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "Card: what the panel shows and how to use it, new figure, LOTUS licence corrected; README.md matches the card; data unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 7,
+            "creationDate": "2026-10-20T15:30:47.943Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "README.md now matches the dataset card; all data files unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 6,
+            "creationDate": "2026-10-19T18:12:53.663Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "Per-molecule difficulty labels and refreshed fold copy; simpler card with technical notes",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 5,
+            "creationDate": "2026-10-19T09:59:25.157Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "Self-contained public prior and fold-safe panel score replays",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 4,
+            "creationDate": "2026-10-13T02:59:17.950Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "Adds the identity-disjoint validation folds (folder casmi26-identity-disjoint-validation-folds) so the notebook needs one dataset; existing files unchanged.",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 3,
+            "creationDate": "2026-09-30T11:12:26.460Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "Add fingerprint-model seen/unseen comparison (FPNet A, A+B, full1)",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 2,
+            "creationDate": "2026-09-30T10:08:06.750Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "Final promotion rule with documentation condition; clarified card",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-09-30T09:38:23.270Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-natural-product-panel-benchmark",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/12288074/21018148/c22518b0ef946a49ed52a0d866cf9077/dataset-thumbnail.png?t=2026-10-20-17-43-36"
+      }
+    },
+    {
+      "ref": "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+      "metadata": {
+        "id": 12284543,
+        "ref": "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+        "subtitle": "PubChem documentation and candidate fingerprints for molecular identification",
+        "creatorName": "Dmitrii Gluzdov",
+        "totalBytes": 80416140333,
+        "lastUpdated": "2026-10-27T17:07:06.607Z",
+        "downloadCount": 167941,
+        "licenseName": "Other (specified in description)",
+        "description": "When several candidate structures fit a mass spectrum equally well, the one better documented in PubChem is often the right answer, especially for natural products: among all PubChem structures of the same mass, the right answer of a panel natural product is the best-documented one in 66% of cases. This dataset gives PubChem documentation and source annotations (substance records, PubMed articles, patents, MeSH terms, synonyms, depositors, natural-product membership and LOTUS literature counts) for the 106 million structures of a mass-sorted PubChem tier and the 711,000 structures of the public candidate pool, aligned row by row so that a notebook can use them offline. It also holds a structural fingerprint for every tier structure, so a notebook can score PubChem candidates without computing fingerprints at run time. The [data notebook](https://www.kaggle.com/code/dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures) adds 0.15 \u00d7 a documentation score, ln(1 + substances) + ln(1 + PubMed articles) plus small bonuses for spectral-library depositors, natural-product membership, LOTUS references and synonyms, to its PubChem search.\n\n![Caffeine and isocaffeine have the same formula but different PubChem documentation counts.](https://raw.githubusercontent.com/Gluzdov-Dmitrii/Enveda-CASMI-2026/main/kaggle-datasets/casmi26-pubchem-popularity-prior/same_formula_documentation.png)\n\n## Features\n\n| Group | Feature | Files | What it tells |\n|---|---|---|---|\n| Documentation | Substance records | `*_lsid` | How many PubChem substance records point to the structure, as ln(1 + n). |\n| | PubMed articles | `*_lpmid` | Linked PubMed articles, as ln(1 + n). |\n| | Patents | `*_lpatent` | Linked patents, as ln(1 + n). |\n| | MeSH terms | `*_lmesh` | Distinct medical subject headings of the representative compound, as ln(1 + n). |\n| | Synonyms | `*_lsynonyms` | Names recorded for the representative compound, as ln(1 + n). |\n| Who deposited it | Depositors and vendors | `*_n_depositors`, `*_n_vendors` | Distinct depositors of the representative compound, and how many of them are chemical vendors. |\n| | Depositor groups | `*_src_mask` | Bits: 1 spectral library, 2 metabolite or pathway database, 4 natural-product database, 8 ChEBI, 16 LIPID MAPS, 32 drug database, 128 toxicology, 256 chemical vendor, 512 Wikidata. |\n| Natural products | Membership | `*_np` | Bits: 1 COCONUT, 2 LOTUS, 4 NPAtlas. |\n| | LOTUS references | `*_lotus_refs` | Literature references recorded for the structure in LOTUS. |\n| Chemistry | Formula isomers | `*_formula_isomers` | How many tier structures share the formula, that is, how crowded the candidate list of that formula is. |\n| | Parent compound | `pool_parent_cid`, `pool_has_different_parent`, `pc_different_parent_rows` | Whether the representative compound belongs to a different PubChem parent compound, for example as a salt. |\n| | Fingerprint | `fingerprints-*.bin` | 10,226-bit structural fingerprint of every tier structure (see below). |\n| Identity | Compound and key | `*_cid`, `pc_ik14` | The representative PubChem compound and its InChIKey connectivity block. |\n\n`pc_*` files follow the rows of the PubChem tier, `pool_*` files the rows of the candidate pool, and `delta_pc_*` and `growth_pc_*` the rows of the two supplements below.\n\n| Structures covered | Files | Rows |\n|---|---|---:|\n| PubChem tier, sorted by neutral mass | `casmi26-pubchem-tier/pc_mass.npy`, `pc_off.npy`, `pc_smiles.npy` and `pc_*` | 105,875,489 |\n| Supplement added in version 4, absent from the tier | `delta_pc_*`, `delta_pubchem_tier.csv` | 36,303 |\n| Supplement of 2026-10-20: qualifying structures absent from the tier and the earlier supplement (PubChem release of 2026-10-19) | `growth_pc_*`, `growth_pubchem_tier.csv` | 11,177 |\n| Public candidate pool (training structures and COCONUT), with names | `pool_*`, `pool_popularity.csv` | 710,701 |\n| PubChemLite candidates of the second engine | `pubchemlite_annotations.parquet` | 385,760 |\n\nDepositor groups were not measured for the supplements; `*_src_observed` marks the rows where they were.\n\n## Who is the best-documented candidate\n\n![Among PubChem structures within 10 ppm of the right answer, the answer is the best documented for 66% of panel natural products, 24% of training natural products and 2% of other training molecules; the median answer beats 99.8%, 99.0% and 66.0% of its candidates.](https://raw.githubusercontent.com/Gluzdov-Dmitrii/Enveda-CASMI-2026/main/kaggle-datasets/casmi26-pubchem-popularity-prior/answer_rank_by_documentation.png)\n\nFor each molecule, the figure ranks all PubChem tier structures within 10 ppm of the right answer's neutral mass by ln(1 + substances) + ln(1 + PubMed articles). The right answer of a panel natural product is the best-documented structure of its mass in 66% of cases, and the median answer is better documented than 99.8% of its candidates. Natural products in a random sample of 10,000 training molecules behave alike (24% and 99.0%). The other training molecules are rarely the best documented (2%), although still above most of their candidates (66.0%). A documentation prior therefore helps most with natural products, which is what the hidden test's molecules from biological extracts are, and a large weight can push down a correct but rarely studied structure. In our test, a prior learned from training molecules did worse on the panel than the hand-made one (MRR@25 0.886 against 0.970).\n\n## How to use it\n\n- **Add the prior.** Add `w \u00d7 (pc_lsid + pc_lpmid)` to a standardised spectral score of each candidate; the data notebook uses w = 0.15 and adds the bonuses listed above before the weight.\n- **Search PubChem by mass.** `casmi26-pubchem-tier/pc_mass.npy` is sorted, so `np.searchsorted` gives the rows of a 10 ppm window; search the two supplements the same way, or use `CandidateView` below for all three at once.\n- **Score candidates by fingerprint.** Compare a fingerprint predicted from the spectrum with the stored fingerprints of the window instead of running RDKit on every candidate.\n- **Build your own features.** Every column of the Features table is aligned with the tier and the pool, so a ranker can combine them; check a learned prior on natural products, not only on training molecules.\n\n## Quick start\n\nThe example reads the dataset from either supported Kaggle mount location.\n\n```python\nfrom pathlib import Path\nimport pandas as pd\nslug = 'casmi26-pubchem-popularity-prior'\nD = next(p for p in (Path('/kaggle/input/datasets/dmitriigluzdov') / slug, Path('/kaggle/input') / slug) if p.is_dir())\npool = pd.read_csv(D / 'pool_popularity.csv')\nprint(pool.loc[pool.inchikey14.isin(['RYYVLZVUVIJVGH', 'LPHGQDQBBGAPDZ']), ['compound_name', 'pop', 'n_depositors']])\n```\n\n## Candidate fingerprints\n\nEvery tier structure has a 10,226-bit fingerprint computed with [RDKit](https://www.rdkit.org/). Each bit is the answer to one yes/no question about the structure (1 = yes, 0 = no). Some questions concern the whole molecule (MACCS keys, such as \"is there a C=O double bond?\"), others are asked for every atom with its neighbours (Morgan) and for every pair of atoms with the number of bonds between them (atom pairs), and the rest for chains of bonds (paths and torsions). Seven families of such questions are joined into one vector. The picture shows a few of them for caffeine.\n\n![A fingerprint bit is the answer to a yes/no question about the structure: for caffeine, C=O double bond 1, aromatic ring 1, halogen 0, this N with exactly these neighbours 1, C=O oxygen two bonds from an N 1.](https://raw.githubusercontent.com/Gluzdov-Dmitrii/Enveda-CASMI-2026/main/kaggle-datasets/casmi26-pubchem-popularity-prior/fingerprint_from_rdkit.png)\n\nThe seven families are Morgan radius 2 and 3, feature Morgan radius 2, paths up to six bonds, atom pairs, topological torsions and MACCS keys. The fingerprints are stored in twelve files `fingerprints-000.bin` \u2026 `fingerprints-011.bin` (69 GB). The bit selection is the one of the public candidate pool (`fp_bits.npy`), so tier and pool fingerprints can be compared directly, and a model trained to predict pool fingerprints from spectra can score tier candidates as they are. A check of 606 rows from all parts against fresh RDKit 2026.03.3 fingerprints found no difference.\n\n`fingerprint_index.py` needs only NumPy and reads just the requested rows. `CandidateView` searches a mass window in the tier and both supplements at once and returns the rows sorted by mass, with their origin and row number.\n\n```python\nfrom fingerprint_index import CandidateView, FingerprintIndex\n\nview = CandidateView(D)\nhits = view.window(300.1234, ppm=10,\n                   fields=('lsid', 'lpmid', 'lsynonyms', 'src_observed'),\n                   smiles=True)\n# origin: 0 = tier, 1 = delta, 2 = growth; source_row counts within that origin.\nindex = FingerprintIndex(D, collection='pubchem')\ntier = hits['origin'] == 0\npacked, formulas, status = index.get(hits['source_row'][tier], view='public')\n```\n\nFingerprints are stored for the tier only; for the 47,480 supplement structures, compute them with the same featurizer. Structures that RDKit cannot parse have status 1 and an empty fingerprint. `INDEX.json` describes the file layout.\n\n## Overlap with the competition data\n\nOf 275,810 distinct training-file connectivity keys (the first 14 InChIKey characters), 256,476 occur in the PubChem tier and 271,463 in the pool.\n\n## Other files\n\n| Files | Contents |\n|---|---|\n| `pool_popularity.csv`, `pubchem_tier_sample.csv`, `delta_pubchem_tier.csv`, `growth_pubchem_tier.csv` | Readable CSV views with names, counts and keys. |\n| `SOURCE_GROUPS.csv`, `SOURCE_INVENTORY.csv`, `SOURCE_CATALOGUE.csv`, `SOURCE_GROUP_STATUS.csv` | Which PubChem depositors belong to each depositor group. |\n| `BENCHMARK_*.csv`, `BENCHMARK_*_METHOD.json`, `formula_failures.parquet`, `FORMULA_*.json` | Documentation-only ranking comparisons on the panel and the formula-count method. |\n| `PUBCHEM_EXTRAS.json`, `GROWTH_*.json`, `LOTUS_REFRESH.json`, `MANIFEST*.json`, `INDEX.json`, `FILE_DESCRIPTIONS.json` | Source files, retrieval dates, checksums, the fingerprint layout and a description of every file. |\n| `ATTRIBUTION.md`, `VALIDATION*.json`, `REPORT.json`, `*COVERAGE*.json`, `JOIN_NOTES.json`, `pool_match.json`, `tier_match.json`, `delta_meta.json` | Credits, source checks, validation results and join records. |\n| `aligned_public_priors.py`, `fingerprint_index.py` | Helpers to align the priors and to read fingerprints. |\n| `scripts/` | Build and check scripts with their dated manifests and checks. |\n| `TECHNICAL_NOTES.md` | Column definitions, build steps and validation. |\n\n## How it was made\n\nPublic PubChem files were matched to the tier and the pool, and one representative PubChem compound was chosen for each match. Substance, PubMed and patent counts combine matching stereoisomers [forms with the same atom connections but a different spatial arrangement]; depositor, vendor, MeSH and synonym counts describe the representative compound. Natural-product membership and LOTUS counts come from the [natural-product knowledge table](https://www.kaggle.com/datasets/dmitriigluzdov/casmi26-natural-product-knowledge-table), built on LOTUS 2026-04-13 and NPAtlas v2024_09. Fingerprints were computed with RDKit from the tier SMILES. Independent joins, file hashes and count checks are included.\n\n## Updates\n\n- **2026-10-27:** Added fingerprints of all 105.9 million tier structures and a loader that searches the tier and both supplements by mass. Build scripts and dated check files moved to `scripts/`; all data files keep their names and contents.\n- **2026-10-20, second update:** Natural-product bits and LOTUS counts rebuilt on LOTUS 2026-04-13 (17,722 tier and 6,458 pool membership values, 81,956 and 12,041 reference counts); corrected the LOTUS licence and the description of the 11,177 added structures; a complete file index.\n- **2026-10-20:** Added 11,177 qualifying PubChem structures absent from the tier and the earlier supplement (PubChem release of 2026-10-19) and the missing synonym, natural-product and LOTUS arrays of the earlier supplement; the data notebook's PubChem search now covers the tier and both supplements.\n- **2026-10-19, second update:** Added synonym, parent and formula annotations; synonyms gave a small gain of about 0.004 MRR@25 [mean reciprocal answer rank within the first 25 guesses, zero outside that list] at fixed weights 0.25 and 0.50 on exact-formula panel candidates.\n- **2026-10-19:** Added aligned LOTUS reference counts, PubChemLite documentation and alignment helpers.\n\n## Licence and credits\n\n**Courtesy of the U.S. National Library of Medicine.** This dated PubChem snapshot is not the latest release, and NLM does not endorse the dataset. PubChem-generated information is public-domain U.S. government information; contributed material can carry source-specific rights. Reuse follows the [NCBI data-use policy](https://www.ncbi.nlm.nih.gov/home/about/policies/), [NLM FTP terms](https://www.nlm.nih.gov/databases/download/terms_and_conditions.html) and [PubChem source guidance](https://pubchem.ncbi.nlm.nih.gov/docs/downloads). Cite [Kim et al., PubChem 2025 update](https://doi.org/10.1093/nar/gkae1059).\n\nLOTUS counts and membership use the frozen release of 2026-04-13 ([Zenodo](https://doi.org/10.5281/zenodo.19360665)), CC BY 4.0; credit [Rutz et al.](https://doi.org/10.7554/eLife.70780). NPAtlas data are [CC BY-NC 4.0](https://www.npatlas.org/download): non-commercial use with attribution to [van Santen et al. and contributors](https://doi.org/10.1093/nar/gkab941). The mass-sorted PubChem tier is [Ahmed Berat \u00d6zer\u2019s](https://www.kaggle.com/datasets/ahmedberatozer/casmi26-pubchem-tier); COCONUT membership and the fingerprint bit selection follow his [public pool](https://www.kaggle.com/datasets/ahmedberatozer/casmi26-v2-pool).\n\nThe popularity formulation appeared in [wangpenghua\u2019s notebook](https://www.kaggle.com/code/wangpenghua/casmi26-v21-v4i-pop); these counts were independently rebuilt from primary PubChem files. Related methods are [MetFrag](https://doi.org/10.1186/s13321-016-0115-9) and [PubChemLite](https://doi.org/10.1186/s13321-021-00489-0). The dataset contains no competition spectra or answer tables.\n",
+        "ownerName": "Dmitrii Gluzdov",
+        "ownerRef": "dmitriigluzdov",
+        "kernelCount": 2080,
+        "title": "CASMI26 PubChem Popularity Prior",
+        "topicCount": 1,
+        "viewCount": 11190,
+        "voteCount": 149,
+        "currentVersionNumber": 13,
+        "usabilityRating": 1,
+        "tags": [
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "drugs and medications",
+            "name": "drugs and medications",
+            "description": "",
+            "fullPath": "subject > health and fitness > health > healthcare > drugs and medications",
+            "competitionCount": 5,
+            "datasetCount": 1961,
+            "scriptCount": 354,
+            "totalCount": 2320
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28977,
+            "totalCount": 30539
+          },
+          {
+            "ref": "biotechnology",
+            "name": "biotechnology",
+            "description": "Biotechnology is the use of living systems and organisms to develop or make products.",
+            "fullPath": "subject > science and technology > biotechnology",
+            "competitionCount": 18,
+            "datasetCount": 596,
+            "scriptCount": 278,
+            "totalCount": 892
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 13,
+            "creationDate": "2026-10-27T17:07:06.607Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "Add RDKit fingerprints of all 105.9M tier structures with a NumPy loader; build scripts moved to scripts/; all data files unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 10,
+            "creationDate": "2026-10-20T18:37:28.643Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "LOTUS 2026-04-13 refresh of the natural-product bits and reference counts; fact-check corrections (LOTUS licence CC BY 4.0, wording of the 11,177 added structures); complete file index; new card",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 9,
+            "creationDate": "2026-10-20T11:59:24.020Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "11,177 newer PubChem structures passing the tier rules (PubChem 2026-10-19) and the missing synonym, natural-product and LOTUS arrays of the earlier delta",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 8,
+            "creationDate": "2026-10-19T18:47:00.293Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "PubChem synonym, parent and formula-isomer annotations; simpler card with technical notes",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 7,
+            "creationDate": "2026-10-19T10:15:02.843Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "Aligned LOTUS reference counts and PubChemLite documentation annotations",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 6,
+            "creationDate": "2026-10-16T10:35:44.207Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "Version 5: PubChem depositor-source groups (SID-Map), distinct depositor and vendor counts, MeSH-term counts, compound names in the CSV views, fixed-weight measurements on the natural-product panel; existing files unchanged.",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 5,
+            "creationDate": "2026-10-13T03:10:13.967Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "Adds the mass-sorted PubChem structure tier (folder casmi26-pubchem-tier, attributed copy of ahmedberatozer/casmi26-pubchem-tier) used by the PubChem channel; existing files unchanged.",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 4,
+            "creationDate": "2026-10-05T02:40:35.677Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "Version 4: PubChem tier delta of 2026-09-27 - 36,303 structures missing from casmi26-pubchem-tier that pass its filters in 157-1,159 Da (delta_* files, MANIFEST_DELTA.json, build scripts). Earlier files unchanged.",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 3,
+            "creationDate": "2026-10-02T14:47:43.120Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "Version 3: readable CSV views (pool_popularity.csv with all 710,701 pool rows, pubchem_tier_sample.csv with 10,000 tier rows) and a What is inside section; the .npy arrays and MANIFEST.json are unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 2,
+            "creationDate": "2026-09-30T10:25:39.027Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-pubchem-popularity-prior",
+            "versionNotes": "v2: PubChem CIDs, InChIKey14, patent counts and natural-product flags; v1 arrays and MANIFEST.json unchanged",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/12284543/21006744/40a96294b9664ea6865cf283da9f9cd2/dataset-thumbnail.png?t=2026-10-20-17-25-43"
+      }
+    },
+    {
+      "ref": "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+      "metadata": {
+        "id": 12249083,
+        "ref": "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+        "subtitle": "FPNet, LightGBM, ICEBERG, GLACIER, DreaMS weights and candidate sets, credited",
+        "creatorName": "Dmitrii Gluzdov",
+        "totalBytes": 20082868365,
+        "lastUpdated": "2026-10-28T06:09:19.363Z",
+        "downloadCount": 199175,
+        "licenseName": "CC BY-NC-SA 4.0",
+        "description": "This dataset gathers, with credit, the public models and candidate sets behind the pipeline that most public CASMI 2026 notebooks share, so that it runs offline in one notebook: FPNet fingerprint models, LightGBM rankers, the ICEBERG and GLACIER spectrum simulators, DreaMS, candidate structures from the training set, COCONUT, PubChem, ChEBI, LIPID MAPS and PubChemLite, and RDKit installers. Apart from one spectrum\u2013structure model of our own, every file is an unchanged copy of a public Kaggle resource, kept with its author, licence and checksum. The [data notebook](https://www.kaggle.com/code/dmitriigluzdov/casmi-26-the-data-behind-spectra-to-structures) runs the whole pipeline from it.\n\n![The shared public pipeline in five steps: spectrum, candidates within 10 ppm, FPNet fingerprint match, LightGBM ranking, ICEBERG and GLACIER spectrum check, answer of up to 25 structures.](https://raw.githubusercontent.com/Gluzdov-Dmitrii/Enveda-CASMI-2026/main/kaggle-datasets/casmi26-attributed-v4g-reproduction-assets/architecture.png)\n\n## How the pipeline works\n\n1. **Candidates.** All known structures within 10 ppm of the molecule's neutral mass become candidates.\n2. **Fingerprint match.** FPNet reads the spectrum and predicts which structural features the molecule has; candidates whose fingerprints match better score higher.\n3. **Ranking.** LightGBM rankers combine the fingerprint match with the similarity to library spectra and other evidence into one score.\n4. **Spectrum check.** ICEBERG and GLACIER simulate the spectra of the best candidates; candidates whose simulated spectrum looks more like the measured one move up.\n5. **Answer.** Up to 25 structures, best first.\n\nTwo such engines run side by side with different candidate sets and models, and a PubChem search adds proposals from outside the main pool; their lists are merged before the spectrum check.\n\n## Models\n\n| Model | What it does | Folder | Authors | Licence |\n|---|---|---|---|---|\n| FPNet | Predicts a molecular fingerprint [a list of yes/no structural features] from a spectrum. Three checkpoints: one trained on all training data for the main engine and a pair for the PubChem search. | `casmi26-fpnet-full1/`, `casmi26-v3-models/`, `casmi26-v4b-models/` | [Ahmed Berat \u00d6zer](https://www.kaggle.com/code/ahmedberatozer/casmi26-v4g-inference) | Other; competition data terms |\n| Second-engine fingerprint models | Single and merged models predicting 6,930 fingerprint bits for the second engine. | `casmi26-fp-models-v2/` | [prvsiyan](https://www.kaggle.com/code/prvsiyan/analog-propagation-casmi-2026-baseline) | CC BY-NC-SA 4.0 |\n| LightGBM rankers | Combine all candidate evidence into one ranking score ([LightGBM](https://github.com/microsoft/LightGBM)). | `casmi26-v4b-models/`, `casmi26-v3-models/` | Ahmed Berat \u00d6zer | Other |\n| Feature models | Networks that give the main-engine ranker learned features of each spectrum\u2013candidate pair. | `casmi26-v4b-models/` | Ahmed Berat \u00d6zer | Other |\n| ICEBERG | Simulates the MS/MS spectrum of a candidate by predicting how it breaks into fragments ([Goldman et al., 2024](https://doi.org/10.1021/acs.analchem.3c04654)). | `casmi26-iceberg/` | Coley group, [ms-pred](https://github.com/coleygroup/ms-pred); runner by Ahmed Berat \u00d6zer | Other; ms-pred notices |\n| GLACIER | A second spectrum simulator from the same code base; the pipeline uses it first and ICEBERG where GLACIER has no score. | `casmi26-glacier/` | Coley group, [ms-pred](https://github.com/coleygroup/ms-pred); runner by Ahmed Berat \u00d6zer | Other; ms-pred notices |\n| DreaMS | A transformer that turns a spectrum into an embedding ([Bushuiev et al., 2025](https://www.nature.com/articles/s41587-025-02663-3)), with precomputed embeddings; the current pipeline uses only its structure lists, to fill empty answer places. | `hengck23-dreams-enveda-casmi26/` | Bushuiev et al.; files by [hengck23](https://www.kaggle.com/hengck23) | MIT label; source notices |\n| Spectrum\u2013structure model | Scores how well a spectrum matches each candidate: a transformer reads the spectrum, a small network reads the candidate's fingerprint, and the two are compared. Trained by us on the competition training data, after the idea of [Saner Turhaner's neural re-ordering](https://www.kaggle.com/code/sanpier/pubchem-neural025-lb-0-466); the data notebook uses it to re-order its final lists. | `casmi26-spec2mol/` | Dmitrii Gluzdov | CC BY-NC-SA 4.0; competition data terms |\n| FPNet pair for simulated rows | Fingerprint models released with simulated ranker training rows. | `casmi26-simulated-ranker-rows/` | [megayak](https://www.kaggle.com/code/megayak/casmi26-two-rankers-one-engine) | CC0 label; source notices |\n\n## Candidate sets\n\n| Set | Contents | Folder or files |\n|---|---|---|\n| Main pool | 710,701 structures: the training molecules and COCONUT natural products, with fingerprints and fragment masses. | `casmi26-v2-pool/` |\n| COCONUT candidates | COCONUT structures with fingerprints for the second engine. | `coconut-casmi26-candidates/` |\n| PubChem tier | 105.9 million PubChem structures sorted by mass, searched outside the pool. | `pubchem_tier__pc_*.npy` |\n| ChEBI and LIPID MAPS | Standardised structures from ChEBI and LIPID MAPS, plus the earlier bank kept for older notebooks. | `casmi-chebi-lmsd-structures/`, `chebi-lipidmaps-casmi26/` |\n| PubChemLite | PubChemLite candidates with fingerprints. | `casmi26-pubchemlite-cc0-candidate-fingerprints/` |\n\n`casmi26-ranker-features/` holds ranker training features, and `rdkit-2026-3-3-wheel/` and `rdkit-wheels/` install RDKit offline: 2026.03.3, the scorer's version, and 2025.03.6 for the spectrum simulators. Folder names repeat the names of the source Kaggle datasets so that every file can be traced to its author.\n\n## Quick start\n\nThe example finds the dataset in either supported Kaggle mount location and lists its folders with their sizes.\n\n```python\nfrom pathlib import Path\nslug = 'casmi26-attributed-v4g-reproduction-assets'\nD = next(p for p in (Path('/kaggle/input/datasets/dmitriigluzdov') / slug, Path('/kaggle/input') / slug) if p.is_dir())\nfor f in sorted(p for p in D.iterdir() if p.is_dir()):\n    files = [q for q in f.rglob('*') if q.is_file()]\n    print(f'{f.name:48s} {len(files):4d} files {sum(q.stat().st_size for q in files) / 1e9:6.2f} GB')\n```\n\n## How it was made\n\nEvery source file was copied unchanged; the spectrum\u2013structure model was trained from the competition training file. `MANIFEST.json` gives the source dataset, size, SHA-256 checksum and current location of the first 134 files and of the model's three files, and `ATTRIBUTION.md` and `SOURCE-LICENSES.md` the authors and terms of every folder. Running the pipeline from these files reproduces its inputs; the score also depends on the exact notebook that runs them.\n\n## Updates\n\n- **2026-10-28:** Added the training code of the spectrum\u2013structure model (`casmi26-spec2mol/TRAINING.md`: `prep.py`, `train.py`, command, held-out molecules, history).\n- **2026-10-27:** Added our spectrum\u2013structure model.\n- **2026-10-20:** Renamed from \u201cCASMI26 Attributed v4g Reproduction Assets\u201d; removed 131 top-level files (3.8 GB) that duplicated the source folders byte for byte, with `MANIFEST.json` now pointing to their folder copies.\n- **2026-10-18:** Added the PubChemLite candidates and fingerprints.\n- **2026-10-16:** Added the standardised ChEBI and LIPID MAPS structures.\n- **2026-10-13:** Added copies of fourteen public datasets for the two-engine pipeline.\n\n## Licence and credits\n\nThe collection follows **CC BY-NC-SA 4.0**, with component-specific terms retained. Non-commercial use, attribution and share-alike apply to the relevant files; competition-derived and COCONUT-derived assets also retain their source restrictions. Ahmed Berat \u00d6zer's upstream dataset fields are **Other**, with terms in their cards. His linked notebook code is Apache-2.0; this does not relicense all models and data as Apache-2.0 or CC0.\n\nCredit [Ahmed Berat \u00d6zer](https://www.kaggle.com/code/ahmedberatozer/casmi26-v4g-inference) for the original inference code, candidate collections, FPNet models, LightGBM rankers and model runners. [prvsiyan](https://www.kaggle.com/code/prvsiyan/analog-propagation-casmi-2026-baseline) supplied fingerprint models, ranker features and candidate banks under CC BY-NC-SA 4.0. [megayak](https://www.kaggle.com/code/megayak/casmi26-two-rankers-one-engine) supplied simulated ranking rows under CC0. sergiomalv supplied the later ChEBI/LIPID MAPS set under CC BY 4.0; franciscoangulo supplied PubChemLite candidates under CC0, derived from cosmicbe and [Schymanski et al., 2021](https://doi.org/10.1186/s13321-021-00489-0).\n\nICEBERG and GLACIER are by the Coley group ([ms-pred](https://github.com/coleygroup/ms-pred); [Goldman et al., 2024](https://doi.org/10.1021/acs.analchem.3c04654)). hengck23 supplied the MIT-labelled DreaMS resource; DreaMS is by [Bushuiev et al., 2025](https://www.nature.com/articles/s41587-025-02663-3). The RDKit developers supplied the chemistry toolkit; metric and eveliaveldrine supplied the wheels, whose recorded labels are unknown and Apache-2.0 respectively, with original notices retained. Primary data come from Enveda, [COCONUT](https://coconut.naturalproducts.net/), [ChEBI](https://www.ebi.ac.uk/chebi/), [LIPID MAPS](https://www.lipidmaps.org/) and [PubChem](https://pubchem.ncbi.nlm.nih.gov/). Copying and documenting these resources does not claim authorship of them.\n",
+        "ownerName": "Dmitrii Gluzdov",
+        "ownerRef": "dmitriigluzdov",
+        "kernelCount": 1677,
+        "title": "CASMI26 Public Models and Candidate Sets",
+        "viewCount": 3528,
+        "voteCount": 41,
+        "currentVersionNumber": 9,
+        "usabilityRating": 1,
+        "tags": [
+          {
+            "ref": "pre-trained model",
+            "name": "pre-trained model",
+            "description": "",
+            "fullPath": "admin > pre-trained model",
+            "competitionCount": 2,
+            "datasetCount": 692131,
+            "scriptCount": 301,
+            "totalCount": 692434
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 9,
+            "creationDate": "2026-10-28T06:09:19.363Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-attributed-v4g-reproduction-assets",
+            "versionNotes": "Added a second spectrum-structure model trained with the recipe of sanpier/casmi-spectrum-model-v1 (casmi26-spec2mol-r/)",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 8,
+            "creationDate": "2026-10-28T05:07:30.780Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-attributed-v4g-reproduction-assets",
+            "versionNotes": "Added the training code of the spectrum-structure model: prep.py, train.py, command, held-out molecules, history (casmi26-spec2mol/TRAINING.md)",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 7,
+            "creationDate": "2026-10-27T16:56:48.063Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-attributed-v4g-reproduction-assets",
+            "versionNotes": "Added casmi26-spec2mol/: our spectrum-structure model (weights, architecture, spectrum features)",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 6,
+            "creationDate": "2026-10-20T17:24:35.210Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-attributed-v4g-reproduction-assets",
+            "versionNotes": "Removed 131 top-level files that duplicated the source folders byte for byte (3.8 GB); MANIFEST.json points to the folder copies; README.md matches the card",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 5,
+            "creationDate": "2026-10-20T16:10:42.540Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-attributed-v4g-reproduction-assets",
+            "versionNotes": "README.md now matches the dataset card; all data files unchanged",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 4,
+            "creationDate": "2026-10-18T16:19:18.100Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-attributed-v4g-reproduction-assets",
+            "versionNotes": "Adds an attributed copy of franciscoangulo/casmi26-pubchemlite-cc0-candidate-fingerprints (PubChemLite CC0 candidates with fingerprints) in folder casmi26-pubchemlite-cc0-candidate-fingerprints; existing files unchanged.",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 3,
+            "creationDate": "2026-10-16T11:57:16.127Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-attributed-v4g-reproduction-assets",
+            "versionNotes": "Adds an attributed copy of sergiomalv/casmi-chebi-lmsd-structures (ChEBI + LIPID MAPS structures with fingerprints, CC BY 4.0) in folder casmi-chebi-lmsd-structures; existing files unchanged.",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 2,
+            "creationDate": "2026-10-13T03:44:34.103Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-attributed-v4g-reproduction-assets",
+            "versionNotes": "Adds attributed copies of the public inference assets of the E006 pipeline in folders named after their source datasets (ahmedberatozer, prvsiyan, megayak, hengck23, RDKit wheels); existing files unchanged. Source licences in ATTRIBUTION.md.",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-09-28T10:03:43.340Z",
+            "creatorName": "Dmitrii Gluzdov",
+            "creatorRef": "casmi26-attributed-v4g-reproduction-assets",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/12249083/21018427/7500d225e7549be891d890acf80fbbe0/dataset-thumbnail.png?t=2026-10-20-17-32-26"
+      }
+    },
+    {
+      "ref": "bgunshui/casmi26-scorer-v2-model",
+      "metadata": {
+        "id": 13034914,
+        "ref": "bgunshui/casmi26-scorer-v2-model",
+        "subtitle": "",
+        "creatorName": "bgunshui",
+        "totalBytes": 11875242,
+        "lastUpdated": "2026-11-02T10:52:30.980Z",
+        "downloadCount": 3993,
+        "licenseName": "Unknown",
+        "description": "",
+        "ownerName": "bgunshui",
+        "ownerRef": "bgunshui",
+        "kernelCount": 491,
+        "title": "CASMI26 scorer v2 model",
+        "viewCount": 237,
+        "currentVersionNumber": 1,
+        "usabilityRating": 0.3125,
+        "tags": [
+          {
+            "ref": "pre-trained model",
+            "name": "pre-trained model",
+            "description": "",
+            "fullPath": "admin > pre-trained model",
+            "competitionCount": 2,
+            "datasetCount": 692131,
+            "scriptCount": 301,
+            "totalCount": 692434
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-11-02T10:52:30.980Z",
+            "creatorName": "bgunshui",
+            "creatorRef": "casmi26-scorer-v2-model",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-73.png-36476104/dataset-thumbnail.png"
+      }
+    },
+    {
+      "ref": "ishankarnick/casmi-scorer-x1full",
+      "metadata": {
+        "id": 13181051,
+        "ref": "ishankarnick/casmi-scorer-x1full",
+        "subtitle": "Spectrum-structure scorer trained on the competition train file only",
+        "creatorName": "Ishan Karnick",
+        "totalBytes": 11902757,
+        "lastUpdated": "2026-11-08T11:53:10.237Z",
+        "downloadCount": 2553,
+        "licenseName": "CC BY-NC-SA 4.0",
+        "description": "**Spectrum-structure scorer for CASMI 2026.** Same architecture and training code as [bgunshui's public training notebook](https://www.kaggle.com/code/bgunshui/casmi26-scorer-train-public) for Saner Turhaner's scorer. I trained it on the competition `train.parquet` only, with no external spectra, for 210 epochs on all train identities. `config_used.json` has the settings and `refit_history.json` the loss curve.\n\nMy notebook uses it to re-order the virtual tier's top 40, with weight 0.375 next to bgunshui's v2 model at 0.125.",
+        "ownerName": "Ishan Karnick",
+        "ownerRef": "ishankarnick",
+        "kernelCount": 421,
+        "title": "CASMI26 Spectrum-Structure Scorer (x1full)",
+        "viewCount": 221,
+        "voteCount": 6,
+        "currentVersionNumber": 1,
+        "usabilityRating": 0.6875,
+        "tags": [
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "deep learning",
+            "name": "deep learning",
+            "description": "",
+            "fullPath": "technique > deep learning",
+            "competitionCount": 104,
+            "datasetCount": 7346,
+            "scriptCount": 20247,
+            "totalCount": 27697
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28977,
+            "totalCount": 30539
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-11-08T11:53:10.237Z",
+            "creatorName": "Ishan Karnick",
+            "creatorRef": "casmi-scorer-x1full",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-58.png-21585784/dataset-thumbnail.png"
+      }
+    },
+    {
+      "ref": "ishankarnick/casmi26-vt0",
+      "metadata": {
+        "id": 13224901,
+        "ref": "ishankarnick/casmi26-vt0",
+        "subtitle": "One-step derivatives of the CASMI26 candidate pool, mass-sorted",
+        "creatorName": "Ishan Karnick",
+        "totalBytes": 4536685998,
+        "lastUpdated": "2026-11-10T05:42:30.247Z",
+        "downloadCount": 4045,
+        "licenseName": "CC BY-NC-SA 4.0",
+        "description": "**Virtual natural-product tier for CASMI 2026.** 47.7 million structures: every single-step derivative of the 710,701 structures in [casmi26-v2-pool](https://www.kaggle.com/datasets/ahmedberatozer/casmi26-v2-pool) (train, COCONUT, LOTUS), made with the 45 transforms of the public pipeline's `derive.py`. I left out structures that are already in the pool.\n\nFiles: `vt_mass.npy` (monoisotopic mass, sorted), `vt_smiles.npy` with `vt_off.npy` (SMILES and their offsets), `vt_npar.npy` (how many pool structures give this product), `vt_pc.npy` (1 = also a PubChem compound), `vt_tfmask.npy` (bit t is set when transform t gives this product), `vt_tf_names.json` (the transform names in bit order).\n\nI built it from the pool only, so it contains no NIST data. The last cell of my notebook [CASMI26 LB 0.509 | 47.7M Virtual Natural Products](https://www.kaggle.com/code/ishankarnick/casmi26-lb-0-509-47-7m-virtual-natural-products) reads it.\n\n**Build code.** The scripts and logs that built this tier are in [casmi26-vt-training-code](https://www.kaggle.com/datasets/ishankarnick/casmi26-vt-training-code).\n",
+        "ownerName": "Ishan Karnick",
+        "ownerRef": "ishankarnick",
+        "kernelCount": 423,
+        "title": "CASMI26 Virtual Natural-Product Tier (47.7M)",
+        "viewCount": 411,
+        "voteCount": 8,
+        "currentVersionNumber": 1,
+        "usabilityRating": 0.875,
+        "tags": [
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28977,
+            "totalCount": 30539
+          },
+          {
+            "ref": "biotechnology",
+            "name": "biotechnology",
+            "description": "Biotechnology is the use of living systems and organisms to develop or make products.",
+            "fullPath": "subject > science and technology > biotechnology",
+            "competitionCount": 18,
+            "datasetCount": 596,
+            "scriptCount": 278,
+            "totalCount": 892
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-11-10T05:42:30.247Z",
+            "creatorName": "Ishan Karnick",
+            "creatorRef": "casmi26-vt0",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/13224901/21936246/1a5534a665c7516380a9b3490d79a62d/dataset-thumbnail.png?t=2026-11-24-06-12-17"
+      }
+    },
+    {
+      "ref": "ishankarnick/casmi26-vtlp",
+      "metadata": {
+        "id": 13229779,
+        "ref": "ishankarnick/casmi26-vtlp",
+        "subtitle": "How likely each virtual-tier structure is to be a real compound",
+        "creatorName": "Ishan Karnick",
+        "totalBytes": 286214736,
+        "lastUpdated": "2026-11-10T11:35:20.053Z",
+        "downloadCount": 1393,
+        "licenseName": "CC BY-NC-SA 4.0",
+        "description": "**Learned prior for [casmi26-vt0](https://www.kaggle.com/datasets/ishankarnick/casmi26-vt0).** One logit per row: how likely that derivative is a real, reported structure. I trained it leave-one-out on the pool itself (positives are derivatives that are pool structures, negatives the other rows), from the transform, the parent and simple descriptors.\n\n`vt_lp_e1.npy` is the one my notebook uses (the mean of a gradient-boosted model and three MLP seeds). `vt_lp_g1.npy` and `vt_lp_j1.npy` are earlier variants.\n\n**Training code.** The scripts, settings, logs and trained models behind these files are in [casmi26-vt-training-code](https://www.kaggle.com/datasets/ishankarnick/casmi26-vt-training-code).\n",
+        "ownerName": "Ishan Karnick",
+        "ownerRef": "ishankarnick",
+        "kernelCount": 407,
+        "title": "CASMI26 Virtual Tier: Learned Prior",
+        "viewCount": 187,
+        "voteCount": 1,
+        "currentVersionNumber": 2,
+        "usabilityRating": 0.5625,
+        "tags": [
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28977,
+            "totalCount": 30539
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 2,
+            "creationDate": "2026-11-10T11:35:20.053Z",
+            "creatorName": "Ishan Karnick",
+            "creatorRef": "casmi26-vtlp",
+            "versionNotes": "add joint-tier prior j1",
+            "status": "Ready"
+          },
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-11-10T09:37:14.043Z",
+            "creatorName": "Ishan Karnick",
+            "creatorRef": "casmi26-vtlp",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-30.png-21585784/dataset-thumbnail.png"
+      }
+    },
+    {
+      "ref": "ishankarnick/casmi26-vtpid",
+      "metadata": {
+        "id": 13729463,
+        "ref": "ishankarnick/casmi26-vtpid",
+        "subtitle": "The pool structure each virtual-tier structure was derived from",
+        "creatorName": "Ishan Karnick",
+        "totalBytes": 190809696,
+        "lastUpdated": "2026-11-27T07:11:33.363Z",
+        "downloadCount": 484,
+        "licenseName": "CC BY-NC-SA 4.0",
+        "description": "**Parents for [casmi26-vt0](https://www.kaggle.com/datasets/ishankarnick/casmi26-vt0).** `vt_pid.npy` has one int32 per row of `vt_mass.npy`. It is the `pid` (as in `pool_meta.parquet` of [casmi26-v2-pool](https://www.kaggle.com/datasets/ahmedberatozer/casmi26-v2-pool)) of the pool structure that I derived the virtual structure from. 98.9 % of the rows have exactly one parent, and for the others the file holds one of them.\n\nI built it from the pool only, so it contains no NIST data. The last cell of my notebook [CASMI26 LB 0.512 | Parent-Spectrum Evidence](https://www.kaggle.com/code/ishankarnick/casmi26-lb-0-512-parent-spectrum-evidence) uses it to find the parent's spectra in the competition's `train.parquet` and compare them with the query spectrum.\n\n**Build code.** The script that wrote this file is in [casmi26-vt-training-code](https://www.kaggle.com/datasets/ishankarnick/casmi26-vt-training-code) (`export_pid.py`).\n",
+        "ownerName": "Ishan Karnick",
+        "ownerRef": "ishankarnick",
+        "kernelCount": 102,
+        "title": "CASMI26 Virtual Tier: Parent Structures",
+        "viewCount": 64,
+        "currentVersionNumber": 1,
+        "usabilityRating": 0.625,
+        "tags": [
+          {
+            "ref": "biology",
+            "name": "biology",
+            "description": "Explore datasets and kernels about gene expressions, transcriptomics, and even the works of Charles Darwin.",
+            "fullPath": "subject > earth and nature > biology",
+            "competitionCount": 48,
+            "datasetCount": 18414,
+            "scriptCount": 7980,
+            "totalCount": 26442
+          },
+          {
+            "ref": "chemistry",
+            "name": "chemistry",
+            "description": "Chemistry addresses topics such as how atoms and molecules interact via chemical bonds to form new chemical compounds.",
+            "fullPath": "subject > earth and nature > physical science > chemistry",
+            "competitionCount": 16,
+            "datasetCount": 1546,
+            "scriptCount": 28967,
+            "totalCount": 30529
+          }
+        ],
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-11-27T07:11:33.363Z",
+            "creatorName": "Ishan Karnick",
+            "creatorRef": "casmi26-vtpid",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-46.png-21585784/dataset-thumbnail.png"
+      }
+    },
+    {
+      "ref": "sanpier/catalogue-experiment-saner",
+      "metadata": {
+        "id": 12823240,
+        "ref": "sanpier/catalogue-experiment-saner",
+        "subtitle": "",
+        "creatorName": "Saner Turhaner",
+        "totalBytes": 25575791,
+        "lastUpdated": "2026-10-24T13:17:40.933Z",
+        "downloadCount": 16342,
+        "licenseName": "Unknown",
+        "description": "",
+        "ownerName": "Saner Turhaner",
+        "ownerRef": "sanpier",
+        "kernelCount": 1540,
+        "title": "catalogue_experiment_saner",
+        "viewCount": 443,
+        "voteCount": 3,
+        "currentVersionNumber": 1,
+        "usabilityRating": 0.1764706,
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-10-24T13:17:40.933Z",
+            "creatorName": "Saner Turhaner",
+            "creatorRef": "catalogue-experiment-saner",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-57.png-2856349/dataset-thumbnail.png"
+      }
+    },
+    {
+      "ref": "metric/rdkit-2026-3-3-wheel",
+      "metadata": {
+        "id": 11951175,
+        "ref": "metric/rdkit-2026-3-3-wheel",
+        "subtitle": "",
+        "creatorName": "Kaggle Competition Metrics",
+        "totalBytes": 148891687,
+        "lastUpdated": "2026-09-08T22:23:23.197Z",
+        "downloadCount": 5624,
+        "licenseName": "Unknown",
+        "description": "",
+        "ownerName": "Kaggle Competition Metrics",
+        "ownerRef": "metric",
+        "kernelCount": 1874,
+        "title": "rdkit 2026.3.3 wheel",
+        "viewCount": 935,
+        "voteCount": 4,
+        "currentVersionNumber": 1,
+        "usabilityRating": 0.1875,
+        "versions": [
+          {
+            "versionNumber": 1,
+            "creationDate": "2026-09-08T22:23:23.197Z",
+            "creatorName": "Kaggle Competition Metrics",
+            "creatorRef": "rdkit-2026-3-3-wheel",
+            "versionNotes": "Initial release",
+            "status": "Ready"
+          }
+        ],
+        "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-datasets-images/new-version-temp-images/default-backgrounds-4.png-13166197/dataset-thumbnail.png"
+      }
+    }
+  ],
+  "kernels": [
+    {
+      "ref": "popwenman/casmi26-scorer-train-v80",
+      "metadata": {
+        "id": 142914344,
+        "ref": "popwenman/casmi26-scorer-train-v80",
+        "title": "CASMI26 scorer train v80",
+        "author": "popwenman",
+        "slug": "casmi26-scorer-train-v80",
+        "lastRunTime": "2026-11-30T14:35:58.660Z",
+        "language": "python",
+        "kernelType": "script",
+        "isPrivate": false,
+        "enableGpu": true,
+        "enableInternet": false,
+        "categoryIds": [
+          "gpu",
+          "chemistry"
+        ],
+        "datasetDataSources": [
+          "sanpier/casmi-spectrum-model-v1",
+          "metric/rdkit-2026-3-3-wheel"
+        ],
+        "competitionDataSources": [
+          "enveda-CASMI26-molecule-id-mass-spectra"
+        ],
+        "totalVotes": 16,
+        "enableTpu": false,
+        "currentVersionNumber": 1,
+        "dockerImage": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+        "machineShape": "NvidiaTeslaT4"
+      }
+    }
+  ]
+}

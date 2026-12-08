@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "seed": 0,
+  "original_n_train": 60000,
+  "trained_n": 59990,
+  "trees": 300,
+  "excluded_count": 10,
+  "exclusions_sha256": "79472c0668d97aeef4e2e5d464a3e0387dc14d943d1cfe7b3217650fd6e7e645",
+  "models": [
+    {
+      "adduct": "[M+H]+",
+      "file": "model_0.txt",
+      "sha256": "6c2f221a33ecbaca68183e1294c6bd60404afbeb8494124f2d379fa92143cd2f"
+    },
+    {
+      "adduct": "[M-H]-",
+      "file": "model_1.txt",
+      "sha256": "6a41c63a1f477d49f26f35c0122c6a67e6515d5b67c472a9ff0f8a35567de768"
+    },
+    {
+      "adduct": "[M+CH2O2-H]-",
+      "file": "model_2.txt",
+      "sha256": "f9a8416d4163fa13251420fe6172f9b71a2e03cfb4bebe7eefe8e77e9be1c96c"
+    },
+    {
+      "adduct": "[M+Na]+",
+      "file": "model_3.txt",
+      "sha256": "04d0135ae060049a5d7f4f112c537689fe34de9580c87700b6d05e2a98535a80"
+    }
+  ],
+  "notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "cell40_sha256": "1ba7847719b1c31cf59e32fb251e8e8779f569b73739c42625cca0cf0701a91c",
+  "train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "executed_cell40_sha256": "71885c000c654dbbba4b7ef02a51e17a767baa3d9759728ca2bd3d8b1586df89",
+  "historical_model_receipt_sha256": "c55b2b955aadc470d964e937201ade7daa99414f68db90c8901f636ef03d62da",
+  "training": {
+    "train_molecules": 59990,
+    "label_rates": [
+      0.932,
+      0.367,
+      0.057,
+      0.049
+    ],
+    "engine": "lightgbm",
+    "train_s": 83.7
+  },
+  "source_sha256": "b5d4c20f272384371545c6d6906134c7f14f4afd9b8c925b13ae64ee1c66ae71",
+  "fit_seconds": 83.85999999998603
+}

@@ -1,0 +1,47 @@
+{
+  "status": "blocked_missing_exact_a",
+  "n": 114,
+  "joined_formal_predictions": 0,
+  "truth_sha256": "a718db09f78238203c71a90709e746becf505021e22a5d7526f25e31e0f67486",
+  "predictions_seal_sha256": "10ee01d6bf2e3b3b76ace9ab0cec10dd8005d84b17f99eb32064a0f902e487aa",
+  "component": {
+    "queries_with_candidates": 74,
+    "raw_candidates": 3716,
+    "canonical_candidates": 3661,
+    "correct_at_25": 4,
+    "eligible": 7,
+    "nominated": 4,
+    "nominated_correct": 1,
+    "nominated_rate": 0.03508771929824561
+  },
+  "a": {
+    "mrr_at_25": null,
+    "top1_accuracy": null,
+    "recall_at_25": null
+  },
+  "b": {
+    "mrr_at_25": null,
+    "top1_accuracy": null,
+    "recall_at_25": null
+  },
+  "delta": {
+    "mrr_at_25": null,
+    "top1_accuracy": null,
+    "recall_at_25": null
+  },
+  "actual_insertions": null,
+  "unique_wins": null,
+  "harmful_insertions": null,
+  "corrected_top1": null,
+  "harmed_top1": null,
+  "lost_recall_at_25": null,
+  "locked_panel_used": false,
+  "new_training": false,
+  "kaggle_submission": false,
+  "missing_dependencies": [
+    "Exact AS355 V2 A: certified same-114 pre-ICE+GL anchor and final predictions",
+    "Either frozen fit state with fit provenance or a complete, provenance-bound AS355 replay tape",
+    "Same-run Analog structures/scores plus ICE/GL scores covering both branches"
+  ],
+  "decision": "withhold_from_production_pending_exact_paired_evidence"
+}

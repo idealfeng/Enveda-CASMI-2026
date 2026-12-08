@@ -1,0 +1,43 @@
+{
+  "scope": "Post-seal static asset membership among donor hits; not production candidate recall. Pool canonical check bounded to exact stored formula.",
+  "pool_sha256": "82b8c40315611289b9a4004b3af18d6d3402b3cd5baa4ee5723da07b7e2f6bb0",
+  "pubchemlite_sha256": "7a054d9b5933f7bda90965f9671dac234c2bf2420435cd39c2e69177b6a0f15d",
+  "matched_formula_rows": 376,
+  "rows": [
+    {
+      "molecule_id": "extlib2_21474b86f74bdde80695638e",
+      "official_identity": "FIMQVXNJBFDOAA",
+      "stored_pool_key_hit": false,
+      "canonical_pool_match_among_exact_formula": false,
+      "pubchemlite_stored_ik14": false
+    },
+    {
+      "molecule_id": "extlib2_501004f1446df01b8304d4da",
+      "official_identity": "PRGXFAWAMOFULD",
+      "stored_pool_key_hit": false,
+      "canonical_pool_match_among_exact_formula": false,
+      "pubchemlite_stored_ik14": true
+    },
+    {
+      "molecule_id": "extlib2_7757e86bb449e2d9c00c2c00",
+      "official_identity": "CFMCTTSCFUPASM",
+      "stored_pool_key_hit": false,
+      "canonical_pool_match_among_exact_formula": false,
+      "pubchemlite_stored_ik14": false
+    },
+    {
+      "molecule_id": "extlib2_9abfc9be63e5d2d5c3c84878",
+      "official_identity": "AFYNPRWLOKYLDU",
+      "stored_pool_key_hit": true,
+      "canonical_pool_match_among_exact_formula": true,
+      "pubchemlite_stored_ik14": false
+    },
+    {
+      "molecule_id": "extlib2_fec411c10d998a1913f14687",
+      "official_identity": "RXFCIXRFAJRBSG",
+      "stored_pool_key_hit": true,
+      "canonical_pool_match_among_exact_formula": true,
+      "pubchemlite_stored_ik14": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "seed": 0,
+  "index_origin": 0,
+  "sampled_keys": 60000,
+  "sampled_order_sha256": "58ed3fd8dd8b987e5808b864a007b49f74528468272bb917bb8dda0158cbe845",
+  "locked_positions": [
+    4038,
+    10566,
+    15795,
+    17297,
+    41930,
+    54062
+  ],
+  "evaluation_positions": [
+    15863,
+    16494,
+    24038,
+    56308
+  ],
+  "excluded_positions": [
+    4038,
+    10566,
+    15795,
+    15863,
+    16494,
+    17297,
+    24038,
+    41930,
+    54062,
+    56308
+  ],
+  "retained_order_sha256": "c2e8eecc69c81e6f52aba4ba6517f2174ab29258d0ab31d1ef013c2e6543e90a",
+  "status": "passed",
+  "train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "locked_role_keys_sha256": "945c62785a2a2efa2510e2a84514bf0857cb1123514cd54c00abf7deeeba35e3",
+  "nonlocked_truth_sha256": "c4a37344afe5ec153c70a29223bcabe2cb191e80a9b65b66773ea2a63471fa16",
+  "locked_roles_manifest_sha256": "e80e6d806eb4fdb6e93a63b965a63ec95513e7b656d34b5860a12b5a8edc0ca5",
+  "locked_composition_metadata_sha256": "1096251414522818109f2427320640bafceeae497dcab5ce5ab7e08170efaffd",
+  "source_sha256": "5cf3cefe3e0d25578e48081a20613b8d721bc6c56a2829a5f8b48c6339c5947f",
+  "metric_rdkit": "2026.03.3",
+  "sampled_official_overlap": 4,
+  "locked_sampled_official_overlap": 6,
+  "retained_keys": 59990,
+  "locked_spectra_and_label_smiles_used": false
+}

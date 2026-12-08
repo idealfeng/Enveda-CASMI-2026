@@ -1,0 +1,46 @@
+{
+  "branch": "v66ag_v1",
+  "author_ref": "josepedrosolano/casmi26-v66ag",
+  "author_version": 1,
+  "author_source_sha256": "e9e35c495980edbed410fe831fa6674f434782ebc4a67bb327ddb1c60b0cf100",
+  "claimed_public": 0.517,
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+    "sanpier/casmi-spectrum-model-v1/1",
+    "taeyangg4/casmi26-extlib-gnps-full/1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+    "taeyangg4/casmi26-fr3to25-clean/1",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+    "bgunshui/casmi26-scorer-v2-model/1",
+    "ishankarnick/casmi-scorer-x1full/1",
+    "ishankarnick/casmi26-vt0/1",
+    "ishankarnick/casmi26-vtlp/2",
+    "ishankarnick/casmi26-vtpid/1",
+    "sanpier/catalogue-experiment-saner/1",
+    "metric/rdkit-2026-3-3-wheel/1"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80/1"
+  ],
+  "numeric_dataset_mount_provenance": "Latest Ready public versions preceding author run from official reads; Jos\u00e9 V1 metadata omits numeric IDs.",
+  "mount_proof_path": "reports/public_high_submit_20261203/gli_mounts.json",
+  "mount_proof_sha256": "5847b208889770da00eeda7a09209d29b3a5d7d00449de46dad88d38f0204a70",
+  "original_anonymous_mount_replacement": "Only analog_core.py locator changes to materialized exact source V1 published output files.",
+  "analog_public_outputs_sha256": {
+    "analog_core.py": "ea75f345732cf410375297706ce54bf1206b7472360af5e9f42347bf02a52f0c",
+    "analog_fpnet.py": "113f310d7c9e85258eaab6ae92515de664792decb7b0d730f8d43bdcf5d4b420",
+    "analog_gen.py": "32b323a033f12aec7dff5c04e05927077efa261d617b3ff066e264b6791385d9",
+    "frag_rescore.py": "eeacdcf0afb173a8b438054d93c30f061df7c9c69d1ae32db3530b2916f2e6a7",
+    "analog_ranker3.txt": "83ee5eab12497add3d8c1e31761c5a2c5d704729331f32d5f171bcaf6ce87ee0"
+  },
+  "public_output_version": 1,
+  "as355_payload_sha256": "96b53fc4ffcaee7aeec6caed2d7f0fdf6bfccc538c5e453dfadba0179968e3f2",
+  "visible_mode": "fast_static",
+  "hidden_mode": "original complete pipeline",
+  "storage": "lossless LZMA cell wrappers",
+  "deployment_checks_not_used_to_rank": true,
+  "estimated_author_visible_smoke_seconds": 2543
+}

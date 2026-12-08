@@ -1,0 +1,9 @@
+{
+  "method": "formula_consensus",
+  "rows": 400,
+  "changed_lists": 10,
+  "changed_leaders": 1,
+  "matched_structures": 83,
+  "unique_structures": 301,
+  "neutral_mass_rows": 400
+}

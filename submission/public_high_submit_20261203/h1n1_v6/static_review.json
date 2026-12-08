@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-h1n1-v6-public-reproduction-1203",
+  "version": 1,
+  "notebook_sha256": "d07021cd10f9922a69ebbb65d4d8b9600b63f14fe020fc8454ed07df3ee301b2",
+  "checks": {
+    "exact_author_snapshot": true,
+    "visible_only_wrapper": true,
+    "source_cell_order_preserved": true,
+    "hidden_code_exact": true,
+    "complete_dataset_ids_bound": true,
+    "t4_and_image_pinned": true
+  }
+}

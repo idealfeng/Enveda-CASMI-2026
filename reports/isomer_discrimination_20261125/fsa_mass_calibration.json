@@ -1,0 +1,75 @@
+{
+  "proton_mass": 1.007276466812,
+  "h_atom_mass": 1.00782503207,
+  "electron_mass": 0.0005485799,
+  "delta_da": 0.0005485652579999556,
+  "delta_mda": 0.5486,
+  "physical_meaning": "质子质量 = H 原子质量 - 电子质量；正离子 [M+H]+ 应减质子质量(1.007276)，若误用 H 原子质量(1.007825)则引入 0.55 mDa 系统偏移",
+  "ppm_by_mz": [
+    {
+      "mz": 100,
+      "delta_mda": 0.5486,
+      "ppm": 5.4857,
+      "within_10ppm": true,
+      "within_1ppm": false,
+      "within_0_002Da": true
+    },
+    {
+      "mz": 200,
+      "delta_mda": 0.5486,
+      "ppm": 2.7428,
+      "within_10ppm": true,
+      "within_1ppm": false,
+      "within_0_002Da": true
+    },
+    {
+      "mz": 300,
+      "delta_mda": 0.5486,
+      "ppm": 1.8286,
+      "within_10ppm": true,
+      "within_1ppm": false,
+      "within_0_002Da": true
+    },
+    {
+      "mz": 460,
+      "delta_mda": 0.5486,
+      "ppm": 1.1925,
+      "within_10ppm": true,
+      "within_1ppm": false,
+      "within_0_002Da": true
+    },
+    {
+      "mz": 800,
+      "delta_mda": 0.5486,
+      "ppm": 0.6857,
+      "within_10ppm": true,
+      "within_1ppm": true,
+      "within_0_002Da": true
+    },
+    {
+      "mz": 1200,
+      "delta_mda": 0.5486,
+      "ppm": 0.4571,
+      "within_10ppm": true,
+      "within_1ppm": true,
+      "within_0_002Da": true
+    },
+    {
+      "mz": 2000,
+      "delta_mda": 0.5486,
+      "ppm": 0.2743,
+      "within_10ppm": true,
+      "within_1ppm": true,
+      "within_0_002Da": true
+    }
+  ],
+  "mz_where_delta_equals_10ppm": 54.86,
+  "mz_where_delta_equals_1ppm": 548.57,
+  "production_windows": {
+    "precursor_ppm": 10,
+    "precursor_da": 0.002,
+    "fragment_da": 0.015,
+    "lib_tau_ppm": null
+  },
+  "conclusion": "0.55 mDa 偏移在 m/z>=55 时 <10ppm、在 m/z>=549 时 <1ppm。生产代码用 10ppm 前体窗口和 0.002Da 精确窗口，0.55mDa 均落在窗口内，对候选质量匹配无实质影响；仅当未来启用 <1ppm 高精度窗口时才有影响。"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "scope": "mechanical fixtures and rollback on genuine V7 visible CSV",
+  "checks": {
+    "parent_cells_unchanged": true,
+    "off_preserves_visible_csv_bytes": true,
+    "enabled_rejects_partial_parent": true,
+    "formula_slots_and_candidates_preserved": true,
+    "stable_missing_and_ties": true,
+    "unambiguous_formula_alias_join": true,
+    "leader_guard": true
+  },
+  "source_sha256": "e0ad5c19cf06a269aad3dd2cf94814b3188795b7393afe4f19a06f30b89c92e4",
+  "extension_sha256": "5afda52432a99ae51b5f7db18eae4fc64e38877ce51c05a9e5e99dc170423209",
+  "visible_csv_sha256": "e00a3a7c7f98b7f7de75cad47d454b26571f50ebe2dc9e03f34ad88c8d34d8f0",
+  "test_sha256": "e03896888cb86dc8d53d3cf7ed80e7ac3245fbc55888a127cf18c6e4017ea5c2",
+  "real_full_production_comparison": false,
+  "used_validation_labels": false
+}

@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-as355-v2-public-reproduction-1203",
+  "version": 1,
+  "branch_sha256": "f6c777627ca6746978f845d53ca8f09bb3edb0e7ee0adce794a0cf12d981437c",
+  "submission_ref": 59325918,
+  "actual_target": "stormseye/casmi26-as355-v2-public-reproduction-1203",
+  "status": "COMPLETE",
+  "public_score": "0.521",
+  "public_score_available": true,
+  "error_description_present": false,
+  "checked_at_utc": "2026-12-04T09:55:01.761846+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

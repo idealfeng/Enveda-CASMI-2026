@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "default_mode": "off",
+  "terminal_position": "after exact V7 cells and its parent observer",
+  "parent": {
+    "kaggle_submission": 58783014,
+    "public_mrr_at_25": 0.505,
+    "notebook": "submission/public_high_repro_20261123/goodpjw505_v7_gnps_filter/notebook.ipynb",
+    "notebook_sha256": "e0ad5c19cf06a269aad3dd2cf94814b3188795b7393afe4f19a06f30b89c92e4"
+  },
+  "arms": {
+    "A": "off",
+    "B": "main_rank",
+    "C": "protected_main_rank"
+  },
+  "rank_signal": "Positive inner frozen BASE main_rank. Missing/ambiguous/zero scores stay in their original slots.",
+  "formula_slots": "Candidate RDKit molecular formula. Distinct formula groups keep their original slots.",
+  "head_guard": {
+    "library_threshold": 0.9,
+    "require_current_head_matches_inner_final_rank": 1,
+    "interpretation": "Existing query-level internal library shield with an inner-final head consistency requirement. Not a candidate-specific cosine or an AB annotation."
+  },
+  "offline_replay_status": "Activation requires a genuine frozen V7 final answer tape and its matching inner evidence. Data, candidate generation, weights and original notebook are inherited."
+}

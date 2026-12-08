@@ -1,0 +1,225 @@
+{
+  "scope": "Exact visible final ranking replay using author-published ICE and GL scores. No model inference or label-based assessment was performed.",
+  "rdkit": "2026.03.3",
+  "gl_fuse_sha256": "ea390f5f29705c015f39c509cc2b86e6a360d0bb90db61c87c507068f38ae58e",
+  "script_sha256": "51ad060e7e24150c523e20a0049f8dceff7c2bc09843b7f24f9898a4d9580330",
+  "arms": [
+    {
+      "policy": "AS355",
+      "notebook_sha256": "397e402ae8804fb922a283316fdc79776159beff5cacce6cba24b6007e4f3536",
+      "visible_rows": 400,
+      "changed_lists": 11,
+      "top1_changed": 0,
+      "ice": {
+        "status": "ok",
+        "n_mols": 12,
+        "n_mols_scored": 11,
+        "n_mols_covered": 11,
+        "n_cands": 293,
+        "n_scored": 271,
+        "errors": [],
+        "rdkit": "2025.03.6",
+        "torch": "2.11.0+cu130",
+        "device": "cuda",
+        "t_load": 13.09,
+        "n_pred": 543,
+        "n_pred_fail": 0,
+        "t_pred": 12.61,
+        "n_bad_smiles": 0,
+        "pred_per_s": 43.07,
+        "max_mem_gb": 3.1,
+        "seconds": 30.15,
+        "log_tail": [
+          "[ice     0.1s] stubbed (absent) modules: ['pygmtools']",
+          "[ice    12.7s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache",
+          "[ice    13.1s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True)",
+          "[ice    30.1s] chunk: 11 mols 543 jobs 12.9s (11/11 covered mols scored)"
+        ]
+      },
+      "gl": {
+        "model": "glacier",
+        "status": "ok",
+        "n_mols": 12,
+        "n_mols_scored": 11,
+        "n_mols_covered": 11,
+        "n_cands": 293,
+        "n_scored": 271,
+        "errors": [],
+        "rdkit": "2025.03.6",
+        "torch": "2.11.0+cu130",
+        "device": "cuda",
+        "t_load": 13.1,
+        "n_pred": 543,
+        "n_pred_fail": 0,
+        "n_feat_fail": 0,
+        "t_pred": 6.57,
+        "n_bad_smiles": 0,
+        "pred_per_s": 82.63,
+        "bs_final": 32,
+        "max_mem_gb": 0.33,
+        "seconds": 23.64,
+        "log_tail": [
+          "[gl     0.1s] site ready (marker matches): /kaggle/working/ice_site",
+          "[gl     0.1s] stubbed (absent) modules: ['pygmtools']",
+          "[gl    13.1s] GLACIER loaded: 15,108,154 params ",
+          "[gl    13.1s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True, threads 2)",
+          "[gl    23.6s] chunk: 11 mols 543 jobs 6.9s (11/11 covered mols scored)"
+        ]
+      },
+      "verified_asset_hashes": {
+        "execution_receipt.json": {
+          "bytes": 229,
+          "sha256": "aae1684fab915f12799aa8e85689f5ada7cf27625a5f916f01e0a947d7c0b41f"
+        },
+        "frozen_run_info.json": {
+          "bytes": 211,
+          "sha256": "881a9d7fe9948f02b345c4c698529b0e2342d144986e3714f0130ccb75a6c64a"
+        },
+        "gl_work/gl_in.json": {
+          "bytes": 271247,
+          "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b"
+        },
+        "gl_work/gl_out.json": {
+          "bytes": 18512,
+          "sha256": "05fa82fb7271a39fe47a8f12e3c0f13c36880499c2afd13660956a0341468dac"
+        },
+        "gl_work/gl_out.json.meta.json": {
+          "bytes": 749,
+          "sha256": "631903ecb2b3db218eaaff560e6c9213168d83fe8b6c3bfa651449b5eff1135c"
+        },
+        "ice_work/ice_in.json": {
+          "bytes": 271247,
+          "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b"
+        },
+        "ice_work/ice_out.json": {
+          "bytes": 18542,
+          "sha256": "bdfb95e604cd7ecca92147af8b043eebcd19c64abeff55aae98f36368d69fd81"
+        },
+        "ice_work/ice_out.json.meta.json": {
+          "bytes": 638,
+          "sha256": "5834697fab435d2b9b9529622837b50b70696fefb9a5482ceced02d2631d1d50"
+        },
+        "submission.csv": {
+          "bytes": 17229,
+          "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6"
+        },
+        "submission_pre_icegl2.csv": {
+          "bytes": 17229,
+          "sha256": "f34c80c386b7c9be0c9d2c589efdb21a56b7102fac57c83c43e36493fd5bb341"
+        }
+      },
+      "published_csv_sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "replayed_csv_sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "exact_bytes_equal": true
+    },
+    {
+      "policy": "H1N1",
+      "notebook_sha256": "f7c0e515faacfb752ad1adc488e42614086b25a911372a509b36d4cf83810afe",
+      "visible_rows": 400,
+      "changed_lists": 11,
+      "top1_changed": 0,
+      "ice": {
+        "status": "ok",
+        "n_mols": 12,
+        "n_mols_scored": 11,
+        "n_mols_covered": 11,
+        "n_cands": 293,
+        "n_scored": 271,
+        "errors": [],
+        "rdkit": "2025.03.6",
+        "torch": "2.11.0+cu130",
+        "device": "cuda",
+        "t_load": 13.52,
+        "n_pred": 543,
+        "n_pred_fail": 0,
+        "t_pred": 12.91,
+        "n_bad_smiles": 0,
+        "pred_per_s": 42.07,
+        "max_mem_gb": 3.1,
+        "seconds": 31.02,
+        "log_tail": [
+          "[ice     0.1s] stubbed (absent) modules: ['pygmtools']",
+          "[ice    13.1s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache",
+          "[ice    13.5s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True)",
+          "[ice    31.0s] chunk: 11 mols 543 jobs 13.2s (11/11 covered mols scored)"
+        ]
+      },
+      "gl": {
+        "model": "glacier",
+        "status": "ok",
+        "n_mols": 12,
+        "n_mols_scored": 11,
+        "n_mols_covered": 11,
+        "n_cands": 293,
+        "n_scored": 271,
+        "errors": [],
+        "rdkit": "2025.03.6",
+        "torch": "2.11.0+cu130",
+        "device": "cuda",
+        "t_load": 14.07,
+        "n_pred": 543,
+        "n_pred_fail": 0,
+        "n_feat_fail": 0,
+        "t_pred": 6.6,
+        "n_bad_smiles": 0,
+        "pred_per_s": 82.25,
+        "bs_final": 32,
+        "max_mem_gb": 0.33,
+        "seconds": 24.91,
+        "log_tail": [
+          "[gl     0.1s] site ready (marker matches): /kaggle/working/ice_site",
+          "[gl     0.1s] stubbed (absent) modules: ['pygmtools']",
+          "[gl    14.1s] GLACIER loaded: 15,108,154 params ",
+          "[gl    14.1s] model loaded on cuda (rdkit 2025.03.6, torch 2.11.0+cu130, numba True, threads 2)",
+          "[gl    24.9s] chunk: 11 mols 543 jobs 6.9s (11/11 covered mols scored)"
+        ]
+      },
+      "verified_asset_hashes": {
+        "execution_receipt.json": {
+          "bytes": 229,
+          "sha256": "aae1684fab915f12799aa8e85689f5ada7cf27625a5f916f01e0a947d7c0b41f"
+        },
+        "frozen_run_info.json": {
+          "bytes": 211,
+          "sha256": "881a9d7fe9948f02b345c4c698529b0e2342d144986e3714f0130ccb75a6c64a"
+        },
+        "gl_work/gl_in.json": {
+          "bytes": 271247,
+          "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b"
+        },
+        "gl_work/gl_out.json": {
+          "bytes": 18512,
+          "sha256": "05fa82fb7271a39fe47a8f12e3c0f13c36880499c2afd13660956a0341468dac"
+        },
+        "gl_work/gl_out.json.meta.json": {
+          "bytes": 749,
+          "sha256": "84e9c5b5e832819ae5bee8bffb33bb4ca6362c573764f788ed9842ab67b02b86"
+        },
+        "ice_work/ice_in.json": {
+          "bytes": 271247,
+          "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b"
+        },
+        "ice_work/ice_out.json": {
+          "bytes": 18542,
+          "sha256": "bdfb95e604cd7ecca92147af8b043eebcd19c64abeff55aae98f36368d69fd81"
+        },
+        "ice_work/ice_out.json.meta.json": {
+          "bytes": 638,
+          "sha256": "0fdccd03ba9c9b71f0292172c64c282cc04cedc82f4fe52809024f445c571edb"
+        },
+        "submission.csv": {
+          "bytes": 17229,
+          "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6"
+        },
+        "submission_pre_icegl2.csv": {
+          "bytes": 17229,
+          "sha256": "f34c80c386b7c9be0c9d2c589efdb21a56b7102fac57c83c43e36493fd5bb341"
+        }
+      },
+      "published_csv_sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "replayed_csv_sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "exact_bytes_equal": true
+    }
+  ],
+  "arms_have_identical_visible_predictions": true
+}

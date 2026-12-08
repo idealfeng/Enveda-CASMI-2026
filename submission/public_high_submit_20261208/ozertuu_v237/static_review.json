@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
+  "version": 1,
+  "notebook_sha256": "1a319ee2b9dc803a37093ee28106e7fae4fcab669a2ab95a4c092cc648da483f",
+  "checks": {
+    "upstream_sha": true,
+    "original_scoring_cells": true,
+    "numeric_mount_ids": true,
+    "no_existing_branch_touched": true,
+    "original_image": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "returncode": 0,
+  "cmd": [
+    "E:\\users\\1109\\source\\repos\\PycharmProjects\\pythonProject\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "D:\\Paper\\casmi\\assets\\kaggle\\dmitriigluzdov\\casmi26-attributed-v4g-reproduction-assets\\v9\\casmi26-glacier\\gl_runner.py",
+    "D:\\Paper\\casmi\\assets\\kaggle\\dmitriigluzdov\\casmi26-attributed-v4g-reproduction-assets\\v9\\casmi26-glacier",
+    "D:\\Paper\\casmi\\reports\\public_high_repro_20261203\\component_replay\\paired_model_input.json",
+    "D:\\Paper\\casmi\\reports\\public_high_repro_20261203\\component_replay\\paired_model_scores.json",
+    "--device",
+    "cpu",
+    "--site",
+    "none",
+    "--any-rdkit",
+    "--budget",
+    "180",
+    "--threads",
+    "4"
+  ],
+  "source_hashes": {
+    "gl_runner.py": "5c4f74313ac54263d05d987c39d012d81ec57c5f35e1095ecd49a5bcb6440fca",
+    "glacier.pt": "9192e4c2eeafe83317d5a2c2641e1fc4d68934488757a4faafeb66f2ab397a12"
+  },
+  "score_sha256": "54cda1777d3533699a49b09ff2dca23098884fb96663a10d9188547db9585557",
+  "runner_meta": {
+    "model": "glacier",
+    "status": "ok",
+    "n_mols": 12,
+    "n_mols_scored": 9,
+    "n_mols_covered": 9,
+    "n_cands": 278,
+    "n_scored": 214,
+    "errors": [],
+    "rdkit": "2026.03.3",
+    "torch": "2.9.1+cpu",
+    "device": "cpu",
+    "t_load": 5.87,
+    "n_pred": 392,
+    "n_pred_fail": 0,
+    "n_feat_fail": 0,
+    "t_pred": 33.44,
+    "n_bad_smiles": 0,
+    "pred_per_s": 11.72,
+    "bs_final": 32,
+    "seconds": 44.01,
+    "log_tail": [
+      "[gl     0.0s] stubbed (absent) modules: ['pygmtools', 'h5py', 'multiprocess']",
+      "[gl     5.9s] GLACIER loaded: 15,108,154 params ",
+      "[gl     5.9s] model loaded on cpu (rdkit 2026.03.3, torch 2.9.1+cpu, numba True, threads 4)",
+      "[gl    44.0s] chunk: 9 mols 392 jobs 33.7s (9/9 covered mols scored)"
+    ]
+  },
+  "cached_ice": true,
+  "original_runner": true,
+  "official_rank_rdkit": "2026.03.3",
+  "gl_rdkit_override": true
+}

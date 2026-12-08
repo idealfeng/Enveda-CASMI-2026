@@ -1,0 +1,47 @@
+A picture book of the training data: browse molecules in 2D/3D and compare real spectra
+
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/754140
+
+Author: nori8774
+
+Posted: 2026-10-30T14:01:37.679Z
+
+Hi all,
+
+I made a small notebook for getting a feel for what is actually inside train.parquet:
+https://www.kaggle.com/code/norimasayamamoto/casmi26-training-molecule-explorer
+
+It shows training data only (the hidden test set is not visible, and the dummy test.parquet is not used). Only RDKit and 3Dmol.js are used, and no external data.
+
+What you can see
+
+
+A searchable catalog of training molecules: 2D structure, formula, exact mass, SMILES, number of spectra, which libraries / adducts / instruments they come from, and a rotatable 3D view. All enveda-np-examples structures are included, plus a random sample from every other library.
+
+Try typing C15H10O5 into the search box: four isomers with exactly the same formula and mass (an anthraquinone, a flavone, an aurone and an isoflavone) appear side by side. Telling molecules like these apart is a big part of this competition.
+
+
+
+
+
+Press “View in 3D” on any card to see a rotatable 3D structure of the molecule (drag to rotate, scroll to zoom).
+
+
+Three mirror plots of real spectra: the same molecule in two libraries (timsTOF vs Orbitrap), two isomers with the same formula, and the same molecule at two collision energies.
+
+
+
+
+How to use it
+
+
+Open the notebook and scroll to the catalog. Type a formula, a SMILES fragment or an InChIKey14 into the search box, or pick a library from the menu. Press "View in 3D" on a card (drag to rotate, scroll to zoom).
+
+Want a different slice? Fork it and edit the settings cell: FORMULA_FILTER = "C15H10O5" keeps only isomers of that formula; there are also LIBRARIES, MASS_RANGE and N_PER_LIBRARY.
+
+Prefer a browser tab? Download molecule_catalog.html from the notebook output. It works offline, except that the 3D view needs to load 3Dmol.js from the web.
+
+
+The 3D views are illustrations only: one RDKit conformer per molecule. The scoring ignores stereochemistry (it compares the first 14 characters of the InChIKey after tautomer normalization), so one conformer is enough to look at.
+
+Feedback and ideas for more views are welcome. If you find it useful, an upvote helps others find it.

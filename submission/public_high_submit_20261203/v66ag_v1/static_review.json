@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-v66ag-v1-0517-public-repro-1203",
+  "version": 1,
+  "notebook_sha256": "b603b0c3b01bc71e096c46dc078a50469708965d939079bac66191ca456be079",
+  "checks": {
+    "author_notebook_hash": true,
+    "all_author_cells_roundtripped": true,
+    "public_analog_files_have_exact_author_bytes": true,
+    "only_analog_locator_changed": true,
+    "public_dependency_refs_and_order_verified": true,
+    "fast_visible_original_hidden_gate": true,
+    "upstream_gpu_image_pinned": true,
+    "compiled_private_cells": true
+  },
+  "recipe_sha256": "9ededae04e188ccc67ff554f66cd77b5505746641d369e88fdb164f591016a6a",
+  "source_size_bytes": 862737
+}

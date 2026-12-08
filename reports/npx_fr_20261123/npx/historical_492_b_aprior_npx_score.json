@@ -1,0 +1,108 @@
+{
+  "scope": "189_query_historical_492_B_APRIOR_component_diagnostic",
+  "aprior_variant": "frozen",
+  "n": 189,
+  "baseline": {
+    "mrr_at_25": 0.8528950761591186,
+    "top1_accuracy": 0.7724867724867724,
+    "recall_at_25": 0.9894179894179894,
+    "top1_hits": 146,
+    "recall_hits": 187
+  },
+  "npx": {
+    "mrr_at_25": 0.8528950761591186,
+    "top1_accuracy": 0.7724867724867724,
+    "recall_at_25": 0.9894179894179894,
+    "top1_hits": 146,
+    "recall_hits": 187
+  },
+  "improved": 0,
+  "harmed": 0,
+  "unchanged": 189,
+  "delta_mrr_at_25": 0.0,
+  "bootstrap_method": "paired_query_percentile_descriptive_unclustered",
+  "bootstrap_seed": 20261123,
+  "bootstrap_draws": 20000,
+  "ci95": [
+    0.0,
+    0.0
+  ],
+  "by_query_source": {
+    "enveda-180": {
+      "n": 14,
+      "improved": 0,
+      "harmed": 0,
+      "delta_mrr": 0.0
+    },
+    "enveda-np-examples": {
+      "n": 126,
+      "improved": 0,
+      "harmed": 0,
+      "delta_mrr": 0.0
+    },
+    "gnps": {
+      "n": 11,
+      "improved": 0,
+      "harmed": 0,
+      "delta_mrr": 0.0
+    },
+    "massbank": {
+      "n": 3,
+      "improved": 0,
+      "harmed": 0,
+      "delta_mrr": 0.0
+    },
+    "mona": {
+      "n": 10,
+      "improved": 0,
+      "harmed": 0,
+      "delta_mrr": 0.0
+    },
+    "msdial": {
+      "n": 8,
+      "improved": 0,
+      "harmed": 0,
+      "delta_mrr": 0.0
+    },
+    "pluskal_ms2": {
+      "n": 7,
+      "improved": 0,
+      "harmed": 0,
+      "delta_mrr": 0.0
+    },
+    "riken": {
+      "n": 5,
+      "improved": 0,
+      "harmed": 0,
+      "delta_mrr": 0.0
+    },
+    "spectraverse": {
+      "n": 5,
+      "improved": 0,
+      "harmed": 0,
+      "delta_mrr": 0.0
+    }
+  },
+  "score_saturation": {
+    "logit_clip": 4,
+    "tail_probability_bins": {
+      "clip_high": 3377,
+      "clip_low": 659,
+      "interior": 457
+    },
+    "queries_with_entire_tail_clipped_high": 108,
+    "movable_truth": 41,
+    "movable_truth_probability_bins": {
+      "clip_high": 40,
+      "interior": 1
+    },
+    "movable_truth_query_with_changed_list": 6
+  },
+  "output_sha256": "e6dac5f80aaf0c9177290d76a4c4bf426c33018d67b9ab21108ce8bddeba3277",
+  "baseline_sha256": "47257ce6f77d68439dea5d116fe713f1ed05845d4b1a850c526138f4fb2dd79a",
+  "truth_sha256": "c4a37344afe5ec153c70a29223bcabe2cb191e80a9b65b66773ea2a63471fa16",
+  "scorer_sha256": "097301342a073f61ebe27b38cb1338f5dd24c825ebcf998b4af1a657ad5de2a7",
+  "replay_audit_sha256": "d1edf71b5c61e4c745b5b5043dd4f76ce4e428cd2847c873aea5ab194b3b277f",
+  "paired_sha256": "9d51fc9d1c4518e0c7967d615adea1f15fa13f9a09dc69a3577d40b86b73f15f",
+  "aprior_receipt_sha256": "c55b2b955aadc470d964e937201ade7daa99414f68db90c8901f636ef03d62da"
+}

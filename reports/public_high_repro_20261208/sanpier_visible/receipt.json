@@ -1,0 +1,73 @@
+{
+  "ref": "sanpier/casmi26-lb-0-531-neural-rank-1-swap",
+  "version": 1,
+  "script_version_id": 379153727,
+  "checked_at_utc": "2026-12-08T13:17:55.535886+00:00",
+  "public_notebook_version_outputs_only": true,
+  "hidden_outputs_used": false,
+  "evidence_scope": "visible commit; see C2 audit rerun flag",
+  "read_only": true,
+  "signed_urls_saved": false,
+  "total_inventory": 1990,
+  "pages": 20,
+  "file_receipts": [
+    {
+      "filename": "c2_real_dryrun.csv",
+      "bytes": 17229,
+      "sha256": "02d821754b4abfb69f2820c898d1e36b9f87fea8c13a4c6310beb74295ad050e"
+    },
+    {
+      "filename": "c2a_real_audit.json",
+      "bytes": 855,
+      "sha256": "d591ee9bcf0a21eea98f6ef4ba5b560d86a2af60ce2d85fa101b82c661576ee7"
+    },
+    {
+      "filename": "e160_0524_strat_k1_6p_h1n1_audit.json",
+      "bytes": 1054,
+      "sha256": "81dd297e48d97e5ec5d2c1b8e18c86e12c931a3ef66ac885bf2abd44aafd1d18"
+    },
+    {
+      "filename": "submission.csv",
+      "bytes": 17229,
+      "sha256": "02d821754b4abfb69f2820c898d1e36b9f87fea8c13a4c6310beb74295ad050e"
+    }
+  ],
+  "other_e160_or_c2_output_names": [
+    "c2_real_dryrun.csv",
+    "c2a_real_audit.json",
+    "e160_0524_strat_k1_6p_h1n1_audit.json",
+    "ice_site/lightning_fabric/strategies/__init__.py",
+    "ice_site/lightning_fabric/strategies/ddp.py",
+    "ice_site/lightning_fabric/strategies/deepspeed.py",
+    "ice_site/lightning_fabric/strategies/dp.py",
+    "ice_site/lightning_fabric/strategies/fsdp.py",
+    "ice_site/lightning_fabric/strategies/launchers/__init__.py",
+    "ice_site/lightning_fabric/strategies/launchers/launcher.py",
+    "ice_site/lightning_fabric/strategies/launchers/multiprocessing.py",
+    "ice_site/lightning_fabric/strategies/launchers/subprocess_script.py",
+    "ice_site/lightning_fabric/strategies/launchers/xla.py",
+    "ice_site/lightning_fabric/strategies/model_parallel.py",
+    "ice_site/lightning_fabric/strategies/parallel.py",
+    "ice_site/lightning_fabric/strategies/registry.py",
+    "ice_site/lightning_fabric/strategies/single_device.py",
+    "ice_site/lightning_fabric/strategies/single_xla.py",
+    "ice_site/lightning_fabric/strategies/strategy.py",
+    "ice_site/lightning_fabric/strategies/xla.py",
+    "ice_site/lightning_fabric/strategies/xla_fsdp.py",
+    "ice_site/pytorch_lightning/strategies/__init__.py",
+    "ice_site/pytorch_lightning/strategies/ddp.py",
+    "ice_site/pytorch_lightning/strategies/deepspeed.py",
+    "ice_site/pytorch_lightning/strategies/fsdp.py",
+    "ice_site/pytorch_lightning/strategies/launchers/__init__.py",
+    "ice_site/pytorch_lightning/strategies/launchers/launcher.py",
+    "ice_site/pytorch_lightning/strategies/launchers/multiprocessing.py",
+    "ice_site/pytorch_lightning/strategies/launchers/subprocess_script.py",
+    "ice_site/pytorch_lightning/strategies/launchers/xla.py",
+    "ice_site/pytorch_lightning/strategies/model_parallel.py",
+    "ice_site/pytorch_lightning/strategies/parallel.py",
+    "ice_site/pytorch_lightning/strategies/single_device.py",
+    "ice_site/pytorch_lightning/strategies/single_xla.py",
+    "ice_site/pytorch_lightning/strategies/strategy.py",
+    "ice_site/pytorch_lightning/strategies/xla.py"
+  ]
+}

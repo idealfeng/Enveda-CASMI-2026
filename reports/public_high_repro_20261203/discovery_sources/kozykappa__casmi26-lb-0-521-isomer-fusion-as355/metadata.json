@@ -1,0 +1,41 @@
+{
+  "id": 149247335,
+  "ref": "kozykappa/casmi26-lb-0-521-isomer-fusion-as355",
+  "title": "CASMI26 LB[0.521] Isomer Fusion AS355",
+  "current_version_number": 2,
+  "last_run_time": "2026-11-30 14:11:01.390000",
+  "total_votes": 36,
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "bgunshui/casmi26-scorer-v2-model",
+    "ishankarnick/casmi-scorer-x1full",
+    "ishankarnick/casmi26-vt0",
+    "ishankarnick/casmi26-vtlp",
+    "ishankarnick/casmi26-vtpid",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_data_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4",
+  "sha256": "397e402ae8804fb922a283316fdc79776159beff5cacce6cba24b6007e4f3536",
+  "read_only": true,
+  "queried_at_utc": "2026-12-03T14:11:01.985302+00:00"
+}

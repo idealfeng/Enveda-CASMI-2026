@@ -1,0 +1,48 @@
+{
+  "n": 189,
+  "A": {
+    "mrr": 0.855671,
+    "top1": 146,
+    "recall": 187
+  },
+  "B": {
+    "mrr": 0.960758,
+    "top1": 178,
+    "recall": 187
+  },
+  "C": {
+    "mrr": 0.949295,
+    "top1": 174,
+    "recall": 187
+  },
+  "B_vs_A": {
+    "improved": 39,
+    "harmed": 4,
+    "unchanged": 146,
+    "delta_mrr": 0.105087,
+    "bootstrap_ci95": [
+      0.069125,
+      0.141262
+    ]
+  },
+  "C_vs_B": {
+    "improved": 0,
+    "harmed": 5,
+    "unchanged": 184,
+    "delta_mrr": -0.011464,
+    "bootstrap_ci95": [
+      -0.022928,
+      -0.002646
+    ]
+  },
+  "C_vs_A": {
+    "improved": 38,
+    "harmed": 4,
+    "unchanged": 147,
+    "delta_mrr": 0.093624,
+    "bootstrap_ci95": [
+      0.060863,
+      0.12823
+    ]
+  }
+}

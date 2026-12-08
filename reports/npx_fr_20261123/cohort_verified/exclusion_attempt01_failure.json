@@ -1,0 +1,8 @@
+{
+  "status": "failed_after_writing_exclusion_receipt",
+  "command": ".venv-network-win/Scripts/python.exe scripts/audit_npx_fr_cohort_20261123.py --out reports/npx_fr_20261123/cohort_verified --exclusion-only",
+  "reason": "NameError: name 'args' is not defined. The CLI checked its exclusion-only flag after serializing the receipt without binding argparse's return value.",
+  "source_sha256": "5cf3cefe3e0d25578e48081a20613b8d721bc6c56a2829a5f8b48c6339c5947f",
+  "written_exclusion_receipt_sha256": "79472c0668d97aeef4e2e5d464a3e0387dc14d943d1cfe7b3217650fd6e7e645",
+  "retry_output_directory": "runs/npx_fr_20261123/cohort_recheck"
+}

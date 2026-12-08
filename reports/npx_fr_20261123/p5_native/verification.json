@@ -1,0 +1,11 @@
+{
+  "device": "cuda",
+  "engine_wall_s": 1061.0,
+  "new_rows": 1851,
+  "parents_changed": 158,
+  "queries": 189,
+  "reference_mask_sha256": "9edfd9b9b2b959d787138da2cc4a7864fabd8efa88033b0e64fb82c8e8eb91d8",
+  "runner_sha256": "cf97e1d9bd0696396d767efc95004b52c600bc6256fd056e076d943f8642048a",
+  "status": "passed",
+  "tape_sha256": "cf251e8bffe9355e00147841c30e3c5b63e069d11e3d81a38fa01fdc7703a21e"
+}

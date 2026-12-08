@@ -1,0 +1,102 @@
+[
+  {
+    "id": 764804,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:17.942100+00:00",
+    "status": "saved",
+    "title": "Random splits leaked badly in my validation — measured: 47% overlap, memorization-only baseline went 27% → 0%",
+    "comments": 0,
+    "comments_truncated": false,
+    "text_sha256": "bbfac9f5e1bee96f5ebe1f2600a58aba9f181af507261e62821479cd0768658f"
+  },
+  {
+    "id": 764763,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:17.943105+00:00",
+    "status": "saved",
+    "title": "Our ranker gained +0.12 on validation and lost on the LB: the validation sets leaked each query's class",
+    "comments": 0,
+    "comments_truncated": false,
+    "text_sha256": "73918e277bd909fb43e2b052b15d6c9e8a79db74331f1d44d19156cf1d463c29"
+  },
+  {
+    "id": 764460,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:17.943105+00:00",
+    "status": "saved",
+    "title": "0.517 → 0.520: forward MS/MS isomer fusion + evidence overlay on top of V66AG",
+    "comments": 1,
+    "comments_truncated": false,
+    "text_sha256": "f3b96a400bdade7200be0bdf673ce1496c1fa5b815bedbf45493762d39d61bcf"
+  },
+  {
+    "id": 762779,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:17.943105+00:00",
+    "status": "saved",
+    "title": "Identity-disjoint CV: 0.75 becomes 0.109, and 45% of your public gains are noise",
+    "comments": 0,
+    "comments_truncated": false,
+    "text_sha256": "0e00447ac3f6ea0aa40f9ba08bfbd28f8748927cf30e99ff1a96883ff64009da"
+  },
+  {
+    "id": 762746,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:19.418049+00:00",
+    "status": "saved",
+    "title": "inchikey14 in train is not the metric key",
+    "comments": 0,
+    "comments_truncated": false,
+    "text_sha256": "26b13d6b1585b4aaf46658e4a201b0337b1c650121df043a0af0aa1a6f0024db"
+  },
+  {
+    "id": 760172,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:19.467028+00:00",
+    "status": "saved",
+    "title": "Gotcha for forked public kernels: a silent IS_RERUN / scoring-detection switch",
+    "comments": 0,
+    "comments_truncated": false,
+    "text_sha256": "3564311d37ebc2dbe87d27a47fe037e355003668b3377a2af88cf2a381261b1a"
+  },
+  {
+    "id": 750330,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:19.541001+00:00",
+    "status": "saved",
+    "title": "Clarification regarding permitted external data sources",
+    "comments": 3,
+    "comments_truncated": false,
+    "text_sha256": "a2a982ea47b46387c5db104e9bde0d415df855f1ab6758cfc9e01428a5422fcd"
+  },
+  {
+    "id": 764475,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:19.702253+00:00",
+    "status": "saved",
+    "title": "Clarification on pretrained models and external asset eligibility",
+    "comments": 0,
+    "comments_truncated": false,
+    "text_sha256": "44e1973b28c170d3eaa3a507f0e271ff24daa88a67971922c71be1d4421a00af"
+  },
+  {
+    "id": 742991,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:21.303379+00:00",
+    "status": "saved",
+    "title": "Do MassSpecGym-trained open weights satisfy the training-data licence rule?",
+    "comments": 2,
+    "comments_truncated": false,
+    "text_sha256": "6af1465fbd30553b6fa401c27cc91ac93e0f65543a6f6bb3f720e57d35d6a6ec"
+  },
+  {
+    "id": 741359,
+    "read_only": true,
+    "checked_at_utc": "2026-12-04T10:25:21.356130+00:00",
+    "status": "saved",
+    "title": "Welcome to CASMI 2026!",
+    "comments": 8,
+    "comments_truncated": false,
+    "text_sha256": "7ab70e51661e84d80f25471b28a7c3b3a6386820e1e705ebbd4f552a0f84e4db"
+  }
+]

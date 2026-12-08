@@ -1,0 +1,70 @@
+{
+  "n": 189,
+  "counts": {
+    "isomer_error": 40,
+    "correct": 146,
+    "recall_miss": 2,
+    "non_isomer_error": 1
+  },
+  "mrr_by_category": {
+    "isomer_error": 0.384712,
+    "correct": 1.0,
+    "recall_miss": 0.0,
+    "non_isomer_error": 0.333333
+  },
+  "top1_by_category": {
+    "isomer_error": 0,
+    "correct": 146,
+    "recall_miss": 0,
+    "non_isomer_error": 0
+  },
+  "recall_by_category": {
+    "isomer_error": 40,
+    "correct": 146,
+    "recall_miss": 0,
+    "non_isomer_error": 1
+  },
+  "source_distribution_by_category": {
+    "correct": {
+      "enveda-180": 14,
+      "pluskal_ms2": 7,
+      "mona": 9,
+      "msdial": 7,
+      "gnps": 8,
+      "massbank": 3,
+      "spectraverse": 3,
+      "riken": 1,
+      "enveda-np-examples": 94
+    },
+    "isomer_error": {
+      "mona": 1,
+      "riken": 2,
+      "spectraverse": 2,
+      "msdial": 1,
+      "gnps": 3,
+      "enveda-np-examples": 31
+    },
+    "non_isomer_error": {
+      "enveda-np-examples": 1
+    },
+    "recall_miss": {
+      "riken": 2
+    }
+  },
+  "isomer_error_rank_distribution": {
+    "9": 1,
+    "2": 23,
+    "5": 4,
+    "3": 6,
+    "13": 1,
+    "4": 2,
+    "6": 1,
+    "7": 1,
+    "11": 1
+  },
+  "overall": {
+    "mrr_at_25": 0.855671,
+    "top1": 146,
+    "recall": 187
+  }
+}

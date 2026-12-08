@@ -1,9 +1,23 @@
 # 经验与失败路线
 
-更新：2026-11-23。这里记录可复用的判断和适用边界；原始日志保留在原处。负向结论针对具体配方，不能扩大成整个方法无效。新证据出现时修订状态，并保留旧证据链接。
+更新：2026-12-08。这里记录可复用的判断和适用边界；原始日志保留在原处。负向结论针对具体配方，不能扩大成整个方法无效。新证据出现时修订状态，并保留旧证据链接。
 
 | 路线/问题 | 实测或发现 | 当前判断与再次尝试条件 | 证据 |
 | --- | --- | --- | --- |
+| 0.531 Neural Rank‑1 Swap 与历史归因 | 团队 .479→.521 的显示增量约 93% 关联公开整版和已公开模块。新公开尾部在 ICE/GL 均无覆盖时由四模型共同提名，同式换首且保持候选集合 | 优先保存真实覆盖及失败原因、逐候选直接参考和分阶段名单。以配对纠错与误伤为依据，先检验原门控和候选级保护 | [本轮归因](../reports/public_high_repro_20261208/REPORT.md) |
+| Analog 分数导出、结构绑定与新召回 | AS355 当时只发布 Analog 分数，原样接 AN2 会因缺 SMILES 弃权。独立 115 题的已封存组件命中 5 题，原门槛所选四题中一例对应真值 | 从同次生成记录导出结构，按官方键保留原始代表。候选首选正确是潜在增量，需完整 A 排除已召回再统计净贡献 | [本轮实验](../reports/fusion_an2_20261204/REPORT.md) |
+| AN2 首位保护与 ICE+GL 尾部 | 114 题组件回放选出 4 个候选，其中 1 个正确。原 AN2 保住插入时的首位，冻结尾部的同分子式合成检查复现了最终换首 | 获取 59325918 配方在同一面板上的插入前、最终榜单及评分覆盖。按 A/B 各自的同式组取分并测最终换首和挤出 | [114 题复核](../reports/fusion_an2_20261204/ab114/REPORT.md) |
+| AS355 运行时拟合与原生 Analog 候选恢复 | APRIOR、NPX、NPF 的聚合审计未保存拟合态。同次 `analog_audit.csv` 中的 `top_smiles` 在作者可见输出 290/290 题匹配 `analog_cands.json` 的最高分键及分数 | 优先取得完整同跑 Overlay 后回放记录，直接使用两份原生 Analog 输出绑定首选，按同一分数回放尾部 | [恢复审计](../reports/fusion_an2_20261204/ab114/recovery_20261205/REPORT.md) |
+| 用源码和权重去重公开融合来源 | IONWRAITH V27、78 Arms V16 与 AS355 V2 共享全部 36 个主执行单元。Dual‑Neural V221 的独立挂载清单也复用同源模拟器和 Analog 内容 | 同族主要用于复现，也可拆出单项尾部差异。只有经证据验证的新增候选或排序信号进入下一轮融合 | [六方案审计](../reports/fusion_design_20261204/REPORT.md) |
+| 两份 0.521 的证据信号 | AS355 与 H1N1 V6 的单因素公开显示差为 +0.001，涵盖真实钠谱与代理谱选择。GLI 加入 Analog 第 2 位插入，并改了加合物策略及运行条件。两份 0.521 都已启用 VT 母体谱和公式共识 | 冻结 AS355 为主对照。优先单测 Analog 独有候选进榜，逐题区分新召回、纯提位和挤出风险 | [正式结果](../reports/public_high_submit_20261203/EXPERIMENT.md#正式结果) |
+| Kaggle fork 标题与目标 slug | GLI 私有 V1 的云端实际 slug 依标题生成。通过账号内列表和完整源码比对找回已创建版本，正式提交仅发起一次 | 新批次让元数据 `id` 与标题生成的 slug 一致。若服务器改名，先按源码和版本做只读对账 | [批次记录](../reports/public_high_submit_20261203/EXPERIMENT.md) |
+| AS355 与 H1N1 的加合物覆盖 | 作者可见输出两版一致。本地 189 题有 48 题输入不同，已有 115 题外部集的策略输入完全一致。6 道纯钠谱小试增加分数覆盖，首位持平 | 评价钠谱效应需要独立的 H+Na 和纯 Na 分层。公式共识 Overlay 和钠谱融合分别评估，优先取得完整 0.511 固定候选名单 | [公开复现与边界](../reports/public_high_repro_20261203/REPORT.md) |
+| VT 首位保护的正式对照 | 同一公开 VT 配方仅推迟最早插入位置，正式 Public 0.509→0.511 | 以 58878001 为冠军对照。在新面板验证 VT 逐题召回和改首影响，保留旧 C2 作为曝光诊断 | [正式结果](../reports/vt_public_pair_20261125/EXPERIMENT.md#正式结果) |
+| Formula-Group 的跨阶段排名与训练曝光 | 旧 35/40 和估计 +0.08 混用 .498 衍生最终名次与早期内层名单，且 189 题的 872 张谱来自官方训练快照 | 新版固定 58783014 最终 Top‑25 和同次内层 `main_rank`，全量成对评估前须取得冻结完整 A。115 题外部集与官方 train 及 AB 隔离，实际模型训练名单仍有缺口 | [口径审计](../reports/formula_group_reranking_20261125/REPORT.md) |
+| 公开高分标题、可见运行与真实隐藏评分 | 官方公开队伍接口确认 Ishan 的 58766113＝.509，公开说明绑定 V1，当前下载版本与 V1 的 24 个可执行单元一致。榜首 .554 尚未找到对应公开配方。 | 公开配方可排入复现。沿用提交编号与源码版本绑定，明确 `fast` 可见路径和真实推理证据。 | [审计](../reports/public_high_audit_20261125/REPORT.md) |
+| VT 在高召回 C2 面板的排序代价 | 189 题中原基线召回 187，两个漏题均在公开门控之外。原规则 18 题正确名次下降、丢 2 个正确首位；保护前两名后仍有 13 题下降。公开模型在官方 train 上全量重拟合，面板 189/189 可匹配训练来源 | 当前保留 VT 作为候选源。独立再试要在训练身份之外量化质量窗口召回、短名单召回和实际 Top-25 代价。 | [VT 实验](../reports/public_high_audit_20261125/EXPERIMENT.md) |
+| FR after P5 与严格隔离 NPX 的独立效应 | 189 题固定候选中，FR 净 MRR +.000309，1 改善、1 误伤，95% CI [−.001190, .002116]。排除评估、锁定角色和公开 NP 门控身份的修正版 NPX 改了 62 道候选顺序，正确名次均保持。 | FR 可在更有区分度的新增候选面板上按固定顺序再验证。NPX 的尾部截断让 40/41 个可移动正确候选饱和，适合先查新数据分布。 | [四臂指标](../reports/npx_fr_20261123/factorial_v7_gate_deny/metrics.json) |
+| 官方训练快照内的身份重叠 | 复核 0.498 的 APRIOR seed-0 样本，60,000 个结构中有 4 个非锁定分析题身份和 6 个锁定角色身份。公开 FR 权重的声明留出分区只覆盖本轮 189 题中的 3 题 | 新拟合前核对实际采样身份及官方互变异构别名。相同 APRIOR 种子下排除命中的 10 个结构，冻结权重逐臂共用。FR 候选重排回放只作组件诊断，预训练曝光必须独立报告 | [身份审计](../reports/npx_fr_20261123/cohort_verified/cohort_audit.json) · [排除位置与 SHA](../reports/npx_fr_20261123/cohort_verified/aprior_exclusion_keys.json) |
 | E180X 结构来源降权的适用边界 | 原 E180X 1.1 在固定旧 .492 B＋APRIOR 的 189 题上改变 21 个首位，修正 1、误伤 20。误伤全部来自 Enveda-180 或 Pluskal | 不将数据库来源当成错误标签。独立对照先锁定直接实测 AB 高置信证据，再观察先验改动覆盖及风险。旧混合面板不代替目标分布 | [完整结果与下一项](../reports/public_high_repro_20261123/NEXT.md) |
 | APRIOR／P5 位点单因素正式结果 | 保首位与候选集的 APRIOR 使 Taey 0.495 变为 0.498。相同协议的历史 B 组件为 −0.001706，且有四个训练身份键重合。P5 位点公开分持平，真实谱小测多次弃权 | 冻结正式 .498。后续验证先查来源代表性和触发率，榜面持平不代替逐题观察，历史组件分不直接淘汰新生产顺序 | [本地与正式对照](../reports/independent_modules_20261122/EXPERIMENT.md) |
 | Apex 标题分与 APRIOR 确认分 | Apex 两个公开版同源码，可见合并均为快速提交跳过。本地工作副本完成真实合并 82 题并观察 2 次谱库标志升首，团队正式 58676384 读回 .495，与 Taey 打平。另由官方接口核实 APRIOR 作者 58655983=.498 | 公开标题和可见输出各自提供有限证据。APRIOR 优先固定首位和候选表做配对验证，放开首位的作者对照为 .459。已启动同基座独立试验 | [Apex 回执](../reports/apex_repro_20261121/EXPERIMENT.md) · [APRIOR 作者原记录](../reports/apex_repro_20261121/public_priority/aprior_v3_cell_44.md) · [团队试验](../reports/independent_modules_20261122/EXPERIMENT.md) |
@@ -59,6 +73,9 @@
 | 旧生成Q4代理/oracle | 使用truth升首，不是实际ranker收益 | 旧代理数值不当作可部署改进；勿与后续真实Q4混用 | [旧复核](../reports/produre_review_20261110/PRODURE2_REVIEW.md) |
 | 新Q345真实160特征 | 19/48恢复、12首选、MRR@25 .295833；恢复子集19/19进25 | 真实生成排序证据；但有一例残留同结构参考，且生产已有6父体。12父体仍待严格成对实排 | [新复核](../reports/produre_review_20261111/Q345_NEW_REVIEW.md) |
 | 新公开ozertuu V18 | 同一底层生成器；新集成/外库过滤/先验规则 | 源码已拉；第三权重403。不能少一个模型仍声称完整复现 | [比较](../reports/public_update_20261111/ensemble_comparison.md)、[资产](../reports/public_update_20261111/public_asset_audit.md) |
+| 官方训练数据更新与 NPX 饱和 | 2026-11-24 官方最新 train.parquet 与冻结版 SHA256 完全相同（`9423F90E…`，3,033,286,496 字节），无实际更新。NPX 尾部公式 `-1.5 ln(rank)+0.35 clip(logit,-4,4)`，41 个可移动正确候选里 40 个 logit 被 clip 到 +4 饱和（97.6%） | 数据无更新则停止 NPX；NPX 零收益的根因是 logit clip 上限 + 天然产物高置信预测，不是数据分布。不继续在 train 依赖模块上堆参数 | [审计](../reports/train_update_npx_audit_20261125/REPORT.md) · [逐候选 logit](../reports/train_update_npx_audit_20261125/npx_saturation.csv) |
+| 同分异构体判别物理信号审计 | 0.505 在 189 题的错误 93%（40/43）是同分子式异构体，其中 23 个正确结构排第 2。逐一审计：MetFrag-Lite 碎片质量判别率 25%（碎片质量对位置异构体重叠），FSA 官能团丢失判别率 22%（66% 异构体官能团类型相同），0.55 mDa 质量校准对 10ppm 窗口无影响 | 简单物理规则（碎片质量/官能团类型/质量校准）都到不了"官能团位置/连接拓扑"粒度，无法判别位置异构体。下一步需连接拓扑级信号，不再堆物理规则 | [错误分解](../reports/isomer_discrimination_20261125/REPORT.md) · [Ozertuu 审计](../reports/isomer_discrimination_20261125/OZERTUU_AUDIT.md) · [MetFrag-Lite](../reports/isomer_discrimination_20261125/METFRAG_LITE_REPORT.md) · [FSA/校准](../reports/isomer_discrimination_20261125/FSA_QUALITY_REPORT.md) |
+| 现有模型拓扑信息审计（推翻上一条"缺信号"） | 神经 ranker 的 `main_rank` 在 23/23 道 rank-2 错题、36/41 道异构体错误题把正确结构排第 1，但最终 baseline 融合把它压到第 2。ICEBERG/GLACIER 是谱相似度传导，不含拓扑（ice 弱 11v9、gl 有害 5v16）。在 G（同分子式候选）内用 main_rank 重排可纠正 87.5% 异构体错误、只破坏 2.1% 正确题，净收益约 +0.08 MRR | 上一轮"缺拓扑信号"结论被推翻：神经 ranker **已掌握**拓扑信息，真正问题是**融合排序压制了正确信号**。下一步做零训练 Pairwise Reranker（G 内用 main_rank 重排），不是补新证据、不是新模型 | [分数矩阵](../reports/topology_isomer_audit_20261125/REPORT.md) · [ICEBERG/GLACIER](../reports/topology_isomer_audit_20261125/ICEBERG_GLACIER_REPORT.md) · [Pairwise 可行性](../reports/topology_isomer_audit_20261125/PAIRWISE_FEASIBILITY.md) |
 
 ## 防止重复踩坑的规则
 

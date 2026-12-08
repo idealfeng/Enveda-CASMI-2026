@@ -1,0 +1,12 @@
+{
+  "full_rank_replay": false,
+  "models": [
+    {
+      "epoch": 9,
+      "file": "fr_model.pt",
+      "params": 767942,
+      "seed": 20261113
+    }
+  ],
+  "status": "passed"
+}

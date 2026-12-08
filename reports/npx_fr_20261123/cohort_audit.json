@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "n": 189,
+  "scope": "historical_nonlocked_0.492_B_plus_frozen_0.498_APRIOR_component",
+  "spectral_reference_mode": "class2",
+  "rdkit_version": "2026.03.3",
+  "locked250": {
+    "method": "frozen gate cohort protocol proves historical cohort was disjoint",
+    "historical_identity_overlap": 0,
+    "locked_identity_set_sha256": "945c62785a2a2efa2510e2a84514bf0857cb1123514cd54c00abf7deeeba35e3",
+    "locked_role_manifest_opened": false,
+    "locked_truth_or_spectra_read": false
+  },
+  "cohort_sources": {
+    "mona": 10,
+    "enveda-180": 14,
+    "pluskal_ms2": 7,
+    "riken": 5,
+    "msdial": 8,
+    "gnps": 11,
+    "massbank": 3,
+    "spectraverse": 5,
+    "enveda-np-examples": 126
+  },
+  "component_training": {
+    "aprior": {
+      "seed": 0,
+      "selected_raw_keys": 60000,
+      "eligible_raw_keys": 179693,
+      "adducts": [
+        "[M+H]+",
+        "[M-H]-",
+        "[M+CH2O2-H]-",
+        "[M+Na]+",
+        "[M+NH4]+",
+        "[M+K]+",
+        "[M+Cl]-"
+      ],
+      "selected_raw_membership_sha256": "cdccd76ef477245e851974d26726ec080c9d2fdf67f87f1de96fbbfdf9141c63",
+      "compared_equal_heavy_composition": 3226,
+      "unresolvable_official_identity": 0,
+      "official_overlap": 4,
+      "raw_overlap": 4,
+      "model_refit": false
+    },
+    "historical_parent_declarations": {
+      "FPNet_full1": {
+        "status": "declared_seen_all_train",
+        "evidence": "third_party/prvsiyan_analog/dataset_metadata/ahmedberatozer__casmi26-fpnet-full1__view.json"
+      },
+      "Saner_final_model": {
+        "status": "declared_full_data_refit_including_former_validation",
+        "evidence": "assets/kaggle/sanpier/casmi-spectrum-model-v1/v1/casmi_spectrum_model_v1/training_result.json",
+        "evidence_field": "final_model_training",
+        "declaration": "full data, including former validation identities; DO NOT evaluate this model on that holdout",
+        "checkpoint": "final_model.pt",
+        "checkpoint_sha256": "44436b2daec64373e66f9120dd2389c24fc83dd9430ebeeac18e3cb49dcb9642"
+      },
+      "fold0_FPNet": {
+        "status": "declared_np_panel_excluded_only",
+        "does_not_establish_full_stack_cleanliness": true
+      },
+      "other_public_models_rankers": {
+        "status": "unknown_membership"
+      }
+    },
+    "fr_train_query_partition": 186,
+    "fr_validation_query_partition": 3,
+    "fr_membership_limit": "Declared partition only. Exact input groups seen by the frozen FR checkpoint cannot be established without its materialized queries and feature-generation receipt."
+  },
+  "historical_rank_distribution": {
+    "6": 2,
+    "1": 146,
+    "2": 20,
+    "3": 11,
+    "None": 2,
+    "17": 1,
+    "5": 1,
+    "10": 1,
+    "7": 2,
+    "4": 2,
+    "19": 1
+  },
+  "historical_mrr_at_25": 0.8528950761591186,
+  "historical_top1": 0.7724867724867724,
+  "historical_recall_at_25": 0.9894179894179894,
+  "historical_candidate_opportunity": {
+    "movable_truth_keep1": 41,
+    "movable_truth_keep2": 21,
+    "theoretical_mrr_range_keep1": [
+      0.7811640211640211,
+      0.8809523809523809
+    ],
+    "theoretical_mrr_range_keep2": [
+      0.8298412698412698,
+      0.8624338624338624
+    ],
+    "observed_head_AB_union_truth_hits": 187,
+    "note": "Union is the historical head/guarded AB output and qualifying AB matches. It is not the generation pool nor the P5 candidate tape."
+  },
+  "source_sha256": "b858771f1b2b012fac4df3bbcfffedaf00e522b05f9a7939d6e5fd93af072d4d",
+  "input_sha256": {
+    "runs/network_gate_validation_20261121/panel/cohort_protocol.json": "a180809163d3045ca36c33f6b320e0f4af7954841f785287ce898a481727a863",
+    "runs/network_followup_20261118/panel/truth.csv": "c4a37344afe5ec153c70a29223bcabe2cb191e80a9b65b66773ea2a63471fa16",
+    "runs/network_followup_20261118/panel/queries.parquet": "9b65bba2b21b23a0f087a7e768b74fb17744861bfc8b525be61f84b804867209",
+    "runs/network_followup_20261118/panel/test.parquet": "c2e9b74a60797d4f433f19e13564243b03b05f3d9cd65003029dc009d0d4810a",
+    "enveda-CASMI26-molecule-id-mass-spectra/train.parquet": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+    "reports/network_followup_20261118/evaluation/B.csv": "c7d57d9bc1e39567e0a16fa9a808ed2d58de4067a87b545736fb8efc16c1824d",
+    "reports/aprior_repro_20261122/local_hidden_component/submission.csv": "47257ce6f77d68439dea5d116fe713f1ed05845d4b1a850c526138f4fb2dd79a",
+    "submission/aprior_repro_20261122/taey0495_aprior/notebook.ipynb": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+    "reports/network_followup_20261118/evaluation/candidate_index.json": "9c6826a09f28f21e398e26c21a7629581da659b623cdef1c6e367bfb872fb624",
+    "assets/kaggle/taeyangg4/casmi26-fr3to25-clean/v1/fr_model.pt": "4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df",
+    "assets/kaggle/taeyangg4/casmi26-fr3to25-clean/v1/fr_train_clean_v1.py": "ea363ad5143d49beb49d5622c8f85d6bb8c18a9a88c1e296e1f2dc98928d4f3c"
+  },
+  "per_query_sha256": "029a535da46f63cb3892b094673471901213b34ec2e851dafa5b0e0a68a0cd87"
+}

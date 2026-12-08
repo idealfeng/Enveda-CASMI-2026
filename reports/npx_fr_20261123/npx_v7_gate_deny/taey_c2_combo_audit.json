@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "source_sha256": "f97e033426f2aa822e849c4ebf082a921ed6089f1db0e9effe4fef34babee510",
+  "output_sha256": "3de9c6b8abbd9824ef8784535b58b16f4f68ac4e14f998996092358018d9f13d",
+  "probabilities_sha256": "97379531f456640c752e4b7e62d4e1760011f6149f624d3cca6b4ef3de1d2fdb",
+  "model_sha256": "299c5fff412b8ae2c6481eb7dd1a86d7a43eb3a1da1a08b4226ca22c0829e2e6",
+  "source_cell_sha256": "b0e6567fa97c698aaeffe25b02b3d5797830f11a7c1dbf7ac48c3df35b3b2f37",
+  "queries": 189,
+  "changed_lists": 63,
+  "finite_unique_smiles_scored": 4625,
+  "unscored_unique_smiles": 0,
+  "rank1_changed": 0,
+  "candidate_multiset_changed": 0,
+  "read_evaluation_truth": false
+}

@@ -1,0 +1,53 @@
+{
+  "status": "component_inputs_sealed",
+  "overlay": {
+    "n": 189,
+    "changed_lists": 180,
+    "changed_top1": 13
+  },
+  "diagnostics": {
+    "method": "formula_consensus",
+    "rows": 189,
+    "changed_lists": 180,
+    "changed_leaders": 13,
+    "matched_structures": 1992,
+    "unique_structures": 4622,
+    "neutral_mass_rows": 189
+  },
+  "affected_policy_inputs": 48,
+  "affected_real_sodium_inputs": 40,
+  "h1n1": {
+    "h_only": 32,
+    "na_dropped": 47,
+    "proxy_mols": 11,
+    "proxy_spectra": 44
+  },
+  "simulator_candidates": 189,
+  "canary_ids": [
+    "cross_dc5e4f639df99f33230f949d",
+    "cross_ad05cbf4873609296a7a3aac",
+    "cross_3317d197c83a4a62ceebfd24",
+    "np_7d839afa465e75e0c7a10751",
+    "np_8859e505b98a9afb37c729ba",
+    "np_9aecb93af497dc9bf3464a49"
+  ],
+  "hashes": {
+    "reports\\public_high_repro_20261203\\sources\\kozykappa__casmi26-lb-0-521-isomer-fusion-as355_v2\\source.ipynb": "397e402ae8804fb922a283316fdc79776159beff5cacce6cba24b6007e4f3536",
+    "runs\\network_followup_20261117\\panel_189_class2_r2\\kaggle\\input\\enveda-CASMI26-molecule-id-mass-spectra\\test.parquet": "10ec9f3abb1e52b676cedc256d66e24859743c9cc6cb15de81c1165f2f1b1639",
+    "runs\\vt_preflight_20261125\\c2_full\\vt_keep_top2.csv": "5531d2949ef18163922515665b1b01a84b642e0daeb17929610fb39b1b3b7720",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-attributed-v4g-reproduction-assets\\v9\\casmi26-iceberg\\fuse.py": "6d1bdf0c63ff8844d6994bb83cdadf07951ee40ed87ea5a2d870577c6fc76bb1",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-attributed-v4g-reproduction-assets\\v9\\casmi26-glacier\\gl_fuse.py": "ea390f5f29705c015f39c509cc2b86e6a360d0bb90db61c87c507068f38ae58e",
+    "runs\\network_followup_20261117\\panel_189_class2_r2\\kaggle\\working\\ice_work\\ice_out.json": "2f0557ff2ceaebf9365b9c0e6eea9a0ba6369892b95ff72c4c8546a0d8c3e877",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-attributed-v4g-reproduction-assets\\v9\\casmi26-v2-pool\\pool_meta.parquet": "82b8c40315611289b9a4004b3af18d6d3402b3cd5baa4ee5723da07b7e2f6bb0",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-attributed-v4g-reproduction-assets\\v9\\casmi26-v4b-models\\code\\casmi\\chem.py": "99474f23d8a67040b0c0f8c70e73592a6f7f656f50103e350ca473451e2169f1",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-pubchem-popularity-prior\\v13\\pubchemlite_annotations.parquet": "7a054d9b5933f7bda90965f9671dac234c2bf2420435cd39c2e69177b6a0f15d",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-pubchem-popularity-prior\\v13\\pool_lsid.npy": "461ebd8bb1035faf019075bd122f28445a65c52b4b09a209e5d49fad1f7d71e5",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-pubchem-popularity-prior\\v13\\pool_lpmid.npy": "4cbece84f0a8ae04895df2c7184ac1e121803b9cad1a6de16333848d4834bb5b",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-pubchem-popularity-prior\\v13\\pool_lotus_refs.npy": "b3a8e9a44f25c83cc8794a05e0800a1800caa36ebe7f857a10c6b823b51d4dc8",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-pubchem-popularity-prior\\v13\\pool_np.npy": "87ad6f0afb6cf930b47ed035dd4acc20e1305d1b96ceeff1f8fdbddd6892e390",
+    "assets\\kaggle\\dmitriigluzdov\\casmi26-pubchem-popularity-prior\\v13\\pool_src_mask.npy": "6e4b8831abebadf7aa418fc192d58486a86084954e6cdc3ee53543533507d695"
+  },
+  "runner_sha256": "f04a72514b942624c8a571594e1d830cafca94b802adcf4c4c6dc4410ae96396",
+  "partial_notebook": true,
+  "labels_read": false
+}

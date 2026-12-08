@@ -1,0 +1,59 @@
+{
+  "n_isomer_errors": 40,
+  "by_source": {
+    "enveda-np-examples": {
+      "n": 31,
+      "correctable": 28,
+      "correctable_rate": 0.903
+    },
+    "gnps": {
+      "n": 3,
+      "correctable": 3,
+      "correctable_rate": 1.0
+    },
+    "riken": {
+      "n": 2,
+      "correctable": 2,
+      "correctable_rate": 1.0
+    },
+    "spectraverse": {
+      "n": 2,
+      "correctable": 0,
+      "correctable_rate": 0.0
+    },
+    "mona": {
+      "n": 1,
+      "correctable": 1,
+      "correctable_rate": 1.0
+    },
+    "msdial": {
+      "n": 1,
+      "correctable": 1,
+      "correctable_rate": 1.0
+    }
+  },
+  "by_polarity": {
+    "positive": {
+      "n": 31,
+      "correctable": 27,
+      "correctable_rate": 0.871
+    },
+    "negative": {
+      "n": 9,
+      "correctable": 8,
+      "correctable_rate": 0.889
+    }
+  },
+  "by_error_type": {
+    "rank2": {
+      "n": 23,
+      "correctable": 23,
+      "correctable_rate": 1.0
+    },
+    "rank3_plus": {
+      "n": 17,
+      "correctable": 12,
+      "correctable_rate": 0.706
+    }
+  }
+}

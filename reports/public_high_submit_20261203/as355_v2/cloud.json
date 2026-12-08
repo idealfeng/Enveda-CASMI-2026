@@ -1,0 +1,15 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-as355-v2-public-reproduction-1203",
+  "version": 1,
+  "branch_sha256": "f6c777627ca6746978f845d53ca8f09bb3edb0e7ee0adce794a0cf12d981437c",
+  "notebook_sha256": "36cd7e4185c3fa9ec666857b3eda3685cac04d9f4728d2f2d8b137a25a1a751d",
+  "metadata_sha256": "0bbd71536b24de537126d1ea38061a5bf61f1c46cc168ddf1615ff5cf0cf1ecd",
+  "requested_at_utc": "2026-12-04T01:08:41.672008+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-12-04T01:08:46.116163+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false
+}

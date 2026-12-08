@@ -1,0 +1,11 @@
+{
+  "n_rank2_queries": 23,
+  "neural_supports_truth": 11,
+  "neural_ties": 11,
+  "neural_supports_leader": 1,
+  "truth_main_rank_eq_1": 23,
+  "fusion_overrides_neural": 11,
+  "ice_present": 15,
+  "gl_present": 18,
+  "missing_modules": "MASS/FR/APRIOR 逐候选分数不在此缓存，标记缺失"
+}

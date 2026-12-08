@@ -1,0 +1,24 @@
+{
+  "assets": {
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9": "/mnt/d/Paper/casmi/assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet/5": "/mnt/d/Paper/casmi/assets/kaggle/dmitriigluzdov/casmi26-fold-safe-fpnet/v5",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table/10": "/mnt/d/Paper/casmi/assets/kaggle/dmitriigluzdov/casmi26-natural-product-knowledge-table/v10",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10": "/mnt/d/Paper/casmi/assets/kaggle/dmitriigluzdov/casmi26-natural-product-panel-benchmark/v10",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior/13": "/mnt/d/Paper/casmi/assets/kaggle/dmitriigluzdov/casmi26-pubchem-popularity-prior/v13",
+    "metric/rdkit-2026-3-3-wheel/1": "/mnt/d/Paper/casmi/assets/kaggle/metric/rdkit-2026-3-3-wheel/v1"
+  },
+  "exclusion_keys_sha256": "3cc3b7cd60c4ef22c9ce91d06e5cae54f9b96dd49243c0eea39c5b06e5c6b180",
+  "exclusion_rows_sha256": "50ab8d8c9d19478e4d2418bf15423acf1915d0d772ac82438abbc779832c16cb",
+  "frozen_inner_sha256": "d1e757c2b71b46e6e8a5777f14302a4737d0fdbcd56d8365093c039b93c5fd88",
+  "frozen_source": "/mnt/d/Paper/casmi/runs/network_followup_20261117/panel_189_class2_r2/kaggle/working/p2s_code/frozen_0465.ipynb",
+  "historical_c2_config_sha256": "fff7ee7a5b031ddd59f6f3a86eb94580b32b2d7b2c9dc76873146c60c9ac0efe",
+  "mask_script_sha256": "366c423f7888036223aeaa84214c748ee1b9b9858bbd572ed41fb4af0d3bf221",
+  "nonlocked_queries": 189,
+  "official_baseline_notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "p5_runner_sha256": "39c0d4c0271b26c199f4831ec56921c9fbe3f609deade013d631d4ab4ed81df2",
+  "p5_threads": 4,
+  "query_test_sha256": "10ec9f3abb1e52b676cedc256d66e24859743c9cc6cb15de81c1165f2f1b1639",
+  "reference_cache_receipt_sha256": "d1f8c552a306a45a24dc5b03efbc60c4de346cf1ff8ad8f5f3a5d1a152f3c833",
+  "runtime_c2_config_sha256": "aba272a911f0c68188703529b38573cc320551c66cefee8cfa183d0bfa455d2e",
+  "seed": 0
+}

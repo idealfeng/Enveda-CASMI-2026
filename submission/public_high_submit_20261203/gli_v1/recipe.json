@@ -1,0 +1,108 @@
+{
+  "upstream": "koushikrudra/lb-0-521-casmi-overlay-gli",
+  "upstream_version": 1,
+  "upstream_source_sha256": "35996eb7b49110b3516f6f1819933074bd963af0ca3c30ae1210c7552f86c4cf",
+  "upstream_score_title": 0.521,
+  "upstream_score_version_bound": false,
+  "original_code_cells": 37,
+  "original_hidden_inference_body_preserved": true,
+  "visible_mode": "fast_static",
+  "hidden_mode": "original_full_rerun",
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+    "sanpier/casmi-spectrum-model-v1/1",
+    "taeyangg4/casmi26-extlib-gnps-full/1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+    "taeyangg4/casmi26-fr3to25-clean/1",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+    "bgunshui/casmi26-scorer-v2-model/1",
+    "ishankarnick/casmi-scorer-x1full/1",
+    "ishankarnick/casmi26-vt0/1",
+    "ishankarnick/casmi26-vtlp/2",
+    "ishankarnick/casmi26-vtpid/1",
+    "sanpier/catalogue-experiment-saner/1",
+    "metric/rdkit-2026-3-3-wheel/1"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80/1"
+  ],
+  "author_mount_source_ids": [
+    {
+      "sourceType": "competition",
+      "sourceId": 143318
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19518628
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19749666
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21021253
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21057797
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21146315
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21147023
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21177404
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21320784
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21343139
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21575357
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21853724
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21911692
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21936246
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21948928
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22161749
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22924944
+    },
+    {
+      "sourceType": "kernelVersion",
+      "sourceId": 366017954
+    }
+  ],
+  "mount_inventory": "reports/public_high_submit_20261203/gli_mounts.json",
+  "upstream_visible_smoke_log": "reports/public_high_repro_20261203/discovery_sources/public_outputs/koushikrudra__lb-0-521-casmi-overlay-gli__1/listing.json"
+}

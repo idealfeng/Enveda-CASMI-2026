@@ -14,14 +14,14 @@ ACCEPTED_SUBMISSION={'accepted','accepted_reconciled_by_unique_description'}
 
 def prepare(manifest_path,engine=batch):
     path=engine.inside(manifest_path);manifest=engine.load_manifest(path)
-    if not 1<=len(manifest['branches'])<=5 or manifest['max_submissions']!=5:raise ValueError('A fixed one-to-five branch subset with total batch cap five is required')
+    if not 1<=len(manifest['branches'])<=manifest['max_submissions']<=5:raise ValueError('The fixed branch count must fit within the manifest submission cap')
     for branch in manifest['branches']:engine.local_preflight(manifest,branch)
     return path,manifest
 
 def plan(manifest_path,engine=batch):
     path,manifest=prepare(manifest_path,engine)
     return dict(status='plan_only_no_network',manifest_sha256=engine.sha(path),max_pending_cloud_runs=2,
-        max_hours=6,submissions_at_most=5,branches=[b['name'] for b in manifest['branches']],cloud_or_submission_write_performed=False)
+        max_hours=6,submissions_at_most=manifest['max_submissions'],branches=[b['name'] for b in manifest['branches']],cloud_or_submission_write_performed=False)
 
 def run(manifest_path,max_seconds=MAX_SECONDS,*,engine=batch,clock=None,sleeper=None):
     if type(max_seconds) not in (int,float) or not math.isfinite(max_seconds) or not 0<max_seconds<=MAX_SECONDS:raise ValueError('At most six hours are allowed')
@@ -31,7 +31,8 @@ def run(manifest_path,max_seconds=MAX_SECONDS,*,engine=batch,clock=None,sleeper=
     lock=state/'.dispatcher.lock';output=state/'batch_dispatcher_status.json'
     clock=time.monotonic if clock is None else clock;sleeper=time.sleep if sleeper is None else sleeper
     rows={b['name']:dict(branch=b['name'],target=b['target'],status='prepared',terminal=False,reserved_cloud_slot=False,consecutive_read_errors=0) for b in manifest['branches']}
-    record=dict(status='dispatching',pid=os.getpid(),manifest_sha256=manifest_sha,started_at_utc=engine.now(),maximum_seconds=max_seconds,interval_seconds=INTERVAL,max_pending_cloud_runs=2,submissions_at_most=5,automatic_write_retries_allowed=False,branches=rows)
+    cap=manifest['max_submissions']
+    record=dict(status='dispatching',pid=os.getpid(),manifest_sha256=manifest_sha,started_at_utc=engine.now(),maximum_seconds=max_seconds,interval_seconds=INTERVAL,max_pending_cloud_runs=2,submissions_at_most=cap,automatic_write_retries_allowed=False,branches=rows)
     engine.claim(lock,dict(pid=os.getpid(),manifest_sha256=manifest_sha,started_at_utc=record['started_at_utc']))
     started=clock();quota_errors=0
     def save():
@@ -78,7 +79,7 @@ def run(manifest_path,max_seconds=MAX_SECONDS,*,engine=batch,clock=None,sleeper=
                     else:active_pending+=1
             record['reserved_pending_cloud_runs']=sum(r['reserved_cloud_slot'] for r in rows.values());save()
             if all(r['terminal'] for r in rows.values()):return finish('finished_all_claimed_or_failed')
-            if claimed_count()>=5:return finish('five_submission_claim_limit_no_more_writes')
+            if claimed_count()>=cap:return finish('submission_claim_limit_no_more_writes')
             try:
                 limits=api.competition_get_submission_limits(engine.COMPETITION)
                 allowed=limits.num_allowed_now
@@ -93,7 +94,7 @@ def run(manifest_path,max_seconds=MAX_SECONDS,*,engine=batch,clock=None,sleeper=
                 row=rows[branch['name']]
                 try:
                     frozen()
-                    if claimed_count()>=5:return finish('five_submission_claim_limit_no_more_writes')
+                    if claimed_count()>=cap:return finish('submission_claim_limit_no_more_writes')
                     if (engine.branch_state(manifest,branch)/'submission.json').exists():continue
                     row['status']='auditing_complete_cloud';save()
                     audit=engine.audit_outputs(manifest,branch,api=api)
@@ -113,7 +114,7 @@ def run(manifest_path,max_seconds=MAX_SECONDS,*,engine=batch,clock=None,sleeper=
                 row=rows[branch['name']]
                 try:
                     frozen()
-                    if claimed_count()>=5:return finish('five_submission_claim_limit_no_more_writes')
+                    if claimed_count()>=cap:return finish('submission_claim_limit_no_more_writes')
                     if api.competition_get_submission_limits(engine.COMPETITION).num_allowed_now<1:return finish('quota_exhausted_no_more_writes')
                     # The engine performs a complete owned inventory read and
                     # claims before its one push. Never call launch on a receipt.

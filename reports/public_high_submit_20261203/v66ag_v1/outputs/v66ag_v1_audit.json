@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "branch": "v66ag_v1",
+  "version": 1,
+  "mode": "fast_static",
+  "checks": {
+    "dynamic_csv": true,
+    "public_analog_payload": true,
+    "public_vt_parent_input": true,
+    "run_scope": true
+  },
+  "upstream_source_sha256": "e9e35c495980edbed410fe831fa6674f434782ebc4a67bb327ddb1c60b0cf100",
+  "output_sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04",
+  "model_inference_performed": false,
+  "output_rows": 400,
+  "analog_candidates_saved": false,
+  "parent_spectrum_stage_output_saved": false
+}

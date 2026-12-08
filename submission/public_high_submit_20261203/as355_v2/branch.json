@@ -1,0 +1,30 @@
+{
+  "name": "as355_v2",
+  "target": "stormseye/casmi26-as355-v2-public-reproduction-1203",
+  "version": 1,
+  "description": "CASMI26 AS355 V2 public reproduction 1203",
+  "validation_mode": "fast_static",
+  "stage_dir": "submission/public_high_submit_20261203/as355_v2",
+  "notebook_sha256": "36cd7e4185c3fa9ec666857b3eda3685cac04d9f4728d2f2d8b137a25a1a751d",
+  "metadata_sha256": "0bbd71536b24de537126d1ea38061a5bf61f1c46cc168ddf1615ff5cf0cf1ecd",
+  "static_review_path": "submission/public_high_submit_20261203/as355_v2/static_review.json",
+  "required_runtime_audits": [
+    {
+      "name": "casmi_as355_pair_audit.json",
+      "expected_fields": {
+        "scope": "visible_fast_static",
+        "branch": "as355_v2",
+        "version": 1,
+        "upstream_source_sha256": "397e402ae8804fb922a283316fdc79776159beff5cacce6cba24b6007e4f3536",
+        "expected_glacier_policy": "AS355"
+      },
+      "required_true_checks": [
+        "official_csv",
+        "official_sample",
+        "visible_fast_mode",
+        "official_test_signature",
+        "all_data_mounts_present"
+      ]
+    }
+  ]
+}

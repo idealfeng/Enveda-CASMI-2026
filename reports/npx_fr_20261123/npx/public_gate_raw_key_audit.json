@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "fit_sample_sha256": "86366aa11bfb0154cb6dcc76eac40a7f723eae8fb96579985db1f51f4fad4281",
+  "public_gate_raw_keys": 250,
+  "public_gate_raw_keys_sha256": "509c64ac964ea56343ca8aa186aaae94c79ed13467281f17b7b5057af58c06db",
+  "public_gate_column_filter": {
+    "source": "enveda-np-examples",
+    "column": "inchikey14"
+  },
+  "official_train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+  "overlapping_fit_raw_keys": 18,
+  "overlap_by_split_class": {
+    "fit_class_1": 18
+  },
+  "gate_extracted_smiles_or_spectra": false,
+  "corrective_refit_path": "reports/npx_fr_20261123/npx_v7_gate_deny",
+  "audit_key_reader_source_sha256": "2febf057f5cae3a2695b48f13d27edd162cf674ae2bd92ad0e566ac4a3d504ce"
+}

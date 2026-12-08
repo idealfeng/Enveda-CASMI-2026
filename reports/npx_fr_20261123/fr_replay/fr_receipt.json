@@ -1,0 +1,105 @@
+{
+  "baseline_notebook_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "device": "cpu",
+  "different_native_candidates": 62,
+  "fr_code_sha256": "0bc261f74900f41ee63e721e2201e6f5199dd7b19f0fbe418b6dfed8bcb0a4a6",
+  "fr_early": {
+    "changed": 187,
+    "feature_errors": 0,
+    "moved_candidates": 3145,
+    "rank3_changed": 75,
+    "scored": 188,
+    "seconds": 64.2,
+    "skipped_short_or_empty": 1
+  },
+  "fr_late_fixed_additional": {
+    "changed": 93,
+    "feature_errors": 0,
+    "moved_candidates": 1594,
+    "rank3_changed": 32,
+    "scored": 93,
+    "seconds": 25.3
+  },
+  "fr_late_fixed_reused_identical_input": 96,
+  "fr_late_native_additional": {
+    "changed": 62,
+    "feature_errors": 0,
+    "moved_candidates": 1053,
+    "rank3_changed": 19,
+    "scored": 62,
+    "seconds": 15.9
+  },
+  "fr_late_native_rescored_rows": 62,
+  "fr_w": 3.0,
+  "locked_fr_ranks": 2,
+  "model": [
+    {
+      "epoch": 9,
+      "file": "fr_model.pt",
+      "params": 767942,
+      "seed": 20261113
+    }
+  ],
+  "model_assets": {
+    "fr_model.pt": "4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df",
+    "fragfeat.py": "7b54023d89617fafebbd052e500dba30a7825d8e6893e8bf6567fe11ab7f8ecf",
+    "model.py": "b6276a285903181455df40bfe1215788f31f3ed6466066152efa68d2f21f596d"
+  },
+  "outputs_sha256": {
+    "baseline_fr_p5.csv": "2bdeeb69808837e0729082f4d2e5e43f6654ae8a2df0e25a4e32ec1b729dbfc8",
+    "before_fr_after_p5_fixed.csv": "c1075857f3ace96c5943ab261ce9bc43174ee0fe788e2ad7817777468a76b813",
+    "before_fr_after_p5_native.csv": "8c8225081929546e3199b98152554aecf7b036b00b603899dc10145c7f22cfb5",
+    "early_fr_before_p5.csv": "8c58d09b792e9b689afe921f5df6400a34742ab02fd5c7c7d08a1d4b2a509ab3",
+    "fr_after_p5_fixed.csv": "53bcae0aae1493a370bcb368a870ab7836ca8d49846d135204445b33b4eaf523",
+    "fr_after_p5_native.csv": "607d7ed2534e78290639a51804929b162c08bda118681549e426387abd654732",
+    "p5_new_candidate_movement.csv": "278edd63db6f3024dcd824ac5217859ab19b9125ea2652d0f89a29766ce266f8",
+    "per_query_p5.csv": "ca973aa71ed55c880a95665359d2bef31c66a38a232c4c6b808923dafc48f832"
+  },
+  "p5_added_candidates_fr_scored": 791,
+  "p5_code_sha256": "f7d17ec46ce36e3394ef2416ed1164e2eb36b05c7fd3865979096f71911fe005",
+  "p5_merge_baseline": {
+    "identities": 3844,
+    "inserted": 791,
+    "inserted_rank11_25": 541,
+    "inserted_rank3": 27,
+    "inserted_rank4_10": 223,
+    "max_inserted": 23,
+    "molecules": 189,
+    "molecules_changed": 93,
+    "new_rows": 1851,
+    "parents_changed": 158,
+    "with_rerun": 189
+  },
+  "p5_merge_before_fr": {
+    "identities": 3844,
+    "inserted": 791,
+    "inserted_rank11_25": 541,
+    "inserted_rank3": 27,
+    "inserted_rank4_10": 223,
+    "max_inserted": 23,
+    "molecules": 189,
+    "molecules_changed": 93,
+    "new_rows": 1851,
+    "parents_changed": 158,
+    "with_rerun": 189
+  },
+  "p5_tape_sha256": "cf251e8bffe9355e00147841c30e3c5b63e069d11e3d81a38fa01fdc7703a21e",
+  "p5_verification_sha256": "bf3a6cc1f90b56cbd73b21c605772b8d88def09ac609131575eec68738afe634",
+  "pre_fr_input_sha256": "9eb347d26b29540a8e3da0add1d04ac308c76788b6474c3426b4fc5bbe9d506c",
+  "pre_fr_receipt_sha256": "089f1f1997249cc09608eccc6035ad98b73a6728208e197f5fc9cad2b2b9a8cb",
+  "queries_sha256": "10ec9f3abb1e52b676cedc256d66e24859743c9cc6cb15de81c1165f2f1b1639",
+  "runtime": {
+    "numba": "0.61.2",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "pyarrow": "19.0.1",
+    "rdkit": "2026.3.3",
+    "torch": "2.9.1"
+  },
+  "scope": "taey_cached_inner_c2_0498_head_through_ab",
+  "seed": 0,
+  "status": "passed",
+  "torch_threads": 4,
+  "training_provenance_sha256": "0f87b773d2ff42f9c8edcd2d482b30316c8742b12919215d00d4dd1768881ef8",
+  "workflow_sha256": "d2dfeb18fee96ad586dc314f03f1dc8577e4baa9f5ae1d57baa60616e4753e67"
+}

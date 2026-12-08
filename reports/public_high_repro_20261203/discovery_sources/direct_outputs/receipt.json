@@ -1,0 +1,101 @@
+{
+  "files": [
+    [
+      "kozykappa/casmi26-lb-0-521-isomer-fusion-as355/2",
+      "submission.csv",
+      {
+        "bytes": 17229,
+        "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-521-isomer-fusion-as355/2",
+      "submission_pre_icegl2.csv",
+      {
+        "bytes": 17229,
+        "sha256": "f34c80c386b7c9be0c9d2c589efdb21a56b7102fac57c83c43e36493fd5bb341"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-521-isomer-fusion-as355/2",
+      "ice_work/ice_out.json",
+      {
+        "bytes": 18542,
+        "sha256": "bdfb95e604cd7ecca92147af8b043eebcd19c64abeff55aae98f36368d69fd81"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-521-isomer-fusion-as355/2",
+      "ice_work/ice_in.json",
+      {
+        "bytes": 271247,
+        "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-521-isomer-fusion-as355/2",
+      "gl_work/gl_out.json",
+      {
+        "bytes": 18512,
+        "sha256": "05fa82fb7271a39fe47a8f12e3c0f13c36880499c2afd13660956a0341468dac"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-521-isomer-fusion-as355/2",
+      "gl_work/gl_in.json",
+      {
+        "bytes": 271247,
+        "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-520-v66ag-overlay-ice-gl/6",
+      "submission.csv",
+      {
+        "bytes": 17229,
+        "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-520-v66ag-overlay-ice-gl/6",
+      "submission_pre_icegl2.csv",
+      {
+        "bytes": 17229,
+        "sha256": "f34c80c386b7c9be0c9d2c589efdb21a56b7102fac57c83c43e36493fd5bb341"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-520-v66ag-overlay-ice-gl/6",
+      "ice_work/ice_out.json",
+      {
+        "bytes": 18542,
+        "sha256": "bdfb95e604cd7ecca92147af8b043eebcd19c64abeff55aae98f36368d69fd81"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-520-v66ag-overlay-ice-gl/6",
+      "ice_work/ice_in.json",
+      {
+        "bytes": 271247,
+        "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-520-v66ag-overlay-ice-gl/6",
+      "gl_work/gl_out.json",
+      {
+        "bytes": 18512,
+        "sha256": "05fa82fb7271a39fe47a8f12e3c0f13c36880499c2afd13660956a0341468dac"
+      }
+    ],
+    [
+      "kozykappa/casmi26-lb-0-520-v66ag-overlay-ice-gl/6",
+      "gl_work/gl_in.json",
+      {
+        "bytes": 271247,
+        "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b"
+      }
+    ]
+  ],
+  "timestamp": "2026-12-03T14:18:18.532268+00:00"
+}

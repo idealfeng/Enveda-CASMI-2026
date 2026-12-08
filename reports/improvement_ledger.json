@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at_beijing": "2026-11-25 23:53",
+  "updated_at_beijing": "2026-12-04 17:55",
   "metric": "Kaggle displayed public MRR@25",
-  "current_best": 0.511,
-  "current_best_ref": 58878001,
-  "co_best_refs": [58878001],
+  "current_best": 0.521,
+  "current_best_ref": 59325918,
+  "co_best_refs": [59325918, 59325709],
   "records": [
     {
       "date_beijing": "2026-11-05",
@@ -424,9 +424,36 @@
       "private_gain_verified": false,
       "evidence": "reports/vt_public_pair_20261125/vt_top2/score.json",
       "result_report": "reports/vt_public_pair_20261125/EXPERIMENT.md"
+    },
+    {
+      "date_beijing": "2026-12-04",
+      "before": 0.511,
+      "after": 0.521,
+      "ref": 59325918,
+      "target": "stormseye/casmi26-as355-v2-public-reproduction-1203",
+      "version": 1,
+      "public_score_raw": "0.521",
+      "status": "COMPLETE",
+      "error_description_present": false,
+      "comparison_ref": 58878001,
+      "paired_control_ref": 59325931,
+      "paired_control_public": 0.520,
+      "paired_displayed_delta": 0.001,
+      "co_best_refs": [59325918, 59325709],
+      "global_best_step_displayed_delta": 0.010,
+      "notebook_sha256": "36cd7e4185c3fa9ec666857b3eda3685cac04d9f4728d2f2d8b137a25a1a751d",
+      "recipe_path": "submission/public_high_submit_20261203/as355_v2/recipe.json",
+      "recipe_sha256": "c8ca63a92a3f797d652ad6e2ac06a08947743799974337bb77df59b85ff7d4d3",
+      "manifest_path": "submission/public_high_submit_20261203/manifest.json",
+      "manifest_sha256": "3d37507ca6d950b0c0b894bc0ace3c4ae75214577e6da2d3f53223eaf00f1d39",
+      "source": "公开 V66AG 衍生整套 AS355 V2 复现，与 GLI V1 同分。AS355 和 H1N1 V6 单因素对照固定模型、数据和融合，只切换 GLACIER 的谱输入策略。",
+      "attribution_limit": "相对旧冠军 +0.010 为整套配方显示差。AS355 对 H1N1 的 +0.001 对应整个输入策略，包括真实钠谱和代理谱选择。GLI 与 H1N1 有多处差异，Analog 第 2 位插入的独立贡献、逐题和 Private 收益未知。",
+      "private_gain_verified": false,
+      "evidence": "reports/public_high_submit_20261203/as355_v2/score.json",
+      "result_report": "reports/public_high_submit_20261203/EXPERIMENT.md"
     }
   ],
-  "latest_api_reverification": "reports/vt_public_pair_20261125/dispatch_status.json",
+  "latest_api_reverification": "reports/public_high_submit_20261203/official_final_readback.json",
   "research_decisions": [
     {
       "date_beijing": "2026-11-10",
@@ -507,6 +534,14 @@
       "best_public": 0.511,
       "scored_refs": [58879146, 58878001],
       "evidence": "reports/vt_public_pair_20261125/dispatch_status.json"
+    },
+    {
+      "batch_id": "public_high_submit_20261203",
+      "date_beijing": "2026-12-04",
+      "status": "complete_new_best",
+      "best_public": 0.521,
+      "scored_refs": [59325918, 59325709, 59325931, 59325819],
+      "evidence": "reports/public_high_submit_20261203/official_final_readback.json"
     }
   ]
 }

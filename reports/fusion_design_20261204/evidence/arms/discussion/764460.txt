@@ -1,0 +1,111 @@
+0.517 → 0.520: forward MS/MS isomer fusion + evidence overlay on top of V66AG
+
+https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764460
+
+Author: Kydyrbek Kozykorpesh
+
+Posted: 2026-12-03T04:27:03.343Z
+
+Hi all, here's a short write-up of what moved my score from 0.517 to 0.520, with credit to the people whose work it builds on.
+
+Base (0.517): José Pedro Solano's V66AG, in dennis6886's public reproduction ("CASMI26 Parent Spectrum Reranking"), which embeds the analog-channel files so the notebook runs on public inputs only.
+
+What I added: two steps at the very end, after the VT × analog agreement step. Nothing upstream changed.
+
+Formula-consensus evidence overlay. It reorders ranks 2–25 with a score combining the list rank, mass accuracy (~5 ppm), formula consensus in the top 10, and documentation popularity: PubMed citation count, LOTUS natural-product references, PubChem substance count and number of sources. Rank 1 can only be replaced by a candidate from ranks 2–4.
+ICEBERG 2.1 + GLACIER isomer rerank (guarded). Within each same-formula isomer group in the top 25, the score is z(rank) + 0.5·z(ICEBERG) + 0.5·z(GLACIER), where both terms are entropy similarities between simulated and observed spectra. GLACIER gets only real [M+H]+ spectra, as in the frozen 0.465 pipeline. I also added a session time guard and a validated atomic write, so any failure leaves submission.csv untouched.
+
+A few things I learned along the way:
+
+The ICE+GL cell looks dead in the commit log but works in the scoring run. The commit shows pip install failed … rdkit cp312 and reranked=0/400, because the image is now Python 3.13. In the scoring rerun, the frozen pipeline builds /kaggle/working/ice_site first, so the runners skip pip and the cell works. exp353 → exp355 (0.511 → 0.514) is the same cell.
+In 2-member isomer groups this rerank can never swap. The z-scores always tie, so it only moves things in groups of 3 or more where both simulators agree. That's why the gains are small but steady.
+Order matters. Running ICE+GL after the overlay on the 0.515 base scored lower (0.513), while overlay-then-ICE+GL on top of the VT/analog stack helped. Treat order changes as experiments.
+NLC (neutral-loss consistency) was neutral. The versions with and without it both scored 0.520.
+Small rerank tweaks are noisy. One public molecule is about 0.004 to 0.008, so I only kept changes with evidence from more than one base.
+
+Credits: José Pedro Solano (V66AG + analog channel), dennis6886 (public reproduction), adityaraj0612 (exp355 ICE+GL cell, NLC), Ahmed Berat Özer (casmi26-iceberg / casmi26-glacier packages), ishankarnick (virtual tier, VT parent spectra), koushikrudra / ozertuu (0.511 bedrock), the formula-consensus overlay author, and everyone in the public pipeline before them.
+
+Notebook: https://www.kaggle.com/code/kozykappa/casmi26-lb-0-520-v66ag-overlay-ice-gl/notebook
+
+
+Comment: Edwin Hauwert M.Sc.
+
+Is this notebook with or without the mentioned datasets? https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/762314
+
+We see from your linked notebook Data Sources
+
+Enveda CASMI 2026 - Molecule ID From Mass Spectra
+
+sample_submission.csv
+
+test.parquet
+train.parquet
+
+CASMI 2026 Spectral Library (MassBank,harmonized) 
+casmi_spectrum_model_v1
+CASMI26 extlib rebuilt from GNPS (provenance)
+CASMI26 Fold-Safe FPNet: Training and Checkpoints
+CASMI26 FR 3-25 reranker (train-set weights)
+CASMI26 Natural Product Knowledge Table
+CASMI26 Natural-Product Panel Benchmark
+CASMI26 PubChem Popularity Prior
+CASMI26 Public Models and Candidate Sets
+CASMI26 scorer v2 model
+CASMI26 Spectrum-Structure Scorer (x1full)
+CASMI26 Virtual Natural-Product Tier (47.7M)
+CASMI26 Virtual Tier: Learned Prior
+CASMI26 Virtual Tier: Parent Structures
+catalogue_experiment_saner
+rdkit 2026.3.3 wheel
+CASMI26 scorer train v80
+
+I was inspecting the two Kaggle discussion threads to see what defines the risky datasets in the CASMI 2026 competition and how your list maps to them.
+
+In the Enveda CASMI 2026 competition, both threads 762314 and 764288 are still awaiting host replies, but earlier host rulings (745072, 750330, 750612, 753662, 756893, 760376) define what makes a dataset risky:
+
+Missing training/generation code: Pretrained weights (even trained only on train.parquet) and derived intermediate tables require public code and permitted data to reproduce them within a "reasonable delta."
+Unverified provenance / NIST risk: Proprietary/non-redistributable data (especially NIST) is banned; missing generation scripts make it impossible to verify upstream data is clean. (Note: CC BY-NC / CC BY-NC-SA 4.0 and GNPS-NIST14-MATCHES are explicitly permitted, and mounted-but-unused files do not need reproduction per 761460.)
+Unknown license / undocumented artifacts.
+
+Here is how your 17 datasets break down:
+
+High Risk (Avoid using unchanged, or retrain/rebuild yourself)
+CASMI26 Public Models and Candidate Sets (dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets) — Explicitly flagged in 764288 (and 753662, 753900, 754292). Re-packages many third-party checkpoints and intermediate tables (casmi26-fp-models-v2, casmi26-v3/v4b-models, casmi26-ranker-features, casmi26-simulated-ranker-rows, etc.) whose upstream training/generation provenance is incomplete. (Only safe for specific files inside it that you can independently reproduce; unused files are ignored.)
+CASMI26 Natural Product Knowledge Table (dmitriigluzdov/casmi26-natural-product-knowledge-table) — Explicitly flagged in 764288 and 753900. While build_np.py is included for the NP table, there is no public replicator/harmonization script for its external_reference_spectra/ subset (1,384 spectra), leaving provenance unverified.
+CASMI26 scorer v2 model (bgunshui/casmi26-scorer-v2-model) — Explicitly flagged in 762314 (Q4) and 763617. Kaggle license is Unknown, no description, and the author's original training notebook was removed (403). Ships config_used.json, but using the weights unchanged is risky pending host ruling.
+CASMI26 scorer train v80 (godgod3/casmi26-scorer-train-v80-1) — Unknown license, no description, and no published training script/notebook reproducing the .pt checkpoints.
+catalogue_experiment_saner (sanpier/catalogue-experiment-saner) — Unknown license, no description, and no documented training/generation code or data provenance for its checkpoints/replay files.
+casmi_spectrum_model_v1 (sanpier/casmi-spectrum-model-v1) — High risk if you use its pre-shipped .pt weights unchanged (the creator explicitly stated in the dataset discussion that the published script cannot be verified to independently reproduce the original v1 training run). Safe as a codebase/architecture (Apache 2.0) if you train your own weights.
+Medium / Conditional Risk
+CASMI26 Spectrum-Structure Scorer (x1full) (ishankarnick/casmi-scorer-x1full) — Explicitly flagged in 762314 (Q4). Properly licensed (CC BY-NC-SA 4.0), trained only on train.parquet, and includes config_used.json, but the author's run notebook was removed (403). Pending host confirmation on whether public kit + config_used.json + train.parquet is enough under "reasonable delta"; retraining yourself removes the risk.
+CASMI26 FR 3-25 reranker (train-set weights) (taeyangg4/casmi26-fr3to25-clean) — Flagged in 746430 and dataset discussion 761025. Ships training code and provenance, but fr_train_clean_v1.py verifies 3 derived input files by hash (structure_keys.parquet, structdb_v1/entries.parquet, pool_chemistry.json) that are not published.
+CASMI26 PubChem Popularity Prior (dmitriigluzdov/casmi26-pubchem-popularity-prior) — Its src_spectral_library depositor flag was explicitly cleared by hosts (760328), and it includes a scripts/ folder. However, its pc_* arrays are row-aligned to ahmedberatozer/casmi26-pubchem-tier, which is explicitly flagged in 764288 for lacking a public build script.
+Recently Mitigated (Previously Flagged — Check Upstream Dependencies)
+CASMI26 Virtual Natural-Product Tier (47.7M) (ishankarnick/casmi26-vt0)
+CASMI26 Virtual Tier: Learned Prior (ishankarnick/casmi26-vtlp)
+CASMI26 Virtual Tier: Parent Structures (ishankarnick/casmi26-vtpid)
+
+vt0 and vtlp were flagged in 762314 (Q6) for having no generator, but Ishan Karnick subsequently published ishankarnick/casmi26-vt-training-code (MIT) supplying the build/training code (including export_pid.py for vtpid). Residual risk is only via their upstream inputs (casmi26-v2-pool, casmi26-v4b-models/code/casmi/derive.py, casmi26-pubchem-popularity-prior, and the panel benchmark).
+
+Low Risk / Generally Safe
+rdkit 2026.3.3 wheel (metric/rdkit-2026-3-3-wheel) — Safe. Official Kaggle utility package with standard RDKit .whl installers.
+CASMI26 extlib rebuilt from GNPS (provenance) (taeyangg4/casmi26-extlib-gnps-full) — Safe / Cleared (763616, 760376). CC BY-NC-SA 4.0 with BUILD.json, SHA256SUMS, and per-row license/provenance; hosts explicitly confirmed its 117 GNPS-NIST14-MATCHES records are allowed.
+CASMI26 Fold-Safe FPNet: Training and Checkpoints (dmitriigluzdov/casmi26-fold-safe-fpnet) — Low risk. Trained on train.parquet and includes make_split.py and train_fivefold.py to reproduce the 5 fold-safe checkpoints.
+CASMI 2026 Spectral Library (MassBank,harmonized) (samartalwar/casmi-2026-spectral-library-massbankharmonized) — Low-to-moderate risk. Permissible source and license (CC BY-NC-SA 4.0, confirmed allowed in 760376, with CC-*-ND records excluded). Minor caveat: the card describes the 6-step build pipeline, but no build script is bundled in the dataset itself—you would need to supply a rebuild script if audited.
+CASMI26 Natural-Product Panel Benchmark (dmitriigluzdov/casmi26-natural-product-panel-benchmark) — Low risk as a local validation/benchmark artifact (250 train.parquet molecules). Only becomes a reproducibility concern if used as an inference/training dependency whose cached inputs aren't reproduced.
+
+
+  Comment: Edwin Hauwert M.Sc.
+
+Crazy how contaminated the leaderboard is, probably disregard all above 0,45 … as faulty/ NIST contaminated, risks are high. A heavy task for hosts to clear all participants with faulty datasets, stick to the rules, please.
+
+
+  Comment: Kydyrbek Kozykorpesh
+
+Thanks for the detailed breakdown, it's really useful.
+
+To answer directly: yes, this notebook uses those datasets. It's built on the public V66AG / v30 pipeline, so it inherits the same inputs as every public notebook in that chain. My own additions are only at the end: the formula-consensus overlay and the guarded ICEBERG/GLACIER isomer rerank. They read only the pipeline's candidate lists, the test spectra and the iceberg/glacier packages.
+
+I'm following 762314 and 764288 and will go by the hosts' ruling. If any of these datasets are ruled out, I'll update the notebook or mark it clearly, so nobody relies on it by mistake. I'm also preparing a version that uses only the cleared or low-risk datasets as a hedge.
+
+If anyone has already tested how much score survives with only the cleared datasets, I'd be very interested in that comparison.

@@ -1,0 +1,27 @@
+{
+  "scope": "synthetic_an2_then_frozen_tail_no_labels",
+  "rdkit": "2026.03.3",
+  "gl_fuse_sha256": "ea390f5f29705c015f39c509cc2b86e6a360d0bb90db61c87c507068f38ae58e",
+  "check_source_sha256": "8711be3f299c4f107f67dc1dbddcc5ddd6fa605895087460d102fb468590c035",
+  "a_at_anchor": [
+    "CCCO",
+    "COCC"
+  ],
+  "b_at_anchor": [
+    "CCCO",
+    "CC(O)C",
+    "COCC"
+  ],
+  "a_final": [
+    "CCCO",
+    "COCC"
+  ],
+  "b_final": [
+    "CC(O)C",
+    "CCCO",
+    "COCC"
+  ],
+  "same_top1_after_insert": true,
+  "same_top1_after_ice_gl": false,
+  "both_tail_passes_preserve_candidate_sets": true
+}

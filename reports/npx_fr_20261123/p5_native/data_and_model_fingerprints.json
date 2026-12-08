@@ -1,0 +1,117 @@
+{
+  "files": {
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-fpnet-full1/fpnet_full1.pt": {
+      "bytes": 198791233,
+      "matches_download_receipt": true,
+      "sha256": "d13a3611e499d7783c4a6fce5b04363eb297dcf70f2d7d00bb66f9ff1f547123"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-v2-pool/fp_bits.npy": {
+      "bytes": 41032,
+      "matches_download_receipt": true,
+      "sha256": "c3869e86449d6fed6e79e9655f8a7d35bd55c3138ecddfc1dae5072627e78677"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-v2-pool/pool_fp.npy": {
+      "bytes": 908986707,
+      "matches_download_receipt": true,
+      "sha256": "f02d91eeb4e2be5687ce678c199aa09a3acda1e821478372fc23fd1c7edf55e8"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-v2-pool/pool_frag_mass.npy": {
+      "bytes": 357116708,
+      "matches_download_receipt": true,
+      "sha256": "9afbdc02856b287e06e6c9f61a9f0032b2dd53b20557942c1d00542d9c490ffc"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-v2-pool/pool_frag_off.npy": {
+      "bytes": 5685744,
+      "matches_download_receipt": true,
+      "sha256": "354015a6eab8b6762f9124384e959d606e961c35b999d1b088153d69538765e7"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-v2-pool/pool_meta.parquet": {
+      "bytes": 36692358,
+      "matches_download_receipt": true,
+      "sha256": "82b8c40315611289b9a4004b3af18d6d3402b3cd5baa4ee5723da07b7e2f6bb0"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-v2-pool/train_fp_sel.npy": {
+      "bytes": 352761118,
+      "matches_download_receipt": true,
+      "sha256": "0e6ddfbfb188b6cffb9f1b0ad9c7ba268ef709ce60b2711d05f98096cd772a8d"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-v2-pool/train_structs.parquet": {
+      "bytes": 23306834,
+      "matches_download_receipt": true,
+      "sha256": "f20aa1cac23af42e430a6633707fda34e48dea97114bdc3e443897f692df3656"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/v9/casmi26-v4b-models/MANIFEST.json": {
+      "bytes": 9209,
+      "matches_download_receipt": true,
+      "sha256": "e64b960037769971e146a35932e29ed3f042de1716e4dbe281ebd84a7cfc3b6a"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-fold-safe-fpnet/v5/fpnet_fold0.pt": {
+      "bytes": 198789484,
+      "matches_download_receipt": true,
+      "sha256": "ddf6eaaa8e541a16e3f0357ed30f0346e529054f75d5619aedb6024dcb1bd7f0"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-natural-product-knowledge-table/v10/external_reference_spectra/external_delta.parquet": {
+      "bytes": 4607296,
+      "matches_download_receipt": true,
+      "sha256": "e75558832935f28e85a5419022c4cfba4d0d4b49f1063544c317c8ae61c2ac41"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-natural-product-knowledge-table/v10/external_reference_spectra/external_record_quality.parquet": {
+      "bytes": 94211,
+      "matches_download_receipt": true,
+      "sha256": "4f5b227d1c874624182c76e8f8406ba3ee86521744831cb461d6198c898b6c9e"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-natural-product-knowledge-table/v10/external_reference_spectra/external_scorer_sid_links.parquet": {
+      "bytes": 36920,
+      "matches_download_receipt": true,
+      "sha256": "8cd61b8f110bfd6686684d330609a1d0f0d7cc96eab32b9cdd3352939ef443ef"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-pubchem-popularity-prior/v13/pool_lpmid.npy": {
+      "bytes": 1421530,
+      "matches_download_receipt": true,
+      "sha256": "4cbece84f0a8ae04895df2c7184ac1e121803b9cad1a6de16333848d4834bb5b"
+    },
+    "assets/kaggle/dmitriigluzdov/casmi26-pubchem-popularity-prior/v13/pool_lsid.npy": {
+      "bytes": 1421530,
+      "matches_download_receipt": true,
+      "sha256": "461ebd8bb1035faf019075bd122f28445a65c52b4b09a209e5d49fad1f7d71e5"
+    },
+    "assets/kaggle/metric/rdkit-2026-3-3-wheel/v1/rdkit-2026.3.3-cp312-cp312-manylinux_2_28_x86_64.whl": {
+      "bytes": 37188323,
+      "matches_download_receipt": true,
+      "sha256": "c69a40ad52a2489cf592d55b41f5f6fa482f028341c038f3ed7d6b46834d1d3d"
+    },
+    "enveda-CASMI26-molecule-id-mass-spectra/train.parquet": {
+      "bytes": 3033286496,
+      "matches_download_receipt": null,
+      "sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98"
+    },
+    "runs/shared_spec_cache/cache_complete.json": {
+      "bytes": 2272,
+      "matches_download_receipt": null,
+      "sha256": "d1f8c552a306a45a24dc5b03efbc60c4de346cf1ff8ad8f5f3a5d1a152f3c833"
+    },
+    "runs/shared_spec_cache/spec_it.npy": {
+      "bytes": 532916528,
+      "matches_download_receipt": null,
+      "sha256": "15a249699c38d77b5c3a88071cdefc132f20f2a17553a6fe890f5e5065959bb3"
+    },
+    "runs/shared_spec_cache/spec_meta.parquet": {
+      "bytes": 63234225,
+      "matches_download_receipt": null,
+      "sha256": "ab702546e352da66b7848f8a02064ce76fd54b887c56818debfa9acbd00f1ffd"
+    },
+    "runs/shared_spec_cache/spec_mz.npy": {
+      "bytes": 532916528,
+      "matches_download_receipt": null,
+      "sha256": "da56891ab5b314cac8950d17513a73544945de58eb932aff89c86f8593a3bdaa"
+    },
+    "runs/shared_spec_cache/spec_off.npy": {
+      "bytes": 20320968,
+      "matches_download_receipt": null,
+      "sha256": "3bc47ea300475c54702f1f69b3e6a629b4409088890e4d3c3014df545f8f9fd1"
+    }
+  },
+  "fingerprint_workflow_sha256": "c2f677c903e1db2635219bfb9b03c8ff96fb413e1a366b72d6d7ff989e55f3e5",
+  "mode": "locally_read_sha256",
+  "query_test_sha256": "10ec9f3abb1e52b676cedc256d66e24859743c9cc6cb15de81c1165f2f1b1639"
+}

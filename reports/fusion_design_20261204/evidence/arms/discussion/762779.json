@@ -1,0 +1,18 @@
+{
+  "id": 762779,
+  "read_only": true,
+  "checked_at_utc": "2026-12-04T10:25:17.943105+00:00",
+  "topic": {
+    "id": 762779,
+    "title": "Identity-disjoint CV: 0.75 becomes 0.109, and 45% of your public gains are noise",
+    "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/762779",
+    "postDate": "2026-11-29T01:19:19.377Z",
+    "authorName": "suyuchuan",
+    "authorUrl": "https://www.kaggle.com/suyuchuan",
+    "forumName": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+    "forumId": 11293906,
+    "content": "<p>I spent the weekend measuring how much of a local CV number survives the structure of this dataset. Three measurements, one conclusion.</p>\n<p>Scale first. The training file contains 2,539,608 spectra over 275,810 structures, with a median of several spectra per molecule. A random row split therefore leaves the query's own siblings in the reference library, and a similarity search then matches its own structure. On a 20% row split, 98.5% of held-out spectra had a sibling in the reference. That is not a validation set.</p>\n<p>Protocol. Split by inchikey14, and assert before trusting anything that the number of exact self-matches on held-out rows is zero. For a diagnostic that finishes in a minute I subsample 3,000 structures / 27,410 spectra; leakage stays zero by construction.</p>\n<p>Tier A (leave-one-spectrum-out, siblings allowed): MRR@25 0.7487, coverage 0.9596, conditional reciprocal rank 0.7802, bootstrap 95% CI [0.7020, 0.8005] over 198 structures.</p>\n<p>Tier B (remove the entire structure from the library): 0.0 on that subsample. That number is an artefact, because a 3k-structure sample contains no analogs, and I say so rather than reporting it as a class-2 estimate. Studying class 2 properly needs the full library; anyone reporting class-2 numbers from a small sample is measuring their sample.</p>\n<p>Then the same ranker on the real leaderboard: 0.109. My first version of this pipeline reported CV 0.78 before I rebuilt the split, and the gap between those two numbers was the whole story of the project.</p>\n<p>Noise. MRR moves in steps of 1/25 per molecule and the public leaderboard scores roughly 125 molecules. Resampling 125 molecules from the tier-A distribution, a pure-noise \"+0.005\" appears 45.3% of the time; +0.01 is roughly one in five. Below that, a submission is a coin flip dressed as progress.</p>\n<p>Four rules I now apply before believing any number:</p>\n<ol>\n<li>split by structure, and assert self-match = 0 first;</li>\n<li>report coverage and conditional RR separately, so \"the answer was never in my pool\" and \"my ranker is weak\" are not confused;</li>\n<li>do not quote class proportions; the host hides them on purpose, and two community estimates already disagree by 10 points;</li>\n<li>treat anything under 0.01 on the public LB as undecided.</li>\n</ol>\n<p>If you have a validation protocol that avoids the leakage, I would like to compare notes, especially anyone who simulates class 2 with the full library rather than a subsample.</p>"
+  },
+  "comments": [],
+  "comments_truncated": false
+}

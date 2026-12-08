@@ -1,0 +1,80 @@
+{
+  "status": "mechanical_visible_replay_only",
+  "summary": {
+    "actual_pipeline_rows": {
+      "rows": 12,
+      "rows_with_analog": 4,
+      "independently_active_rows": 12,
+      "raw_changed": 0,
+      "metric_key_control_changed": 0,
+      "changed_active_rows": 0,
+      "raw_length_change": {},
+      "source_audit": {
+        "queries": 12,
+        "eligible": 0,
+        "chosen": 0,
+        "gate_counts": {
+          "no_smiles_for_top_analog": 4,
+          "no_analog_record": 8
+        },
+        "a0_differs_from_a": 0,
+        "b_differs_from_a": 0,
+        "b0_differs_from_a0": 0,
+        "chosen_actions_differ": 0,
+        "selected_donor_raw_identity_mismatch": 0,
+        "b_actions": {
+          "not_chosen": 12
+        },
+        "b0_actions": {
+          "not_chosen": 12
+        },
+        "input_leaders_preserved": true
+      }
+    },
+    "mixed_sample": {
+      "rows": 400,
+      "rows_with_analog": 290,
+      "independently_active_rows": 12,
+      "raw_changed": 0,
+      "metric_key_control_changed": 0,
+      "changed_active_rows": 0,
+      "raw_length_change": {},
+      "source_audit": {
+        "queries": 400,
+        "eligible": 0,
+        "chosen": 0,
+        "gate_counts": {
+          "no_smiles_for_top_analog": 281,
+          "no_analog_record": 110,
+          "direct_match_shield": 9
+        },
+        "a0_differs_from_a": 0,
+        "b_differs_from_a": 0,
+        "b0_differs_from_a0": 0,
+        "chosen_actions_differ": 0,
+        "selected_donor_raw_identity_mismatch": 0,
+        "b_actions": {
+          "not_chosen": 400
+        },
+        "b0_actions": {
+          "not_chosen": 400
+        },
+        "input_leaders_preserved": true
+      }
+    }
+  },
+  "author_script_version_id": 377460644,
+  "parent_tape_sha256": "72899449efe7e136dfac248f105ec2e30a7b0b95bd0134e9169088be63915c5d",
+  "files": {
+    "actual_pipeline_rows_a.csv": "8d2139fa3d17a8b72cca703f050dcb0a4d4c17cceb5826bafdb9651d4a104d39",
+    "actual_pipeline_rows_a0.csv": "8d2139fa3d17a8b72cca703f050dcb0a4d4c17cceb5826bafdb9651d4a104d39",
+    "actual_pipeline_rows_b.csv": "8d2139fa3d17a8b72cca703f050dcb0a4d4c17cceb5826bafdb9651d4a104d39",
+    "actual_pipeline_rows_b0.csv": "8d2139fa3d17a8b72cca703f050dcb0a4d4c17cceb5826bafdb9651d4a104d39",
+    "mixed_sample_a.csv": "8dba34c2462c2428d53eaa0e0de6c43b85e6d24b333414bc2cb6723475f60fb6",
+    "mixed_sample_a0.csv": "8dba34c2462c2428d53eaa0e0de6c43b85e6d24b333414bc2cb6723475f60fb6",
+    "mixed_sample_b.csv": "8dba34c2462c2428d53eaa0e0de6c43b85e6d24b333414bc2cb6723475f60fb6",
+    "mixed_sample_b0.csv": "8dba34c2462c2428d53eaa0e0de6c43b85e6d24b333414bc2cb6723475f60fb6"
+  },
+  "labels_read": false,
+  "full_independent_as355_ab_executed": false
+}

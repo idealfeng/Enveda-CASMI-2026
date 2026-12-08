@@ -1,0 +1,58 @@
+{
+  "manifest_sha256": "3d37507ca6d950b0c0b894bc0ace3c4ae75214577e6da2d3f53223eaf00f1d39",
+  "checked_at_utc": "2026-12-04T09:55:04.144248+00:00",
+  "previous_best_ref": 58878001,
+  "previous_best_public": 0.511,
+  "best_public": 0.521,
+  "co_best_refs": [
+    59325918,
+    59325709
+  ],
+  "all_complete": true,
+  "scored_branches": {
+    "as355_v2": {
+      "ref": 59325918,
+      "public_score": "0.521",
+      "actual_target": "stormseye/casmi26-as355-v2-public-reproduction-1203",
+      "status": "COMPLETE",
+      "checked_at_utc": "2026-12-04T09:55:01.761846+00:00",
+      "error_description_present": false,
+      "notebook_sha256": "36cd7e4185c3fa9ec666857b3eda3685cac04d9f4728d2f2d8b137a25a1a751d",
+      "expected_version": 1,
+      "binding_status": "passed"
+    },
+    "gli_v1": {
+      "ref": 59325709,
+      "public_score": "0.521",
+      "actual_target": "stormseye/casmi26-gli-v1-reproduction-1203",
+      "status": "COMPLETE",
+      "checked_at_utc": "2026-12-04T09:55:02.539555+00:00",
+      "error_description_present": false,
+      "notebook_sha256": "87f51c82f587f031652455860d91949ec47fcc3b7fde3cb7ddde0ddb9ad88e21",
+      "expected_version": 1,
+      "binding_status": "passed"
+    },
+    "h1n1_v6": {
+      "ref": 59325931,
+      "public_score": "0.520",
+      "actual_target": "stormseye/casmi26-h1n1-v6-public-reproduction-1203",
+      "status": "COMPLETE",
+      "checked_at_utc": "2026-12-04T09:55:03.307751+00:00",
+      "error_description_present": false,
+      "notebook_sha256": "d07021cd10f9922a69ebbb65d4d8b9600b63f14fe020fc8454ed07df3ee301b2",
+      "expected_version": 1,
+      "binding_status": "passed"
+    },
+    "v66ag_v1": {
+      "ref": 59325819,
+      "public_score": "0.517",
+      "actual_target": "stormseye/casmi26-v66ag-v1-0517-public-repro-1203",
+      "status": "COMPLETE",
+      "checked_at_utc": "2026-12-04T09:55:04.144248+00:00",
+      "error_description_present": false,
+      "notebook_sha256": "b603b0c3b01bc71e096c46dc078a50469708965d939079bac66191ca456be079",
+      "expected_version": 1,
+      "binding_status": "passed"
+    }
+  }
+}

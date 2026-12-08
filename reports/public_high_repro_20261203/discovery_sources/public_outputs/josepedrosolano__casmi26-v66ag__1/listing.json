@@ -1,0 +1,325 @@
+{
+  "ref": "josepedrosolano/casmi26-v66ag/1",
+  "files": [
+    {
+      "fileName": "__pycache__/frag_rescore._emit_components-81.py313.1.nbc"
+    },
+    {
+      "fileName": "__pycache__/frag_rescore._emit_components-81.py313.2.nbc"
+    },
+    {
+      "fileName": "__pycache__/frag_rescore._emit_components-81.py313.3.nbc"
+    },
+    {
+      "fileName": "__pycache__/frag_rescore._emit_components-81.py313.4.nbc"
+    },
+    {
+      "fileName": "__pycache__/frag_rescore._emit_components-81.py313.nbi"
+    },
+    {
+      "fileName": "__pycache__/frag_rescore._enumerate-108.py313.1.nbc"
+    },
+    {
+      "fileName": "__pycache__/frag_rescore._enumerate-108.py313.nbi"
+    },
+    {
+      "fileName": "__pycache__/frag_rescore._find-74.py313.1.nbc"
+    },
+    {
+      "fileName": "__pycache__/frag_rescore._find-74.py313.nbi"
+    },
+    {
+      "fileName": "__pycache__/frag_rescore.cpython-313.pyc"
+    },
+    {
+      "fileName": "__pycache__/parallax_public_provenance.cpython-313.pyc"
+    },
+    {
+      "fileName": "__pycache__/probe_core2.cpython-313.pyc"
+    },
+    {
+      "fileName": "analog_audit.csv"
+    },
+    {
+      "fileName": "analog_cands.json"
+    },
+    {
+      "fileName": "analog_logits.npz"
+    },
+    {
+      "fileName": "analog_np.parquet"
+    },
+    {
+      "fileName": "analog_np_logits.npz"
+    },
+    {
+      "fileName": "analog_src/__pycache__/analog_core.cpython-313.pyc"
+    },
+    {
+      "fileName": "analog_src/__pycache__/analog_core.modcos-51.py313.1.nbc"
+    },
+    {
+      "fileName": "analog_src/__pycache__/analog_core.modcos-51.py313.nbi"
+    },
+    {
+      "fileName": "analog_src/__pycache__/analog_gen.cpython-313.pyc"
+    },
+    {
+      "fileName": "analog_src/analog_core.py"
+    },
+    {
+      "fileName": "analog_src/analog_fpnet.py"
+    },
+    {
+      "fileName": "analog_src/analog_gen.py"
+    },
+    {
+      "fileName": "analog_src/analog_ranker.txt"
+    },
+    {
+      "fileName": "analog_src/analog_ranker3.txt"
+    },
+    {
+      "fileName": "analog_src/analog_ranker4.txt"
+    },
+    {
+      "fileName": "analog_src/frag_rescore.py"
+    },
+    {
+      "fileName": "apex_extlib_audit.json"
+    },
+    {
+      "fileName": "aprior_audit.json"
+    },
+    {
+      "fileName": "baseline_submission.csv"
+    },
+    {
+      "fileName": "bootstrap.log"
+    },
+    {
+      "fileName": "candidate_audit.csv"
+    },
+    {
+      "fileName": "candidate_audit.json"
+    },
+    {
+      "fileName": "e004_candidate_inputs.json"
+    },
+    {
+      "fileName": "e004_verification.json"
+    },
+    {
+      "fileName": "e180x_audit.json"
+    },
+    {
+      "fileName": "effective_query_spectra.parquet"
+    },
+    {
+      "fileName": "eng/__pycache__/casmi_engine.cpython-313.pyc"
+    },
+    {
+      "fileName": "eng/__pycache__/pv.cpython-313.pyc"
+    },
+    {
+      "fileName": "eng/__pycache__/pv_fp.cpython-313.pyc"
+    },
+    {
+      "fileName": "eng/casmi_engine.py"
+    },
+    {
+      "fileName": "eng/eng_runner.py"
+    },
+    {
+      "fileName": "eng/pv.py"
+    },
+    {
+      "fileName": "eng/pv_fp.py"
+    },
+    {
+      "fileName": "eng_lists.json"
+    },
+    {
+      "fileName": "execution_receipt.json"
+    },
+    {
+      "fileName": "experiment_audit.csv"
+    },
+    {
+      "fileName": "experiment_audit.json"
+    },
+    {
+      "fileName": "experiment_audit_factorial.csv"
+    },
+    {
+      "fileName": "experiment_audit_factorial.json"
+    },
+    {
+      "fileName": "experiment_verification.json"
+    },
+    {
+      "fileName": "external_reference_51558n0s/spec_it.npy"
+    },
+    {
+      "fileName": "external_reference_51558n0s/spec_meta.parquet"
+    },
+    {
+      "fileName": "external_reference_51558n0s/spec_mz.npy"
+    },
+    {
+      "fileName": "external_reference_51558n0s/spec_off.npy"
+    },
+    {
+      "fileName": "fr3to25_audit.json"
+    },
+    {
+      "fileName": "frag_rescore.py"
+    },
+    {
+      "fileName": "frozen_candidate_evidence.parquet"
+    },
+    {
+      "fileName": "frozen_run_info.json"
+    },
+    {
+      "fileName": "gl_work/gl_in.json"
+    },
+    {
+      "fileName": "gl_work/gl_out.json"
+    },
+    {
+      "fileName": "gl_work/gl_out.json.meta.json"
+    },
+    {
+      "fileName": "ice_site/.ice_site_ok"
+    },
+    {
+      "fileName": "ice_site/einops-0.8.2.dist-info/INSTALLER"
+    },
+    {
+      "fileName": "ice_site/einops-0.8.2.dist-info/METADATA"
+    },
+    {
+      "fileName": "ice_site/einops-0.8.2.dist-info/RECORD"
+    },
+    {
+      "fileName": "ice_site/einops-0.8.2.dist-info/REQUESTED"
+    },
+    {
+      "fileName": "ice_site/einops-0.8.2.dist-info/WHEEL"
+    },
+    {
+      "fileName": "ice_site/einops-0.8.2.dist-info/direct_url.json"
+    },
+    {
+      "fileName": "ice_site/einops-0.8.2.dist-info/licenses/LICENSE"
+    },
+    {
+      "fileName": "ice_site/einops/__init__.py"
+    },
+    {
+      "fileName": "ice_site/einops/_backends.py"
+    },
+    {
+      "fileName": "ice_site/einops/_torch_specific.py"
+    },
+    {
+      "fileName": "ice_site/einops/array_api.py"
+    },
+    {
+      "fileName": "ice_site/einops/einops.py"
+    },
+    {
+      "fileName": "ice_site/einops/experimental/__init__.py"
+    },
+    {
+      "fileName": "ice_site/einops/experimental/indexing.py"
+    },
+    {
+      "fileName": "ice_site/einops/layers/__init__.py"
+    },
+    {
+      "fileName": "ice_site/einops/layers/_einmix.py"
+    },
+    {
+      "fileName": "ice_site/einops/layers/flax.py"
+    },
+    {
+      "fileName": "ice_site/einops/layers/keras.py"
+    },
+    {
+      "fileName": "ice_site/einops/layers/oneflow.py"
+    },
+    {
+      "fileName": "ice_site/einops/layers/paddle.py"
+    },
+    {
+      "fileName": "ice_site/einops/layers/tensorflow.py"
+    },
+    {
+      "fileName": "ice_site/einops/layers/torch.py"
+    },
+    {
+      "fileName": "ice_site/einops/packing.py"
+    },
+    {
+      "fileName": "ice_site/einops/parsing.py"
+    },
+    {
+      "fileName": "ice_site/einops/py.typed"
+    },
+    {
+      "fileName": "ice_site/einops/tests/__init__.py"
+    },
+    {
+      "fileName": "ice_site/einops/tests/run_tests.py"
+    },
+    {
+      "fileName": "ice_site/einops/tests/test_einsum.py"
+    },
+    {
+      "fileName": "ice_site/einops/tests/test_examples.py"
+    },
+    {
+      "fileName": "ice_site/einops/tests/test_layers.py"
+    },
+    {
+      "fileName": "ice_site/einops/tests/test_ops.py"
+    },
+    {
+      "fileName": "ice_site/einops/tests/test_other.py"
+    },
+    {
+      "fileName": "ice_site/einops/tests/test_packing.py"
+    },
+    {
+      "fileName": "ice_site/einops/tests/test_parsing.py"
+    },
+    {
+      "fileName": "ice_site/lightning_fabric/CHANGELOG.md"
+    },
+    {
+      "fileName": "ice_site/lightning_fabric/__about__.py"
+    }
+  ],
+  "public_log_excerpt": [
+    ",{\"stream_name\":\"stdout\",\"time\":2105.830978721,\"data\":\"[analog] library 1,222,450 spectra / 94,550 structures in 67s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2134.01729318,\"data\":\"[analog] ['fpnet logits 400 molecules on cuda']\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2153.066335113,\"data\":\"[analog] ['fpnet logits 250 molecules on cuda']\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2161.155457762,\"data\":\"[analog] panel logit check: n=234 corr ab=1.0000 f0=1.0000 scale ab=inf\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2429.623120532,\"data\":\"[analog] dumped candidates for 290 molecules in 391s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2431.064944096,\"data\":\"[vt] scorers [['/kaggle/input/datasets/bgunshui/casmi26-scorer-v2-model/final_model.pt', 0.125], ['/kaggle/input/datasets/ishankarnick/casmi-scorer-x1full/final_model.pt', 0.375], ['/kaggle/working/ours_bundle/final_model.pt', 0.15]]\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2431.388819801,\"data\":\"[vt] prior /kaggle/input/datasets/ishankarnick/casmi26-vtlp/vt_lp_e1.npy\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2431.695926719,\"data\":\"[vt] parent spectra {'w': 1.0, 'minm': 4, 'gate': False, 'pid': '/kaggle/input/datasets/ishankarnick/casmi26-vtpid/vt_pid.npy', 'train': '/kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra/train.parquet'}\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2431.696732318,\"data\":\"[vt] session 0.67 h, overlay budget 6000 s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2443.21213347,\"data\":\"[vt] logits for 12 molecules 9s on cpu\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2479.345635934,\"data\":\"[vt] parent spectra: 12/12 molecules with a query spectrum, 8319 parents in the windows, 6068 with a library spectrum, 7735 consensus spectra, w 1.0, 36s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2540.754094668,\"data\":\"[vt]   virtual tier 12/12 107s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2540.762550363,\"data\":\"[vt] parent-spectrum evidence non-zero for 12/12 molecules, on the first candidate for 11\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2541.794902168,\"data\":\"[vt] neural rerank 12/12 molecules, top-1 changed 5, 3 scorers, 1s on cpu\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2541.80177481,\"data\":\"[vt] vt_runner done 12 failed 0 window median 2786 mean 2961 max 7040 108s\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2542.49870491,\"data\":\"[vt] stratum notrestpos: 130 of 400 molecules\\n\"}"
+  ],
+  "next_page_token_present": true,
+  "at_utc": "2026-12-03T14:15:36.573312+00:00"
+}

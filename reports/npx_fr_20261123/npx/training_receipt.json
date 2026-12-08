@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "source_cell_sha256": "b0e6567fa97c698aaeffe25b02b3d5797830f11a7c1dbf7ac48c3df35b3b2f37",
+  "source_notebook_sha256": "a7e9b7f609ed56a24e67d90eea23ed522e5fe9ec21da9de4fb04f73e1d45eddb",
+  "team_parent_sha256": "d2f882201f5213e64ac8f56228c74bfd12cafdb091d591a9b7e774ca800fb62a",
+  "seed": 0,
+  "model_parameters": {
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "min_child_samples": 40,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.5,
+    "random_state": 0,
+    "n_jobs": 4,
+    "verbose": -1
+  },
+  "rdkit_version": "2026.03.3",
+  "lightgbm_version": "4.6.0",
+  "numpy_version": "2.2.6",
+  "pandas_version": "2.2.3",
+  "data_pins": {
+    "train_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+    "natural_table_sha256": "6ccb833e47d88715fca1d614b05cae92fa333fa388ae1d64226f2695a62081aa",
+    "sample_manifest_sha256": "86366aa11bfb0154cb6dcc76eac40a7f723eae8fb96579985db1f51f4fad4281",
+    "metric_code_sha256": "e8e9dea166c6053af186fadf69f2de0d6982b6b00ee66d8072afeba7af4587e5"
+  },
+  "own_code_sha256": "b1ce58ed23af2dda8ecb2444bbfa11aa344418dfa8454fddd77326308f3b2948",
+  "denylist": {
+    "split_sha256": "e80e6d806eb4fdb6e93a63b965a63ec95513e7b656d34b5860a12b5a8edc0ca5",
+    "inventory_sha256": "1096251414522818109f2427320640bafceeae497dcab5ce5ab7e08170efaffd",
+    "protocol_sha256": "a180809163d3045ca36c33f6b320e0f4af7954841f785287ce898a481727a863",
+    "locked_official_keys": 250,
+    "locked_keys_sha256": "945c62785a2a2efa2510e2a84514bf0857cb1123514cd54c00abf7deeeba35e3",
+    "locked_raw_keys": 250,
+    "excluded_official_total": 521,
+    "excluded_raw_total": 545,
+    "panels": {
+      "runs/network_followup_20261118/panel": {
+        "official_keys": 189,
+        "official_keys_sha256": "e26bf80767d1c6e5701f9fbd3f60dda1ddfb2a710d8182da435dc1189c30b808",
+        "exclusion_file_sha256": "3cc3b7cd60c4ef22c9ce91d06e5cae54f9b96dd49243c0eea39c5b06e5c6b180"
+      },
+      "runs/network_gate_validation_20261121/panel": {
+        "official_keys": 82,
+        "official_keys_sha256": "efdfa3c2eb509ef612303fb9089b9979c00ac620c15a71ba3f72a40b17fcc420",
+        "exclusion_file_sha256": "61856f3d918575d4f8d3fe45b04a920a23f979f25549c6e196001ac3e0d177a8"
+      }
+    },
+    "panel_raw_composition_lookup_covered": 282,
+    "locked_compositions": 234,
+    "panel_compositions": 236,
+    "unique_deny_compositions_total": 448,
+    "locked_labels_used": false,
+    "locked_spectra_used": false,
+    "eval_ranks_or_labels_read": false
+  },
+  "key_only_deny_helper_sha256": "c9794cf0bec6e9e8db6e5993f1798f3a5f6f0757de153c43c06fa6cdfbd629f5",
+  "pools": {
+    "positive": 153964,
+    "negative_raw_non_np_enveda180": 182937
+  },
+  "sample_counts": {
+    "positive": 27000,
+    "negative": 27000,
+    "class_counts_fit": {
+      "0": 24844,
+      "1": 25156
+    },
+    "class_counts_holdout": {
+      "0": 2156,
+      "1": 1844
+    }
+  },
+  "exclusions_seen": {
+    "positives": {
+      "equal_composition_checked": 7307,
+      "raw_deny": 28,
+      "invalid_composition": 1,
+      "canonical_deny": 1
+    },
+    "negatives": {
+      "equal_composition_checked": 6782,
+      "raw_deny": 15
+    }
+  },
+  "identity_overlap": {
+    "fit_vs_holdout": 0,
+    "fit_or_holdout_vs_eval_or_lock": 0
+  },
+  "train_holdout_partition": "whole_heavy_atom_composition_groups_seeded_order",
+  "train_holdout_composition_overlap": 0,
+  "frozen_order": {
+    "rank1": "locked",
+    "target_ranks": [
+      2,
+      25
+    ],
+    "lambda": 0.35,
+    "gamma": 1.5,
+    "logit_clip": 4.0
+  },
+  "fit_raw_keys_sha256": "97aee3a023993474ae3e5206dcf519558daf689bfb512df8a04e851e2cc01f53",
+  "holdout_raw_keys_sha256": "c58e4ac1da04544b3d37a29c439c964504fe02e844fad9bf7818946c8f7bf8ef",
+  "feature_count": 1043,
+  "public_gate_adaptation": "No enveda-np-examples spectra or truth read; intra-fit holdout AUC reported and .9 gate retained.",
+  "holdout_auc": 0.9999308291646376,
+  "auc_gate": 0.9,
+  "model_sha256": "d6a3749b6ccc2535562d034452f1f2d7b517ddcdd6622159fe37538acbc1ed49",
+  "trees": 300,
+  "elapsed_seconds": 289.813
+}

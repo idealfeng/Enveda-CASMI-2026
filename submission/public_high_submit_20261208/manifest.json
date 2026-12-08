@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "public_high_submit_20261208",
+  "state_root": "reports/public_high_submit_20261208",
+  "max_submissions": 1,
+  "baseline_public_score": 0.521,
+  "branches": [
+    {
+      "name": "ozertuu_v237",
+      "target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
+      "description": "CASMI26 Ozertuu V237 Public Repro 1208",
+      "version": 1,
+      "validation_mode": "fast_static",
+      "stage_dir": "submission/public_high_submit_20261208/ozertuu_v237",
+      "notebook_sha256": "1a319ee2b9dc803a37093ee28106e7fae4fcab669a2ab95a4c092cc648da483f",
+      "metadata_sha256": "e65dd7da2324863d8f84152763c3ef5e3fb3ffa6e160bbe56c3fb3223602ea98",
+      "static_review_path": "submission/public_high_submit_20261208/ozertuu_v237/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "casmi_public_rerun_audit.json",
+          "required_true_checks": [
+            "official_csv",
+            "official_sample",
+            "visible_fast_mode",
+            "official_test_signature",
+            "all_data_mounts_present"
+          ],
+          "expected_fields": {
+            "scope": "visible_fast_static",
+            "branch": "ozertuu_v237",
+            "version": 1,
+            "upstream_source_sha256": "ed0d878bcf4f12b2ccbfa11e9a2bbc65116acbc89b4c63ea9e0e93a2166745aa"
+          }
+        }
+      ]
+    }
+  ]
+}

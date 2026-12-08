@@ -1,0 +1,11 @@
+{
+  "source": "ishankarnick/casmi26-vtpid/1",
+  "kaggle_version_id": 22924944,
+  "path": "runs/fusion_an2_20261204/assets/vtpid/vt_pid.npy",
+  "bytes": 190809696,
+  "sha256": "a97aacf97afb7abbc170459d1f754a889da806ea253376d769951e027bb20c78",
+  "rows": 47702392,
+  "dtype": "int32",
+  "read_only_kaggle": true,
+  "signed_url_saved": false
+}

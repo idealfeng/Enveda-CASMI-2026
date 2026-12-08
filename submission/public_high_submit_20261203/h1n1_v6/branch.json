@@ -1,0 +1,30 @@
+{
+  "name": "h1n1_v6",
+  "target": "stormseye/casmi26-h1n1-v6-public-reproduction-1203",
+  "version": 1,
+  "description": "CASMI26 H1N1 V6 public reproduction 1203",
+  "validation_mode": "fast_static",
+  "stage_dir": "submission/public_high_submit_20261203/h1n1_v6",
+  "notebook_sha256": "d07021cd10f9922a69ebbb65d4d8b9600b63f14fe020fc8454ed07df3ee301b2",
+  "metadata_sha256": "9714c62cda65f91f5d3bfb03bf0f3d7adbd159adb321d848b483f44d4821dec7",
+  "static_review_path": "submission/public_high_submit_20261203/h1n1_v6/static_review.json",
+  "required_runtime_audits": [
+    {
+      "name": "casmi_as355_pair_audit.json",
+      "expected_fields": {
+        "scope": "visible_fast_static",
+        "branch": "h1n1_v6",
+        "version": 1,
+        "upstream_source_sha256": "f7c0e515faacfb752ad1adc488e42614086b25a911372a509b36d4cf83810afe",
+        "expected_glacier_policy": "H1N1"
+      },
+      "required_true_checks": [
+        "official_csv",
+        "official_sample",
+        "visible_fast_mode",
+        "official_test_signature",
+        "all_data_mounts_present"
+      ]
+    }
+  ]
+}

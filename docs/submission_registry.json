@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-25T15:53:35.378673+00:00",
+  "updated_at_utc": "2026-12-04T09:57:28.843571+00:00",
   "submissions": [
     {
       "submission_ref": 58021256,
@@ -611,6 +611,54 @@
       "checked_at_utc": "2026-11-25T15:53:35.303463+00:00",
       "evidence": "reports/vt_public_pair_20261125/vt_original/score.json",
       "reported_public_score": "0.509",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 59325709,
+      "target": "stormseye/casmi26-gli-v1-reproduction-1203",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.521,
+      "error_description_present": false,
+      "checked_at_utc": "2026-12-04T09:55:02.539555+00:00",
+      "evidence": "reports/public_high_submit_20261203/gli_v1/score.json",
+      "reported_public_score": "0.521",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 59325819,
+      "target": "stormseye/casmi26-v66ag-v1-0517-public-repro-1203",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.517,
+      "error_description_present": false,
+      "checked_at_utc": "2026-12-04T09:55:04.144248+00:00",
+      "evidence": "reports/public_high_submit_20261203/v66ag_v1/score.json",
+      "reported_public_score": "0.517",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 59325918,
+      "target": "stormseye/casmi26-as355-v2-public-reproduction-1203",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.521,
+      "error_description_present": false,
+      "checked_at_utc": "2026-12-04T09:55:01.761846+00:00",
+      "evidence": "reports/public_high_submit_20261203/as355_v2/score.json",
+      "reported_public_score": "0.521",
+      "valid_scored_result": true
+    },
+    {
+      "submission_ref": 59325931,
+      "target": "stormseye/casmi26-h1n1-v6-public-reproduction-1203",
+      "branch": null,
+      "status": "COMPLETE",
+      "public_score": 0.52,
+      "error_description_present": false,
+      "checked_at_utc": "2026-12-04T09:55:03.307751+00:00",
+      "evidence": "reports/public_high_submit_20261203/h1n1_v6/score.json",
+      "reported_public_score": "0.520",
       "valid_scored_result": true
     }
   ]

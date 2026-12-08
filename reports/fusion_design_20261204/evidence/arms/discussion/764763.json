@@ -1,0 +1,18 @@
+{
+  "id": 764763,
+  "read_only": true,
+  "checked_at_utc": "2026-12-04T10:25:17.943105+00:00",
+  "topic": {
+    "id": 764763,
+    "title": "Our ranker gained +0.12 on validation and lost on the LB: the validation sets leaked each query's class",
+    "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764763",
+    "postDate": "2026-12-03T22:31:03.697Z",
+    "authorName": "Aayush katoch",
+    "authorUrl": "https://www.kaggle.com/aayushkatoch",
+    "forumName": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+    "forumId": 11293906,
+    "content": "<p><strong>We swapped our linear candidate score for a LightGBM ranker. Validation MRR@25 went from 0.688 to 0.807, but the public LB fell from 0.264 to 0.247.</strong>.<br>\n**Why: **in our class-2 simulation set the answer is always a pool-only structure, and in our library-match and np-examples sets it never is. So \"pool-only candidate + weak library match\" told the ranker which set a query came from, and it learned to promote pool molecules whenever the library match was weak. On the test file it changed rank 1 for about 20% of molecules. Dropping is_pool didn't help, because our linear score (also a feature) already contained a pool offset.<br>\nChecks we now run:<br>\nPer validation set, check where the answer comes from. If it's constant within a set, any feature correlated with it acts as a class label.\nTrain on some sets and test on a different one.\nCheck each prior's direction per set. Popularity flipped for us: the truth is less popular than its decoys in enveda-180 and more popular in public libraries.<br>\n**Question for others: **\nhas anyone built a validation set where the answer's source varies within the set (some answers with library spectra, some pool-only), and did a ranker trained on it hold up on the LB?****</p>"
+  },
+  "comments": [],
+  "comments_truncated": false
+}

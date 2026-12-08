@@ -1,0 +1,103 @@
+{
+  "old_path": "D:\\Paper\\casmi\\enveda-CASMI26-molecule-id-mass-spectra\\train.parquet",
+  "new_path": "D:\\Paper\\casmi\\enveda-CASMI26-molecule-id-mass-spectra\\_update_20261124\\train.parquet",
+  "old_sha256": "9423F90EC08B941A9646B535BF0606183E86FF0C5A297978F5A70693D41BCD98",
+  "new_sha256": "9423F90EC08B941A9646B535BF0606183E86FF0C5A297978F5A70693D41BCD98",
+  "old_bytes": 3033286496,
+  "new_bytes": 3033286496,
+  "identical": true,
+  "conclusion": "官方最新 train.parquet 与冻结版本字节级相同（SHA256 一致），2026-11-24 无实际数据更新",
+  "total_rows": 2539608,
+  "distinct_adducts": 121,
+  "top_adducts": [
+    [
+      "[M+H]+",
+      1324585
+    ],
+    [
+      "[M-H]-",
+      465688
+    ],
+    [
+      "[2M+Na]+",
+      190033
+    ],
+    [
+      "[M+Na]+",
+      178092
+    ],
+    [
+      "[2M+H]+",
+      92041
+    ],
+    [
+      "[M+CH2O2-H]-",
+      83188
+    ],
+    [
+      "[2M-H]-",
+      56172
+    ],
+    [
+      "[M+NH4]+",
+      53452
+    ],
+    [
+      "[M+Cl]-",
+      27511
+    ],
+    [
+      "[M-H2O+H]+",
+      21682
+    ],
+    [
+      "[M+K]+",
+      18955
+    ],
+    [
+      "[M]+",
+      8818
+    ],
+    [
+      "[M+C2H4O2-H]-",
+      7436
+    ],
+    [
+      "[M-2H2O+H]+",
+      3439
+    ],
+    [
+      "[M+2H]2+",
+      1717
+    ],
+    [
+      "[2M+Na-2H]-",
+      1431
+    ],
+    [
+      "[2M+CH2O2-H]-",
+      665
+    ],
+    [
+      "[M-H2O]+",
+      624
+    ],
+    [
+      "[M-CH3]-",
+      619
+    ],
+    [
+      "[M-2H]-",
+      454
+    ]
+  ],
+  "water_loss_adducts": {
+    "[M-H2O+H]+": 21682,
+    "[M-2H2O+H]+": 3439,
+    "[M-H2O-H]-": 285,
+    "[M-H2O]+": 624,
+    "[2M+Na-H2O]+": 1,
+    "[M+Na-H2O]+": 1
+  },
+  "water_loss_total": 26032
+}

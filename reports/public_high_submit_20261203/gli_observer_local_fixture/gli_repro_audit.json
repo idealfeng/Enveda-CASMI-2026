@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "branch": "gli_v1",
+  "version": 1,
+  "mode": "fast_static",
+  "upstream_source_sha256": "35996eb7b49110b3516f6f1819933074bd963af0ca3c30ae1210c7552f86c4cf",
+  "checks": {
+    "official_csv_order": true,
+    "official_rdkit": true,
+    "frozen_pipeline_sha": true,
+    "fast_visible_path_only": true,
+    "sample_csv_binding": true
+  },
+  "rdkit_version": "2026.03.3",
+  "visible_model_inference_performed": false,
+  "output_sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04",
+  "icegl_status": null
+}

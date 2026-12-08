@@ -1,0 +1,36 @@
+{
+  "n_isomer_errors": 41,
+  "support": {
+    "ice": {
+      "truth": 11,
+      "NA": 10,
+      "leader": 9,
+      "tie": 11
+    },
+    "gl": {
+      "leader": 16,
+      "NA": 8,
+      "tie": 12,
+      "truth": 5
+    },
+    "proxy_gl": {
+      "tie": 41
+    },
+    "neural_score": {
+      "leader": 10,
+      "tie": 15,
+      "truth": 16
+    },
+    "neural_cos": {
+      "leader": 10,
+      "tie": 15,
+      "truth": 16
+    }
+  },
+  "main_rank_support": {
+    "truth": 19,
+    "leader": 8,
+    "tie": 14
+  },
+  "truth_main_rank_eq_1": 36
+}

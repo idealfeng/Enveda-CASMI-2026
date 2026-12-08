@@ -1,0 +1,20 @@
+{
+  "n": 189,
+  "isomer_error_queries": 41,
+  "correct_queries": 146,
+  "isomer_error_fsa_beats_rate": 0.2195,
+  "correct_fsa_beats_rate": 0.0,
+  "isomer_error_fsa_same_score": 27,
+  "corrected": [
+    "cross_446a3ad15c0ea1e8c32c4b40",
+    "np_11f0461a7704474fa5d13535",
+    "np_169695c479a29652ae6ebaf0",
+    "np_59d9a9585d3700bf5cfc099e",
+    "np_6f4b873260fb3ea49ef70cc5",
+    "np_7119807c0507e1c7896de1b3",
+    "np_8859e505b98a9afb37c729ba",
+    "np_c26f22a313e760b707c5b31a",
+    "np_f898e63b31c5c0f694064449"
+  ],
+  "corrected_count": 9
+}

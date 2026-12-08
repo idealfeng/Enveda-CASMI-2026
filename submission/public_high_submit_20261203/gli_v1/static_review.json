@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-gli-v1-repro-1203",
+  "version": 1,
+  "notebook_sha256": "87f51c82f587f031652455860d91949ec47fcc3b7fde3cb7ddde0ddb9ad88e21",
+  "checks": {
+    "source_digest_verified": true,
+    "original_ranker_cells_preserved": true,
+    "hidden_rerun_keeps_author_original_mode": true,
+    "pinned_public_source_versions": true,
+    "all_cells_compile": true,
+    "original_forward_h1n1_and_analog_insert": true
+  }
+}

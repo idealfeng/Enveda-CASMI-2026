@@ -1,0 +1,279 @@
+{
+  "status": "stopped_before_formal_ab_exact_a_unavailable",
+  "baseline_ref": 59325918,
+  "public_score": "0.521",
+  "cohort_sha256": "eccd0488da023b82bbdfc2f97a99f7eb7676c427b1548916c389535e421da39b",
+  "query_count": 114,
+  "rdkit": "2026.03.3",
+  "nonlocked_source_spectra_sha256": "c680a147af862fb5558264c1e94f2bcf734b1525cfee8984feb436b35ee385e8",
+  "cohort_spectrum_count": 1356,
+  "notebook_sha256": "36cd7e4185c3fa9ec666857b3eda3685cac04d9f4728d2f2d8b137a25a1a751d",
+  "notebook_outputs_and_attachments": 0,
+  "auditor_sha256": "63a2f98aaeaf76987da79fe52bfa828b8c2bf03e34493ac7b05f4840ead2477a",
+  "receipt_inputs": {
+    "reports/public_high_submit_20261203/official_final_readback.json": "158d0756e9aab97af3f872a7cdf7f35e8db80633397d96b5cdbbb85c3b0b325b",
+    "reports/public_high_submit_20261203/as355_v2/cloud.json": "1cb854f830a197bd55bcc6a5744798aa2b2c66dacab264a9308796184859a120",
+    "reports/public_high_submit_20261203/as355_v2/binding.json": "e144dc9c0aebf27b7f3950d9a3f9213b2e4573ef6e45eb32f0188a9bace16bbe",
+    "reports/public_high_submit_20261203/as355_v2/output_audit.json": "75abd0ae08bca75d3720db64446f49da79acea503a288c9c76bc80e263446669",
+    "reports/public_high_submit_20261203/as355_v2/submission.json": "34f004e9b6d00b0f23661143f5f2028d1f0fc50b0e8ed2561db4a896c2794b49",
+    "reports/public_high_submit_20261203/as355_v2/score.json": "6fa4d2b7a86a6b445c71c6f31f4413609959f4b77fa2c676e2cceb056aadb2a5",
+    "reports/fusion_an2_20261204/author_tapes/as355/aprior_audit.json": "416858601cf73d081658bd7c5c0935d43381cc88977b96b0a98e2c40fac364b7",
+    "reports/fusion_an2_20261204/author_tapes/as355/npx_audit.json": "ece9df6547e725794b53070147dccaf472bc3bd1963a4f59d39bea99956eaea2",
+    "reports/fusion_an2_20261204/author_tapes/as355/npf_audit.json": "5a79478e5c299381406cdf92ca9c81d3b81f173573de869f7026a3f43e51c4c7",
+    "reports/fusion_an2_20261204/author_tapes/as355/receipt.json": "72899449efe7e136dfac248f105ec2e30a7b0b95bd0134e9169088be63915c5d",
+    "reports/fusion_an2_20261204/isolation/audit_with_exclusions.json": "41709e401cbe704c98272cdb46969ef7af99000fb596343b27d6191a495de973",
+    "reports/fusion_an2_20261204/vt_parent_asset.json": "52fa6fc2ce51ef9430c8bcb4225433959be403287850d7c4178d1998774c77cb",
+    "runs/fusion_an2_20261204/analog/full115/inputs.json": "073b11159ec75538c0b6f98fc845c4ef0884fd21efa91c69376819af5aea0cba",
+    "runs/fusion_an2_20261204/analog/full115/receipt.json": "64ea1931af0af5ce66d2e4c54976c3418168331467db0b842a5558964c334b10",
+    "reports/fusion_an2_20261204/ab114/result/asset_inventory.json": "8de1e4601a2ac151ca26d4685220270fcb5f3147028aabe48344d6501cd4aaec",
+    "reports/fusion_an2_20261204/ab114/result/predictions_seal.json": "10ee01d6bf2e3b3b76ace9ab0cec10dd8005d84b17f99eb32064a0f902e487aa",
+    "reports/fusion_an2_20261204/ab114/result/metrics.json": "7e99bfa656ba96d336ca6d44b57de96695373ac0a37e13208acb50efbe5f1288",
+    "reports/fusion_an2_20261204/ab114/tail_mechanics.json": "d08f8bfaee2343804d3244b27677f4450043e37e454c4775fc62ea33a71773a3"
+  },
+  "runtime_source": {
+    "mode": {
+      "cell_index": 2,
+      "decoded_sha256": "34a75f0b535dd0c81ee038ef9985c70ee61cf9d8fa6086764632ab8da1c98782",
+      "lines": {
+        "120": "IS_RERUN = bool(os.getenv('KAGGLE_IS_COMPETITION_RERUN')) or TEST_SIGNATURE != '654e030e4173780e945252b4a5adf70b'",
+        "121": "RUN_PIPELINE = IS_RERUN or COMMIT_MODE != 'fast'"
+      }
+    },
+    "aprior": {
+      "cell_index": 20,
+      "decoded_sha256": "6b16941095481d2b3be16d3739dfaad81393d3deeed589367491a430cb4c7696",
+      "lines": {
+        "72": "def ap_train(train_path, n_train=_AP_N_TRAIN, trees=_AP_TREES, deadline=None, seed=0):",
+        "73": "\"\"\"Fit one classifier per observed-adduct label on enveda-180 molecules.\"\"\"",
+        "81": "tbl = tbl.filter(pc.equal(tbl['ingest_lib'], 'enveda-180'))",
+        "112": ").fit(X, Y[:, j]))",
+        "120": ").fit(X, Y[:, j]))",
+        "186": "models, info = ap_train(_ap_locate(inp, 'train.parquet'), deadline=deadline)",
+        "251": "(Path(work) / 'aprior_audit.json').write_text(json.dumps(audit, indent=2, default=str) + '\\n', encoding='utf-8')"
+      },
+      "fit_call_present": true,
+      "model_save_load_calls": []
+    },
+    "npx": {
+      "cell_index": 22,
+      "decoded_sha256": "28a987fdc981c7943464838349d2d70178669e69f622c08870e5d91ae6ad0858",
+      "lines": {
+        "101": "def npx_train(train_path, inp, n=_NPX_N, deadline=None, seed=0):",
+        "102": "\"\"\"Fit natural-product likeness classifier and verify held-out AUC + enveda-np-examples gate.\"\"\"",
+        "116": "tbl = tbl.filter(pc.is_in(tbl['ingest_lib'], value_set=pa.array(['enveda-180', 'enveda-np-examples'])))",
+        "119": "syn = tr[(tr['ingest_lib'] == 'enveda-180') & ~tr['inchikey14'].isin(set(nat['ik14']))]",
+        "120": "ex = tr[tr['ingest_lib'] == 'enveda-np-examples']",
+        "156": ").fit(X[hold:], y[hold:])",
+        "166": ").fit(X[hold:], y[hold:])",
+        "181": "info['gate_ok'] = bool(auc >= 0.9 and len(ex_p) >= 50 and float(np.median(ex_p)) >= 0.6)",
+        "186": "table |= set(pm.loc[pm['src'] >= 2, 'key'])",
+        "188": "return model, feats, table, info",
+        "240": "model, feats, table, info = npx_train(train, inp, deadline=started + 0.7 * float(cap_s))",
+        "242": "if not info['gate_ok']:",
+        "296": "(Path(work) / 'npx_audit.json').write_text(json.dumps(audit, indent=2, default=str) + '\\n', encoding='utf-8')",
+        "306": "_npx_audit = npx_run(str(ROOT), str(INPUT), bool(globals().get('PIPELINE_DONE')), enabled=False)",
+        "307": "print('[npx]', _npx_json.dumps(_npx_audit), flush=True)",
+        "312": "_npx_audit = npx_run(str(ROOT), str(INPUT), True, enabled=_NPX_ON, cap_s=min(_NPX_CAP_S, _npx_left - 240))",
+        "313": "print('[npx]', _npx_json.dumps(_npx_audit), flush=True)"
+      },
+      "fit_call_present": true,
+      "model_save_load_calls": []
+    },
+    "npf": {
+      "cell_index": 23,
+      "decoded_sha256": "45d3044c03702230c3829ddada9b78115df11713a53057abf993b1f4b4a8e11b",
+      "lines": {
+        "5": "# fatty acids, amino acids and peptides, carbohydrates). The 250 enveda-np-examples answers are natural products from",
+        "41": "def npf_train(train_path, inp, n=_NPF_N, deadline=None, seed=0):",
+        "61": "ex_keys = set(tr.loc[tr[\"ingest_lib\"] == \"enveda-np-examples\", \"inchikey14\"].dropna())",
+        "65": "ratio = {f: ((ex_c.get(f, 0) + _NPF_SMOOTH * tp[f]) / (len(ex_f) + _NPF_SMOOTH)) / tp[f] for f in fams}",
+        "83": "random_state=seed, n_jobs=4, verbose=-1).fit(X[hold:], y[hold:])",
+        "89": "info[\"gate_ok\"] = bool(len(ex_f) >= 100 and acc >= 0.6 and max(abs(v) for v in lr.values()) >= 0.25)",
+        "129": "if not info[\"gate_ok\"]:",
+        "187": "(Path(work) / \"npf_audit.json\").write_text(json.dumps(audit, indent=2, default=str) + \"\\n\")",
+        "200": "_npf_audit = npf_run(str(ROOT), str(INPUT), True, enabled=_NPF_ON, cap_s=min(_NPF_CAP_S, _npf_left - 400))",
+        "201": "print(\"[npf]\", _npf_json.dumps(_npf_audit), flush=True)"
+      },
+      "fit_call_present": true,
+      "model_save_load_calls": []
+    },
+    "analog": {
+      "cell_index": 32,
+      "decoded_sha256": "c836071d45aabf0e70f9a9fcf813a6713c232badf6f80b8f76c243fb42a9f9e1",
+      "lines": {
+        "84": "lib = ac.library_from_parquet(str(COMP / 'train.parquet'))",
+        "121": "top_smiles=f.smiles.iloc[0], top_sc=f.max_sc.iloc[0]))",
+        "124": "dumped[mid] = dict(direct=float(dm), cands={k: float(p) for k, p in zip(top.ik14, top.pred)})",
+        "176": "pd.DataFrame(rows).to_csv(os.path.join(work, 'analog_audit.csv'), index=False)",
+        "178": "json.dump(dumped, open(os.path.join(work, 'analog_cands.json'), 'w', encoding='utf-8'))"
+      }
+    },
+    "overlay": {
+      "cell_index": 35,
+      "decoded_sha256": "321b8a1be1d4ba6e966fc3e0e29559e3b862ca50ced58ea669b4ff9729084e06",
+      "lines": {
+        "89": "def apply_overlay(mode, submission, competition, assets):",
+        "141": "(submission.parent/'evidence-diagnostics.json').write_text(json.dumps(diag,indent=2))",
+        "144": "print(apply_overlay('formula_consensus', Path('/kaggle/working/submission.csv'), Path(COMP), Path('/kaggle/input')))"
+      }
+    },
+    "ice_gl": {
+      "cell_index": 36,
+      "decoded_sha256": "6e2b059b6ea0bfa7e253f4a2ec5e082aaa7483ce8823ceba2bdee4b45feb540b",
+      "lines": {
+        "4": "ICEGL_GL_POLICY = 'AS355'   # 'H1N1' | 'N1' | 'AS355' (= exp355 GL input)",
+        "160": "_ice_cands = _ice_fuse.ice_candidates(_top25, _fms, top_n=25)",
+        "209": "_order = _gl_fuse.rerank_multi(_top25, None, _base_scores, _fms,",
+        "228": "_fw_shutil.copyfile(_sub_path, _sub_path.with_name('submission_pre_icegl2.csv'))",
+        "230": "_FW.update(status='written', reranked=_n_reranked, r1_isomer_swaps=_n_r1_moved,",
+        "235": "_FW['status'] = f'fallback, submission unchanged: {type(_e).__name__}: {str(_e)[:200]}'"
+      }
+    }
+  },
+  "visible_fit_audits": {
+    "aprior": {
+      "status": "applied",
+      "fitted_rows": 60000,
+      "gate_ok": null,
+      "changed_lists": 12,
+      "top1_changed": 0
+    },
+    "npx": {
+      "status": "applied",
+      "fitted_rows": 50000,
+      "gate_ok": true,
+      "changed_lists": 9,
+      "top1_changed": 1
+    },
+    "npf": {
+      "status": "applied",
+      "fitted_rows": 27000,
+      "gate_ok": true,
+      "changed_lists": 3,
+      "top1_changed": null
+    }
+  },
+  "original_tapes": [
+    {
+      "path": "reports/public_high_submit_20261203/as355_v2/outputs/submission.csv",
+      "scope": "team_visible_fast_static",
+      "sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04",
+      "rows": 400,
+      "unique_ids": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/fusion_an2_20261204/author_tapes/as355/submission.csv",
+      "scope": "author_v2_visible",
+      "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "rows": 400,
+      "unique_ids": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/fusion_an2_20261204/author_tapes/as355/submission_pre_icegl2.csv",
+      "scope": "author_v2_visible",
+      "sha256": "f34c80c386b7c9be0c9d2c589efdb21a56b7102fac57c83c43e36493fd5bb341",
+      "rows": 400,
+      "unique_ids": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/fusion_an2_20261204/author_tapes/as355/submission_before_vt.csv",
+      "scope": "author_v2_visible",
+      "sha256": "522206f48dbdc3e6e26762f1f505757edfeb591cafadd5f6107c2a7df8a521e4",
+      "rows": 400,
+      "unique_ids": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/public_high_repro_20261203/component_replay/as355_ranked.csv",
+      "scope": "local_sodium_component",
+      "sha256": "a4d536c1d1f7f861b8e24a0571c96e665ee3fe44e2a67268cf4ad0aa9d72c98a",
+      "rows": 6,
+      "unique_ids": 6,
+      "overlap_with_114": 0
+    }
+  ],
+  "additional_tapes": [
+    {
+      "path": "reports/public_high_repro_20261203/discovery_sources/public_outputs/kozykappa__casmi26-lb-0-521-isomer-fusion-as355__2/submission.csv",
+      "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "rows": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/public_high_repro_20261203/discovery_sources/public_outputs/kozykappa__casmi26-lb-0-521-isomer-fusion-as355__2/submission_pre_icegl2.csv",
+      "sha256": "f34c80c386b7c9be0c9d2c589efdb21a56b7102fac57c83c43e36493fd5bb341",
+      "rows": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/public_high_repro_20261203/discovery_sources/direct_outputs/kozykappa__casmi26-lb-0-521-isomer-fusion-as355__2/submission.csv",
+      "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "rows": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/public_high_repro_20261203/discovery_sources/direct_outputs/kozykappa__casmi26-lb-0-521-isomer-fusion-as355__2/submission_pre_icegl2.csv",
+      "sha256": "f34c80c386b7c9be0c9d2c589efdb21a56b7102fac57c83c43e36493fd5bb341",
+      "rows": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/public_high_repro_20261203/public_visible_replay/AS355.csv",
+      "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "rows": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "runs/public_high_repro_20261203/public_visible_repeat/AS355.csv",
+      "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "rows": 400,
+      "overlap_with_114": 0
+    },
+    {
+      "path": "reports/public_high_repro_20261203/component_replay/overlay.csv",
+      "sha256": "910a1e64941c2463e563449802786197827d7e3d5324e1f00140630293ab7d73",
+      "rows": 189,
+      "overlap_with_114": 0
+    }
+  ],
+  "author_inventory_count": 1985,
+  "author_published_fit_names": [],
+  "analog_top_smiles_check": {
+    "scope": "author_v2_visible_interface_check",
+    "csv_columns": [
+      "molecule_id",
+      "direct",
+      "n_nb",
+      "n_cands",
+      "top_pred",
+      "top_smiles",
+      "top_sc"
+    ],
+    "audit_ids": 290,
+    "score_dump_ids": 290,
+    "joined_nonempty": 290,
+    "bound_top_smiles_and_scores": 290,
+    "audit_overlap_with_114": 0,
+    "score_dump_overlap_with_114": 0,
+    "csv_sha256": "d37572710051e6c12999e1c84b263137cc7308c3e8d15d4b7489105cea046e71",
+    "json_sha256": "1ff62266eec1620724e268d20afcfbd8ad456a9285339f694aacaf7f888c5b4f"
+  },
+  "exact_a_recovered": false,
+  "overlay_a_recovered": false,
+  "champion_notebook_executed": false,
+  "b_executed": false,
+  "locked_panel_opened": false,
+  "truth_opened": false,
+  "new_fit": false,
+  "kaggle_submission": false,
+  "paired_metrics": {
+    "mrr_at_25": null,
+    "top1_accuracy": null,
+    "recall_at_25": null
+  },
+  "unique_wins": null,
+  "harmful_insertions": null
+}

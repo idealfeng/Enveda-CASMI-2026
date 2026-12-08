@@ -1,0 +1,137 @@
+{
+  "status": "bounded_reference_and_fit_precursor_audit",
+  "checked_at_utc": "2026-12-04T10:50:02.423421+00:00",
+  "parent_ref": 59325918,
+  "parent_notebook_sha256": "36cd7e4185c3fa9ec666857b3eda3685cac04d9f4728d2f2d8b137a25a1a751d",
+  "rdkit": "2026.03.3",
+  "n_molecules": 115,
+  "n_spectra": 1365,
+  "source_A_GNPS": {
+    "reference_rows_considered": 198464,
+    "reference_vs_query_pairs": 34763,
+    "official_identity_overlap": 0,
+    "spectrum_overlap": {
+      "strict": 0,
+      "quantized": 0,
+      "near": 0
+    },
+    "flagged_molecule_count": {
+      "strict": 0,
+      "quantized": 0,
+      "near": 0
+    },
+    "composition_selected_unique_smiles": 1200,
+    "nist_excluded_rows": 117
+  },
+  "source_B_MassBank": {
+    "reference_rows_considered": 139096,
+    "reference_vs_query_pairs": 19182,
+    "official_identity_overlap": 0,
+    "spectrum_overlap": {
+      "strict": 0,
+      "quantized": 0,
+      "near": 2
+    },
+    "flagged_molecule_count": {
+      "strict": 0,
+      "quantized": 0,
+      "near": 1
+    },
+    "composition_selected_unique_smiles": 153,
+    "reference_precursor_rule": "AS355 synthetic neutral exact_mass +/- 1.007276; sign from ion_mode"
+  },
+  "official_train": {
+    "structure_overlap": 0,
+    "strict_signature_spectrum_overlap": 0,
+    "quantized_signature_spectrum_overlap": 0,
+    "train_role_rows": 2539608,
+    "hash_recomputed": true,
+    "sources_using_unchanged_train": [
+      "inner spectral library",
+      "N-1c D-L1",
+      "Analog reference subset",
+      "VT parent spectra"
+    ]
+  },
+  "natural_product_v10": {
+    "available_rows": 153964,
+    "composition_selected_unique_smiles": 1171,
+    "official_identity_pool_overlap": 0,
+    "identities_with_pathway_metadata": 0,
+    "used_by": "NPX positive pool, NPF family/fit pool; table membership alone is not proof of fitting or exclusion"
+  },
+  "exposure_boundary": [
+    "Official train and compiled reference filters are distinct from actual model training manifests.",
+    "No fitted training/holdout identity manifests observed for Analog ranker, VT learned prior, FPNet/external simulators across all training corpora.",
+    "Pretrained-model and tuning exposure remain unknown. Source C was not mounted and would overlap the held-out source.",
+    "Strict/quantized official-train results reused after a full file SHA256 check. Wider near-signature screen was run on active external A/B only.",
+    "ExtLib2 lacks original accession and acquisition linkage, so a null result does not establish acquisition independence."
+  ],
+  "near_rule": {
+    "max_precursor_abs_da": 0.02,
+    "max_fragment_abs_da": 0.01,
+    "min_matched_peaks": 8,
+    "min_sqrt_intensity_cosine": 0.98,
+    "min_matched_intensity_fraction_per_spectrum": 0.9,
+    "source_a_power_variants": [
+      1,
+      2
+    ],
+    "same_polarity": true
+  },
+  "input_sha256": {
+    "source_A_meta": {
+      "path": "assets/kaggle/taeyangg4/casmi26-extlib-gnps-full/v1/ext_meta.parquet",
+      "sha256": "617e14729dfb7eeca9ea4c4f27d4d7616b280d218ea281ba139ec09bbeb04de6"
+    },
+    "source_A_mz": {
+      "path": "assets/kaggle/taeyangg4/casmi26-extlib-gnps-full/v1/ext_mz.npy",
+      "sha256": "ff0e5fd070320793721b3c2457e9f4e76ad42115f5d53730195021671b7be481"
+    },
+    "source_A_intensity": {
+      "path": "assets/kaggle/taeyangg4/casmi26-extlib-gnps-full/v1/ext_in.npy",
+      "sha256": "a47fe1d8f270d73eae9ca2d3e59eb618d55a8c1a3801ea1b7abd797c2caa61eb"
+    },
+    "source_B": {
+      "path": "assets/kaggle/samartalwar/casmi-2026-spectral-library-massbankharmonized/v1/spectra.parquet",
+      "sha256": "6ebb46b32ddd344d988c3bdb90e7160d4ce46e6d0b900a1217607aa2234c9477"
+    },
+    "official_train": {
+      "path": "enveda-CASMI26-molecule-id-mass-spectra/train.parquet",
+      "sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98"
+    },
+    "np_table": {
+      "path": "assets/kaggle/dmitriigluzdov/casmi26-natural-product-knowledge-table/v10/natural_products.parquet",
+      "sha256": "6ccb833e47d88715fca1d614b05cae92fa333fa388ae1d64226f2695a62081aa"
+    },
+    "old_structure_audit": {
+      "path": "reports/extlib2_increment_20261114/bounded_official_identity_audit.json",
+      "sha256": "e56e82b403702e280ba913023344e2fdb116c64936f6e745e95c96b120e410e5"
+    },
+    "old_spectrum_audit": {
+      "path": "reports/extlib2_increment_20261114/spectrum_overlap_complete.json",
+      "sha256": "db8fc497466fabef2091a6e936cdcc81e9f7e93f631ae48454fff006c5209c3c"
+    },
+    "cohort": {
+      "path": "reports/formula_group_reranking_20261125/holdout/cohort.json",
+      "sha256": "2f8a17d8f82190ce20a1efc01ad91380f69bbe28b97a6181e29561cc2a4e3742"
+    },
+    "query_spectra": {
+      "path": "reports/formula_group_reranking_20261125/holdout/test.parquet",
+      "sha256": "c680a147af862fb5558264c1e94f2bcf734b1525cfee8984feb436b35ee385e8"
+    },
+    "nonlocked_audit_records": {
+      "path": "reports/formula_group_reranking_20261125/holdout/source_row_audit.csv",
+      "sha256": "9362d6058cabdd8f37cd28e3fb9cc7700e0969972751e656d3d9a77e2b69c2a5"
+    },
+    "original_as355": {
+      "path": "reports/public_high_repro_20261203/sources/kozykappa__casmi26-lb-0-521-isomer-fusion-as355_v2/source.ipynb",
+      "sha256": "397e402ae8804fb922a283316fdc79776159beff5cacce6cba24b6007e4f3536"
+    }
+  },
+  "audit_source_sha256": "f525f760d45da70b0f089383641d11b575b12ca4ced010546b95a776a61f18ef",
+  "locked_project_labels_opened": false,
+  "model_fit_performed": false,
+  "inference_performed": false,
+  "formal_p1_isolation_certified": false
+}

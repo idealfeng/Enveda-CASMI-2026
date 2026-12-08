@@ -1,0 +1,13 @@
+{
+  "source": "kozykappa/casmi26-lb-0-521-isomer-fusion-as355/2",
+  "pages": 0,
+  "listed": 0,
+  "outputs": {},
+  "errors": {
+    "listing": {
+      "type": "HTTPError",
+      "status": 400
+    }
+  },
+  "at_utc": "2026-12-03T14:16:23.375929+00:00"
+}

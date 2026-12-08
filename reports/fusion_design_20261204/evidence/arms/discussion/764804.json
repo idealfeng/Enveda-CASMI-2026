@@ -1,0 +1,18 @@
+{
+  "id": 764804,
+  "read_only": true,
+  "checked_at_utc": "2026-12-04T10:25:17.942100+00:00",
+  "topic": {
+    "id": 764804,
+    "title": "Random splits leaked badly in my validation — measured: 47% overlap, memorization-only baseline went 27% → 0%",
+    "url": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764804",
+    "postDate": "2026-12-04T02:08:27.037Z",
+    "authorName": "Knight Fork",
+    "authorUrl": "https://www.kaggle.com/knightfork",
+    "forumName": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
+    "forumId": 11293906,
+    "content": "<p>Hi all,</p>\n<p>I wanted to share a validation mistake I caught in my own CASMI26 pipeline, with the actual numbers, because it changed how I read every local score since.</p>\n<p><strong>Setup.</strong> As a sanity check I built a deliberately \"dumb\" baseline that can only memorize: for each spectrum, it looks up the nearest neighbour by precursor mass and copies that candidate. It has no real signal — any accuracy it gets on truly unseen molecules should be close to zero.</p>\n<p><strong>What I measured on the training data (2.54M spectra / 275,810 structures):</strong></p>\n<table>\n<thead>\n<tr>\n<th>Split</th>\n<th>Validation rows whose structure also appears in train</th>\n<th>Exact-match accuracy of the memorization baseline</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Random split</td>\n<td><strong>47.0%</strong></td>\n<td><strong>27.2%</strong></td>\n</tr>\n<tr>\n<td>Group split by InChIKey14</td>\n<td><strong>0.0%</strong></td>\n<td><strong>0.0%</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Two things stood out to me:</p>\n<ol>\n<li>The same molecule appears many times in this data — the median structure has 6 spectra, and 87.2% of structures have at least 5. With a random split, almost half of my \"validation\" rows were structures the model had already seen, so the split was quietly testing memorization instead of generalization.</li>\n<li>Under the random split, the memorization-only baseline looked deceptively competent (27% exact match). Under a group split, that score vanished completely — which is the honest answer for a baseline with no signal.</li>\n</ol>\n<p>The uncomfortable part: my real model's local scores were computed on the same kind of random split, so part of what I thought was progress was likely this same effect. I have switched to group splits by InChIKey14 (the first 14 characters of the InChIKey identify the molecular skeleton) for anything I use to make decisions, and I now treat leaderboard feedback as confirmation only, not as the thing I optimize against.</p>\n<p>I put the full write-up, the measurement code, and a small copy-paste group-split utility (with a leakage assertion) in a public notebook, in case it is useful:</p>\n<p><a href=\"https://www.kaggle.com/code/knightfork/casmi26-when-your-validation-lies-group-splits\" target=\"_blank\">https://www.kaggle.com/code/knightfork/casmi26-when-your-validation-lies-group-splits</a></p>\n<p>Curious how others are splitting for this competition — especially whether anyone groups more strictly (e.g. by scaffold) and saw a further change in their local-vs-LB gap.</p>\n<p>— Knight Fork</p>"
+  },
+  "comments": [],
+  "comments_truncated": false
+}

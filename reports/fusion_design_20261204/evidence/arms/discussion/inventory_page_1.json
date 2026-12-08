@@ -1,0 +1,190 @@
+{
+  "topics": [
+    {
+      "id": 750330,
+      "title": "Clarification regarding permitted external data sources",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/750330",
+      "authorName": "davidhealeyenveda",
+      "commentCount": 7,
+      "votes": 33,
+      "postDate": "2026-10-17T19:42:56.995Z",
+      "lastCommentPostDate": "2026-12-02T20:08:51.413Z",
+      "isSticky": true
+    },
+    {
+      "id": 741359,
+      "title": "Welcome to CASMI 2026!",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/741359",
+      "authorName": "davidhealeyenveda",
+      "commentCount": 15,
+      "votes": 29,
+      "postDate": "2026-09-14T19:17:02.470Z",
+      "lastCommentPostDate": "2026-11-12T11:14:21.876Z",
+      "isSticky": true
+    },
+    {
+      "id": 740671,
+      "title": "How to get started + Competition's Official Discord",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/740671",
+      "authorName": "ashleyoldacre",
+      "commentCount": 19,
+      "votes": 8,
+      "postDate": "2026-09-10T18:30:44.192Z",
+      "lastCommentPostDate": "2026-11-11T12:02:46.756Z",
+      "isSticky": true
+    },
+    {
+      "id": 764820,
+      "title": "Don't ruin the experience for everyone",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764820",
+      "authorName": "samameh",
+      "commentCount": 1,
+      "votes": 3,
+      "postDate": "2026-12-04T03:33:13.547Z",
+      "lastCommentPostDate": "2026-12-04T10:17:35.533Z"
+    },
+    {
+      "id": 764804,
+      "title": "Random splits leaked badly in my validation — measured: 47% overlap, memorization-only baseline went 27% → 0%",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764804",
+      "authorName": "knightfork",
+      "postDate": "2026-12-04T02:08:27.037Z",
+      "lastCommentPostDate": "2026-12-04T02:08:27.036Z"
+    },
+    {
+      "id": 764763,
+      "title": "Our ranker gained +0.12 on validation and lost on the LB: the validation sets leaked each query's class",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764763",
+      "authorName": "aayushkatoch",
+      "postDate": "2026-12-03T22:31:03.697Z",
+      "lastCommentPostDate": "2026-12-03T22:31:03.696Z"
+    },
+    {
+      "id": 764547,
+      "title": "is precursor mass always available?",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764547",
+      "authorName": "syrmez",
+      "votes": 1,
+      "postDate": "2026-12-03T09:56:45.275Z",
+      "lastCommentPostDate": "2026-12-03T09:56:45.276Z"
+    },
+    {
+      "id": 764475,
+      "title": "Clarification on pretrained models and external asset eligibility",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764475",
+      "authorName": "iwat101",
+      "postDate": "2026-12-03T05:13:19.959Z",
+      "lastCommentPostDate": "2026-12-03T05:13:19.960Z"
+    },
+    {
+      "id": 764460,
+      "title": "0.517 → 0.520: forward MS/MS isomer fusion + evidence overlay on top of V66AG",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764460",
+      "authorName": "kozykappa",
+      "commentCount": 3,
+      "votes": -4,
+      "postDate": "2026-12-03T04:27:03.343Z",
+      "lastCommentPostDate": "2026-12-03T12:51:27.686Z"
+    },
+    {
+      "id": 764288,
+      "title": "Request for Host Clarification: Provenance & Reproducibility of Widely-Used Third-Party Datasets (Potential Commercial / NIST Data Risk)",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764288",
+      "authorName": "develuse",
+      "votes": 4,
+      "postDate": "2026-12-02T20:02:56.218Z",
+      "lastCommentPostDate": "2026-12-02T20:02:56.220Z"
+    },
+    {
+      "id": 764183,
+      "title": "Prize review: re-scoring vs. disqualification, the \"reasonable delta\", and review scope",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/764183",
+      "authorName": "tarunwiz",
+      "votes": 1,
+      "postDate": "2026-12-02T15:18:01.990Z",
+      "lastCommentPostDate": "2026-12-02T15:18:01.990Z"
+    },
+    {
+      "id": 763883,
+      "title": "External data eligibility for structure-only PubChem candidate catalogues",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/763883",
+      "authorName": "ding42",
+      "votes": -1,
+      "postDate": "2026-12-01T16:08:28.095Z",
+      "lastCommentPostDate": "2026-12-01T16:08:28.096Z"
+    },
+    {
+      "id": 763617,
+      "title": "bgunshui/casmi26-scorer-v2-model.",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/763617",
+      "authorName": "yuyatrb",
+      "votes": -1,
+      "postDate": "2026-12-01T01:29:12.601Z",
+      "lastCommentPostDate": "2026-12-01T01:29:12.600Z"
+    },
+    {
+      "id": 763616,
+      "title": "taeyangg4/casmi26-extlib-gnps-full.",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/763616",
+      "authorName": "yuyatrb",
+      "commentCount": 1,
+      "votes": 1,
+      "postDate": "2026-12-01T01:28:17.220Z",
+      "lastCommentPostDate": "2026-12-01T17:56:45.653Z"
+    },
+    {
+      "id": 763139,
+      "title": "MS2Forge Pretrained Checkpoints – Does Anyone Have a Copy?",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/763139",
+      "authorName": "gudlavignan",
+      "votes": -1,
+      "postDate": "2026-11-30T06:35:33.710Z",
+      "lastCommentPostDate": "2026-11-30T06:35:33.710Z"
+    },
+    {
+      "id": 762928,
+      "title": "Question for the hosts about licensing of trained models.",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/762928",
+      "authorName": "shyamshetty",
+      "commentCount": 1,
+      "postDate": "2026-11-29T18:18:17.889Z",
+      "lastCommentPostDate": "2026-12-01T17:53:16.160Z"
+    },
+    {
+      "id": 762842,
+      "title": "حفظ النتبوك",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/762842",
+      "authorName": "mamdouhbarkat",
+      "commentCount": 1,
+      "votes": -3,
+      "postDate": "2026-11-29T09:33:18.622Z",
+      "lastCommentPostDate": "2026-11-29T15:03:22.456Z"
+    },
+    {
+      "id": 762779,
+      "title": "Identity-disjoint CV: 0.75 becomes 0.109, and 45% of your public gains are noise",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/762779",
+      "authorName": "suyuchuan",
+      "postDate": "2026-11-29T01:19:19.377Z",
+      "lastCommentPostDate": "2026-11-29T01:19:19.376Z"
+    },
+    {
+      "id": 762746,
+      "title": "inchikey14 in train is not the metric key",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/762746",
+      "authorName": "vaibhavmahore",
+      "postDate": "2026-11-28T21:34:41.570Z",
+      "lastCommentPostDate": "2026-11-28T21:34:41.570Z"
+    },
+    {
+      "id": 762554,
+      "title": "Looking for some teammates for the final two weeks (public 0.515, more in progress)",
+      "topicUrl": "/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/762554",
+      "authorName": "asteriospanoras",
+      "votes": 2,
+      "postDate": "2026-11-28T11:56:55.903Z",
+      "lastCommentPostDate": "2026-11-28T11:56:55.903Z"
+    }
+  ],
+  "totalCount": 201
+}

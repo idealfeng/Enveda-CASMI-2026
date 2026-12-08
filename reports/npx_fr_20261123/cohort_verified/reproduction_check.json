@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "paired_ranks_byte_equal": true,
+  "audit_results_equal": true,
+  "exclusion_plan_equal": true,
+  "excluded_sample_positions": 10,
+  "replay_command": ".venv-network-win/Scripts/python.exe scripts/audit_npx_fr_cohort_20261123.py --out runs/npx_fr_20261123/cohort_recheck",
+  "initial_audit_sha256": "4c01859e26b3ba6fa3d1bf494daf67c256a0c5f5652f771d291069b564973668",
+  "verified_audit_sha256": "e2b24bd654ed4320c63a6315aa698948df70abca1129a93876dc36979555d215",
+  "consumed_exclusion_plan_sha256": "79472c0668d97aeef4e2e5d464a3e0387dc14d943d1cfe7b3217650fd6e7e645",
+  "rebuilt_exclusion_plan_sha256": "cf3c0fe16305f0b202fd9e9299d2adab16ad246550e0e86b6c6b60b9c383bc19",
+  "current_source_sha256": "c9794cf0bec6e9e8db6e5993f1798f3a5f6f0757de153c43c06fa6cdfbd629f5"
+}

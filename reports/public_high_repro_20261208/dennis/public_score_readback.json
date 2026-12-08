@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-12-08T13:18:41.876554+00:00",
+  "read_only": true,
+  "direct_public_submission_requests": {
+    "59519447": {
+      "error_type": "HTTPError",
+      "http_status": 403
+    },
+    "59460879": {
+      "error_type": "HTTPError",
+      "http_status": 403
+    }
+  },
+  "public_team_submissions": {
+    "16898268": {
+      "submissions": [
+        {
+          "id": 59501551,
+          "dateSubmitted": "2026-12-07T16:36:54.770Z",
+          "publicScore": "0.531"
+        }
+      ]
+    },
+    "16911189": {
+      "submissions": [
+        {
+          "id": 59501706,
+          "dateSubmitted": "2026-12-07T16:40:59.297Z",
+          "publicScore": "0.531"
+        }
+      ]
+    },
+    "16898027": {
+      "submissions": [
+        {
+          "id": 59519447,
+          "dateSubmitted": "2026-12-08T01:13:46.597Z",
+          "publicScore": "0.531"
+        }
+      ]
+    }
+  },
+  "binding_boundary": "Team score lookup omits source ref and notebook version. Dennis V12 executable equals Alexchilton V21; the .527 prior official entry is not returned by current public team endpoint."
+}

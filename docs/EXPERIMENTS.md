@@ -1,16 +1,25 @@
 # 实验路线索引
 
-2026-11-11 整理，2026-11-21 更新。当前团队正式最高 Public MRR@25 为 .495，提交 58652294 已 COMPLETE。两份 .492 与原 .488 保留为历史对照。状态以正式回执为准。
+2026-12-08 更新。最新状态以 [正式提交索引](SUBMISSIONS.md) 和各批次回执为准。
 
 | 路线 | 状态 | 入口与产物 |
 | --- | --- | --- |
-| 公开 0.505 V7 整版复现 | goodpjw2008 公开 58749432＝0.505 已核。保留 FR after P5、APRIOR、UNIQ、NPX、E180X 1.1，采用原团队 GNPS 过滤口径。私有 V1 可见核验通过，正式提交 58783014 首次读回 PENDING | [本轮实验](../reports/public_high_repro_20261123/EXPERIMENT.md) · [最新正式分数](../reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json) |
+| 0.531 公开 Neural Rank‑1 Swap 复现 | Ozertuu V237 已冻结并排队。23 个数据集及 V80 版本对齐，按一个同源分支复现 | [源码与提分归因](../reports/public_high_repro_20261208/REPORT.md) · [Kaggle 调度回执](../reports/public_high_submit_20261208/batch_dispatcher_status.json) |
+| 0.521 AS355 × GLI AN2 首轮 | 114 题组件门控选出 4 个候选，其中 1 个正确。补查归档仍覆盖 0/114，缺冻结 A 与同跑尾部记录，正式 A/B 停止 | [114 题续验](../reports/fusion_an2_20261204/ab114/REPORT.md) · [精确 A 恢复审计](../reports/fusion_an2_20261204/ab114/recovery_20261205/REPORT.md) |
+| 0.521 候选融合设计 | 待用户确认。P0 绑定真实非锁定候选；P1 单测 AS355＋GLI Analog 第 2 位；P2 看 Unique Wins 与 Union Recall 再评估 RRF；P3 针对同式错排 | [技术报告](../reports/fusion_design_20261204/REPORT.md) |
+| 12/04 四份高分公开配方正式复现 | 四笔 COMPLETE。AS355 V2 与 GLI V1 为 0.521，H1N1 V6 为 0.520，V66AG V1 为 0.517。拟在 AS355 基线上单测 GLI 的 Analog 插入 | [批次回执](../reports/public_high_submit_20261203/EXPERIMENT.md) · [冻结清单](../submission/public_high_submit_20261203/manifest.json) |
+| 12/03 公开 AS355、公式共识与钠谱 | 公开终端 400 行逐字节复现。旧 C2 的 Overlay +0.03017；6 题真实 GLACIER 单因素未见首位改善。新冠军已含 Overlay 和 VT 母体谱 | [复现与指标](../reports/public_high_repro_20261203/REPORT.md) |
+| Formula-Group Reranking | 0.505 编译扩展和 115 题外部面板已保存。新版需先取 0.521 最终名单与同跑 `main_rank`，核对与新冠军训练及参考资产的隔离，以及已有重排后仍需纠错的同式候选 | [审计与完整报告](../reports/formula_group_reranking_20261125/REPORT.md) · [复现](../reports/formula_group_reranking_20261125/REPRODUCE.md) |
+| 公开 VT 原版／Top‑2 保护正式对照 | 两笔均 COMPLETE。原版 58879146 为 0.509，Top‑2 版 58878001 为 0.511。VT 最早插入从 1 改为 3，对应 +0.002 Public 显示差 | [本轮实验](../reports/vt_public_pair_20261125/EXPERIMENT.md) · [正式终态](../reports/vt_public_pair_20261125/dispatch_status.json) |
+| 公开更高方案与 VT 候选源 | Ishan 公开 V1 对应的 58766113 已核实 0.509。Windows 189 题真实回放完成。公开规则 MRR 0.855671→0.832591，保护前两名为 0.845628，召回均持平。下一轮需要训练外且有候选缺口的实测谱 | [官方核验](../reports/public_high_audit_20261125/official_binding.json) · [逐题实验](../reports/public_high_audit_20261125/EXPERIMENT.md) |
+| 0.498 衍生的 FR after P5 × NPX | 189 题固定候选四臂完成。FR +0.000309（1 升、1 降，95% CI 跨零）。严格隔离的 V7 NPX 重排 62 题，正确名次零变化。 | [完整报告](../reports/npx_fr_20261123/REPORT.md) · [最终指标](../reports/npx_fr_20261123/factorial_v7_gate_deny/metrics.json) |
+| 公开 0.505 V7 整版复现 | 团队 58783014 已正式 COMPLETE，Public 0.505，无错误。相对 0.498 显示提升 0.007，归于保留团队 GNPS 过滤口径的 V7 整版复现 | [本轮实验](../reports/public_high_repro_20261123/EXPERIMENT.md) · [正式分数](../reports/public_high_repro_20261123/goodpjw505_v7_gnps_filter/score.json) |
 | 0.505 后续拆解 | 旧 189 题 E180X 1.1 明确暴露来源偏移风险。优先在 .498 上仅移动 FR 至 P5 后，按 P5 实际插入分层 | [机制与下一项](../reports/public_high_repro_20261123/NEXT.md) |
 | Taey 0.495 上的 APRIOR 与 P5 位点单因素 | 均已正式 COMPLETE。APRIOR 58715019 取得 0.498，显示 +0.003。P5 位点 58715304 为 0.495，榜面同分 | [两版配置及证据](../reports/independent_modules_20261122/EXPERIMENT.md) · [官方终态](../reports/independent_modules_20261122/dispatch_status.json) |
 | Apex Sovereign 公开配方复现 | 正式提交 58676384 已 COMPLETE，Public 0.495。沿用 Taey 参考过滤口径，新增 LOTUS V2 与 Apex 合并排序。团队榜面与 Taey 打平 | [本轮实验](../reports/apex_repro_20261121/EXPERIMENT.md) · [正式读回](../reports/apex_repro_20261121/apex0498_gnps_filter/score.json) |
 | APRIOR 加合物先验与新谱来源 | 已从官方公开提交接口核对作者 58655983 为 .498，固定尾部回放通过小样及 500 组原实现等价验证。独立验证优先锁首重排 2–25。另跟踪 MassBank 2026.11 的可追溯增量谱 | [公开追踪](../reports/apex_repro_20261121/PUBLIC_TRACKING.md) · [下一轮](../reports/apex_repro_20261121/NEXT_RESEARCH.md) |
 | Network 固定门控独立验证 | 已完成。82 道新 Enveda-180 查询中 72 道连边、27 个分量，与旧图严格分离的连边组为 37 题、16 个分量。两条件均 0 道达标 AB 命中，B／C／D 预测一致。内层 Main 已有 82 道正确首位。当前冻结门控，等待有真实改首机会的独立再验 | [本轮报告](../reports/network_gate_validation_20261121/REPORT.md) · [公开方案与技术清单](../reports/network_gate_validation_20261121/PUBLIC_REVIEW.md) |
-| 当前正式最高 · Taey V2 公开配方复现 | 私有 V1 的 58652294 已 COMPLETE，Public .495，相对原最高 .492 显示 +.003。整版复现包含 D-L1、AB、FR 及 P5，并排除 117 条带 NIST14 匹配注释的 GNPS 参考 | [本轮归因](../reports/public_repro_20261121/EXPERIMENT.md) · [正式分数回执](../reports/public_repro_20261121/taey0495_gnps_filter/score.json) |
+| Taey V2 公开配方复现 | 私有 V1 的 58652294 已 COMPLETE，Public .495，相对原最高 .492 显示 +.003。整版复现包含 D-L1、AB、FR 及 P5，并排除 117 条带 NIST14 匹配注释的 GNPS 参考 | [本轮归因](../reports/public_repro_20261121/EXPERIMENT.md) · [正式分数回执](../reports/public_repro_20261121/taey0495_gnps_filter/score.json) |
 | 低置信 AB 改首门控 | .492 冻结缓存回放完成。189 题规则来源面板 G−B +.005291，旧 200 题 C2 +.002500。189 题 AB 放开同身份参考后，B／G 保留 154 道正确首位，C 保留 152 道 | [预设条件](../reports/network_gate_20261121/PROTOCOL.md) · [逐题与配对结果](../reports/network_gate_20261121/replay/REPORT.md) · [AB 专项压力测试](../reports/network_gate_20261121/ab_only_stress/REPORT.md) |
 | 189 题独立 C2 网络与 AB | 已完成。A/B/C 全体 MRR@25 .855646/.854601/.858915，首位 145/146/148。C−B 两个分量各修复一题首位，连边组 95% 整分量区间跨零。499 次固定置换及 19 个分量已报告 | [完整报告](../reports/network_followup_20261118/REPORT.md) · [配置与复现](../reports/network_followup_20261118/REPRODUCE.md) |
 | 网络邻居置换与新面板构图 | 已完成。旧面板真实 C 比单次置换 C 高 .002250/.003708，净差集中于同一个分量。新图 189 题与 19 个非孤立分量随后进入独立 C2 评价 | [置换与构图](../reports/network_followup_20261117/NEIGHBOR_SHUFFLE_20261118.md) |

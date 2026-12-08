@@ -1,0 +1,175 @@
+{
+  "checked_at_utc": "2026-12-04T10:27:07.688317+00:00",
+  "source_paths": {
+    "v16": "reports/fusion_design_20261204/evidence/arms/source_v16.ipynb",
+    "v15": "reports/fusion_design_20261204/evidence/arms/source_v15.ipynb",
+    "upstream_as355_v2": "reports/public_high_repro_20261203/sources/kozykappa__casmi26-lb-0-521-isomer-fusion-as355_v2/source.ipynb"
+  },
+  "source_sha256": {
+    "v16": "0680254d42360c021c39fafd1312a7fdbfb1789f23639d420466f5283a47a358",
+    "v15": "49e66c8e05b2157496e365b0256eb83671b416ad450ad5317efa2856dfed9d4e",
+    "upstream_as355_v2": "397e402ae8804fb922a283316fdc79776159beff5cacce6cba24b6007e4f3536"
+  },
+  "v16_upstream_equal_code_cells": 36,
+  "v16_upstream_code_cell_mapping": [
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      11,
+      9
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      13,
+      11
+    ],
+    [
+      14,
+      12
+    ],
+    [
+      15,
+      13
+    ],
+    [
+      16,
+      14
+    ],
+    [
+      17,
+      15
+    ],
+    [
+      18,
+      16
+    ],
+    [
+      19,
+      17
+    ],
+    [
+      20,
+      18
+    ],
+    [
+      21,
+      19
+    ],
+    [
+      22,
+      20
+    ],
+    [
+      23,
+      21
+    ],
+    [
+      24,
+      22
+    ],
+    [
+      25,
+      23
+    ],
+    [
+      26,
+      24
+    ],
+    [
+      27,
+      25
+    ],
+    [
+      28,
+      26
+    ],
+    [
+      29,
+      27
+    ],
+    [
+      30,
+      28
+    ],
+    [
+      31,
+      29
+    ],
+    [
+      32,
+      30
+    ],
+    [
+      33,
+      31
+    ],
+    [
+      34,
+      32
+    ],
+    [
+      35,
+      33
+    ],
+    [
+      36,
+      34
+    ],
+    [
+      37,
+      35
+    ],
+    [
+      38,
+      36
+    ]
+  ],
+  "v15_to_v16_code_changes": [
+    {
+      "v15_cell": 38,
+      "v16_cell": 38,
+      "diff": "--- \n\n+++ \n\n@@ -3,3 +3,3 @@\n\n # popularity AND simulated spectra. GLACIER: real [M+H]+ (+ proxies). Session guard; validated atomic write.\n-ICEGL_GL_POLICY = 'H1N1'   # 'H1N1' | 'N1' | 'AS355' (= exp355 GL input)\n+ICEGL_GL_POLICY = 'AS355'   # 'H1N1' | 'N1' | 'AS355' (= exp355 GL input)\n import os, re, sys as _sys, time, json, math, shutil as _fw_shutil"
+    }
+  ],
+  "official_team_ref_versus_author_note": {
+    "checked_public_submission_id": 59305127,
+    "official_score": "0.521",
+    "version_tie": "author source markdown cells 0 and 1 and cell 39 log",
+    "local_code_cell_identity": true
+  },
+  "source_execution": false,
+  "public_predictions_used": false
+}

@@ -1,0 +1,19 @@
+﻿{
+    "pools":  {
+                  "negative":  182937,
+                  "positive":  153964
+              },
+    "stages_completed":  [
+                             "pinned V7 and .498 source",
+                             "verified deny keys and historical panel pins",
+                             "loaded source pools"
+                         ],
+    "elapsed_seconds":  539.1288501,
+    "benchmark_n":  300,
+    "reason":  "Serial tautomer canonicalization of all candidates projected excessive wall time. Replaced with provably safe heavy atom comparison and composition-disjoint holdout.",
+    "fit_started":  false,
+    "initial_code_sha256":  "0af50d975b29382a4969d5dee5dad06a926ed8f58ab82c0c419e8b33971afb9d",
+    "seed":  0,
+    "benchmark_seconds":  32.047,
+    "status":  "superseded_preprocessing"
+}

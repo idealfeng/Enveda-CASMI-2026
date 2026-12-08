@@ -1,0 +1,227 @@
+{
+  "id": 143460191,
+  "ref": "ozertuu/0-509-casmi26-dual-neural-physical-isomer",
+  "title": "\ud83d\udc51 0.509+ CASMI26 Dual-Neural & Physical Isomer",
+  "current_version_number": 221,
+  "last_run_time": "2026-12-01 10:24:09.216000",
+  "dataset_data_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+    "sanpier/casmi-spectrum-model-v1",
+    "ozertuu/casmi26-analog-channel",
+    "taeyangg4/casmi26-extlib-gnps-full",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "taeyangg4/casmi26-fr3to25-clean",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "bgunshui/casmi26-scorer-v2-model",
+    "ishankarnick/casmi-scorer-x1full",
+    "ishankarnick/casmi26-vt0",
+    "ishankarnick/casmi26-vtlp",
+    "ishankarnick/casmi26-vtpid",
+    "ahmedberatozer/casmi26-glacier",
+    "ahmedberatozer/casmi26-iceberg",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_data_sources": [
+    "popwenman/casmi26-scorer-train-v80"
+  ],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+  "machine_shape": "NvidiaTeslaT4",
+  "is_private": false,
+  "source_sha256": "d9873e449f5f6995174b18beb6f329b68b6642d4cba0cf6f2634a4e56ecfcec1",
+  "bytes": 973990,
+  "checked_at_utc": "2026-12-04T10:24:11.324422+00:00",
+  "session_status": "COMPLETE",
+  "session_failure_message": false,
+  "output_script_version_ids": [
+    "377824759"
+  ],
+  "extra_dataset_public_file_observations": [
+    {
+      "ref": "ozertuu/casmi26-analog-channel",
+      "list_view": [
+        {
+          "name": "analog_core.py",
+          "total_bytes": 11166,
+          "creation_date": "2026-12-02 12:59:15.380000"
+        },
+        {
+          "name": "analog_fpnet.py",
+          "total_bytes": 3771,
+          "creation_date": "2026-12-02 12:59:15.479000"
+        },
+        {
+          "name": "analog_gen.py",
+          "total_bytes": 12113,
+          "creation_date": "2026-12-02 12:59:15.499000"
+        },
+        {
+          "name": "analog_ranker.txt",
+          "total_bytes": 1407509,
+          "creation_date": "2026-12-02 12:59:15.518000"
+        },
+        {
+          "name": "analog_ranker3.txt",
+          "total_bytes": 1057693,
+          "creation_date": "2026-12-02 12:59:15.594000"
+        },
+        {
+          "name": "analog_ranker4.txt",
+          "total_bytes": 1062322,
+          "creation_date": "2026-12-02 12:59:15.700000"
+        },
+        {
+          "name": "frag_rescore.py",
+          "total_bytes": 12857,
+          "creation_date": "2026-12-02 12:59:15.518000"
+        }
+      ]
+    },
+    {
+      "ref": "ahmedberatozer/casmi26-glacier",
+      "list_view": [
+        {
+          "name": "LICENSE-NOTICE.txt",
+          "total_bytes": 1489,
+          "creation_date": "2026-09-28 09:32:43.232000"
+        },
+        {
+          "name": "MANIFEST.json",
+          "total_bytes": 6286,
+          "creation_date": "2026-09-28 09:32:43.243000"
+        },
+        {
+          "name": "ckpt/glacier.pt",
+          "total_bytes": 60531887,
+          "creation_date": "2026-09-28 09:32:47.735000"
+        },
+        {
+          "name": "gl_fuse.py",
+          "total_bytes": 7533,
+          "creation_date": "2026-09-28 09:32:43.211000"
+        }
+      ]
+    },
+    {
+      "ref": "ahmedberatozer/casmi26-iceberg",
+      "list_view": [
+        {
+          "name": "LICENSE-NOTICE.txt",
+          "total_bytes": 1003,
+          "creation_date": "2026-09-26 09:48:08.012000"
+        },
+        {
+          "name": "MANIFEST.json",
+          "total_bytes": 6163,
+          "creation_date": "2026-09-26 09:48:08.083000"
+        },
+        {
+          "name": "ckpt/gen.pt",
+          "total_bytes": 14561244,
+          "creation_date": "2026-09-26 09:48:08.922000"
+        },
+        {
+          "name": "ckpt/inten.pt",
+          "total_bytes": 13793037,
+          "creation_date": "2026-09-26 09:48:09.142000"
+        },
+        {
+          "name": "fuse.py",
+          "total_bytes": 8349,
+          "creation_date": "2026-09-26 09:48:08.083000"
+        }
+      ]
+    }
+  ],
+  "dedicated_asset_manifest_observations": [
+    {
+      "dataset": "casmi26-iceberg",
+      "manifest_sha256": "78ab2dff112b1e9a043a8025bf8b57839be3f4b94f2e87fc61becbef4c804f8b",
+      "same_manifest": true,
+      "matched": {
+        "fuse.py": true,
+        "ice_runner.py": true,
+        "ckpt/gen.pt": true,
+        "ckpt/inten.pt": true
+      }
+    },
+    {
+      "dataset": "casmi26-glacier",
+      "manifest_sha256": "53bf3f8724cb0d8ddbb104254deda88b0a90502e3ab031aa42cbbf010b38634d",
+      "same_manifest": true,
+      "matched": {
+        "gl_fuse.py": true,
+        "gl_runner.py": true,
+        "ckpt/glacier.pt": true
+      }
+    }
+  ],
+  "analog_asset_observations": [
+    {
+      "file": "analog_core.py",
+      "headers": {
+        "ETag": "\"a0a65abf0fa90fedccf45bd1f8bcc4e6\"",
+        "x-goog-hash": "crc32c=jBhNRg==, md5=oKZavw+pD+3M9FvR+LzE5g==",
+        "Content-Length": "11166"
+      },
+      "same_length": true,
+      "local_sha256": "ea75f345732cf410375297706ce54bf1206b7472360af5e9f42347bf02a52f0c",
+      "server_content_md5_matches": true,
+      "same_source_bytes": true
+    },
+    {
+      "file": "analog_gen.py",
+      "headers": {
+        "ETag": "\"59bd9a964744907f5c48334c6e7a6ecf\"",
+        "x-goog-hash": "crc32c=atISgA==, md5=Wb2alkdEkH9cSDNMbnpuzw==",
+        "Content-Length": "12113"
+      },
+      "same_length": true,
+      "local_sha256": "32b323a033f12aec7dff5c04e05927077efa261d617b3ff066e264b6791385d9",
+      "server_content_md5_matches": true,
+      "same_source_bytes": true
+    },
+    {
+      "file": "analog_fpnet.py",
+      "headers": {
+        "ETag": "\"7303507393341eba42a31b0665ea7ec0\"",
+        "x-goog-hash": "crc32c=KM/bNw==, md5=cwNQc5M0HrpCoxsGZep+wA==",
+        "Content-Length": "3771"
+      },
+      "same_length": true,
+      "local_sha256": "113f310d7c9e85258eaab6ae92515de664792decb7b0d730f8d43bdcf5d4b420",
+      "server_content_md5_matches": true,
+      "same_source_bytes": true
+    },
+    {
+      "file": "frag_rescore.py",
+      "headers": {
+        "ETag": "\"3e349a53e6118615b869984197c4bd10\"",
+        "x-goog-hash": "crc32c=c7MXhg==, md5=PjSaU+YRhhW4aZhBl8S9EA==",
+        "Content-Length": "12857"
+      },
+      "same_length": true,
+      "local_sha256": "eeacdcf0afb173a8b438054d93c30f061df7c9c69d1ae32db3530b2916f2e6a7",
+      "server_content_md5_matches": true,
+      "same_source_bytes": true
+    },
+    {
+      "file": "analog_ranker3.txt",
+      "headers": {
+        "ETag": "\"0e28dca789b400c453b38b2ad97f8584\"",
+        "x-goog-hash": "crc32c=F7DYFQ==, md5=Dijcp4m0AMRTs4sq2X+FhA==",
+        "Content-Length": "1057693"
+      },
+      "same_length": true,
+      "local_sha256": "83ee5eab12497add3d8c1e31761c5a2c5d704729331f32d5f171bcaf6ce87ee0",
+      "server_content_md5_matches": true
+    }
+  ]
+}

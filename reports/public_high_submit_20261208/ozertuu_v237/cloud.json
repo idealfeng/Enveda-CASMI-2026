@@ -1,0 +1,15 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
+  "version": 1,
+  "branch_sha256": "679384c0d6874d7b98c067e3ab07e16ad05cf861762b58c9f4ce41fb2436b15c",
+  "notebook_sha256": "1a319ee2b9dc803a37093ee28106e7fae4fcab669a2ab95a4c092cc648da483f",
+  "metadata_sha256": "e65dd7da2324863d8f84152763c3ef5e3fb3ffa6e160bbe56c3fb3223602ea98",
+  "requested_at_utc": "2026-12-08T13:16:04.232395+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-12-08T13:16:08.676897+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false
+}

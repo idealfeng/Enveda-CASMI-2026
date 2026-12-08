@@ -1,0 +1,155 @@
+{
+  "checked_at_utc": "2026-12-03T14:35:18.908374+00:00",
+  "quota": {
+    "num_allowed_now": 5,
+    "num_today": 0,
+    "num_total": 51
+  },
+  "latest": [
+    {
+      "ref": 58879146,
+      "description": "CASMI26 VT 509 public reproduction 1125",
+      "date": "2026-11-25 09:34:26.367000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.509",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58878001,
+      "description": "CASMI26 VT 509 protect top two 1125",
+      "date": "2026-11-25 08:58:53.107000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.511",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58783014,
+      "description": "CASMI26 Goodpjw 0.505 V7 repro GNPS filter",
+      "date": "2026-11-23 14:40:30.683000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.505",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58715304,
+      "description": "CASMI26 Taey0495 with deterministic P5 site evidence 1122",
+      "date": "2026-11-22 10:01:16.147000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.495",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58715019,
+      "description": "Frozen Taey 0.495 plus APRIOR only",
+      "date": "2026-11-22 09:53:21.167000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.498",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58676384,
+      "description": "Apex Sovereign V1 with fixed GNPS policy",
+      "date": "2026-11-21 15:47:53.687000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.495",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58652294,
+      "description": "CASMI26 Taey V2 0495 reproduction GNPS provenance filter 1121",
+      "date": "2026-11-21 05:35:56.500000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.495",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58455510,
+      "description": "CASMI26 20261117 champion0488 plus Rogers035 network before guarded AB V1",
+      "date": "2026-11-17 04:13:07.543000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.492",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58455482,
+      "description": "CASMI26 20261117 Rogers public0492 recipe reproduction LAM035 rawAB V1",
+      "date": "2026-11-17 04:11:59.760000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.492",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58435031,
+      "description": "CASMI26 20261116 FIORA tims500 same-formula fullslots after champion0488 V1",
+      "date": "2026-11-16 15:12:57.690000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.285",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58341606,
+      "description": "CASMI26 20261114 actual multi-spectrum library consensus early same-formula V1",
+      "date": "2026-11-14 11:34:37.507000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.488",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58341597,
+      "description": "CASMI26 20261114 mean_prefix1_ab fixed same-formula ranks2-25 original AB V1",
+      "date": "2026-11-14 11:34:09.667000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.470",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58335047,
+      "description": "CASMI26 20261114 dual_evidence_agreement actual GL ICE scores after original 0488 V1",
+      "date": "2026-11-14 06:57:26.547000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.449",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58335002,
+      "description": "CASMI26 20261114 gl_evidence_early actual GL ICE scores after original 0488 V1",
+      "date": "2026-11-14 06:55:42.860000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.481",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58334939,
+      "description": "CASMI26 20261114 head_prefix1_ab fixed same-formula ranks2-25 original AB V1",
+      "date": "2026-11-14 06:52:59.537000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.470",
+      "kernel": null,
+      "kernel_version": null
+    },
+    {
+      "ref": 58310918,
+      "description": "CASMI26 20261113 fixed public N1c post-AB protected speculative V1",
+      "date": "2026-11-13 13:52:14.530000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "0.488",
+      "kernel": null,
+      "kernel_version": null
+    }
+  ],
+  "reads_only": true
+}

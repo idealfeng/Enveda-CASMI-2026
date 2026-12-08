@@ -1,0 +1,92 @@
+{
+  "status": "component_replay",
+  "metrics": {
+    "historical_vt": {
+      "n": 189,
+      "mrr25": 0.8456284549016377,
+      "top1": 146,
+      "recall25": 187
+    },
+    "public_overlay": {
+      "n": 189,
+      "mrr25": 0.875795750398925,
+      "top1": 154,
+      "recall25": 187
+    },
+    "h1n1": {
+      "n": 6,
+      "mrr25": 0.625,
+      "top1": 3,
+      "recall25": 5
+    },
+    "as355": {
+      "n": 6,
+      "mrr25": 0.6166666666666667,
+      "top1": 3,
+      "recall25": 5
+    }
+  },
+  "paired": {
+    "public_overlay_vs_historical_vt": {
+      "delta_mrr25": 0.030167295497287142,
+      "ci95": [
+        0.013522589044205583,
+        0.0483533835977445
+      ],
+      "improved": 23,
+      "harmed": 3,
+      "corrected_top1": 9,
+      "harmed_top1": 1
+    },
+    "as355_vs_h1n1": {
+      "delta_mrr25": -0.008333333333333331,
+      "ci95": [
+        -0.024999999999999994,
+        0.0
+      ],
+      "improved": 0,
+      "harmed": 1,
+      "corrected_top1": 0,
+      "harmed_top1": 0
+    }
+  },
+  "diagnostics": {
+    "h1n1": {
+      "n": 6,
+      "changed_lists": 5,
+      "changed_top1": 0,
+      "runner": {
+        "status": "ok",
+        "n_scored": 75,
+        "rdkit": "2026.03.3",
+        "device": "cpu",
+        "parent_model_run_sha256": "096dee2eb7085792417b677414ad472eaf31314eb384f83cf02b1cf0fdb02634"
+      },
+      "score_sha256": "9fed1e49eebdc5fb130c16684a10499c07aaa2f9e73939749352facd97dd3008",
+      "ice_exact_score_matches": 89
+    },
+    "as355": {
+      "n": 6,
+      "changed_lists": 5,
+      "changed_top1": 0,
+      "runner": {
+        "status": "ok",
+        "n_scored": 139,
+        "rdkit": "2026.03.3",
+        "device": "cpu",
+        "parent_model_run_sha256": "096dee2eb7085792417b677414ad472eaf31314eb384f83cf02b1cf0fdb02634"
+      },
+      "score_sha256": "07b32bafca3791b3b0c8493506bb36293cc17cdf0205aafeb6f92adf1bb5c34a",
+      "ice_exact_score_matches": 89
+    },
+    "AS355_vs_H1N1": {
+      "n": 6,
+      "changed_lists": 5,
+      "changed_top1": 0
+    }
+  },
+  "scope": "0.498-derived nonlocked C2 diagnostic, official train exposed, no full public notebook score",
+  "truth_sha256": "c4a37344afe5ec153c70a29223bcabe2cb191e80a9b65b66773ea2a63471fa16",
+  "score_missing_rank": 26,
+  "score_ci_seed": 20261203
+}

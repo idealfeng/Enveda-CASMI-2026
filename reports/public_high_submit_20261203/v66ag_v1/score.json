@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-v66ag-v1-0517-public-repro-1203",
+  "version": 1,
+  "branch_sha256": "33583e65fb4f626b0526b4f50c4beab03d6f0d501846da66a2106ca34dd67845",
+  "submission_ref": 59325819,
+  "actual_target": "stormseye/casmi26-v66ag-v1-0517-public-repro-1203",
+  "status": "COMPLETE",
+  "public_score": "0.517",
+  "public_score_available": true,
+  "error_description_present": false,
+  "checked_at_utc": "2026-12-04T09:55:04.144248+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

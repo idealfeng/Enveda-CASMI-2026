@@ -1,0 +1,26 @@
+{
+  "status": "waiting_next_cycle",
+  "pid": 18236,
+  "manifest_sha256": "53748ca7d1740b9c5bdbdf39033442214753fc4adaf8f0abf28bda95d543536d",
+  "started_at_utc": "2026-12-08T13:15:59.522387+00:00",
+  "maximum_seconds": 21600,
+  "interval_seconds": 45,
+  "max_pending_cloud_runs": 2,
+  "submissions_at_most": 1,
+  "automatic_write_retries_allowed": false,
+  "branches": {
+    "ozertuu_v237": {
+      "branch": "ozertuu_v237",
+      "target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
+      "status": "waiting_cloud",
+      "terminal": false,
+      "reserved_cloud_slot": true,
+      "consecutive_read_errors": 0,
+      "claim_status": "run_requested",
+      "cloud_status": "QUEUED"
+    }
+  },
+  "reserved_pending_cloud_runs": 1,
+  "checked_at_utc": "2026-12-08T13:38:18.149644+00:00",
+  "num_allowed_now": 5
+}

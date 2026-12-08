@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "n_scored": 139,
+  "rdkit": "2026.03.3",
+  "device": "cpu",
+  "parent_model_run_sha256": "096dee2eb7085792417b677414ad472eaf31314eb384f83cf02b1cf0fdb02634"
+}

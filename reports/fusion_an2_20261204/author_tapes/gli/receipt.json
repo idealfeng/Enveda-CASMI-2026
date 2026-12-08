@@ -1,0 +1,95 @@
+{
+  "ref": "koushikrudra/lb-0-521-casmi-overlay-gli",
+  "version": "1",
+  "script_version_id": 377465452,
+  "checked_at_utc": "2026-12-04T10:46:27.467229+00:00",
+  "inventory_size": 1985,
+  "published_fit_names": [],
+  "relevant_output_names": [
+    "analog_audit.csv",
+    "analog_cands.json",
+    "aprior_audit.json",
+    "evidence-diagnostics.json",
+    "gl_work/gl_in.json",
+    "gl_work/gl_out.json",
+    "gl_work/gl_out.json.meta.json",
+    "ice_work/ice_in.json",
+    "ice_work/ice_out.json",
+    "ice_work/ice_out.json.meta.json",
+    "npf_audit.json",
+    "npx_audit.json",
+    "submission.csv",
+    "submission_before_vt.csv",
+    "submission_pre_icegl2.csv",
+    "vt_lists.json"
+  ],
+  "files": {
+    "analog_audit.csv": {
+      "sha256": "d37572710051e6c12999e1c84b263137cc7308c3e8d15d4b7489105cea046e71",
+      "bytes": 28875
+    },
+    "analog_cands.json": {
+      "sha256": "be4a60bc0c3333bb6d24d3a3ea99980b5670d5925d46f5a9c839c220c28cfbcf",
+      "bytes": 591672
+    },
+    "aprior_audit.json": {
+      "sha256": "082d2dce5af3678620600284919a15136d78dd88b6354497c8d768ede87c3e99",
+      "bytes": 357
+    },
+    "evidence-diagnostics.json": {
+      "sha256": "cafe61e40044a56724abadfaa51d4ec19344281aa20755eb930e85205dcbef30",
+      "bytes": 181
+    },
+    "gl_work/gl_in.json": {
+      "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b",
+      "bytes": 271247
+    },
+    "gl_work/gl_out.json": {
+      "sha256": "05fa82fb7271a39fe47a8f12e3c0f13c36880499c2afd13660956a0341468dac",
+      "bytes": 18512
+    },
+    "gl_work/gl_out.json.meta.json": {
+      "sha256": "ca5324cd97913d0cffa945241eedf93fec2cefbb6e4799a0435ff173f0459b44",
+      "bytes": 748
+    },
+    "ice_work/ice_in.json": {
+      "sha256": "86f07843b726cd59ac62048f58a8116d3afd28fb7f71359b5930297e61aa929b",
+      "bytes": 271247
+    },
+    "ice_work/ice_out.json": {
+      "sha256": "bdfb95e604cd7ecca92147af8b043eebcd19c64abeff55aae98f36368d69fd81",
+      "bytes": 18542
+    },
+    "ice_work/ice_out.json.meta.json": {
+      "sha256": "568bd60bbbe1d9663397537c9bab571633f3c1eb1814413f712ecd8961609d58",
+      "bytes": 637
+    },
+    "npf_audit.json": {
+      "sha256": "47d98d09f66576f6193fe8a965502d8c0b4031b9706b0ca07f50176400229016",
+      "bytes": 908
+    },
+    "npx_audit.json": {
+      "sha256": "8bc1a8838fa77e21c44ba1f913b3cda275c9f18c8f60d9f3e984112e441ec957",
+      "bytes": 419
+    },
+    "submission.csv": {
+      "sha256": "7583e0aadd3b0196bcf5ee443aac3063320d037e9b3e241e3d426083d92f68d6",
+      "bytes": 17229
+    },
+    "submission_before_vt.csv": {
+      "sha256": "522206f48dbdc3e6e26762f1f505757edfeb591cafadd5f6107c2a7df8a521e4",
+      "bytes": 17287
+    },
+    "submission_pre_icegl2.csv": {
+      "sha256": "f34c80c386b7c9be0c9d2c589efdb21a56b7102fac57c83c43e36493fd5bb341",
+      "bytes": 17229
+    },
+    "vt_lists.json": {
+      "sha256": "c753f005c91a90f9336e09da40580d19d180137a89362fe7dfe76f3ad366cda9",
+      "bytes": 113656
+    }
+  },
+  "read_only": true,
+  "signed_urls_saved": false,
+  "labels_or_np_panel_downloaded": false
+}

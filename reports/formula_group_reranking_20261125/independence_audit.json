@@ -1,0 +1,23 @@
+{
+  "neural_ranker_weight": {
+    "saner_final_model_sha256": "44436b2daec64373e66f9120dd2389c24fc83dd9430ebeeac18e3cb49dcb9642",
+    "popwenman_v80_final_model_sha256": "c08d2101154d057890de088be63834eb622468892a3b842512fdc5a65e02ff46",
+    "same_bytes": false,
+    "bytes": 11872818,
+    "note": "popwenman v80 与 sanpier 的 final_model.pt 字节相同 -> Neural Ranker 即 Saner 谱模型"
+  },
+  "training_declaration": "full data, including former validation identities; DO NOT evaluate this model on that holdout",
+  "panel_coverage": {
+    "panel_n": 189,
+    "covered_in_train": 185,
+    "not_covered": 4,
+    "coverage_rate": 0.9788,
+    "not_covered_ids": [
+      "DOCFGTTWFAJWFD",
+      "UOZZDEYFDFKHQS",
+      "XHCBMIAGGHSGCM",
+      "ZWYQUVBAZLHTHP"
+    ]
+  },
+  "conclusion": "Neural Ranker 的训练声明为 'full data, including former validation identities'。189 题面板身份在 train.parquet 覆盖 185/189（97.9%），训练曝光无法排除，main_rank 的判别收益不能宣称独立泛化。"
+}

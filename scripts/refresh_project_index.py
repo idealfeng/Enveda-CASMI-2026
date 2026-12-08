@@ -33,6 +33,12 @@ def link(path, title=None):
 
 def role(path):
     s = path.as_posix()
+    if '/npx_fr_20261123/aprior/' in s:
+        return '0.498 衍生离线 APRIOR；保留原种子和参数，排除10个重叠训练身份，四臂共用，见 fit_receipt.json'
+    if '/npx_fr_20261123/npx_v7_gate_deny/' in s and path.name == 'npx_model.txt':
+        return 'V7 NPX 离线复现主模型；再排除全部公开 NP 示例门控键，见 training_receipt.json'
+    if '/npx_fr_20261123/npx/' in s and path.name == 'npx_model.txt':
+        return '公开 V7 NPX 的身份隔离离线复现；锁首，只重排2–25，见 training_receipt.json'
     if '/optimization_20261116/fiora_payload/' in s and path.name == 'state.pt':
         return 'FIORA tims500部署纯state导出；67tensor与原last_checkpoint逐项相等，序列化SHA不同不代表独立新模型，见同目录manifest及导出回执'
     if 'fiora_os_20261115' in s and path.name == 'fiora_OS_v1.0.0_state.pt':
@@ -76,7 +82,9 @@ def role(path):
 
 
 def model_paths():
-    for base in ('assets', 'runs', 'submission/optimization_20261116/fiora_payload'):
+    for base in ('assets', 'runs', 'submission/optimization_20261116/fiora_payload',
+                 'reports/npx_fr_20261123/aprior', 'reports/npx_fr_20261123/npx',
+                 'reports/npx_fr_20261123/npx_v7_gate_deny'):
         for folder, dirs, files in os.walk(ROOT / base, followlinks=False):
             dirs[:] = sorted(d for d in dirs if d not in ('ice_site', '__pycache__', 'attached_input', 'input_view')
                              and not (Path(folder) / d).is_symlink())
@@ -101,7 +109,7 @@ def models():
         identity = (stat.st_dev, stat.st_ino, stat.st_size, stat.st_mtime_ns)
         if identity not in inode_hash:
             inode_hash[identity] = sha(p)
-        nearby = [rel(p.parent / n) for n in ('config.json', 'config_used.json', 'training_result.json', 'summary.json', 'configuration.json', 'verification.json', 'fiora_OS_tims_migrated_params.json', 'migration_receipt.json', 'migration_verification.json', 'params.json', 'asset_manifest.json')
+        nearby = [rel(p.parent / n) for n in ('config.json', 'config_used.json', 'training_result.json', 'summary.json', 'configuration.json', 'verification.json', 'fiora_OS_tims_migrated_params.json', 'migration_receipt.json', 'migration_verification.json', 'params.json', 'asset_manifest.json', 'fit_receipt.json', 'training_receipt.json')
                   if (p.parent / n).is_file()]
         rows.append(dict(path=rel(p), bytes=stat.st_size, sha256=inode_hash[identity],
                          role=role(p), related_metadata=nearby, hardlink_count=stat.st_nlink))

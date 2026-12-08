@@ -1,0 +1,15 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-h1n1-v6-public-reproduction-1203",
+  "version": 1,
+  "branch_sha256": "5f8e2bf071deed8f62b3d5af35bca113dc57837e9b6e550ff1fb4109263e3dbb",
+  "notebook_sha256": "d07021cd10f9922a69ebbb65d4d8b9600b63f14fe020fc8454ed07df3ee301b2",
+  "metadata_sha256": "9714c62cda65f91f5d3bfb03bf0f3d7adbd159adb321d848b483f44d4821dec7",
+  "requested_at_utc": "2026-12-04T01:08:48.815059+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-12-04T01:08:52.859306+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false
+}

@@ -1,10 +1,11 @@
 # 项目导航：先从这里找
 
-2026-12-04 官方读回，**团队最高 Public MRR@25 为 0.521**。AS355 V2（59325918）和 GLI V1（59325709）并列。H1N1 V6 为 0.520，V66AG V1 为 0.517。原 VT Top‑2 版 58878001（0.511）保留为前冠军。[四版正式成绩](reports/public_high_submit_20261203/official_final_readback.json) · [冻结配方](submission/public_high_submit_20261203/manifest.json)
+2026-12-10 官方读回，**团队最高 Public MRR@25 为 0.531**，由 Ozertuu V237 复现（59598298）取得。AS355 V2（59325918）和 GLI V1（59325709）为旧冠军 0.521。[最新正式结果](reports/public_repro_results_20261210/REPORT.md) · [0.531 冻结配方](submission/public_high_submit_20261208/manifest.json)
 
 | 想找什么 | 去哪里 |
 | --- | --- |
 | 换窗口后快速接手，当前做到哪一步 | [当前交接状态](docs/CURRENT_STATUS.md) |
+| 12/10 公开复现结果与降分审计 | [正式四笔成绩与下一步](reports/public_repro_results_20261210/REPORT.md) · [三份标题版源码及复现历史](reports/public_high_repro_claims_20261209/REPORT.md) |
 | 11/21 Taey V2 公开配方复现 | [本轮归因](reports/public_repro_20261121/EXPERIMENT.md) · [公开来源](reports/public_repro_20261121/SOURCES.md) · [冻结清单](submission/public_repro_20261121/manifest.json) |
 | 11/17公开.492复现+优化 | [正式结果](reports/public_network_20261117/ROUND_RESULT_20261117.md)、[本轮说明](reports/public_network_20261117/EXPERIMENT.md)、[冻结清单](submission/public_network_20261117/manifest.json)；58455482与58455510均COMPLETE=.492、无error，官方原始状态在`reports/public_network_20261117/` |
 | 11/16 FIORA单版正式探索 | [本轮计划](reports/new_paradigm_20261116/SUBMISSION_PLAN.md)、[冻结清单](submission/optimization_20261116/manifest.json)、[组件实际执行](reports/new_paradigm_20261116/runtime_canary/REPORT.md)；云端原始状态见 `reports/optimization_20261116_fiora/` |

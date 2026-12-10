@@ -1,0 +1,11 @@
+{
+  "script_version_id": 379381751,
+  "source_version": 1,
+  "log_bytes": 33353,
+  "log_sha256": "5b7f8b212f48e59981c72681704dce642feb249e7ad2fbc20fd9e4471919baaf",
+  "selected_stage_lines": [
+    ",{\"stream_name\":\"stdout\",\"time\":2807.99701328,\"data\":\"[dreams] spectra 1213 encodable 1213\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":2813.765710567,\"data\":\"[dreams] pool rows 725567 unique smiles 725567\\n\"}",
+    ",{\"stream_name\":\"stdout\",\"time\":3563.771912373,\"data\":\"[dreams] cos reorder ok: scored_rows=398/400 rows_changed=398 cand_hit=429 cand_miss=259 seconds=785.6\\n\"}"
+  ]
+}

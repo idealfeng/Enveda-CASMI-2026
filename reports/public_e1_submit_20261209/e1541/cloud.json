@@ -1,0 +1,15 @@
+{
+  "status": "run_requested",
+  "target": "stormseye/casmi26-e1-v1-public-repro-1209",
+  "version": 1,
+  "branch_sha256": "4bb8fb8ff17e91b7854b0125147659b99bbb6153be6cd51901fc56a700993889",
+  "notebook_sha256": "48581335a8be9a5582d59e7166ef3880d3aa5643c3574a7c0a817fe8d76f0146",
+  "metadata_sha256": "cb236203e2a9d01fb21c96a24d6374180e93f11c71c3e18267279e0ab1454a95",
+  "requested_at_utc": "2026-12-09T11:56:36.675092+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "responded_at_utc": "2026-12-09T11:56:43.798223+00:00",
+  "observed_version": 1,
+  "response_error_present": false,
+  "invalid_sources_present": false
+}

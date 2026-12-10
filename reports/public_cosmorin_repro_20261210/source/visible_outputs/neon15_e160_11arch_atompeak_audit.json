@@ -1,0 +1,14 @@
+{
+  "status": "no active molecules (all shielded or <3 cands): submission unchanged",
+  "alpha_jn": 0.45,
+  "w_log": 0.31,
+  "rrf_alpha": 0.25,
+  "lib_shield_tau": 0.8,
+  "keep1": true,
+  "device": "cuda",
+  "lib_shield_entries": 400,
+  "n_sub_mols": 400,
+  "n_lib_shielded": 12,
+  "n_active": 0,
+  "seconds": 26.93
+}

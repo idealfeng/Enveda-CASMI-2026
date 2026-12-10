@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-neutral-loss-v1-repro-1209",
+  "version": 1,
+  "notebook_sha256": "fc182078f4cd781fb45a40c034b23495e169c42b21b9537bcd8d3f05f50df7e6",
+  "checks": {
+    "upstream_sha": true,
+    "original_scoring_cells": true,
+    "numeric_mount_ids": true,
+    "no_existing_branch_touched": true,
+    "original_image": true
+  }
+}

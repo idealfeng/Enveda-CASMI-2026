@@ -1,0 +1,22 @@
+[
+  {
+    "ref": "n10705013/casmi26-align-train-inputs-1014",
+    "description": "License: REF (private internal reference dataset for the CASMI26 aligner training kernel; Kaggle license name Other per repo precedent for private datasets). Training inputs for n10705013/casmi26-align-train-star-1014 per chemqvec handoff 2026-10-13. Producer code_commit 111ac3973aca0f259cad32b69682a8da4970359b (ideaconsult/chemqvec, explore/type-token-reader), DreaMS commit dbec3a0b514a99e5056cfccde4559fda8cfe8129, rdkit 2026.03.3. Contents: queries_dreams.parquet(+meta), mol_vectors trio (768=6x128, 725567 rows), forbid_ids.txt (40723 lines, sha 5f2dfc96...), sealed step-7 DreaMS slot dreams.npy/.ids.txt/.meta.json (1024 f16, 2539608 rows, kernel SEALED_SHA256-pinned -> CONVERT skipped), train_index.parquet, canonical config/align/dreams_armV_star.yaml, SHA256SUMS, INPUTS-README.md. No shard set (sealed slot in play); reader_train_ids.txt optional + absent on sid. Assembled and sha-verified on sid 2026-10-13.",
+    "subtitle": "DreaMS aligner 1014 training inputs, sealed slot (REF)",
+    "license_name": "Other (specified in description)",
+    "is_private": "False",
+    "current_version_number": "1",
+    "last_updated": "2026-10-13 22:11:31.803000",
+    "url": ""
+  },
+  {
+    "ref": "n10705013/casmi26-align-weights-1011",
+    "description": "Artifacts for kernel n10705013/casmi26-align-eval-sub-1011 (CPU submission kernel, Nina ruling 2026-10-11: machinery test + E_*-only-no-stars score). Contains: runs/dreams__control/model.pt + runs/dreams__vecL2/model.pt (v2 E_*-block adapters, star_head:false, chemqvec pin 9cb9658; trainer _kgout/dreams-align-1010 v2 run), vendor/ (byte-exact chemqvec@9cb9658 align subset + casmi_eval DreaMS inference port, MANIFEST.sha256-verified), ckpt/embedding_model.ckpt (official DreaMS embedding checkpoint from HF roman-bushuiev/DreaMS, MIT code / CC-BY-4.0 weights Zenodo 10997887, unmodified, sha256 630ba2e5...), pool_table.parquet (725,567 pool keys -> SMILES + n_rows, row-aligned with mol_vectors.ids.txt of dataset casmi26-align-data-1010), taut_keys.parquet (provenance), qa/test_dreams_emb.f16.npy (byte-verified public-probe test embeddings for the EMB-PARITY gate). Molecule vectors themselves mount from casmi26-align-data-1010 (no duplicate 2.2 GB copy). See repo docs/prereg-dreams-aligner-1010.md + _kgout/align-sub-1011/REPORT.md.",
+    "subtitle": "",
+    "license_name": "Attribution 4.0 International (CC BY 4.0)",
+    "is_private": "False",
+    "current_version_number": "5",
+    "last_updated": "2026-10-12 17:52:46.117000",
+    "url": ""
+  }
+]

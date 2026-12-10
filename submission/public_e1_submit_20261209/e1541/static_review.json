@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-e1-v1-public-repro-1209",
+  "version": 1,
+  "notebook_sha256": "48581335a8be9a5582d59e7166ef3880d3aa5643c3574a7c0a817fe8d76f0146",
+  "checks": {
+    "upstream_sha": true,
+    "original_scoring_cells": true,
+    "numeric_mount_ids": true,
+    "no_existing_branch_touched": true,
+    "original_image": true
+  }
+}

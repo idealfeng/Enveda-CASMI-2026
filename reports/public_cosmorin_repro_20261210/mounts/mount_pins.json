@@ -1,0 +1,334 @@
+{
+  "source": "cosmorin/how-to-reach-silver-casmi26-0-532-reproduction",
+  "source_version": 1,
+  "source_script_version_id": 380606354,
+  "upstream_sha256": "e58fb9d70c2f6f2dc2e55a8eb0d6714a119aa55827c8b84a2b5e0d9cae820f88",
+  "checked_at_utc": "2026-12-10T12:57:45.698100+00:00",
+  "exact_author_numeric_mount_list_observed": false,
+  "expected_source_ids_scope": "Target mounts for the reconstruction. Cosmorin V1 SDK source does not export original numeric dataSources. The public source's reference set is exact. Base dataset versions are inherited from the exact 0.531 freeze and independently corroborated as current when read and predating V1. The Iter17 pack's version is independently bound to the module and checkpoint first published in its V11.",
+  "base_pin_evidence": "reports/public_high_repro_20261208/ozertuu_mount_pins.json",
+  "author_visible_run": {
+    "scope": "Public V1 saved output logs and JSON files",
+    "is_full_run": false,
+    "processed_molecules": 12,
+    "runner_sha256": "d1e757c2b71b46e6e8a5777f14302a4737d0fdbcd56d8365093c039b93c5fd88",
+    "v66ag_proof_tag": "1202-casmi-exact-v66ag-376615142",
+    "v66ag_proof_sha256": "02d821754b4abfb69f2820c898d1e36b9f87fea8c13a4c6310beb74295ad050e",
+    "observed_iter17_log_tags": [
+      "[neon17_12arch] Scored fragdiff_bridge",
+      "[neon17_12arch] Scored atompeak_bridge"
+    ]
+  },
+  "datasets": [
+    {
+      "pin": "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+      "dataset_id": 12067949,
+      "source_id": 19749666,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-09-17T21:16:16.477Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "sanpier/casmi-spectrum-model-v1/1",
+      "dataset_id": 12807110,
+      "source_id": 21146315,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-10-23T17:40:23.580Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "sanpier/catalogue-experiment-saner/1",
+      "dataset_id": 12823240,
+      "source_id": 21177404,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-10-24T13:17:40.933Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "taeyangg4/casmi26-extlib-gnps-full/1",
+      "dataset_id": 13212649,
+      "source_id": 21911692,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-11-09T16:46:26.997Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+      "dataset_id": 12294307,
+      "source_id": 21057797,
+      "checked_public_history_current_version": 5,
+      "release_date_utc": "2026-10-21T14:41:29.677Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "taeyangg4/casmi26-fr3to25-clean/1",
+      "dataset_id": 13341221,
+      "source_id": 22161749,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-11-14T13:12:14.013Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+      "dataset_id": 12286675,
+      "source_id": 21147023,
+      "checked_public_history_current_version": 10,
+      "release_date_utc": "2026-10-23T18:06:50.593Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+      "dataset_id": 12288074,
+      "source_id": 21021253,
+      "checked_public_history_current_version": 10,
+      "release_date_utc": "2026-10-20T18:45:09.140Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "cosmorin/casmi26-neon-3neural-scorers/11",
+      "dataset_id": 14045694,
+      "source_id": 23626163,
+      "checked_public_history_current_version": 11,
+      "release_date_utc": "2026-12-06T21:42:52.523Z",
+      "provenance": "Official Kaggle GetDataset release history and pinned DownloadDataset redirect identity. V11 is the first version with FragDiff-Bridge and neon17_e160_12arch_fdb_fusion.py, corroborated by Cosmorin V1 saved output log showing neon17_12arch scoring fragdiff_bridge."
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+      "dataset_id": 12284543,
+      "source_id": 21320784,
+      "checked_public_history_current_version": 13,
+      "release_date_utc": "2026-10-27T17:07:06.607Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+      "dataset_id": 12249083,
+      "source_id": 21343139,
+      "checked_public_history_current_version": 9,
+      "release_date_utc": "2026-10-28T06:09:19.363Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "jnliang/casmi26-scorer-v10-fwdfrag/2",
+      "dataset_id": 13946123,
+      "source_id": 23332403,
+      "checked_public_history_current_version": 2,
+      "release_date_utc": "2026-12-02T22:02:34.290Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "jnliang/casmi26-scorer-v11-isomercross/1",
+      "dataset_id": 13961750,
+      "source_id": 23361588,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-12-03T08:01:39.973Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "bgunshui/casmi26-scorer-v2-model/1",
+      "dataset_id": 13034914,
+      "source_id": 21575357,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-11-02T10:52:30.980Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "jnliang/casmi26-scorer-v7-crossphys/1",
+      "dataset_id": 13863201,
+      "source_id": 23184406,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-12-01T00:05:30.303Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "jnliang/casmi26-scorer-v7-xinst/2",
+      "dataset_id": 13854853,
+      "source_id": 23179485,
+      "checked_public_history_current_version": 2,
+      "release_date_utc": "2026-11-30T22:03:18.347Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "ishankarnick/casmi-scorer-x1full/1",
+      "dataset_id": 13181051,
+      "source_id": 21853724,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-11-08T11:53:10.237Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "ishankarnick/casmi26-vt0/1",
+      "dataset_id": 13224901,
+      "source_id": 21936246,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-11-10T05:42:30.247Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "ishankarnick/casmi26-vtlp/2",
+      "dataset_id": 13229779,
+      "source_id": 21948928,
+      "checked_public_history_current_version": 2,
+      "release_date_utc": "2026-11-10T11:35:20.053Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "ishankarnick/casmi26-vtpid/1",
+      "dataset_id": 13729463,
+      "source_id": 22924944,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-11-27T07:11:33.363Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "ahmedberatozer/casmi26-glacier/1",
+      "dataset_id": 12248560,
+      "source_id": 20090231,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-09-28T09:32:41.470Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "ahmedberatozer/casmi26-iceberg/1",
+      "dataset_id": 12205763,
+      "source_id": 20016725,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-09-26T09:48:06.167Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "jnliang/casmi26-scorer-v9-fwdfrag/1",
+      "dataset_id": 13882869,
+      "source_id": 23222573,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-12-01T13:53:29.967Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    },
+    {
+      "pin": "metric/rdkit-2026-3-3-wheel/1",
+      "dataset_id": 11951175,
+      "source_id": 19518628,
+      "checked_public_history_current_version": 1,
+      "release_date_utc": "2026-09-08T22:23:23.197Z",
+      "provenance": "Numeric Kaggle datasetVersion ID from exact Ozertuu V237 freeze. Same slug in Cosmorin V1 metadata, and the pinned version is still current and predates Cosmorin V1."
+    }
+  ],
+  "kernels": [
+    {
+      "pin": "popwenman/casmi26-scorer-train-v80/1",
+      "file_count": 37,
+      "kernel_version_ids": [
+        366017954
+      ],
+      "provenance": "Same output-kernel slug as Ozertuu V237. Numeric version ID from the original exact Ozertuu V237 freeze."
+    }
+  ],
+  "expected_source_ids": [
+    {
+      "sourceType": "competition",
+      "sourceId": 143318
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19749666
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21146315
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21177404
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21911692
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21057797
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22161749
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21147023
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21021253
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 23626163
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21320784
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21343139
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 23332403
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 23361588
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21575357
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 23184406
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 23179485
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21853724
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21936246
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21948928
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22924944
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20090231
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20016725
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 23222573
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19518628
+    },
+    {
+      "sourceType": "kernelVersion",
+      "sourceId": 366017954
+    }
+  ],
+  "read_only_cloud_access": true,
+  "signed_urls_saved": false
+}

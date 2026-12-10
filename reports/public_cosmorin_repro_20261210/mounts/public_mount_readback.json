@@ -1,0 +1,36 @@
+{
+  "scope": "Public output checks supporting mount_pins.json",
+  "upstream_script_version_id": 380606354,
+  "kernel_output_mount": {
+    "pin": "popwenman/casmi26-scorer-train-v80/1",
+    "current_version": 1,
+    "pinned_output_files": 37,
+    "kernel_version_ids_from_pinned_output_redirect_paths": [366017954]
+  },
+  "iter17_pack": {
+    "pin": "cosmorin/casmi26-neon-3neural-scorers/11",
+    "dataset_id": 14045694,
+    "dataset_version_id_from_pinned_download_redirect": 23626163,
+    "published_utc": "2026-12-06T21:42:52.523Z",
+    "first_release_with": ["FragDiff-Bridge v1", "neon17_e160_12arch_fdb_fusion.py"],
+    "author_v1_saved_cuda_selftest": {
+      "status": "written",
+      "device": "cuda",
+      "all_eight_self_ok": true,
+      "fragdiff_bridge_ckpt": "fragdiff_bridge_v1.pt",
+      "graph_fail": 0,
+      "reranked": 4,
+      "n_jn4_full4": 4,
+      "r1_moved": 0
+    },
+    "author_v1_visible_main_iter17": {
+      "status": "no active molecules (all shielded or <3 cands): submission unchanged",
+      "n_active": 0,
+      "n_lib_shielded": 12,
+      "n_sub_mols": 400
+    }
+  },
+  "methods": ["Kaggle SDK GetKernel", "Kaggle SDK ListKernelSessionOutput", "Kaggle SDK GetDataset", "Kaggle SDK DownloadDataset redirect inspection without weight download"],
+  "signed_urls_saved": false,
+  "cloud_mutations": false
+}

@@ -1,0 +1,64 @@
+{
+  "source": "cosmorin/how-to-reach-silver-casmi26-0-532-reproduction",
+  "notebook_version": 1,
+  "script_version_id": 380606354,
+  "source_sha256": "e58fb9d70c2f6f2dc2e55a8eb0d6714a119aa55827c8b84a2b5e0d9cae820f88",
+  "scope": "Official V1 visible commit outputs and logs",
+  "visible_session_status": "COMPLETE",
+  "failure_message_present": false,
+  "archived_at_utc": "2026-12-10T12:57:10.467263+00:00",
+  "artifacts": {
+    "000-v66ag-proof.json": {
+      "status": "downloaded",
+      "bytes": 154,
+      "sha256": "f794df33eb13fadd2c587cfe0e5958afe4b1b5f0fe9a913d79b08f2413e58d38",
+      "redirect_script_version_id": 380606354
+    },
+    "e160_0524_strat_k1_6p_h1n1_audit.json": {
+      "status": "downloaded",
+      "bytes": 1055,
+      "sha256": "bbb797b714571f287f2c3b64aae910256161b63db699bc0bc1a573c341abe9dc",
+      "redirect_script_version_id": 380606354
+    },
+    "c2a_real_audit.json": {
+      "status": "downloaded",
+      "bytes": 855,
+      "sha256": "521d8752edb21b75858e9a5f8dbf3a837b6d00ee1e42277df4e699714367330c",
+      "redirect_script_version_id": 380606354
+    },
+    "neon15_e160_11arch_atompeak_audit.json": {
+      "status": "downloaded",
+      "bytes": 317,
+      "sha256": "f4d617620d4bffe58af6220cbf57884aa60bad4b358f9fd027e9f7c8bfa1c060",
+      "redirect_script_version_id": 380606354
+    },
+    "neon17_e160_12arch_fdb_audit.json": {
+      "status": "unavailable",
+      "error_type": "HTTPError",
+      "http_status": 404
+    },
+    "submission.csv": {
+      "status": "downloaded",
+      "bytes": 17229,
+      "sha256": "02d821754b4abfb69f2820c898d1e36b9f87fea8c13a4c6310beb74295ad050e",
+      "redirect_script_version_id": 380606354
+    },
+    "c2_real_dryrun.csv": {
+      "status": "downloaded",
+      "bytes": 17229,
+      "sha256": "02d821754b4abfb69f2820c898d1e36b9f87fea8c13a4c6310beb74295ad050e",
+      "redirect_script_version_id": 380606354
+    },
+    "session_logs.json": {
+      "status": "downloaded",
+      "bytes": 37592,
+      "sha256": "a28dec88e782dd79e58b7fa873d5cc03103f3afe6958fae8944f32c8ed9ac282",
+      "request_version_label": "v1"
+    }
+  },
+  "iter17_log_lines": [
+    "[c2a] commit dry run ok (submission.csv unchanged): would fire 0 | reason arm a: no molecule fired | {\"arm\": \"a\", \"rerun\": false, \"session_h\": 0.815, \"cap\": 15, \"lib_guard\": 0.825, \"molecules\": 400, \"e160\": {\"status\": \"applied\", \"n_v10_scored\": 12, \"n_v9_scored\": 12, \"n_cp_scored\": 12, \"n_v11_scored\": 12, \"n_ice_scored\": 11, \"n_gl_scored\": 11, \"n_pos_fused\": 11, \"n_neg_fused\": 1, \"n_5p_reranked\": 12}, \"stats\": {\"a\": {\"lists\": 1, \"no_isomer\": 1, \"eligible\": 0, \"fired\": 0}, \"b\": {\"lists\": 11, \"with_isomer\": 10, \"eligible\": 5, \"no_agreement\": 5, \"no_isomer\": 1, \"fired\": 5}, \"c\": {\"pre_file\": 1, \"post_file\": 1, \"eligible\": 0, \"fired\": 0}}, \"overlap\": {\"ab\": 0, \"ac\": 0, \"bc\": 0}, \"fired_weak\": 0, \"fired_vt_new\": 0, \"changed\": 0, \"written\": 0, \"fallback_unchanged\": true, \"reason\": \"arm a: no molecule fired\", \"seconds\": 0.1}",
+    "[neon17_12arch_fdb] COMPLETE: {\"status\": \"written\", \"alpha_jn\": 0.45, \"w_log\": 0.31, \"rrf_alpha\": 0.25, \"lib_shield_tau\": 0.8, \"keep1\": true, \"device\": \"cuda\", \"lib_shield_entries\": 0, \"n_sub_mols\": 4, \"n_lib_shielded\": 0, \"n_active\": 4, \"fp_stats\": {\"total_unique\": 100, \"pool_hit\": 16, \"rdkit_ok\": 84, \"rdkit_fail\": 0}, \"fp_seconds\": 0.78, \"graph_feat_seconds\": 0.1, \"graph_valid\": 100, \"graph_fail\": 0, \"n_single_specs\": 15, \"n_merged_specs\": 5, \"crossattn_ckpt\": \"cross_attn_v3.pt\", \"fragdiff_ckpt\": \"fragdiff_v2.pt\", \"molgraph_ckpt\": \"molgraph_2d_v2.pt\", \"isoset_ckpt\": \"isoset_crossattn_v2.pt\", \"atompeak_ckpt\": \"atompeak_bridge_v1.pt\", \"fragdiff_bridge_ckpt\": \"fragdiff_bridge_v1.pt\", \"models_used\": {\"em_fpformer\": 0.19, \"specconv\": 0.15, \"cross_attn\": 0.1, \"isoset_crossattn\": 0.07, \"molgraph_2d\": 0.07, \"atompeak_bridge\": 0.11, \"fragdiff_emformer\": 0.21, \"fragdiff_bridge\": 0.1}, \"model_seconds\": {\"em_fpformer\": 2.12, \"specconv\": 5.78, \"cross_attn\": 1.18, \"isoset_crossattn\": 1.4, \"molgraph_2d\": 1.16, \"atompeak_bridge\": 0.85, \"fragdiff_emformer\": 2.6, \"fragdiff_bridge\": 0.8}, \"all_eight_self_ok\": true, \"jn4_cache_keys\": {\"v10\": 12, \"v9\": 12, \"cp\": 12, \"v11\": 12}, \"n_jn4_used\": 4, \"n_jn4_full4\": 4, \"reranked\": 4, \"top5_changed\": 2, \"r1_moved\": 0, \"seconds\": 17.99}",
+    "[neon17_cell39] commit dry run: {\"status\": \"no active molecules (all shielded or <3 cands): submission unchanged\", \"alpha_jn\": 0.45, \"w_log\": 0.31, \"rrf_alpha\": 0.25, \"lib_shield_tau\": 0.8, \"keep1\": true, \"device\": \"cuda\", \"lib_shield_entries\": 400, \"n_sub_mols\": 400, \"n_lib_shielded\": 12, \"n_active\": 0, \"seconds\": 26.93, \"commit_selftest\": {\"status\": \"written\", \"device\": \"cuda\", \"models_used\": {\"em_fpformer\": 0.19, \"specconv\": 0.15, \"cross_attn\": 0.1, \"isoset_crossattn\": 0.07, \"molgraph_2d\": 0.07, \"atompeak_bridge\": 0.11, \"fragdiff_emformer\": 0.21, \"fragdiff_bridge\": 0.1}, \"crossattn_ckpt\": \"cross_attn_v3.pt\", \"fragdiff_ckpt\": \"fragdiff_v2.pt\", \"fragdiff_bridge_ckpt\": \"fragdiff_bridge_v1.pt\", \"molgraph_ckpt\": \"molgraph_2d_v2.pt\", \"isoset_ckpt\": \"isoset_crossattn_v2.pt\", \"atompeak_ckpt\": \"atompeak_bridge_v1.pt\", \"model_seconds\": {\"em_fpformer\": 2.12, \"specconv\": 5.78, \"cross_attn\": 1.18, \"isoset_crossattn\": 1.4, \"molgraph_2d\": 1.16, \"atompeak_bridge\": 0.85, \"fragdiff_emformer\": 2.6, \"fragdiff_bridge\": 0.8}, \"fp_stats\": {\"total_unique\": 100, \"pool_hit\": 16, \"rdkit_ok\": 84, \"rdkit_fail\": 0}, \"graph_feat_seconds\": 0.1, \"graph_valid\": 100, \"graph_fail\": 0, \"all_eight_self_ok\": true, \"jn4_cache_keys\": {\"v10\": 12, \"v9\": 12, \"cp\": 12, \"v11\": 12}, \"n_jn4_used\": 4, \"n_jn4_full4\": 4, \"reranked\": 4, \"top5_changed\": 2, \"r1_moved\": 0, \"seconds\": 17.99}}"
+  ]
+}

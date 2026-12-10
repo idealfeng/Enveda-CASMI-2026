@@ -1,0 +1,14 @@
+{
+  "target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
+  "version": 1,
+  "branch_sha256": "679384c0d6874d7b98c067e3ab07e16ad05cf861762b58c9f4ce41fb2436b15c",
+  "submission_ref": 59598298,
+  "actual_target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
+  "status": "COMPLETE",
+  "public_score": "0.531",
+  "public_score_available": true,
+  "error_description_present": false,
+  "checked_at_utc": "2026-12-10T08:37:50.102391+00:00",
+  "read_only": true,
+  "new_submission_performed": false
+}

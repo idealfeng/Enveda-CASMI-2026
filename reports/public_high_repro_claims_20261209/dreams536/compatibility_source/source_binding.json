@@ -1,0 +1,191 @@
+{
+  "scope": "exact_executable_cells_compatible_mounts",
+  "author_sha256": "50436d156fbe4d144cb30aea69c00a742de634875356dcaf925bd50c96ed6832",
+  "compatibility_source_sha256": "d9d1de0c3243c1969591e3bee5f2b7ffaafe3d2e24c23da57b0fa57f58f66aac",
+  "author_mount_ids": [
+    {
+      "sourceType": "competition",
+      "sourceId": 143318
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19518628
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19749666
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21021253
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21057797
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21146315
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21147023
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21177404
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21320784
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21343139
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21575357
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21853724
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21911692
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21936246
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21948928
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22161749
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22924944
+    },
+    {
+      "sourceType": "kernelVersion",
+      "sourceId": 366017954
+    }
+  ],
+  "selected_mount_ids": [
+    {
+      "sourceType": "competition",
+      "sourceId": 143318
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19749666
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21146315
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20693915
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20641631
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21177404
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21911692
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21057797
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22161749
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21147023
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21021253
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21320784
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21343139
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21575357
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21853724
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21936246
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21948928
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22924944
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20090231
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20016725
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19518628
+    },
+    {
+      "sourceType": "kernelVersion",
+      "sourceId": 366017954
+    }
+  ],
+  "additional_ids": [
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20693915
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20641631
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20090231
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20016725
+    }
+  ],
+  "cells_identical": true,
+  "reverse_binding": "Replace only notebook.metadata.kaggle.dataSources with the archived original.",
+  "title_score": 0.536,
+  "title_score_verified": false
+}

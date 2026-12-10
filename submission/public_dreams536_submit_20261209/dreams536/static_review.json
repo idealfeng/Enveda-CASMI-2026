@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "target": "stormseye/casmi26-dreams-v1-repro-1209",
+  "version": 1,
+  "notebook_sha256": "4acae7fefd8085f3988f304a659ede111699e18fb5f589c3ccfba40921d97b50",
+  "checks": {
+    "upstream_sha": true,
+    "original_scoring_cells": true,
+    "numeric_mount_ids": true,
+    "no_existing_branch_touched": true,
+    "original_image": true
+  }
+}

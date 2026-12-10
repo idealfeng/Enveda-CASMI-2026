@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "checked_at_utc": "2026-12-08T13:38:16.609181+00:00",
+  "checked_at_utc": "2026-12-09T11:16:39.042466+00:00",
   "target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
   "version": 1,
   "actual_target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
@@ -19,7 +19,7 @@
     "competition_sources": true,
     "no_model_source_dependencies": true
   },
-  "session_status": "QUEUED",
+  "session_status": "COMPLETE",
   "failure_message_present": false,
   "read_only": true,
   "source_raw_bytes_equal": false,

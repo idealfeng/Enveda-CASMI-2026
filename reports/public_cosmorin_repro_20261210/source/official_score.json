@@ -1,0 +1,19 @@
+{
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "team_id": 17155484,
+  "team_name": "cosmorin",
+  "submission_ref": 59614013,
+  "public_mrr_at_25": 0.532,
+  "official_public_api": "https://www.kaggle.com/api/v1/competitions/teams/17155484/public-submissions",
+  "row": {
+    "id": 59614013,
+    "dateSubmitted": "2026-12-09T18:06:52.160Z",
+    "publicScore": "0.532"
+  },
+  "checked_at_utc": "2026-12-10T12:56:05.861875+00:00",
+  "claimed_scored_origin": "cosmorin/casmi26-0531-iter17-r225-keep1",
+  "public_release": "cosmorin/how-to-reach-silver-casmi26-0-532-reproduction",
+  "release_notebook_version": 1,
+  "release_script_version_id": 380606354,
+  "binding_limit": "The official public row verifies the score. The public release author states the code cells and mounts match the scored private notebook."
+}

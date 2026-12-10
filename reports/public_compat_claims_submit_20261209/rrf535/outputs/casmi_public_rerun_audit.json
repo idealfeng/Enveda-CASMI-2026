@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "scope": "visible_fast_static",
+  "branch": "rrf535",
+  "version": 1,
+  "expected_glacier_policy": "original_public_pipeline",
+  "upstream_source_sha256": "04e5afde782af3ed499479c14191d584091158a9832faa9a33d66dcdc5f90031",
+  "checks": {
+    "official_csv": true,
+    "official_sample": true,
+    "visible_fast_mode": true,
+    "official_test_signature": true,
+    "all_data_mounts_present": true
+  },
+  "hidden_pipeline_done": false,
+  "forward_pass": null,
+  "missing_mount_slugs": [],
+  "rows": 400,
+  "final_sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04"
+}

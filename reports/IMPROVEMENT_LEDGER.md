@@ -2,7 +2,7 @@
 
 每次真实 Public 最佳分提升后更新此表，并在 `improvement_ledger.json` 保存可核验记录。记录整个有效改动；只有单因素对照支持时，才归因到其中一个组件。Public 提升不等同于独立验证集或 Private 提升，同一显示分数不代表预测相同。
 
-2026-12-04 正式读回，团队 **Public MRR@25 最高 0.521**，AS355 V2（59325918）和 GLI V1（59325709）并列。较前冠军 0.511 高 0.010。[四版官方读回](public_high_submit_20261203/official_final_readback.json)
+2026-12-10 正式读回，团队 **Public MRR@25 最高 0.531**，Ozertuu V237 复现（59598298），较旧冠军 0.521 高 0.010。[四版官方读回与审计](public_repro_results_20261210/REPORT.md)
 
 | 日期（北京时间） | 旧最佳 → 新最佳 | 真实提交 | 可以确认的提升来源 | 尚未拆清的因素 | 后续动作 |
 | --- | --- | --- | --- | --- | --- |
@@ -18,8 +18,9 @@
 | 2026-11-25 核验 | 0.498 → **0.505** | **58783014**，goodpjw V7 复现私有 V1 | 复现 AB 双档、FR after P5、APRIOR、UNIQ、NPX、E180X 1.1 的组合，沿用团队 GNPS 过滤。 | +0.007 属于整套配方的 Public 显示差，各模块贡献与 Private 收益待核。 | 保留正式冻结版本。继续单独验证 VT 候选源。[报告](public_high_repro_20261123/EXPERIMENT.md) |
 | 2026-11-25 晚间核验 | 0.505 → **0.511** | **58878001**，VT Top‑2 保护 V1 | 在同批 0.509 原版 58879146 上把 VT 最早插入位置由 1 调至 3，对照显示 +0.002。 | 相对旧冠军 +0.006 是整套配方差。逐题影响和独立、Private 收益待核。 | 将 0.511 作为后续冠军对照。[正式结果](vt_public_pair_20261125/EXPERIMENT.md#正式结果) |
 | 2026-12-04 核验 | 0.511 → **0.521** | **59325918** AS355 V2、**59325709** GLI V1 同分 | 两套公开整版复现。AS355 与 H1N1 V6 对照只切换 GLACIER 谱输入策略，显示 +0.001。 | 相对 0.511 的 +0.010 包含整套配方差，GLI 插入的单独收益和 Private 待核。 | 固定 AS355 为主实验对照，保留 GLI 为同分参照。[正式结果](public_high_submit_20261203/EXPERIMENT.md#正式结果) |
+| 2026-12-10 核验 | 0.521 → **0.531** | **59598298** Ozertuu V237 | 公开整套复现，固定 23 个数据集、V80 和原镜像，无新训练 | +0.010 为整套公开 Pipeline 的 Public 显示差，组件独立收益未验证 | 保留 V237 为主对照。停止三笔标题版原样重提。[正式结果](public_repro_results_20261210/REPORT.md) |
 
-最新由官方 API 于 **2026-11-10 20:11（北京时间）**复核：昨天五条均COMPLETE、无错误，依次0.482/0.482/0.482/0.484/**0.488**。今天剩余5次。证据：[线上快照](optimization_20261110/initial_live_status.json)、[0.488冻结配方](../submission/optimization_20261109/mass_guarded_extlib/recipe.json)、[正式提交回执](optimization_20261109/mass_guarded_extlib/submission.json)。原v2 mean尾部、前3保护和新同式残差尾部均未超过0.482的显示分数，不声称这三项有新Public收益。
+历史记录。官方 API 于 **2026-11-10 20:11（北京时间）**复核，五条均 COMPLETE、无错误，依次为 0.482／0.482／0.482／0.484／**0.488**。原 v2 mean 尾部、前 3 保护和新同式残差尾部均未超过 0.482。[线上快照](optimization_20261110/initial_live_status.json) · [0.488 冻结配方](../submission/optimization_20261109/mass_guarded_extlib/recipe.json) · [正式提交回执](optimization_20261109/mass_guarded_extlib/submission.json)
 
 后续每次更新包含：父版本与提交编号、准确源码和权重指纹、唯一或成组改动、指标变化、负向对照、归因边界、保留或停止的决策。显示到三位小数的分差按显示差记录，不假设隐藏精确差值。一天内不以反复查看榜分选训练步数或权重。
 

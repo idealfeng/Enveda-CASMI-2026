@@ -1,8 +1,10 @@
 ﻿# 当前交接状态
 
-2026-12-04 更新。先读此页，再按链接继续。
+2026-12-10 更新。先读此页，再按链接继续。
 
-- **当前正式最高 0.521**。AS355 V2（59325918）与 GLI V1（59325709）并列，H1N1 V6（59325931）为 0.520，V66AG V1（59325819）为 0.517。前冠军为 58878001（0.511），AS355 用于后续主对照。[正式回执](../reports/public_high_submit_20261203/official_final_readback.json) · [新高归因](../reports/public_high_submit_20261203/EXPERIMENT.md#正式结果)
+- **当前正式最高 0.531**。Ozertuu V237（59598298）复现成功，较 AS355 V2（59325918）和 GLI V1（59325709）的 0.521 高 0.010，归因到公开版整套配方。后续主对照采用冻结的 Ozertuu V237。[新高与归因](../reports/public_repro_results_20261210/REPORT.md) · [冻结配方](../submission/public_high_submit_20261208/manifest.json)
+
+- **其余三份公开复现已完成**。E1（59599743）0.456，Neutral Loss RRF（59599826）0.453，DreaMS（59612149）0.451。保留失败证据，停止原样重提。下一项先在同一非锁定面板取得 V237 各阶段轨迹，再做原 C2 与 E1 配对消融。[正式编号与审计](../reports/public_repro_results_20261210/REPORT.md)
 
 - **11/18 的 200 题 A/B/C 本地诊断已完成**。C1 MRR@25 为 0.904917／0.906583／0.906583，C2 为 0.854396／0.855836／0.858336。C2 中 AB 后加网络相对 AB 前的 +0.002500 全部来自开发集一题升首，40 题保留部分顺序同分。[最终读回](../reports/network_followup_20261117/RESUME_20261118.md) · [C2 评分](../reports/network_followup_20261117/panel_class2_evaluation/REPORT.md)
 - **历史对照 0.492 / 58455482、58455510**。11/17 北京时间 23:22 两版均 COMPLETE、0.492，无错误。旧 0.488 的 58156482 配方保留，Notebook SHA256 `2bb94c91b176f95dfdff52f08781443ffee004c20d06aeb30efb14d0c0112fc7`。[.492 正式结果及归因](../reports/public_network_20261117/ROUND_RESULT_20261117.md) · [.488 固定 Notebook](../submission/optimization_20261109/mass_guarded_extlib/notebook.ipynb)

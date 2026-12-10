@@ -1,23 +1,25 @@
 {
   "status": "monitoring",
-  "pid": 42792,
-  "started_at_utc": "2026-12-08T13:20:26.271876+00:00",
+  "pid": 39380,
+  "started_at_utc": "2026-12-09T11:17:41.588120+00:00",
   "manifest_sha256": "53748ca7d1740b9c5bdbdf39033442214753fc4adaf8f0abf28bda95d543536d",
   "max_seconds": 43200.0,
   "poll_interval_seconds": 45,
   "read_only": true,
   "new_run_or_submission_performed": false,
-  "checked_at_utc": "2026-12-08T13:38:26.336455+00:00",
+  "checked_at_utc": "2026-12-09T17:04:38.335170+00:00",
   "baseline_public_score": 0.521,
   "branches": [
     {
       "branch": "ozertuu_v237",
       "target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
       "actual_target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
-      "submission_ref": null,
-      "status": "not_submitted",
+      "submission_ref": 59598298,
+      "status": "PENDING",
       "public_score": null,
-      "public_score_available": false
+      "public_score_available": false,
+      "checked_at_utc": "2026-12-09T17:04:38.333154+00:00",
+      "error_description_present": false
     }
   ],
   "best_this_batch": null,

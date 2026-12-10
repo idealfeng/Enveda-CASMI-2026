@@ -1,0 +1,27 @@
+{
+  "ref": "chuyenhocielts/full-submit-selfcontained",
+  "title": "full_submit_selfcontained",
+  "id": 149609712,
+  "current_version_number": 3,
+  "last_run_time": "2026-12-06 11:14:58.179000",
+  "total_votes": 0,
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_data_sources": [
+    "",
+    "prvsiyan/coconut-casmi26-candidates"
+  ],
+  "kernel_data_sources": [],
+  "competition_data_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_data_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "NvidiaTeslaT4",
+  "downloaded_at_utc": "2026-12-09T11:14:58.890718+00:00",
+  "source_sha256": "49100706349c64c80242dd1e6e304131897881dfda6cb29a547bf770ee5c5b5f",
+  "mount_ids": [],
+  "cell_count": 59,
+  "source_path": "reports/public_high_repro_20261209/sources/chuyenhocielts__full-submit-selfcontained_v3/source.ipynb"
+}

@@ -1,0 +1,100 @@
+{
+  "scope": "author-visible coverage of the exact V1 Neutral Loss outputs",
+  "script_version_id": 379236208,
+  "sources": {
+    "frozen_candidate_evidence.parquet": {
+      "bytes": 29258,
+      "sha256": "bbf8388d7850954f5ee33f862b9527586a0fc81dc701caddc202373f047a4aa3"
+    },
+    "neutral_loss_scores.parquet": {
+      "bytes": 14979,
+      "sha256": "9303484e9eaeff2de2a872f6fab8e917ad5a9e8ff54793000af0f505b765dbc3"
+    }
+  },
+  "audit_script_sha256": "b4fa661a6ba0d5683546ba14e7bbca039aa66f634793e2fcf17735fbcc595b67",
+  "matched_candidate_rows": 688,
+  "processed_queries": 12,
+  "processed_candidates": 300,
+  "processed_candidates_with_vote": 115,
+  "processed_queries_with_vote": 12,
+  "processed_queries_with_library_max_1": 12,
+  "unprocessed_queries": 388,
+  "unprocessed_candidates_with_vote": 0,
+  "labels_used": false,
+  "reran_score_generation": false,
+  "paired_ranking_ablation": false,
+  "queries": [
+    {
+      "molecule_id": "m_005e53",
+      "candidates": 25,
+      "candidates_with_vote": 10,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_006153",
+      "candidates": 25,
+      "candidates_with_vote": 9,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_00b5aa",
+      "candidates": 25,
+      "candidates_with_vote": 10,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_01e922",
+      "candidates": 25,
+      "candidates_with_vote": 6,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_0259d4",
+      "candidates": 25,
+      "candidates_with_vote": 13,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_02d188",
+      "candidates": 25,
+      "candidates_with_vote": 12,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_0318b5",
+      "candidates": 25,
+      "candidates_with_vote": 12,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_043e86",
+      "candidates": 25,
+      "candidates_with_vote": 14,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_050bf1",
+      "candidates": 25,
+      "candidates_with_vote": 8,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_05b52e",
+      "candidates": 25,
+      "candidates_with_vote": 8,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_068354",
+      "candidates": 25,
+      "candidates_with_vote": 6,
+      "query_library_max": 1.0
+    },
+    {
+      "molecule_id": "m_06e13d",
+      "candidates": 25,
+      "candidates_with_vote": 7,
+      "query_library_max": 1.0
+    }
+  ]
+}

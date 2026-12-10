@@ -1,0 +1,23 @@
+[
+  {
+    "pin": "n10705013/casmi26-align-train-inputs-1014/1",
+    "file": "INPUTS-README.md",
+    "path": "asset_INPUTS-README.md",
+    "sha256": "3adde9e8bf23bd922bdd7f576582fd3624fcfe25a7b75f2e277591095481dfe2",
+    "length": 3011
+  },
+  {
+    "pin": "n10705013/casmi26-align-train-inputs-1014/1",
+    "file": "mol_vectors.meta.json",
+    "path": "asset_mol_vectors.meta.json",
+    "sha256": "ab6e39d312966c92f5c4756cfd9aaadf6e52333c38cde709e08d90d977d3ec7a",
+    "length": 1502
+  },
+  {
+    "pin": "n10705013/casmi26-align-weights-1011/5",
+    "file": "runs/dreams__control/run.json",
+    "path": "asset_run.json",
+    "sha256": "44e2a851da0871ba2c687097315ca61875954f362e3a6cd98bdd5f405d98b446",
+    "length": 11481
+  }
+]

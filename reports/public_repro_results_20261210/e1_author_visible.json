@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-10T08:47:12Z",
+  "method": "Kaggle SDK download_kernel_output for each notebook and explicit version, followed by byte and row comparisons in memory",
+  "scope": "Publicly saved visible Notebook outputs",
+  "hidden_outputs_used": false,
+  "signed_urls_saved": false,
+  "notebooks": {
+    "e1": {
+      "ref": "swx7ppj/casmi26-e1-multispectrum-adjudication-541",
+      "version": 1,
+      "script_version_id": 379518194,
+      "receipt": "reports/public_high_repro_claims_20261209/e1541/receipt.json"
+    },
+    "sanpier": {
+      "ref": "sanpier/casmi26-lb-0-531-neural-rank-1-swap",
+      "version": 1,
+      "script_version_id": 379153727,
+      "receipt": "reports/public_high_repro_20261208/sanpier_visible/receipt.json"
+    }
+  },
+  "output_rows_per_file": 400,
+  "visible_inference_queries": 12,
+  "shared_hashes": {
+    "submission_pre_overlay.csv": "8633ff164662ef5583bd113f5c880256b4af47ac8d967a354783a583feba52c2",
+    "submission_pre_e160.csv": "8633ff164662ef5583bd113f5c880256b4af47ac8d967a354783a583feba52c2",
+    "submission_pre_strat.csv": "02d821754b4abfb69f2820c898d1e36b9f87fea8c13a4c6310beb74295ad050e",
+    "submission.csv": "02d821754b4abfb69f2820c898d1e36b9f87fea8c13a4c6310beb74295ad050e"
+  },
+  "bytes_per_file": 17229,
+  "between_notebooks_per_file": {
+    "matching_ids": 400,
+    "changed_ordered_candidate_lists": 0,
+    "changed_first_candidates": 0,
+    "changed_candidate_multisets": 0
+  },
+  "pre_e160_to_pre_strat_changed_rows_in_each_notebook": 12
+}

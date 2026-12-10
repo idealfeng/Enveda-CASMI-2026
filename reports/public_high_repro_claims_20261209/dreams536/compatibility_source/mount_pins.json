@@ -1,0 +1,236 @@
+{
+  "source": "haomingyang0629/casmi26-0536-dreams-20261207",
+  "version": 1,
+  "upstream_sha256": "d9d1de0c3243c1969591e3bee5f2b7ffaafe3d2e24c23da57b0fa57f58f66aac",
+  "exact_set": true,
+  "compatible_set": true,
+  "expected_source_ids": [
+    {
+      "sourceType": "competition",
+      "sourceId": 143318
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19749666
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21146315
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20693915
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20641631
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21177404
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21911692
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21057797
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22161749
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21147023
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21021253
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21320784
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21343139
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21575357
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21853724
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21936246
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21948928
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22924944
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20090231
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 20016725
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19518628
+    },
+    {
+      "sourceType": "kernelVersion",
+      "sourceId": 366017954
+    }
+  ],
+  "datasets": [
+    {
+      "pin": "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+      "dataset_id": 12067949,
+      "source_id": 19749666,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "sanpier/casmi-spectrum-model-v1/1",
+      "dataset_id": 12807110,
+      "source_id": 21146315,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "n10705013/casmi26-align-train-inputs-1014/1",
+      "dataset_id": 12568756,
+      "source_id": 20693915,
+      "binding": "official_public_compatible_version_author_ID_missing"
+    },
+    {
+      "pin": "n10705013/casmi26-align-weights-1011/5",
+      "dataset_id": 12520506,
+      "source_id": 20641631,
+      "binding": "official_public_compatible_version_author_ID_missing"
+    },
+    {
+      "pin": "sanpier/catalogue-experiment-saner/1",
+      "dataset_id": 12823240,
+      "source_id": 21177404,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "taeyangg4/casmi26-extlib-gnps-full/1",
+      "dataset_id": 13212649,
+      "source_id": 21911692,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+      "dataset_id": 12294307,
+      "source_id": 21057797,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "taeyangg4/casmi26-fr3to25-clean/1",
+      "dataset_id": 13341221,
+      "source_id": 22161749,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+      "dataset_id": 12286675,
+      "source_id": 21147023,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+      "dataset_id": 12288074,
+      "source_id": 21021253,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+      "dataset_id": 12284543,
+      "source_id": 21320784,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+      "dataset_id": 12249083,
+      "source_id": 21343139,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "bgunshui/casmi26-scorer-v2-model/1",
+      "dataset_id": 13034914,
+      "source_id": 21575357,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "ishankarnick/casmi-scorer-x1full/1",
+      "dataset_id": 13181051,
+      "source_id": 21853724,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "ishankarnick/casmi26-vt0/1",
+      "dataset_id": 13224901,
+      "source_id": 21936246,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "ishankarnick/casmi26-vtlp/2",
+      "dataset_id": 13229779,
+      "source_id": 21948928,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "ishankarnick/casmi26-vtpid/1",
+      "dataset_id": 13729463,
+      "source_id": 22924944,
+      "binding": "author_embedded_numeric_ID"
+    },
+    {
+      "pin": "ahmedberatozer/casmi26-glacier/1",
+      "dataset_id": 12248560,
+      "source_id": 20090231,
+      "binding": "official_public_compatible_version_author_ID_missing"
+    },
+    {
+      "pin": "ahmedberatozer/casmi26-iceberg/1",
+      "dataset_id": 12205763,
+      "source_id": 20016725,
+      "binding": "official_public_compatible_version_author_ID_missing"
+    },
+    {
+      "pin": "metric/rdkit-2026-3-3-wheel/1",
+      "dataset_id": 11951175,
+      "source_id": 19518628,
+      "binding": "author_embedded_numeric_ID"
+    }
+  ],
+  "kernels": [
+    {
+      "pin": "popwenman/casmi26-scorer-train-v80/1",
+      "file_count": 37,
+      "kernel_version_ids": [
+        366017954
+      ]
+    }
+  ],
+  "compatible_unbound_source_ids": [
+    20693915,
+    20641631,
+    20090231,
+    20016725
+  ],
+  "checked_at_utc": "2026-12-09T11:58:12.258150+00:00",
+  "note": "Four dataset names are reported by Kaggle GetKernel but absent from the original notebook's embedded version IDs. The public files and versions were verified using the official SDK; the historical attachment of those exact four numeric IDs is unverified."
+}

@@ -1,0 +1,47 @@
+{
+  "source": "swx7ppj/casmi26-neutral-loss-rrf-535",
+  "notebook_version": 1,
+  "script_version_id": 379236208,
+  "inventory_sha256": "b07ab9e3b6ee3fc4deba37ce94c974450d38ee16ad332aafc7d02669af093347",
+  "local_root": "assets/kaggle",
+  "scope": "Local files for five pinned public datasets covered by the author's visible-run inventory",
+  "large_file_check": "Byte size and SHA256 of the concatenated first and last 4 MiB, matching the author inventory",
+  "inventory_entries": 593,
+  "full_sha256_matches": 396,
+  "size_and_head_tail_matches": 42,
+  "mismatches": 0,
+  "missing_locally": 138,
+  "skipped_validation_path_names": 14,
+  "skipped_competition_paths": 3,
+  "pins": [
+    {
+      "pin": "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+      "full_sha256_matches": 187,
+      "size_and_head_tail_matches": 28,
+      "missing_locally": 22
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+      "full_sha256_matches": 13,
+      "size_and_head_tail_matches": 1,
+      "missing_locally": 43
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+      "full_sha256_matches": 105,
+      "size_and_head_tail_matches": 1
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+      "full_sha256_matches": 45,
+      "size_and_head_tail_matches": 2,
+      "skipped_validation_path_names": 14
+    },
+    {
+      "pin": "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+      "full_sha256_matches": 46,
+      "size_and_head_tail_matches": 10,
+      "missing_locally": 73
+    }
+  ]
+}

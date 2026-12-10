@@ -1,0 +1,114 @@
+{
+  "branch": "rrf535",
+  "policy": "original_public_pipeline",
+  "upstream": "swx7ppj/casmi26-neutral-loss-rrf-535",
+  "upstream_version": 1,
+  "upstream_source_sha256": "04e5afde782af3ed499479c14191d584091158a9832faa9a33d66dcdc5f90031",
+  "upstream_reported_public": 0.535,
+  "source_ids": [
+    {
+      "sourceType": "competition",
+      "sourceId": 143318
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19749666
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21146315
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21177404
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21911692
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21057797
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 22161749
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21147023
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21021253
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21320784
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21343139
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21575357
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21853724
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21936246
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21948928
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 21543924
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 23587341
+    },
+    {
+      "sourceType": "datasetVersion",
+      "sourceId": 19518628
+    },
+    {
+      "sourceType": "kernelVersion",
+      "sourceId": 366017954
+    }
+  ],
+  "dataset_sources": [
+    "samartalwar/casmi-2026-spectral-library-massbankharmonized/1",
+    "sanpier/casmi-spectrum-model-v1/1",
+    "sanpier/catalogue-experiment-saner/1",
+    "taeyangg4/casmi26-extlib-gnps-full/1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet/5",
+    "taeyangg4/casmi26-fr3to25-clean/1",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table/10",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark/10",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior/13",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/9",
+    "bgunshui/casmi26-scorer-v2-model/1",
+    "ishankarnick/casmi-scorer-x1full/1",
+    "ishankarnick/casmi26-vt0/1",
+    "ishankarnick/casmi26-vtlp/2",
+    "qwertykeypadapple/casmi26-lotus-candidates/2",
+    "ozertuu/quantum-sim-linalg-cache/95",
+    "metric/rdkit-2026-3-3-wheel/1"
+  ],
+  "kernel_sources": [
+    "popwenman/casmi26-scorer-train-v80/1"
+  ],
+  "visible_signature": "654e030e4173780e945252b4a5adf70b",
+  "mounts_pin_recap": "reports/public_high_repro_claims_20261209/rrf535/compatibility_source/mount_pins.json",
+  "builder_sha256": "b6fcb1749f367c90390333289006adf2cb1cc827545098afbb2dec12a094c14c",
+  "baseline_ref": 59325918,
+  "baseline_public": 0.521,
+  "adaptation": "Run the official sample copy on visible commit. Keep all author code in scoring rerun."
+}

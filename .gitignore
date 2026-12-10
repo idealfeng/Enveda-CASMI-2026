@@ -72,3 +72,5 @@ desktop.ini
 # ===== Kaggle /kaggle/input 挂载 scaffold（复现脚本创建的 junction/symlink） =====
 **/attached_input/
 **/input_view/
+**/kaggle/input/
+**/p5_native/

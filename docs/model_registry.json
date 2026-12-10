@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T09:57:28.843571+00:00",
+  "updated_at_utc": "2026-12-10T08:46:54.650879+00:00",
   "local_read_only_inventory": true,
   "models": [
     {
@@ -1292,6 +1292,22 @@
         "runs/formula_group_holdout_20261125/kaggle/input/2/kaggle/input/casmi26-scorer-v2-model/training_result.json"
       ],
       "hardlink_count": 18
+    },
+    {
+      "path": "runs/fusion_an2_20261204/analog/canary12/analog_src/analog_ranker3.txt",
+      "bytes": 1057693,
+      "sha256": "83ee5eab12497add3d8c1e31761c5a2c5d704729331f32d5f171bcaf6ce87ee0",
+      "role": "公开基座/历史复现组件；用途须结合配方核对",
+      "related_metadata": [],
+      "hardlink_count": 1
+    },
+    {
+      "path": "runs/fusion_an2_20261204/analog/full115/analog_src/analog_ranker3.txt",
+      "bytes": 1057693,
+      "sha256": "83ee5eab12497add3d8c1e31761c5a2c5d704729331f32d5f171bcaf6ce87ee0",
+      "role": "公开基座/历史复现组件；用途须结合配方核对",
+      "related_metadata": [],
+      "hardlink_count": 1
     },
     {
       "path": "runs/generation_production_20261113_r2/kaggle/input/casmi-spectrum-model-v1/casmi_spectrum_model_v1/best_validation_model.pt",
@@ -4415,6 +4431,13 @@
         "runs/network_followup_20261117/panel_class1_r3/kaggle/working/p2s_code/head_seed20261109_step2500.pt",
         "runs/network_followup_20261117/panel_class2_r2/kaggle/working/p2s_code/head_seed20261109_step2500.pt",
         "runs/prefix1_ab_20261114/head_prefix1_ab/p2s_code/head_seed20261109_step2500.pt"
+      ]
+    },
+    {
+      "sha256": "83ee5eab12497add3d8c1e31761c5a2c5d704729331f32d5f171bcaf6ce87ee0",
+      "paths": [
+        "runs/fusion_an2_20261204/analog/canary12/analog_src/analog_ranker3.txt",
+        "runs/fusion_an2_20261204/analog/full115/analog_src/analog_ranker3.txt"
       ]
     },
     {

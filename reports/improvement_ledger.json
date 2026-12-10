@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at_beijing": "2026-12-04 17:55",
+  "updated_at_beijing": "2026-12-10 16:37",
   "metric": "Kaggle displayed public MRR@25",
-  "current_best": 0.521,
-  "current_best_ref": 59325918,
-  "co_best_refs": [59325918, 59325709],
+  "current_best": 0.531,
+  "current_best_ref": 59598298,
+  "co_best_refs": [59598298],
   "records": [
     {
       "date_beijing": "2026-11-05",
@@ -451,9 +451,33 @@
       "private_gain_verified": false,
       "evidence": "reports/public_high_submit_20261203/as355_v2/score.json",
       "result_report": "reports/public_high_submit_20261203/EXPERIMENT.md"
+    },
+    {
+      "date_beijing": "2026-12-10",
+      "before": 0.521,
+      "after": 0.531,
+      "ref": 59598298,
+      "target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
+      "version": 1,
+      "public_score_raw": "0.531",
+      "status": "COMPLETE",
+      "error_description_present": false,
+      "comparison_ref": 59325918,
+      "global_best_step_displayed_delta": 0.010,
+      "notebook_sha256": "1a319ee2b9dc803a37093ee28106e7fae4fcab669a2ab95a4c092cc648da483f",
+      "upstream_source_sha256": "ed0d878bcf4f12b2ccbfa11e9a2bbc65116acbc89b4c63ea9e0e93a2166745aa",
+      "recipe_path": "submission/public_high_submit_20261208/ozertuu_v237/recipe.json",
+      "recipe_sha256": "adc21686691715f2816510a9fd13a50daf6940efd43dbbd76c9aee07ee9de699",
+      "manifest_path": "submission/public_high_submit_20261208/manifest.json",
+      "manifest_sha256": "53748ca7d1740b9c5bdbdf39033442214753fc4adaf8f0abf28bda95d543536d",
+      "source": "公开 Ozertuu V237 整套 0.531 配方复现，固定原 23 个数据集、V80 和原运行镜像。",
+      "attribution_limit": "相对 0.521 为整套配方的 Public 显示差。Analog、STRAT、正向模型与 C2 的单因素收益未验证。",
+      "private_gain_verified": false,
+      "evidence": "reports/public_high_submit_20261208/ozertuu_v237/score.json",
+      "result_report": "reports/public_repro_results_20261210/REPORT.md"
     }
   ],
-  "latest_api_reverification": "reports/public_high_submit_20261203/official_final_readback.json",
+  "latest_api_reverification": "reports/public_repro_results_20261210/official_and_source_audit.json",
   "research_decisions": [
     {
       "date_beijing": "2026-11-10",
@@ -542,6 +566,14 @@
       "best_public": 0.521,
       "scored_refs": [59325918, 59325709, 59325931, 59325819],
       "evidence": "reports/public_high_submit_20261203/official_final_readback.json"
+    },
+    {
+      "batch_id": "public_reproductions_20261208_to_20261209",
+      "date_beijing": "2026-12-10",
+      "status": "complete_new_best",
+      "best_public": 0.531,
+      "scored_refs": [59598298, 59599743, 59599826, 59612149],
+      "evidence": "reports/public_repro_results_20261210/official_and_source_audit.json"
     }
   ]
 }

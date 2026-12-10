@@ -1,0 +1,23 @@
+{
+  "source": "swx7ppj/casmi26-neutral-loss-rrf-535",
+  "notebook_version": 1,
+  "script_version_id": 379236208,
+  "scope": "author public visible smoke outputs",
+  "output_api": "official DownloadKernelOutput with version_number=1",
+  "scoring_rerun": false,
+  "processed_molecules": 12,
+  "mounted_files": 593,
+  "downloaded_at_utc": "2026-12-10T08:43:54.468053+00:00",
+  "files": {
+    "v43_mounted_input_hashes.json": {
+      "bytes": 152037,
+      "sha256": "b07ab9e3b6ee3fc4deba37ce94c974450d38ee16ad332aafc7d02669af093347",
+      "redirect_script_version_id": 379236208
+    },
+    "v43_execution_receipt.json": {
+      "bytes": 7334,
+      "sha256": "b0d267febcddde431a31fe4dd4f7ca532d235b39eeb17ad2971c0c4efa2e5b23",
+      "redirect_script_version_id": 379236208
+    }
+  }
+}

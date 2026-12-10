@@ -1,10 +1,12 @@
 # 实验路线索引
 
-2026-12-08 更新。最新状态以 [正式提交索引](SUBMISSIONS.md) 和各批次回执为准。
+2026-12-10 更新。最新状态以 [正式提交索引](SUBMISSIONS.md) 和各批次回执为准。
 
 | 路线 | 状态 | 入口与产物 |
 | --- | --- | --- |
-| 0.531 公开 Neural Rank‑1 Swap 复现 | Ozertuu V237 已冻结并排队。23 个数据集及 V80 版本对齐，按一个同源分支复现 | [源码与提分归因](../reports/public_high_repro_20261208/REPORT.md) · [Kaggle 调度回执](../reports/public_high_submit_20261208/batch_dispatcher_status.json) |
+| Cosmorin Iter17 0.532 复现 | 作者官方 59614013 为 0.532，团队配方已冻结。私有上传超时，待版本读回。新增八个权重的原训练代码未公开定位，未正式提交 | [复现与回执](../reports/public_cosmorin_repro_20261210/REPORT.md) |
+| 0.535／0.536／0.541 标题版直接复现 | E1 59599743 为 0.456，RRF 59599826 为 0.453，DreaMS 59612149 为 0.451，均已 COMPLETE。停止原样重提。标题数字缺原版本的正式绑定 | [正式降分与源码审计](../reports/public_repro_results_20261210/REPORT.md) |
+| 0.531 公开 Neural Rank‑1 Swap 复现 | Ozertuu V237 59598298 正式 COMPLETE 为 0.531，团队新高。下一项在非锁定面板导出同跑轨迹，保留 0.531 配方 | [正式读回](../reports/public_high_submit_20261208/ozertuu_v237/score.json) · [归因与下一轮](../reports/public_repro_results_20261210/REPORT.md) |
 | 0.521 AS355 × GLI AN2 首轮 | 114 题组件门控选出 4 个候选，其中 1 个正确。补查归档仍覆盖 0/114，缺冻结 A 与同跑尾部记录，正式 A/B 停止 | [114 题续验](../reports/fusion_an2_20261204/ab114/REPORT.md) · [精确 A 恢复审计](../reports/fusion_an2_20261204/ab114/recovery_20261205/REPORT.md) |
 | 0.521 候选融合设计 | 待用户确认。P0 绑定真实非锁定候选；P1 单测 AS355＋GLI Analog 第 2 位；P2 看 Unique Wins 与 Union Recall 再评估 RRF；P3 针对同式错排 | [技术报告](../reports/fusion_design_20261204/REPORT.md) |
 | 12/04 四份高分公开配方正式复现 | 四笔 COMPLETE。AS355 V2 与 GLI V1 为 0.521，H1N1 V6 为 0.520，V66AG V1 为 0.517。拟在 AS355 基线上单测 GLI 的 Analog 插入 | [批次回执](../reports/public_high_submit_20261203/EXPERIMENT.md) · [冻结清单](../submission/public_high_submit_20261203/manifest.json) |

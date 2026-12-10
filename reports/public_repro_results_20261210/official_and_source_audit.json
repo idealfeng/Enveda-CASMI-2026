@@ -1,0 +1,207 @@
+{
+  "audit_script_sha256": "7cd9717c971b413200f0ed200c050ce2e478ba6d20b74b48c056e05265548462",
+  "metric": "Kaggle Public MRR@25, displayed score",
+  "scope": "official score readbacks and static source/mount comparison",
+  "used_hidden_predictions": false,
+  "new_kaggle_request": false,
+  "results": [
+    {
+      "branch": "ozertuu_v237",
+      "submission_ref": 59598298,
+      "target": "stormseye/casmi26-ozertuu-v237-public-repro-1208",
+      "version": 1,
+      "status": "COMPLETE",
+      "public_mrr_at_25": "0.531",
+      "scored_without_error": true,
+      "checked_at_utc": "2026-12-10T08:37:50.102391+00:00",
+      "score_receipt": "reports/public_high_submit_20261208/ozertuu_v237/score.json",
+      "score_receipt_sha256": "08fe663cf16e7cfe66728d439141f91c5fa66da1b9778d0ac70324b2b9a09d83",
+      "upstream": "ozertuu/casmi26-public-lb-0-531-neural-rank-1-swap-on",
+      "upstream_version": 237,
+      "upstream_frozen_source_sha256": "ed0d878bcf4f12b2ccbfa11e9a2bbc65116acbc89b4c63ea9e0e93a2166745aa",
+      "staged_notebook_sha256": "1a319ee2b9dc803a37093ee28106e7fae4fcab669a2ab95a4c092cc648da483f",
+      "original_executable_cells_preserved": 40,
+      "visible_only_gate": "not IS_RERUN",
+      "staged_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461",
+      "official_author_numeric_mount_count": 25,
+      "staged_numeric_mount_count": 25,
+      "compatibility_numeric_ids_added": [],
+      "visible_validation_scope": "fast_static_no_visible_model_execution",
+      "visible_submission_sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04",
+      "displayed_difference_vs_ozertuu": "0.000",
+      "displayed_difference_vs_as355": "0.010"
+    },
+    {
+      "branch": "e1541",
+      "submission_ref": 59599743,
+      "target": "stormseye/casmi26-e1-v1-public-repro-1209",
+      "version": 1,
+      "status": "COMPLETE",
+      "public_mrr_at_25": "0.456",
+      "scored_without_error": true,
+      "checked_at_utc": "2026-12-10T08:37:50.151718+00:00",
+      "score_receipt": "reports/public_e1_submit_20261209/e1541/score.json",
+      "score_receipt_sha256": "8afbfb65ccc634a8e8f7d2292d6dd39aa9361415e7a808e8e40ef7170015199c",
+      "upstream": "swx7ppj/casmi26-e1-multispectrum-adjudication-541",
+      "upstream_version": 1,
+      "upstream_frozen_source_sha256": "e9e44375c5f1fd5bb65db9389ecdca7c04d846b6670de48a3852b42b3baa5495",
+      "staged_notebook_sha256": "48581335a8be9a5582d59e7166ef3880d3aa5643c3574a7c0a817fe8d76f0146",
+      "original_executable_cells_preserved": 40,
+      "visible_only_gate": "not IS_RERUN",
+      "staged_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+      "official_author_numeric_mount_count": 25,
+      "staged_numeric_mount_count": 25,
+      "compatibility_numeric_ids_added": [],
+      "visible_validation_scope": "fast_static_no_visible_model_execution",
+      "visible_submission_sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04",
+      "displayed_difference_vs_ozertuu": "-0.075",
+      "displayed_difference_vs_as355": "-0.065"
+    },
+    {
+      "branch": "rrf535",
+      "submission_ref": 59599826,
+      "target": "stormseye/casmi26-neutral-loss-v1-repro-1209",
+      "version": 1,
+      "status": "COMPLETE",
+      "public_mrr_at_25": "0.453",
+      "scored_without_error": true,
+      "checked_at_utc": "2026-12-10T08:37:50.102038+00:00",
+      "score_receipt": "reports/public_compat_claims_submit_20261209/rrf535/score.json",
+      "score_receipt_sha256": "e14a8164ce0331dc6b02fbf31245d65ececfa0d6368b74f4a00bf2a3715ac199",
+      "upstream": "swx7ppj/casmi26-neutral-loss-rrf-535",
+      "upstream_version": 1,
+      "upstream_frozen_source_sha256": "73d46a3dd20109af4cca83c2ea352b6ada3331c2d77bcc7604670ec427476a90",
+      "staged_notebook_sha256": "fc182078f4cd781fb45a40c034b23495e169c42b21b9537bcd8d3f05f50df7e6",
+      "original_executable_cells_preserved": 32,
+      "visible_only_gate": "not IS_RERUN",
+      "staged_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+      "official_author_numeric_mount_count": 0,
+      "staged_numeric_mount_count": 19,
+      "compatibility_numeric_ids_added": [
+        [
+          "competition",
+          143318
+        ],
+        [
+          "datasetVersion",
+          19518628
+        ],
+        [
+          "datasetVersion",
+          19749666
+        ],
+        [
+          "datasetVersion",
+          21021253
+        ],
+        [
+          "datasetVersion",
+          21057797
+        ],
+        [
+          "datasetVersion",
+          21146315
+        ],
+        [
+          "datasetVersion",
+          21147023
+        ],
+        [
+          "datasetVersion",
+          21177404
+        ],
+        [
+          "datasetVersion",
+          21320784
+        ],
+        [
+          "datasetVersion",
+          21343139
+        ],
+        [
+          "datasetVersion",
+          21543924
+        ],
+        [
+          "datasetVersion",
+          21575357
+        ],
+        [
+          "datasetVersion",
+          21853724
+        ],
+        [
+          "datasetVersion",
+          21911692
+        ],
+        [
+          "datasetVersion",
+          21936246
+        ],
+        [
+          "datasetVersion",
+          21948928
+        ],
+        [
+          "datasetVersion",
+          22161749
+        ],
+        [
+          "datasetVersion",
+          23587341
+        ],
+        [
+          "kernelVersion",
+          366017954
+        ]
+      ],
+      "visible_validation_scope": "fast_static_no_visible_model_execution",
+      "visible_submission_sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04",
+      "displayed_difference_vs_ozertuu": "-0.078",
+      "displayed_difference_vs_as355": "-0.068"
+    },
+    {
+      "branch": "dreams536",
+      "submission_ref": 59612149,
+      "target": "stormseye/casmi26-dreams-v1-repro-1209",
+      "version": 1,
+      "status": "COMPLETE",
+      "public_mrr_at_25": "0.451",
+      "scored_without_error": true,
+      "checked_at_utc": "2026-12-10T08:37:51.103002+00:00",
+      "score_receipt": "reports/public_compat_claims_submit_20261209/dreams536/score.json",
+      "score_receipt_sha256": "4d61909b59c25b89592d1bc577d8393331566c7293697890ec827668d54113f2",
+      "upstream": "haomingyang0629/casmi26-0536-dreams-20261207",
+      "upstream_version": 1,
+      "upstream_frozen_source_sha256": "50436d156fbe4d144cb30aea69c00a742de634875356dcaf925bd50c96ed6832",
+      "staged_notebook_sha256": "4acae7fefd8085f3988f304a659ede111699e18fb5f589c3ccfba40921d97b50",
+      "original_executable_cells_preserved": 42,
+      "visible_only_gate": "not IS_RERUN",
+      "staged_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+      "official_author_numeric_mount_count": 18,
+      "staged_numeric_mount_count": 22,
+      "compatibility_numeric_ids_added": [
+        [
+          "datasetVersion",
+          20016725
+        ],
+        [
+          "datasetVersion",
+          20090231
+        ],
+        [
+          "datasetVersion",
+          20641631
+        ],
+        [
+          "datasetVersion",
+          20693915
+        ]
+      ],
+      "visible_validation_scope": "fast_static_no_visible_model_execution",
+      "visible_submission_sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04",
+      "displayed_difference_vs_ozertuu": "-0.080",
+      "displayed_difference_vs_as355": "-0.070"
+    }
+  ]
+}

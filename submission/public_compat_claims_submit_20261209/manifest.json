@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "public_compat_claims_submit_20261209",
+  "state_root": "reports/public_compat_claims_submit_20261209",
+  "max_submissions": 2,
+  "baseline_public_score": 0.521,
+  "branches": [
+    {
+      "name": "rrf535",
+      "target": "stormseye/casmi26-neutral-loss-v1-repro-1209",
+      "description": "CASMI26 Neutral Loss V1 Repro 1209",
+      "version": 1,
+      "validation_mode": "fast_static",
+      "stage_dir": "submission/public_rrf535_submit_20261209/rrf535",
+      "notebook_sha256": "fc182078f4cd781fb45a40c034b23495e169c42b21b9537bcd8d3f05f50df7e6",
+      "metadata_sha256": "fdefab6c2981bb16d9446b5eac485ae3498596702623b9bf487474561af30bde",
+      "static_review_path": "submission/public_rrf535_submit_20261209/rrf535/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "casmi_public_rerun_audit.json",
+          "required_true_checks": [
+            "official_csv",
+            "official_sample",
+            "visible_fast_mode",
+            "official_test_signature",
+            "all_data_mounts_present"
+          ],
+          "expected_fields": {
+            "scope": "visible_fast_static",
+            "branch": "rrf535",
+            "version": 1,
+            "upstream_source_sha256": "04e5afde782af3ed499479c14191d584091158a9832faa9a33d66dcdc5f90031"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dreams536",
+      "target": "stormseye/casmi26-dreams-v1-repro-1209",
+      "description": "CASMI26 Dreams V1 Repro 1209",
+      "version": 1,
+      "validation_mode": "fast_static",
+      "stage_dir": "submission/public_dreams536_submit_20261209/dreams536",
+      "notebook_sha256": "4acae7fefd8085f3988f304a659ede111699e18fb5f589c3ccfba40921d97b50",
+      "metadata_sha256": "099e9c0bb5bf75a35d44521b9013af2528d2dd08d3b1b6b1d623dca41500ac02",
+      "static_review_path": "submission/public_dreams536_submit_20261209/dreams536/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "casmi_public_rerun_audit.json",
+          "required_true_checks": [
+            "official_csv",
+            "official_sample",
+            "visible_fast_mode",
+            "official_test_signature",
+            "all_data_mounts_present"
+          ],
+          "expected_fields": {
+            "scope": "visible_fast_static",
+            "branch": "dreams536",
+            "version": 1,
+            "upstream_source_sha256": "d9d1de0c3243c1969591e3bee5f2b7ffaafe3d2e24c23da57b0fa57f58f66aac"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "scope": "public author visible run, before and after DreaMS",
+  "source_notebook": "haomingyang0629/casmi26-0536-dreams-20261207",
+  "source_version": 1,
+  "source_script_version_id": 379381751,
+  "source_sha256": "50436d156fbe4d144cb30aea69c00a742de634875356dcaf925bd50c96ed6832",
+  "files": [
+    {
+      "name": "submission_pre_dreamscos.csv",
+      "bytes": 17229,
+      "sha256": "3eca1d7f39c756fb0ca8ac27b440fc60ecc39a5045e5ff51ee55b401353144fa"
+    },
+    {
+      "name": "submission.csv",
+      "bytes": 379464,
+      "sha256": "d3b5618418310e1efee1358f029edfca3320fa55b1be5be9950a8d6117c5627c"
+    },
+    {
+      "name": "submission_pre_overlay.csv",
+      "bytes": 17229,
+      "sha256": "1790a537641765c638e41fc3331af304ca06258714ab72225089f6e2c283ba19"
+    },
+    {
+      "name": "submission_pipeline.log",
+      "bytes": 75009,
+      "sha256": "981fe03cbfdc479a8533ad1ae5e2bb1a9dbfb292dd289504857198b2d2027bc4"
+    },
+    {
+      "name": "neural_submission_report.json",
+      "bytes": 530,
+      "sha256": "faa3f32cda57b76f50d4e6e78d01e2cf74fba1a36c77dfd3c032530e6bffede7"
+    }
+  ],
+  "counting_method": "Match identical molecule_id sets. Compare ordered semicolon-delimited raw SMILES. Count new raw candidates per row as set(post) minus set(pre), then sum. Define placeholder as the single pre-DreaMS guess CCO.",
+  "ranked_rows": {
+    "count": 12,
+    "pre_candidates_per_row": 25,
+    "changed_candidate_lists": 10,
+    "changed_top1_raw_smiles": 4,
+    "pre_top1_missing_from_post_top25": 0,
+    "added_raw_candidates": 43,
+    "total_candidate_count_delta": 0
+  },
+  "placeholder_rows": {
+    "count": 388,
+    "pre_candidates_per_row": 1,
+    "changed_candidate_lists": 388,
+    "changed_top1_raw_smiles": 0,
+    "pre_top1_missing_from_post_top25": 0,
+    "added_raw_candidates": 8970,
+    "total_candidate_count_delta": 8970
+  },
+  "author_baseline_neural_report": {
+    "neural_weight": 0.25,
+    "weight_is_validated": false,
+    "validation_scope": "Fixed-weight submission experiment; no validation performed"
+  },
+  "uses_labels": false,
+  "accuracy_measured": false,
+  "hidden_rerun_observed": false,
+  "remote_files_persisted": false
+}

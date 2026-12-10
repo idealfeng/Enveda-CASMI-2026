@@ -1,0 +1,18 @@
+{
+  "queries": 114,
+  "spectra": 1356,
+  "mode_counts": {
+    "negative": 11,
+    "negative+positive": 56,
+    "positive": 47
+  },
+  "adduct_query_counts": {
+    "[M-H]-": 67,
+    "[M+H]+": 103
+  },
+  "score_maps_available": false,
+  "source_spectra_sha256": "c680a147af862fb5558264c1e94f2bcf734b1525cfee8984feb436b35ee385e8",
+  "cohort_sha256": "eccd0488da023b82bbdfc2f97a99f7eb7676c427b1548916c389535e421da39b",
+  "truth_read": false,
+  "locked_panel_used": false
+}

@@ -1,0 +1,14 @@
+{
+  "status": "request_outcome_unknown_no_retry",
+  "target": "stormseye/casmi26-cosmorin-iter17-repro-1210",
+  "version": 1,
+  "branch_sha256": "3a4503d083f006a6d18672c0b267cb872a2ad949f9b03e0e453df01c4f288859",
+  "notebook_sha256": "1584b1f4f281d3f5205713a5963f0caebc0b907278443a3b0c5a4d2f596ac142",
+  "metadata_sha256": "89de6d5f314628b082469565824e4ffd9edae1b261791c8ee942c8d85a0e73b5",
+  "requested_at_utc": "2026-12-10T12:59:06.123937+00:00",
+  "automatic_retry_allowed": false,
+  "competition_submission_performed": false,
+  "checked_at_utc": "2026-12-10T12:59:21.553074+00:00",
+  "error_type": "ReadTimeout",
+  "http_status": null
+}

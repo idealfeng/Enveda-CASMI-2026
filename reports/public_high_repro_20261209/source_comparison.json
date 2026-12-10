@@ -1,0 +1,616 @@
+{
+  "baseline_sha256": "ed0d878bcf4f12b2ccbfa11e9a2bbc65116acbc89b4c63ea9e0e93a2166745aa",
+  "execution_updates": [
+    {
+      "ref": "abhirupdas10/lb-0-531-score-notebook",
+      "version": 9,
+      "source_sha256": "cc50830241b284c05192c2119ee25fc76d92bc592f68bd7c002ac1e3d5041f02",
+      "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+      "changed_code_cell_ranges": [
+        [
+          "replace",
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          "replace",
+          39,
+          40,
+          39,
+          40
+        ]
+      ],
+      "code_cells": 40,
+      "mount_ids": [
+        {
+          "sourceId": 143318,
+          "sourceType": "competition"
+        },
+        {
+          "sourceId": 19749666,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21146315,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21911692,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21057797,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 22161749,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21147023,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21021253,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21320784,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21343139,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 23332403,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 23361588,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21575357,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 23184406,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 23179485,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21853724,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21936246,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21948928,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 22924944,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 20090231,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 20016725,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 23222573,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 21177404,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 19518628,
+          "sourceType": "datasetVersion"
+        },
+        {
+          "sourceId": 366017954,
+          "sourceType": "kernelVersion"
+        }
+      ]
+    },
+    {
+      "ref": "banany338/casmi26-0-522-explained-ice-gl-rank-1-lock",
+      "version": 30,
+      "source_sha256": "9e9d458c060cdbf12218460c5ff30ab847c590b4f3ce33a8ec3b2630f82b5da4",
+      "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+      "changed_code_cell_ranges": [
+        [
+          "replace",
+          38,
+          40,
+          38,
+          40
+        ]
+      ],
+      "code_cells": 40,
+      "mount_ids": [
+        {
+          "sourceType": "competition",
+          "sourceId": 143318
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 19749666
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21146315
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21911692
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21057797
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 22161749
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21147023
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21021253
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21320784
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21343139
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23332403
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23361588
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21575357
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23184406
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23179485
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21853724
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21936246
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21948928
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 22924944
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 20090231
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 20016725
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23222573
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21177404
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 19518628
+        },
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 366017954
+        }
+      ]
+    },
+    {
+      "ref": "banany338/casmi26-0-531-explained-small-experiments",
+      "version": 3,
+      "source_sha256": "b5ee6b66d8d8f5296d47b4730d780e65f42c4bcb3d5d0cec2f9c1f19d3c35a61",
+      "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+      "changed_code_cell_ranges": [
+        [
+          "replace",
+          38,
+          40,
+          38,
+          40
+        ]
+      ],
+      "code_cells": 40,
+      "mount_ids": [
+        {
+          "sourceType": "competition",
+          "sourceId": 143318
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 19749666
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21146315
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21911692
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21057797
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 22161749
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21147023
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21021253
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21320784
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21343139
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23332403
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23361588
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21575357
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23184406
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23179485
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21853724
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21936246
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21948928
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 22924944
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 20090231
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 20016725
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23222573
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21177404
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 19518628
+        },
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 366017954
+        }
+      ]
+    },
+    {
+      "ref": "chuyenhocielts/full-submit-selfcontained",
+      "version": 3,
+      "source_sha256": "49100706349c64c80242dd1e6e304131897881dfda6cb29a547bf770ee5c5b5f",
+      "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+      "changed_code_cell_ranges": [
+        [
+          "replace",
+          0,
+          40,
+          0,
+          48
+        ]
+      ],
+      "code_cells": 48,
+      "mount_ids": []
+    },
+    {
+      "ref": "ozertuu/casmi26-public-lb-0-531-neural-rank-1-swap-on",
+      "version": 238,
+      "source_sha256": "5e10bbe645cc9585106d01ff7b0a73319026f20dc1dfc8da815fe9b44c943480",
+      "docker_image": "gcr.io/kaggle-images/python@sha256:0717e81990be591f8c5f98f033d29ab23e9ffde057e5b3a6bd4371f93969e962",
+      "changed_code_cell_ranges": [],
+      "code_cells": 40,
+      "mount_ids": [
+        {
+          "sourceType": "competition",
+          "sourceId": 143318
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 19749666
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21146315
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21911692
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21057797
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 22161749
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21147023
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21021253
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21320784
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21343139
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23332403
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23361588
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21575357
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23184406
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23179485
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21853724
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21936246
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21948928
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 22924944
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 20090231
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 20016725
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23222573
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21177404
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 19518628
+        },
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 366017954
+        }
+      ]
+    },
+    {
+      "ref": "sachchidanandadaki/casmi26",
+      "version": 38,
+      "source_sha256": "526978acf23a2547743f6a91702d649bfe5a1a13e1520c2b072374da2ab537b0",
+      "docker_image": "gcr.io/kaggle-private-byod/python@sha256:de153e6d303881930c51286216393d56f56b26458d0661350305a1e8144eea01",
+      "changed_code_cell_ranges": [],
+      "code_cells": 40,
+      "mount_ids": [
+        {
+          "sourceType": "competition",
+          "sourceId": 143318
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 19518628
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 19749666
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 20016725
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 20090231
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21021253
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21057797
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21146315
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21147023
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21177404
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21320784
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21343139
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21575357
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21853724
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21911692
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21936246
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 21948928
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 22161749
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 22924944
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23179485
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23184406
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23222573
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23332403
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 23361588
+        },
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 366017954
+        }
+      ]
+    }
+  ],
+  "embedded_evidence_exporter_sha256": "d4ec36a9f6216d2607fff4f481bc465dbc8fbc616ec4b24f12932e4c5e546e19",
+  "embedded_similarity_definition": [
+    "base=scope['BASE'].get(mid,([],[],0.))",
+    "processed=active,library_max=finite(base[2]) or 0.,proxy_gl=mid in scope.get('N1_GL_MIDS',set()),"
+  ],
+  "e160_dennis_sha256": "44ce26a0dde4bb0426083b128f7107205b480ae7fea0d4a5e5229c9ff3f41134",
+  "e160_ozertuu_sha256": "767b33c3bba141b2ec4335e68b81afae956cc11460d7017315b7984dc7489d67",
+  "e160_executable_diff": [
+    "--- \n",
+    "+++ \n",
+    "@@ -856,0 +857 @@\n",
+    "+        globals()['_C2_E160_STATE'] = dict(filter(lambda _c2kv: _c2kv[0] in ('_is_rerun', '_audit', '_v10_out', '_v9_out', '_cp_out', '_v11_out', '_ice_out', '_gl_out', '_ice_cands_by_mid', '_top25_by_mid'), dict(locals()).items()))  # ours (C2 probe): member scores for the probe cell"
+  ]
+}

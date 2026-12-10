@@ -1,0 +1,50 @@
+[
+  {
+    "ref": "sachchidanandadaki/casmi26",
+    "current_version_number": 38,
+    "cell_count": 63,
+    "source_sha256": "526978acf23a2547743f6a91702d649bfe5a1a13e1520c2b072374da2ab537b0",
+    "source_path": "reports/public_high_repro_20261209/sources/sachchidanandadaki__casmi26_v38/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "ozertuu/casmi26-public-lb-0-531-neural-rank-1-swap-on",
+    "current_version_number": 238,
+    "cell_count": 63,
+    "source_sha256": "5e10bbe645cc9585106d01ff7b0a73319026f20dc1dfc8da815fe9b44c943480",
+    "source_path": "reports/public_high_repro_20261209/sources/ozertuu__casmi26-public-lb-0-531-neural-rank-1-swap-on_v238/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "banany338/casmi26-0-531-explained-small-experiments",
+    "current_version_number": 3,
+    "cell_count": 41,
+    "source_sha256": "b5ee6b66d8d8f5296d47b4730d780e65f42c4bcb3d5d0cec2f9c1f19d3c35a61",
+    "source_path": "reports/public_high_repro_20261209/sources/banany338__casmi26-0-531-explained-small-experiments_v3/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "banany338/casmi26-0-522-explained-ice-gl-rank-1-lock",
+    "current_version_number": 30,
+    "cell_count": 41,
+    "source_sha256": "9e9d458c060cdbf12218460c5ff30ab847c590b4f3ce33a8ec3b2630f82b5da4",
+    "source_path": "reports/public_high_repro_20261209/sources/banany338__casmi26-0-522-explained-ice-gl-rank-1-lock_v30/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "abhirupdas10/lb-0-531-score-notebook",
+    "current_version_number": 9,
+    "cell_count": 58,
+    "source_sha256": "cc50830241b284c05192c2119ee25fc76d92bc592f68bd7c002ac1e3d5041f02",
+    "source_path": "reports/public_high_repro_20261209/sources/abhirupdas10__lb-0-531-score-notebook_v9/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  },
+  {
+    "ref": "chuyenhocielts/full-submit-selfcontained",
+    "current_version_number": 3,
+    "cell_count": 59,
+    "source_sha256": "49100706349c64c80242dd1e6e304131897881dfda6cb29a547bf770ee5c5b5f",
+    "source_path": "reports/public_high_repro_20261209/sources/chuyenhocielts__full-submit-selfcontained_v3/source.ipynb",
+    "machine_shape": "NvidiaTeslaT4"
+  }
+]

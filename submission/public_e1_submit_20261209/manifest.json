@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "public_e1_submit_20261209",
+  "state_root": "reports/public_e1_submit_20261209",
+  "max_submissions": 1,
+  "baseline_public_score": 0.521,
+  "branches": [
+    {
+      "name": "e1541",
+      "target": "stormseye/casmi26-e1-v1-public-repro-1209",
+      "description": "CASMI26 E1 V1 Public Repro 1209",
+      "version": 1,
+      "validation_mode": "fast_static",
+      "stage_dir": "submission/public_e1_submit_20261209/e1541",
+      "notebook_sha256": "48581335a8be9a5582d59e7166ef3880d3aa5643c3574a7c0a817fe8d76f0146",
+      "metadata_sha256": "cb236203e2a9d01fb21c96a24d6374180e93f11c71c3e18267279e0ab1454a95",
+      "static_review_path": "submission/public_e1_submit_20261209/e1541/static_review.json",
+      "required_runtime_audits": [
+        {
+          "name": "casmi_public_rerun_audit.json",
+          "required_true_checks": [
+            "official_csv",
+            "official_sample",
+            "visible_fast_mode",
+            "official_test_signature",
+            "all_data_mounts_present"
+          ],
+          "expected_fields": {
+            "scope": "visible_fast_static",
+            "branch": "e1541",
+            "version": 1,
+            "upstream_source_sha256": "e9e44375c5f1fd5bb65db9389ecdca7c04d846b6670de48a3852b42b3baa5495"
+          }
+        }
+      ]
+    }
+  ]
+}

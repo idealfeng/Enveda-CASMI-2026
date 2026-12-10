@@ -1,0 +1,39 @@
+{
+  "ref": "swx7ppj/casmi26-neutral-loss-rrf-535",
+  "version": 1,
+  "queried_at": "2026-12-09T11:58:58.544268+00:00",
+  "outputs": {
+    "apex_extlib_audit.json": {
+      "remote_version_id": "379236208",
+      "sha256": "db215900e348051e96554490be66cadb7bd615327f5bf2dbb3a0a0166110725e",
+      "bytes": 134
+    },
+    "execution_receipt.json": {
+      "remote_version_id": "379236208",
+      "sha256": "aae1684fab915f12799aa8e85689f5ada7cf27625a5f916f01e0a947d7c0b41f",
+      "bytes": 229
+    },
+    "experiment_verification.json": {
+      "remote_version_id": "379236208",
+      "sha256": "13cd1f5ef823ab48fe222b032dff8a5fa0e4b597e885cccf4078786a3bf00c07",
+      "bytes": 1640
+    },
+    "formula_guard_audit.json": {
+      "remote_version_id": "379236208",
+      "sha256": "a16d179c3a5c8cb16d30d9d90b2337a1c0964fe5cf9ea58679412093f48c54f1",
+      "bytes": 382
+    },
+    "frozen_run_info.json": {
+      "remote_version_id": "379236208",
+      "sha256": "881a9d7fe9948f02b345c4c698529b0e2342d144986e3714f0130ccb75a6c64a",
+      "bytes": 211
+    },
+    "neutral_loss_scores.parquet": {
+      "remote_version_id": "379236208"
+    },
+    "submission.csv": {
+      "remote_version_id": "379236208"
+    }
+  },
+  "scope": "Public notebook session, no hidden submission score verified"
+}

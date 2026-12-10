@@ -1,0 +1,28 @@
+{
+  "status": "finished_all_claimed_or_failed",
+  "pid": 11688,
+  "manifest_sha256": "f1bf6f31dc5604b062d7ee0385ad646e993c6d4fca397d7dd8d401e2ce3171fb",
+  "started_at_utc": "2026-12-09T11:56:31.409825+00:00",
+  "maximum_seconds": 21600,
+  "interval_seconds": 45,
+  "max_pending_cloud_runs": 2,
+  "submissions_at_most": 1,
+  "automatic_write_retries_allowed": false,
+  "branches": {
+    "e1541": {
+      "branch": "e1541",
+      "target": "stormseye/casmi26-e1-v1-public-repro-1209",
+      "status": "submission_accepted",
+      "terminal": true,
+      "reserved_cloud_slot": false,
+      "consecutive_read_errors": 0,
+      "claim_status": "accepted",
+      "cloud_status": "COMPLETE",
+      "submission_ref": 59599743
+    }
+  },
+  "reserved_pending_cloud_runs": 0,
+  "checked_at_utc": "2026-12-09T11:58:07.682145+00:00",
+  "num_allowed_now": 4,
+  "finished_at_utc": "2026-12-09T11:58:07.682145+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "batch_id": "public_cosmorin_repro_20261210",
+  "state_root": "reports/public_cosmorin_repro_20261210",
+  "max_submissions": 1,
+  "baseline_public_score": 0.531,
+  "branches": [
+    {
+      "name": "iter17_keep1",
+      "target": "stormseye/casmi26-cosmorin-iter17-repro-1210",
+      "description": "CASMI26 Cosmorin Iter17 Repro 1210",
+      "version": 1,
+      "validation_mode": "smoke",
+      "stage_dir": "submission/public_cosmorin_repro_20261210/iter17_keep1",
+      "notebook_sha256": "1584b1f4f281d3f5205713a5963f0caebc0b907278443a3b0c5a4d2f596ac142",
+      "metadata_sha256": "89de6d5f314628b082469565824e4ffd9edae1b261791c8ee942c8d85a0e73b5",
+      "required_runtime_audits": [
+        {
+          "name": "casmi_cosmorin_cuda_smoke.json",
+          "required_true_checks": [
+            "official_visible_input",
+            "official_submission_schema",
+            "base_e160_applied",
+            "iter17_cuda_written",
+            "all_eight_self_scorers",
+            "cached_e160_scores_used",
+            "no_rank1_changes",
+            "model_and_feature_load_valid",
+            "actual_tail_rerank"
+          ],
+          "expected_fields": {
+            "scope": "native_visible_smoke_and_iter17_cuda_selftest",
+            "upstream_source_sha256": "e58fb9d70c2f6f2dc2e55a8eb0d6714a119aa55827c8b84a2b5e0d9cae820f88"
+          }
+        }
+      ]
+    }
+  ]
+}

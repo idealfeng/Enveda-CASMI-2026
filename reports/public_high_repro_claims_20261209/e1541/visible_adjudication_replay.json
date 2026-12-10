@@ -1,0 +1,139 @@
+{
+  "scope": "frozen E1 V1 adjudicator on author-visible diagnostics with normalized groups",
+  "script_version_id": 379518194,
+  "notebook_sha256": "e9e44375c5f1fd5bb65db9389ecdca7c04d846b6670de48a3852b42b3baa5495",
+  "diagnostic_sha256": "b2040229a09594c25d915451aa67d6457037d4d67367db4c30031d6314555b8d",
+  "replay_script_sha256": "14ef589cbe01564da112e97bb65d028b0ee98a228f0c2e4e547149848b79287c",
+  "matched_author_rows": 12,
+  "paired_spectra": 14,
+  "swaps": 0,
+  "reason_counts": {
+    "no_valid_group": 9,
+    "below_win_fraction": 3
+  },
+  "reran_score_generation": false,
+  "labels_used": false,
+  "kaggle_submission_performed": false,
+  "queries": [
+    {
+      "molecule_id": "m_005e53",
+      "spectra": 4,
+      "paired_spectra": 0,
+      "valid_groups": 0,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": null,
+      "reason": "no_valid_group",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_006153",
+      "spectra": 6,
+      "paired_spectra": 6,
+      "valid_groups": 6,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": 0.0,
+      "reason": "below_win_fraction",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_00b5aa",
+      "spectra": 2,
+      "paired_spectra": 2,
+      "valid_groups": 2,
+      "challenger_winning_groups": 1,
+      "challenger_win_fraction": 0.5,
+      "reason": "below_win_fraction",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_01e922",
+      "spectra": 3,
+      "paired_spectra": 0,
+      "valid_groups": 0,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": null,
+      "reason": "no_valid_group",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_0259d4",
+      "spectra": 7,
+      "paired_spectra": 0,
+      "valid_groups": 0,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": null,
+      "reason": "no_valid_group",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_02d188",
+      "spectra": 2,
+      "paired_spectra": 0,
+      "valid_groups": 0,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": null,
+      "reason": "no_valid_group",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_0318b5",
+      "spectra": 3,
+      "paired_spectra": 0,
+      "valid_groups": 0,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": null,
+      "reason": "no_valid_group",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_043e86",
+      "spectra": 3,
+      "paired_spectra": 0,
+      "valid_groups": 0,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": null,
+      "reason": "no_valid_group",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_050bf1",
+      "spectra": 2,
+      "paired_spectra": 0,
+      "valid_groups": 0,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": null,
+      "reason": "no_valid_group",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_05b52e",
+      "spectra": 2,
+      "paired_spectra": 0,
+      "valid_groups": 0,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": null,
+      "reason": "no_valid_group",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_068354",
+      "spectra": 6,
+      "paired_spectra": 6,
+      "valid_groups": 6,
+      "challenger_winning_groups": 1,
+      "challenger_win_fraction": 0.16666666666666666,
+      "reason": "below_win_fraction",
+      "swapped": false
+    },
+    {
+      "molecule_id": "m_06e13d",
+      "spectra": 1,
+      "paired_spectra": 0,
+      "valid_groups": 0,
+      "challenger_winning_groups": 0,
+      "challenger_win_fraction": null,
+      "reason": "no_valid_group",
+      "swapped": false
+    }
+  ]
+}

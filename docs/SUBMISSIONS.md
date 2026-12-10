@@ -1,6 +1,6 @@
 # 正式提交结果索引
 
-生成时间（UTC）：2026-12-04T09:57:28.843571+00:00。数据来自已保存的官方读回快照；此脚本不联网，PENDING不是零分，ERROR不是有效分。
+生成时间（UTC）：2026-12-10T08:46:54.650879+00:00。数据来自已保存的官方读回快照；此脚本不联网，PENDING不是零分，ERROR不是有效分。
 
 本表包含已确认提交编号，不包含只创建Notebook但未正式提交的草稿。来源与参数解释见 [失败与经验](LESSONS.md) 和 [实验路线](EXPERIMENTS.md)。
 
@@ -61,5 +61,9 @@
 | 59325819 | stormseye/casmi26-v66ag-v1-0517-public-repro-1203 | COMPLETE | 0.517 | 2026-12-04T09:55:04.144248+00:00 | [快照](../reports/public_high_submit_20261203/v66ag_v1/score.json) |
 | 59325918 | stormseye/casmi26-as355-v2-public-reproduction-1203 | COMPLETE | 0.521 | 2026-12-04T09:55:01.761846+00:00 | [快照](../reports/public_high_submit_20261203/as355_v2/score.json) |
 | 59325931 | stormseye/casmi26-h1n1-v6-public-reproduction-1203 | COMPLETE | 0.520 | 2026-12-04T09:55:03.307751+00:00 | [快照](../reports/public_high_submit_20261203/h1n1_v6/score.json) |
+| 59598298 | stormseye/casmi26-ozertuu-v237-public-repro-1208 | COMPLETE | 0.531 | 2026-12-10T08:37:50.102391+00:00 | [快照](../reports/public_high_submit_20261208/ozertuu_v237/score.json) |
+| 59599743 | stormseye/casmi26-e1-v1-public-repro-1209 | COMPLETE | 0.456 | 2026-12-10T08:37:50.151718+00:00 | [快照](../reports/public_e1_submit_20261209/e1541/score.json) |
+| 59599826 | stormseye/casmi26-neutral-loss-v1-repro-1209 | COMPLETE | 0.453 | 2026-12-10T08:37:50.102038+00:00 | [快照](../reports/public_compat_claims_submit_20261209/rrf535/score.json) |
+| 59612149 | stormseye/casmi26-dreams-v1-repro-1209 | COMPLETE | 0.451 | 2026-12-10T08:37:51.103002+00:00 | [快照](../reports/public_compat_claims_submit_20261209/dreams536/score.json) |
 
 唯一提升账本：[improvement_ledger.json](../reports/improvement_ledger.json)；本索引不会修改它或推断Private收益。

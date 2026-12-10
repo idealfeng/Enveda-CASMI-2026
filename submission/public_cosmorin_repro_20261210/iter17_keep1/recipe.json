@@ -1,0 +1,15 @@
+{
+  "upstream": "cosmorin/how-to-reach-silver-casmi26-0-532-reproduction",
+  "upstream_source_version": 1,
+  "upstream_script_version_id": 380606354,
+  "upstream_sha256": "e58fb9d70c2f6f2dc2e55a8eb0d6714a119aa55827c8b84a2b5e0d9cae820f88",
+  "author_scored_ref": 59614013,
+  "author_verified_public_score": 0.532,
+  "frozen_parent_ref": 59598298,
+  "baseline_public_score": 0.531,
+  "source_vs_scored_binding": "author_reported",
+  "mount_receipt": "reports/public_cosmorin_repro_20261210/mounts/mount_pins.json",
+  "mount_receipt_sha256": "8b5a06a0965b6f270c6e22f2774882531263b3f998415f7d237264070242f091",
+  "stage_builder_sha256": "e56b0be60535b7470f7b462daf76be41ae6a6f1c1e6c0f7be945ab11b152cb4a",
+  "changes": "Only capture the native visible self-test and emit a visible-only audit."
+}

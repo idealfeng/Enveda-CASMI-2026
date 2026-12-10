@@ -1,0 +1,26 @@
+{
+  "source": "swx7ppj/casmi26-neutral-loss-rrf-535",
+  "script_version_id": 379236208,
+  "checked_at_utc": "2026-12-09T16:26:50.986057+00:00",
+  "scope": "author-visible",
+  "outputs": {
+    "baseline_submission.csv": {
+      "bytes": 17303,
+      "sha256": "af9aec508539438eabd1922e05290a670e7dfa38dcfe09c27b732bbf290a037c"
+    },
+    "frozen_candidate_evidence.parquet": {
+      "bytes": 29258,
+      "sha256": "bbf8388d7850954f5ee33f862b9527586a0fc81dc701caddc202373f047a4aa3"
+    },
+    "neutral_loss_scores.parquet": {
+      "bytes": 14979,
+      "sha256": "9303484e9eaeff2de2a872f6fab8e917ad5a9e8ff54793000af0f505b765dbc3"
+    },
+    "submission.csv": {
+      "bytes": 17199,
+      "sha256": "9632f97f8658888aa4ce9254a79ef7c781c29fcad75068efbe6242b96facac49"
+    }
+  },
+  "read_only": true,
+  "signed_urls_saved": false
+}

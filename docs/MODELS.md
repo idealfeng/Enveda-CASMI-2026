@@ -1,6 +1,6 @@
 # 模型位置索引
 
-本地扫描时间（UTC）：2026-12-04T09:57:28.843571+00:00。未加载任何权重。登记446个文件、43种不同内容；下表按SHA去重，全部原路径保留在JSON。SHA相同不能当独立模型集成。
+本地扫描时间（UTC）：2026-12-10T08:46:54.650879+00:00。未加载任何权重。登记448个文件、44种不同内容；下表按SHA去重，全部原路径保留在JSON。SHA相同不能当独立模型集成。
 
 当前最高版本及完整部署入口见 [当前状态](CURRENT_STATUS.md)；历史 [0.488固定Notebook](../submission/optimization_20261109/mass_guarded_extlib/notebook.ipynb) 与配方保留，权重路径不能单独代替整套配方。
 
@@ -47,6 +47,7 @@
 | [runs/extlib_gate_train_20261115/last_step_500.pt](../runs/extlib_gate_train_20261115/last_step_500.pt) | 0.01 | 自训练C库最高匹配正确性门控；500步CPU pilot，400结构训练/100开发，p>=.9预先固定；未证实隐藏榜分 | 1 | `a9ecb106c26a` |
 | [runs/fiora_tims_model_20261115/fiora_OS_tims_migrated_state.pt](../runs/fiora_tims_model_20261115/fiora_OS_tims_migrated_state.pt) | 51.33 | FIORA-OS显式HCD/timsTOF 19维未训练迁移；HCD前向误差2.98e-8，新增1000参数，不能当微调完成 | 1 | `38d3208f4c78` |
 | [runs/fiora_tims_model_20261115/pilot500/last_checkpoint.pt](../runs/fiora_tims_model_20261115/pilot500/last_checkpoint.pt) | 153.99 | FIORA timsTOF真实碎片强度迁移pilot；步数/是否成功以同目录verification为准，非Kaggle排名增益 | 1 | `9c899faa1c45` |
+| [runs/fusion_an2_20261204/analog/canary12/analog_src/analog_ranker3.txt](../runs/fusion_an2_20261204/analog/canary12/analog_src/analog_ranker3.txt) | 1.01 | 公开基座/历史复现组件；用途须结合配方核对 | 2 | `83ee5eab1249` |
 | [runs/vt_preflight_20261125/assets/x1full/final_model.pt](../runs/vt_preflight_20261125/assets/x1full/final_model.pt) | 11.32 | 公开基座/历史复现组件；用途须结合配方核对 | 1 | `67dcec2aafe2` |
 | [submission/optimization_20261116/fiora_payload/state.pt](../submission/optimization_20261116/fiora_payload/state.pt) | 51.32 | FIORA tims500部署纯state导出；67tensor与原last_checkpoint逐项相等，序列化SHA不同不代表独立新模型，见同目录manifest及导出回执 | 1 | `c449c98ad0cf` |
 
